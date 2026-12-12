@@ -359,6 +359,17 @@
           if (!user || !active(row)) { event.preventDefault(); render(); }
         });
         actions.append(contact);
+        // Liever zelf een bericht sturen: het nummer staat erbij, met een knop om het te kopiëren.
+        const nummer = element('button', 'knop-secundair boek-kopieer', 'Kopieer nummer');
+        nummer.type = 'button';
+        nummer.setAttribute('aria-label', 'Kopieer het nummer ' + row.whatsapp);
+        nummer.addEventListener('click', async () => {
+          if (!user || !active(row)) { render(); return; }
+          try { await navigator.clipboard.writeText(row.whatsapp); nummer.textContent = 'Gekopieerd'; }
+          catch { nummer.textContent = row.whatsapp; }
+          window.setTimeout(() => { nummer.textContent = 'Kopieer nummer'; }, 2000);
+        });
+        actions.append(nummer, element('p', 'boek-nummer', row.whatsapp));
       } else actions.append(element('p', 'auth-help', 'Contact is tijdelijk niet beschikbaar.'));
       card.append(actions);
       reportPanel(row, card);
@@ -684,6 +695,8 @@
     login.hidden = false;
     updateForm();
     if (user) load();
+    // Via de psy-link (psy/boeken): meteen naar het formulier om je boek te plaatsen.
+    if (user && window.location.hash === '#boek-toevoegen') window.requestAnimationFrame(() => byId('boek-toevoegen')?.scrollIntoView({ block: 'start' }));
   };
   window.addEventListener('bes:auth', event => {
     authRevision++;

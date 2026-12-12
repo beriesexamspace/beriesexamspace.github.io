@@ -69,3 +69,6 @@
   .boeken-pagina *, .boeken-pagina *::before, .boeken-pagina *::after { animation: none !important; transition: none !important; }
   .boeken-pagina button:is(:hover, :active) { transform: none !important; }
 }
+
+/* Bij een boek van iemand anders: het nummer staat erbij, onder de knoppen. */
+.boek-nummer { flex: 1 1 100%; margin: 0; color: var(--ink-soft); font-size: .875rem; }

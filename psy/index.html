@@ -68,7 +68,7 @@
     <section class="psy-stap" id="stap-account" aria-labelledby="account-titel">
       <p class="psy-label">Psychologie · VUB</p>
       <h1 id="account-titel" tabindex="-1">Stuur je samenvatting in.</h1>
-      <p class="psy-intro">Maak in 10 seconden je account. Alleen je e-mail en een wachtwoord, daarna kan je meteen insturen.</p>
+      <p class="psy-intro" id="psy-intro">Maak in 10 seconden je account met Google of je e-mail. Daarna kan je meteen insturen.</p>
       <form class="auth-form" id="psy-form" novalidate>
         <div class="auth-field">
           <label for="psy-email">E-mailadres</label>
@@ -81,10 +81,17 @@
         <p class="auth-error" id="psy-fout" role="alert" hidden></p>
         <button class="knop" id="psy-knop" type="submit">Maak account en stuur in&nbsp; →</button>
       </form>
-      <div class="psy-links">
-        <a class="tekstlink" href="../inloggen.html">Heb je al een account? Log in</a>
+      <div class="auth-google">
+        <p class="auth-of" aria-hidden="true"><span>of</span></p>
+        <button class="knop-secundair knop-google" id="psy-google" type="button" aria-describedby="psy-fout">
+          <svg width="18" height="18" viewBox="0 0 48 48" aria-hidden="true" focusable="false"><path fill="#EA4335" d="M24 9.5c3.5 0 6.6 1.2 9.1 3.6l6.8-6.8C35.8 2.5 30.3 0 24 0 14.6 0 6.5 5.4 2.6 13.2l7.9 6.1C12.4 13.6 17.7 9.5 24 9.5z"/><path fill="#4285F4" d="M46.5 24.5c0-1.6-.1-3.1-.4-4.5H24v8.5h12.7c-.6 3-2.3 5.5-4.8 7.2l7.7 6c4.5-4.2 6.9-10.3 6.9-17.2z"/><path fill="#FBBC05" d="M10.5 28.7A14.5 14.5 0 0 1 9.7 24c0-1.6.3-3.2.8-4.7l-7.9-6.1A24 24 0 0 0 0 24c0 3.9.9 7.5 2.6 10.8l7.9-6.1z"/><path fill="#34A853" d="M24 48c6.5 0 11.9-2.1 15.9-5.8l-7.7-6c-2.1 1.4-4.9 2.3-8.2 2.3-6.3 0-11.6-4.1-13.5-9.8l-7.9 6.1C6.5 42.6 14.6 48 24 48z"/></svg>
+          <span>Verder met Google</span>
+        </button>
       </div>
-      <ul class="psy-punten">
+      <div class="psy-links">
+        <a class="tekstlink" id="psy-inloggen" href="../inloggen.html">Heb je al een account? Log in</a>
+      </div>
+      <ul class="psy-punten" id="psy-punten">
         <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg>Oefen met vragen van jouw vakken in de 1ste bachelor.</li>
         <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg>Jouw samenvatting helpt nieuwe vakken online te krijgen.</li>
         <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg>Je naam en de rest vul je later aan, als je wil.</li>
@@ -128,6 +135,21 @@
       const params = new URLSearchParams(window.location.search);
       // Alleen op je eigen computer (localhost): ?demo=1 doet alsof het account gemaakt is, zonder echt account.
       const demo = /^(localhost|127\.0\.0\.1)$/.test(window.location.hostname) && params.get('demo') === '1';
+      // psy/boeken stuurt hierheen met ?doel=boeken: na het account meteen naar het formulier om je boek te plaatsen.
+      const boeken = params.get('doel') === 'boeken';
+      const NA = boeken ? '../boeken#boek-toevoegen' : INSTUREN;
+      // Na Google komt de browser terug op inloggen.html; die stuurt door naar bes_terug (pad vanaf de hoofdmap).
+      const TERUG = boeken ? 'boeken.html#boek-toevoegen' : 'insturen/formulier.html?school=vub&richting=psychologie&van=psy';
+      if (boeken) {
+        document.title = "Verkoop je boeken | Berie's Exam Space";
+        document.getElementById('account-titel').textContent = 'Verkoop je boeken.';
+        document.getElementById('psy-intro').textContent = 'Maak in 10 seconden je account met Google of je e-mail. Daarna zet je meteen je boek online.';
+        document.getElementById('psy-knop').innerHTML = 'Maak account en zet je boek online&nbsp; →';
+        document.getElementById('psy-inloggen').href = '../inloggen.html?terug=boeken.html';
+        const vink = '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg>';
+        document.getElementById('psy-punten').innerHTML = ['Maak een foto van je boek en schrijf er een korte beschrijving bij.', 'Kies voor welk vak het boek is en zet het online.', 'Wil iemand je boek, dan stuurt die je een berichtje via WhatsApp.']
+          .map(zin => '<li>' + vink + zin + '</li>').join('');
+      }
       const stappen = { account: document.getElementById('stap-account'), klaar: document.getElementById('stap-klaar') };
       const toon = naam => {
         Object.entries(stappen).forEach(([sleutel, stap]) => { stap.hidden = sleutel !== naam; });
@@ -169,10 +191,10 @@
         try {
           if (demo) await new Promise(klaar => window.setTimeout(klaar, 600));
           else await window.BES.auth.aanmeldenSnel(adres, wachtwoord.value);
-          window.location.assign(INSTUREN);
+          window.location.assign(NA);
         } catch (failure) {
           if (failure?.code === 'duplicate') meld('', email, 'Er is al een account met dit e-mailadres. <a class="tekstlink" href="../inloggen.html">Log in</a>');
-          else if (failure?.code === 'confirmation_required') meld('', null, 'Je account is gemaakt. Bevestig het via de mail die je kreeg. <a class="tekstlink" href="' + INSTUREN + '">Stuur nu al in →</a>');
+          else if (failure?.code === 'confirmation_required') meld('', null, 'Je account is gemaakt. Bevestig het via de mail die je kreeg. <a class="tekstlink" href="' + NA + '">Ga alvast verder →</a>');
           else meld(failure?.message || 'Account maken lukte niet. Probeer het opnieuw.', failure?.code === 'weak_password' ? wachtwoord : null);
         } finally {
           bezig = false;
@@ -181,10 +203,28 @@
         }
       });
 
+      // Verder met Google: eerst de richting en waar je daarna heen gaat onthouden, dan naar Google.
+      const google = document.getElementById('psy-google');
+      google.addEventListener('click', async () => {
+        if (bezig) return;
+        fout.hidden = true;
+        zetRichting();
+        try { window.sessionStorage.setItem('bes_terug', TERUG); } catch {}
+        if (demo) { window.location.assign(NA); return; }
+        bezig = true;
+        google.disabled = true;
+        try { await window.BES.auth.metGoogle(); }
+        catch (failure) {
+          meld(failure?.code === 'google_unavailable' ? 'Inloggen met Google lukt nu niet. Gebruik je e-mail.' : (failure?.message || 'Google lukte niet. Probeer het opnieuw.'), null);
+          bezig = false;
+          google.disabled = false;
+        }
+      });
+
       // Al ingelogd: niet nog eens een account maken, meteen naar insturen (behalve op het keuzescherm).
       document.addEventListener('DOMContentLoaded', () => {
         if (demo || params.get('stap') === 'klaar') return;
-        Promise.resolve(window.BES?.auth?.gereed).then(user => { if (user) window.location.replace(INSTUREN); }).catch(() => {});
+        Promise.resolve(window.BES?.auth?.gereed).then(user => { if (user) window.location.replace(NA); }).catch(() => {});
       });
     })();
   </script>
