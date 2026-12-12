@@ -29,7 +29,7 @@
   const uuidPattern = /^[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$/i;
   const phonePattern = /^\+(32|31)[0-9]{8,10}$/;
   const allowedImages = new Set(['image/jpeg', 'image/png', 'image/webp', 'image/avif', 'image/heic', 'image/heif']);
-  const columns = 'id,user_id,vak,titel,staat,prijs,plek,fotos,whatsapp,gemaakt,verloopt,verkocht';
+  const columns = 'id,user_id,vak,titel,staat,prijs,plek,fotos,whatsapp,contact,gemaakt,verloopt,verkocht';
   let user = null;
   let rows = [];
   let year = 'alle';
@@ -225,6 +225,66 @@
     card.append(toggle, panel);
   };
 
+  // Een bericht sturen aan de verkoper, als die geen nummer wil delen. Antwoorden staan bij Berichten.
+  const berichtPaneel = (row, actions) => {
+    const open = button('Stuur een bericht', 'knop');
+    open.setAttribute('aria-expanded', 'false');
+    const panel = element('form', 'boeken-paneel boek-bericht');
+    panel.hidden = true;
+    panel.id = 'boek-bericht-' + row.id;
+    open.setAttribute('aria-controls', panel.id);
+    const input = element('textarea', 'auth-input');
+    input.id = 'boek-bericht-tekst-' + row.id;
+    input.required = true;
+    input.maxLength = 1000;
+    input.rows = 3;
+    input.value = 'Hoi, ik zag je boek "' + row.titel + '". Is het nog te koop?';
+    const label = element('label', '', 'Je bericht aan de verkoper');
+    label.htmlFor = input.id;
+    const send = button('Versturen', 'knop');
+    send.type = 'submit';
+    const result = element('p', 'boeken-resultaat');
+    result.setAttribute('role', 'status');
+    result.hidden = true;
+    panel.append(label, input, send, result);
+    let busy = false;
+    open.addEventListener('click', () => {
+      if (!user || !active(row)) { render(); return; }
+      const nu = open.getAttribute('aria-expanded') !== 'true';
+      zetPaneel(panel, nu);
+      open.setAttribute('aria-expanded', String(nu));
+      if (nu) input.focus({ preventScroll: true });
+    });
+    panel.addEventListener('submit', async event => {
+      event.preventDefault();
+      if (busy || !user) return;
+      const tekst = input.value.trim();
+      input.setCustomValidity(tekst ? '' : 'Schrijf een bericht.');
+      if (!panel.reportValidity()) return;
+      const ctx = context();
+      busy = true;
+      send.disabled = true;
+      input.disabled = true;
+      showResult(result, 'Je bericht wordt verstuurd…');
+      try {
+        const response = await metLimiet(client.from('boek_berichten').insert({ boek_id: row.id, koper_id: ctx.owner, verkoper_id: row.user_id, afzender_id: ctx.owner, tekst }));
+        if (response.error) throw response.error;
+        if (!current(ctx)) return;
+        const klaar = element('p', 'boeken-resultaat', 'Verstuurd. De verkoper krijgt een mail. Het antwoord lees je bij ');
+        const link = element('a', 'tekstlink', 'Berichten');
+        link.href = (location.pathname.includes('/psy/') ? '../../' : '') + 'berichten.html';
+        klaar.append(link, '.');
+        panel.replaceChildren(klaar);
+      } catch (failure) {
+        if (current(ctx)) showResult(result, failure?.code === '54000' ? 'Je stuurde veel berichten. Probeer het over een uur opnieuw.' : 'Versturen is niet gelukt. Probeer het opnieuw.', true);
+      } finally {
+        busy = false;
+        if (current(ctx)) { send.disabled = false; input.disabled = false; }
+      }
+    });
+    actions.append(open, panel);
+  };
+
   const ownActions = (row, card) => {
     const actions = element('div', 'boeken-acties');
     const sold = button('Verkocht');
@@ -351,7 +411,8 @@
     if (own) ownActions(row, card);
     else {
       const actions = element('div', 'boeken-acties');
-      if (phonePattern.test(row.whatsapp)) {
+      if (row.contact === 'berichten') berichtPaneel(row, actions);
+      else if (phonePattern.test(row.whatsapp)) {
         const contact = element('a', 'knop', 'Stuur een WhatsApp');
         const message = 'Hoi, ik zag je boek "' + row.titel + '" op Berie\'s Exam Space. Is het nog te koop?';
         contact.href = 'https://wa.me/' + row.whatsapp.slice(1) + '?text=' + encodeURIComponent(message);
@@ -462,8 +523,16 @@
   };
 
   const normalPhone = () => phone.value.replace(/\s/g, '');
+  // De verkoper kiest: WhatsApp-nummer tonen, of alleen berichten via de site (dan geen nummer).
+  const viaBerichten = () => form.querySelector('[name="contact"]:checked')?.value === 'berichten';
   const updateForm = () => {
-    const validNumber = phonePattern.test(normalPhone());
+    const berichten = viaBerichten();
+    const nummerVeld = byId('boek-nummer-veld');
+    if (nummerVeld) nummerVeld.hidden = berichten;
+    phone.required = !berichten;
+    const consentTekst = byId('boek-toestemming-tekst');
+    if (consentTekst) consentTekst.textContent = berichten ? 'Mijn boek mag zichtbaar zijn voor ingelogde studenten. Zij sturen me een bericht via Berie\'s Exam Space.' : 'Mijn nummer mag zichtbaar zijn voor ingelogde studenten bij dit boek.';
+    const validNumber = berichten || phonePattern.test(normalPhone());
     phone.setCustomValidity(validNumber ? '' : 'Vul een geldig nummer met +32 of +31 in.');
     byId('boek-titel').setCustomValidity(byId('boek-titel').value.trim() ? '' : 'Vul een titel in.');
     const files = [...photos.files];
@@ -473,7 +542,7 @@
     byId('boek-fotos-hint').classList.toggle('is-fout', Boolean(imageError));
     submit.disabled = placing || !user || (!pendingPlacement && (!validNumber || !consent.checked));
     submit.textContent = pendingPlacement ? 'Controleer plaatsing' : placing ? 'Bezig…' : 'Boek plaatsen →';
-    hint.textContent = pendingPlacement ? 'Controleer eerst of dit boek is geplaatst voordat je opnieuw probeert.' : placing ? 'Je boek wordt geplaatst…' : !validNumber && !consent.checked ? 'Vul een geldig nummer met +32 of +31 in en geef toestemming om je boek te plaatsen.' : !validNumber ? 'Vul een geldig nummer met +32 of +31 in.' : !consent.checked ? 'Vink aan dat je nummer zichtbaar mag zijn voor ingelogde studenten.' : 'Je nummer is alleen bij dit boek zichtbaar voor ingelogde studenten.';
+    hint.textContent = pendingPlacement ? 'Controleer eerst of dit boek is geplaatst voordat je opnieuw probeert.' : placing ? 'Je boek wordt geplaatst…' : !validNumber && !consent.checked ? 'Vul een geldig nummer met +32 of +31 in en geef toestemming om je boek te plaatsen.' : !validNumber ? 'Vul een geldig nummer met +32 of +31 in.' : !consent.checked ? (berichten ? 'Vink aan dat je boek zichtbaar mag zijn.' : 'Vink aan dat je nummer zichtbaar mag zijn voor ingelogde studenten.') : berichten ? 'Kopers sturen je een bericht. Je leest het bij Berichten en krijgt een mail.' : 'Je nummer is alleen bij dit boek zichtbaar voor ingelogde studenten.';
   };
 
   const placementExists = async (ctx, id) => {
@@ -570,7 +639,8 @@
       staat: byId('boek-staat').value,
       prijs: Number(byId('boek-prijs').value),
       plek: byId('boek-plek').value.trim() || null,
-      whatsapp: normalPhone(),
+      contact: viaBerichten() ? 'berichten' : 'whatsapp',
+      whatsapp: viaBerichten() ? null : normalPhone(),
       toestemming: consent.checked,
       fotos: []
     };

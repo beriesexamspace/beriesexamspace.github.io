@@ -30,13 +30,13 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="../../assets/style.css?v=96">
-  <link rel="stylesheet" href="../../assets/boeken.css?v=91">
+  <link rel="stylesheet" href="../../assets/boeken.css?v=92">
   <script src="../../assets/app.js?v=97" defer></script>
   <script src="../../assets/config.js?v=89" defer></script>
   <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.45.4/dist/umd/supabase.js" defer></script>
   <script src="../../assets/auth.js?v=102" defer></script>
   <script src="../../assets/vakken.js?v=95" defer></script>
-  <script src="../../assets/boeken.js?v=91" defer></script>
+  <script src="../../assets/boeken.js?v=92" defer></script>
   <style>
     .psy-wrap { width: min(480px, calc(100% - 40px)); margin: 0 auto; padding: clamp(40px, 9vh, 96px) 0 64px; }
     .psy-stap[hidden] { display: none; }
@@ -101,7 +101,7 @@
       <ul class="psy-punten">
         <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg>Maak een foto van je boek en schrijf er een korte beschrijving bij.</li>
         <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg>Kies voor welk vak het boek is en zet het online.</li>
-        <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg>Wil iemand je boek, dan stuurt die je een berichtje via WhatsApp.</li>
+        <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg>Wil iemand je boek, dan stuurt die je een berichtje. Via WhatsApp of, als je je nummer niet wil delen, via de site.</li>
       </ul>
     </section>
 
@@ -110,7 +110,7 @@
       <section class="psy-stap" id="boek-toevoegen" aria-labelledby="boek-titel-kop">
         <p class="psy-label">Boeken · stap 2 van 2</p>
         <h1 id="boek-titel-kop" tabindex="-1">Zet je boek online.</h1>
-        <p class="psy-intro">Vul je boek in. Wil iemand het kopen, dan stuurt die je een berichtje via WhatsApp.</p>
+        <p class="psy-intro">Vul je boek in. Kies zelf of kopers je via WhatsApp bereiken of alleen via de site.</p>
         <form class="kaart boeken-form" id="boek-form">
           <fieldset id="boek-velden">
             <div class="boeken-formrooster">
@@ -145,14 +145,19 @@
                 <input class="auth-input" id="boek-fotos" name="fotos" type="file" accept="image/jpeg,image/png,image/webp,image/avif,image/heic,image/heif" multiple aria-describedby="boek-fotos-hint">
                 <p class="auth-help" id="boek-fotos-hint">We verkleinen je foto's voor je ze plaatst.</p>
               </div>
-              <div class="boeken-veld boeken-breed">
+              <fieldset class="boeken-veld boeken-breed boek-contact">
+                <legend>Hoe mogen kopers je bereiken?</legend>
+                <label class="boek-contact-optie"><input type="radio" name="contact" value="whatsapp" checked><span><strong>Via WhatsApp</strong>Je nummer staat bij je boek.</span></label>
+                <label class="boek-contact-optie"><input type="radio" name="contact" value="berichten"><span><strong>Alleen via Berie's Exam Space</strong>Geen nummer. Kopers sturen je een bericht op de site.</span></label>
+              </fieldset>
+              <div class="boeken-veld boeken-breed" id="boek-nummer-veld">
                 <label for="boek-whatsapp">WhatsApp-nummer</label>
                 <input class="auth-input" id="boek-whatsapp" name="whatsapp" type="tel" autocomplete="tel" required maxlength="30" aria-describedby="boek-nummer-hint boek-plaats-hint">
                 <p class="auth-help" id="boek-nummer-hint">Met landcode, zoals +32 470 12 34 56.</p>
               </div>
               <label class="boeken-toestemming boeken-breed" for="boek-toestemming">
                 <input id="boek-toestemming" name="toestemming" type="checkbox" required>
-                <span>Mijn nummer mag zichtbaar zijn voor ingelogde studenten bij dit boek.</span>
+                <span id="boek-toestemming-tekst">Mijn nummer mag zichtbaar zijn voor ingelogde studenten bij dit boek.</span>
               </label>
             </div>
           </fieldset>
@@ -167,7 +172,7 @@
       <section class="psy-stap" id="psy-klaar" aria-labelledby="klaar-titel" hidden>
         <p class="psy-label">Boeken</p>
         <h1 id="klaar-titel" tabindex="-1">Je boek staat online.</h1>
-        <p class="psy-intro">Andere studenten zien het nu. Wil iemand het, dan krijg je een berichtje via WhatsApp.</p>
+        <p class="psy-intro">Andere studenten zien het nu. Wil iemand het, dan krijg je een berichtje via WhatsApp of op de site (met een mail).</p>
         <div class="psy-keuzes">
           <button class="kaart kaart-pijl is-hoofd" id="psy-nog-een" type="button">
             <span class="kaart-tekst"><span class="kaart-titel">Zet nog een boek online</span><span class="kaart-sub">Heb je er meer? Doe ze meteen.</span></span>

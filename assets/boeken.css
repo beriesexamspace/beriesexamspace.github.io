@@ -72,3 +72,40 @@
 
 /* Bij een boek van iemand anders: het nummer staat erbij, onder de knoppen. */
 .boek-nummer { flex: 1 1 100%; margin: 0; color: var(--ink-soft); font-size: .875rem; }
+
+/* Keuze: WhatsApp-nummer tonen of alleen berichten via de site. */
+.boek-contact { display: grid; gap: 10px; margin: 0; padding: 0; border: 0; min-width: 0; }
+.boek-contact legend { margin-bottom: 8px; padding: 0; font-weight: 600; }
+.boek-contact-optie { display: flex; gap: 12px; align-items: flex-start; padding: 14px 16px; border: 1px solid var(--line); border-radius: var(--radius, 14px); cursor: pointer; transition: border-color .2s ease, background-color .2s ease, transform .15s ease; }
+.boek-contact-optie:hover { border-color: var(--accent); }
+.boek-contact-optie:active { transform: scale(.99); }
+.boek-contact-optie:has(input:checked) { border-color: var(--accent); background: color-mix(in srgb, var(--accent) 8%, transparent); }
+.boek-contact-optie input { flex: 0 0 auto; width: 18px; height: 18px; margin: 2px 0 0; accent-color: var(--accent); }
+.boek-contact-optie span { display: grid; gap: 2px; color: var(--ink-soft); font-size: .875rem; line-height: 1.45; }
+.boek-contact-optie strong { color: var(--ink); font-size: .9375rem; }
+#boek-nummer-veld[hidden] { display: none; }
+.boek-bericht { flex: 1 1 100%; }
+.boek-bericht textarea { min-height: 84px; resize: vertical; }
+
+/* Berichten: lijst met gesprekken en één gesprek. */
+.skip-label { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
+.berichten-lijst { display: grid; gap: 12px; }
+.gesprek-kaart { display: flex; align-items: center; gap: 16px; width: 100%; font: inherit; color: inherit; text-align: left; cursor: pointer; }
+.gesprek-kaart .kaart-tekst { display: grid; gap: 3px; min-width: 0; flex: 1; }
+.gesprek-kaart .kaart-sub { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.gesprek-kaart.is-nieuw { border-color: var(--accent); }
+.gesprek-rol { margin: 0; color: var(--teal-tekst, var(--ink-soft)); font-size: .8125rem; font-weight: 600; }
+.gesprek-tijd { flex: 0 0 auto; color: var(--ink-soft); font-size: .8125rem; }
+.gesprek-teller { display: inline-grid; place-items: center; min-width: 20px; height: 20px; margin-left: 8px; padding: 0 6px; border-radius: 999px; background: var(--accent); color: #fff; font-size: .75rem; font-weight: 700; vertical-align: 2px; }
+.gesprek { display: grid; gap: 16px; }
+.gesprek-kop { display: grid; gap: 14px; }
+.gesprek-kop h2 { margin: 0 0 2px; font-size: 1.25rem; }
+.gesprek-terug { justify-self: start; width: auto; }
+.gesprek-berichten { display: flex; flex-direction: column; gap: 8px; max-height: min(55vh, 520px); overflow-y: auto; padding: 4px 2px; }
+.bericht { align-self: flex-start; max-width: 82%; padding: 10px 14px; border-radius: 18px 18px 18px 6px; background: color-mix(in srgb, var(--ink) 7%, transparent); }
+.bericht.is-mijn { align-self: flex-end; border-radius: 18px 18px 6px 18px; background: var(--accent); color: #fff; }
+.bericht p { margin: 0; white-space: pre-wrap; overflow-wrap: anywhere; line-height: 1.45; }
+.bericht-tijd { display: block; margin-top: 4px; font-size: .6875rem; opacity: .7; text-align: right; }
+.gesprek-form { display: flex; gap: 10px; align-items: flex-end; }
+.gesprek-form textarea { flex: 1; width: 100%; min-width: 0; min-height: 48px; max-height: 160px; resize: vertical; }
+.gesprek-form .knop { width: auto; flex: 0 0 auto; }
