@@ -89,7 +89,7 @@
         </button>
       </div>
       <div class="psy-links">
-        <a class="tekstlink" id="psy-inloggen" href="../inloggen.html">Heb je al een account? Log in</a>
+        <a class="tekstlink" id="psy-inloggen" href="../inloggen.html?terug=insturen%2Fformulier.html%3Fschool%3Dvub%26richting%3Dpsychologie%26van%3Dpsy">Heb je al een account? Log in</a>
       </div>
       <ul class="psy-punten" id="psy-punten">
         <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg>Oefen met vragen van jouw vakken in de 1ste bachelor.</li>
@@ -106,7 +106,7 @@
       <div class="psy-keuzes">
         <a class="kaart kaart-pijl is-hoofd" href="../hub.html">
           <span class="kaart-tekst">
-            <span class="kaart-titel">Begin met leren</span>
+            <span class="kaart-titel">Naar je eigen space</span>
             <span class="kaart-sub">Oefen meteen met vragen van jouw vakken.</span>
           </span>
           <span class="pijl" aria-hidden="true">→</span>
@@ -201,6 +201,11 @@
           knop.disabled = false;
           knop.innerHTML = knopTekst;
         }
+      });
+
+      // Al een account: na het inloggen ook naar insturen (of de boeken), niet naar je space.
+      document.getElementById('psy-inloggen').addEventListener('click', () => {
+        try { window.sessionStorage.setItem('bes_terug', TERUG); } catch {}
       });
 
       // Verder met Google: eerst de richting en waar je daarna heen gaat onthouden, dan naar Google.
