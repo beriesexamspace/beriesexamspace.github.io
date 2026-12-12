@@ -3,19 +3,307 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Verkoop je boeken | Berie's Exam Space</title>
+  <link rel="apple-touch-icon" href="/assets/icoon-180.png">
+  <link rel="manifest" href="/manifest.webmanifest">
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="Berie's Exam Space">
   <meta property="og:title" content="Verkoop je boeken | Berie's Exam Space">
   <meta property="og:description" content="Zet je studieboeken te koop voor andere studenten. Account in 10 seconden met Google of je e-mail.">
   <meta property="og:image" content="https://beriesexamspace.com/assets/deel.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
   <meta property="og:url" content="https://beriesexamspace.com/psy/boeken/">
+  <meta name="twitter:card" content="summary_large_image">
   <meta name="description" content="Zet je studieboeken te koop voor andere studenten. Account in 10 seconden met Google of je e-mail.">
-  <link rel="canonical" href="https://beriesexamspace.com/psy/?doel=boeken">
-  <!-- Korte link voor de WhatsApp-groepen: stuurt door naar de snelle accountpagina, met als doel boeken verkopen. -->
-  <script>window.location.replace('../?doel=boeken' + (window.location.search ? '&' + window.location.search.slice(1) : '') + window.location.hash);</script>
+  <meta name="theme-color" content="#FFFFFF">
+  <script>
+    (() => {
+      let keuze;
+      try { keuze = window.localStorage.getItem('bes_thema'); } catch {}
+      const donker = keuze === 'donker' || (keuze !== 'licht' && window.matchMedia('(prefers-color-scheme: dark)').matches);
+      document.documentElement.dataset.theme = donker ? 'dark' : 'light';
+      document.querySelector('meta[name="theme-color"]').content = donker ? '#0B0B0C' : '#FFFFFF';
+    })();
+  </script>
+  <title>Verkoop je boeken | Berie's Exam Space</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../../assets/style.css?v=96">
+  <link rel="stylesheet" href="../../assets/boeken.css?v=91">
+  <script src="../../assets/app.js?v=97" defer></script>
+  <script src="../../assets/config.js?v=89" defer></script>
+  <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.45.4/dist/umd/supabase.js" defer></script>
+  <script src="../../assets/auth.js?v=102" defer></script>
+  <script src="../../assets/vakken.js?v=95" defer></script>
+  <script src="../../assets/boeken.js?v=91" defer></script>
+  <style>
+    .psy-wrap { width: min(480px, calc(100% - 40px)); margin: 0 auto; padding: clamp(40px, 9vh, 96px) 0 64px; }
+    .psy-stap[hidden] { display: none; }
+    .psy-label { display: inline-block; margin: 0 0 16px; padding: 4px 12px; border-radius: var(--pill); background: var(--teal-zacht); color: var(--teal-tekst); font-size: .8125rem; font-weight: 600; }
+    .psy-wrap h1 { margin: 0 0 12px; font-size: clamp(2rem, 6vw, 2.75rem); line-height: 1.1; text-wrap: balance; }
+    .psy-intro { margin: 0 0 28px; color: var(--ink-soft); font-size: 1.0625rem; line-height: 1.55; }
+    .psy-wrap .auth-form .knop { width: 100%; margin-top: 20px; justify-content: center; }
+    .psy-help { margin: 6px 0 0; color: var(--ink-soft); font-size: .8125rem; }
+    .psy-links { display: flex; flex-direction: column; align-items: center; gap: 10px; margin-top: 22px; }
+    .psy-punten { display: grid; gap: 10px; margin: 28px 0 0; padding: 0; list-style: none; color: var(--ink-soft); font-size: .9375rem; }
+    .psy-punten li { display: flex; gap: 10px; align-items: flex-start; }
+    .psy-punten svg { flex: 0 0 18px; width: 18px; height: 18px; margin-top: 2px; fill: none; stroke: var(--teal); stroke-width: 2.4; stroke-linecap: round; stroke-linejoin: round; }
+    .psy-keuzes { display: grid; gap: 14px; }
+    .psy-keuzes .kaart { display: flex; align-items: center; gap: 16px; text-decoration: none; }
+    .psy-keuzes .kaart.is-hoofd { border: 2px solid var(--accent); box-shadow: 0 14px 34px var(--shadow-primary-color); }
+    .psy-wrap .boeken-form { padding: 22px; }
+    .psy-wrap .boeken-form .knop { width: 100%; justify-content: center; }
+    .psy-onzichtbaar { display: none !important; }
+    .psy-keuzes button.kaart { width: 100%; font: inherit; color: inherit; text-align: left; cursor: pointer; }
+  </style>
 </head>
 <body>
-  <p><a href="../?doel=boeken">Verder naar Verkoop je boeken →</a></p>
+  <a class="skip-link" href="#inhoud">Ga naar inhoud</a>
+  <header class="site-header">
+    <nav class="navigation" aria-label="Hoofdnavigatie">
+      <a class="brand" href="../../index.html" aria-label="Berie's Exam Space, startpagina">
+        <span class="brand-symbol" aria-hidden="true">B</span>
+        <span class="brand-name"><span>Berie's</span> <span>Exam Space</span></span>
+      </a>
+    </nav>
+  </header>
+
+  <main id="inhoud" class="psy-wrap">
+    <!-- Stap 1: account. boeken.js toont dit blok zolang je niet ingelogd bent. -->
+    <section class="psy-stap" id="boeken-toegang" aria-labelledby="account-titel">
+      <p class="psy-label">Boeken · stap 1 van 2</p>
+      <h1 id="account-titel" tabindex="-1">Verkoop je boeken.</h1>
+      <p class="psy-intro">Maak in 10 seconden je account met Google of je e-mail. Daarna zet je hier meteen je boek online.</p>
+      <form class="auth-form" id="psy-form" novalidate>
+        <div class="auth-field">
+          <label for="psy-email">E-mailadres</label>
+          <input class="auth-input" id="psy-email" type="email" placeholder="naam@voorbeeld.be" autocomplete="email" autocapitalize="none" spellcheck="false" aria-describedby="psy-fout" required>
+        </div>
+        <div class="auth-field">
+          <label for="psy-wachtwoord">Wachtwoord</label>
+          <input class="auth-input" id="psy-wachtwoord" type="password" placeholder="Minstens 8 tekens" autocomplete="new-password" minlength="8" aria-describedby="psy-fout" required>
+        </div>
+        <p class="auth-error" id="psy-fout" role="alert" hidden></p>
+        <button class="knop" id="psy-knop" type="submit">Maak account en ga verder&nbsp; →</button>
+      </form>
+      <div class="auth-google">
+        <p class="auth-of" aria-hidden="true"><span>of</span></p>
+        <button class="knop-secundair knop-google" id="psy-google" type="button" aria-describedby="psy-fout">
+          <svg width="18" height="18" viewBox="0 0 48 48" aria-hidden="true" focusable="false"><path fill="#EA4335" d="M24 9.5c3.5 0 6.6 1.2 9.1 3.6l6.8-6.8C35.8 2.5 30.3 0 24 0 14.6 0 6.5 5.4 2.6 13.2l7.9 6.1C12.4 13.6 17.7 9.5 24 9.5z"/><path fill="#4285F4" d="M46.5 24.5c0-1.6-.1-3.1-.4-4.5H24v8.5h12.7c-.6 3-2.3 5.5-4.8 7.2l7.7 6c4.5-4.2 6.9-10.3 6.9-17.2z"/><path fill="#FBBC05" d="M10.5 28.7A14.5 14.5 0 0 1 9.7 24c0-1.6.3-3.2.8-4.7l-7.9-6.1A24 24 0 0 0 0 24c0 3.9.9 7.5 2.6 10.8l7.9-6.1z"/><path fill="#34A853" d="M24 48c6.5 0 11.9-2.1 15.9-5.8l-7.7-6c-2.1 1.4-4.9 2.3-8.2 2.3-6.3 0-11.6-4.1-13.5-9.8l-7.9 6.1C6.5 42.6 14.6 48 24 48z"/></svg>
+          <span>Verder met Google</span>
+        </button>
+      </div>
+      <div class="psy-links">
+        <a class="tekstlink" id="boeken-inloggen" href="../../inloggen.html">Heb je al een account? Log in</a>
+      </div>
+      <p class="psy-onzichtbaar" id="boeken-toegang-tekst"></p>
+      <ul class="psy-punten">
+        <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg>Maak een foto van je boek en schrijf er een korte beschrijving bij.</li>
+        <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg>Kies voor welk vak het boek is en zet het online.</li>
+        <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg>Wil iemand je boek, dan stuurt die je een berichtje via WhatsApp.</li>
+      </ul>
+    </section>
+
+    <!-- Stap 2: je boek invullen en online zetten, op dezelfde pagina. -->
+    <div id="boeken-inhoud" hidden>
+      <section class="psy-stap" id="boek-toevoegen" aria-labelledby="boek-titel-kop">
+        <p class="psy-label">Boeken · stap 2 van 2</p>
+        <h1 id="boek-titel-kop" tabindex="-1">Zet je boek online.</h1>
+        <p class="psy-intro">Vul je boek in. Wil iemand het kopen, dan stuurt die je een berichtje via WhatsApp.</p>
+        <form class="kaart boeken-form" id="boek-form">
+          <fieldset id="boek-velden">
+            <div class="boeken-formrooster">
+              <div class="boeken-veld boeken-breed">
+                <label for="boek-vak">Vak</label>
+                <select class="auth-input" id="boek-vak" name="vak" required><option value="">Kies een vak</option></select>
+              </div>
+              <div class="boeken-veld boeken-breed">
+                <label for="boek-titel">Titel en korte beschrijving</label>
+                <input class="auth-input" id="boek-titel" name="titel" type="text" required maxlength="120" placeholder="Bijvoorbeeld: Inleiding psychologie, 3de druk, weinig gebruikt">
+              </div>
+              <div class="boeken-veld">
+                <label for="boek-staat">Staat</label>
+                <select class="auth-input" id="boek-staat" name="staat" required>
+                  <option value="">Kies de staat</option>
+                  <option value="nieuw">Nieuw</option>
+                  <option value="als-nieuw">Als nieuw</option>
+                  <option value="gebruikt">Gebruikt</option>
+                  <option value="notities">Met notities</option>
+                </select>
+              </div>
+              <div class="boeken-veld">
+                <label for="boek-prijs">Prijs in euro</label>
+                <input class="auth-input" id="boek-prijs" name="prijs" type="number" min="0" max="500" step="0.01" inputmode="decimal" required>
+              </div>
+              <div class="boeken-veld boeken-breed">
+                <label for="boek-plek">Plek (optioneel)</label>
+                <input class="auth-input" id="boek-plek" name="plek" type="text" maxlength="60" placeholder="Bijvoorbeeld de campus">
+              </div>
+              <div class="boeken-veld boeken-breed">
+                <label for="boek-fotos">Foto's van je boek (maximaal 3)</label>
+                <input class="auth-input" id="boek-fotos" name="fotos" type="file" accept="image/jpeg,image/png,image/webp,image/avif,image/heic,image/heif" multiple aria-describedby="boek-fotos-hint">
+                <p class="auth-help" id="boek-fotos-hint">We verkleinen je foto's voor je ze plaatst.</p>
+              </div>
+              <div class="boeken-veld boeken-breed">
+                <label for="boek-whatsapp">WhatsApp-nummer</label>
+                <input class="auth-input" id="boek-whatsapp" name="whatsapp" type="tel" autocomplete="tel" required maxlength="30" aria-describedby="boek-nummer-hint boek-plaats-hint">
+                <p class="auth-help" id="boek-nummer-hint">Met landcode, zoals +32 470 12 34 56.</p>
+              </div>
+              <label class="boeken-toestemming boeken-breed" for="boek-toestemming">
+                <input id="boek-toestemming" name="toestemming" type="checkbox" required>
+                <span>Mijn nummer mag zichtbaar zijn voor ingelogde studenten bij dit boek.</span>
+              </label>
+            </div>
+          </fieldset>
+          <p class="auth-help">Alleen echte boeken en cursussen. Geen kopieën, pdf's of samenvattingen van anderen.</p>
+          <p class="auth-help" id="boek-plaats-hint" role="status">Vul een geldig nummer met +32 of +31 in en geef toestemming om je boek te plaatsen.</p>
+          <p class="boeken-resultaat" id="boek-resultaat" role="status" hidden></p>
+          <button class="knop" id="boek-plaatsen" type="submit" disabled aria-describedby="boek-plaats-hint">Boek plaatsen →</button>
+        </form>
+      </section>
+
+      <!-- Stap 3: klaar. -->
+      <section class="psy-stap" id="psy-klaar" aria-labelledby="klaar-titel" hidden>
+        <p class="psy-label">Boeken</p>
+        <h1 id="klaar-titel" tabindex="-1">Je boek staat online.</h1>
+        <p class="psy-intro">Andere studenten zien het nu. Wil iemand het, dan krijg je een berichtje via WhatsApp.</p>
+        <div class="psy-keuzes">
+          <button class="kaart kaart-pijl is-hoofd" id="psy-nog-een" type="button">
+            <span class="kaart-tekst"><span class="kaart-titel">Zet nog een boek online</span><span class="kaart-sub">Heb je er meer? Doe ze meteen.</span></span>
+            <span class="pijl" aria-hidden="true">→</span>
+          </button>
+          <a class="kaart kaart-pijl" href="../../boeken.html">
+            <span class="kaart-tekst"><span class="kaart-titel">Bekijk alle boeken</span><span class="kaart-sub">Ook je eigen boeken, om ze aan te passen of als verkocht te zetten.</span></span>
+            <span class="pijl" aria-hidden="true">→</span>
+          </a>
+          <a class="kaart kaart-pijl" href="../../hub.html">
+            <span class="kaart-tekst"><span class="kaart-titel">Naar je eigen space</span><span class="kaart-sub">Oefen met vragen van jouw vakken.</span></span>
+            <span class="pijl" aria-hidden="true">→</span>
+          </a>
+        </div>
+      </section>
+
+      <!-- boeken.js verwacht deze lijsten; hier niet nodig. -->
+      <div class="psy-onzichtbaar" aria-hidden="true">
+        <input id="boeken-zoeken" type="search" tabindex="-1">
+        <p id="boeken-status"></p><button id="boeken-opnieuw" type="button" tabindex="-1"></button>
+        <div id="boeken-lijst"></div><div id="boeken-leeg"><p id="boeken-leeg-tekst"></p></div>
+        <p id="mijn-boeken-status"></p><div id="mijn-boeken-lijst"></div>
+      </div>
+    </div>
+  </main>
+
+  <script>
+    (() => {
+      const params = new URLSearchParams(window.location.search);
+      // Alleen op je eigen computer: ?demo=1 doet alsof je ingelogd bent en plaatst niets echt.
+      const demo = /^(localhost|127\.0\.0\.1)$/.test(window.location.hostname) && params.get('demo') === '1';
+      const TERUG = 'psy/boeken/';
+      const byId = id => document.getElementById(id);
+      const zacht = el => { if (!window.matchMedia('(prefers-reduced-motion: reduce)').matches) el.animate([{ opacity: 0, transform: 'translateY(8px)' }, { opacity: 1, transform: 'none' }], { duration: 260, easing: 'cubic-bezier(.2,.8,.2,1)' }); };
+      const zetRichting = () => {
+        try {
+          window.sessionStorage.setItem('bes_keuze', JSON.stringify({ school: 'vub', richting: 'vub-psychologie' }));
+          window.localStorage.setItem('bes_richting', 'vub-psychologie');
+        } catch {}
+      };
+      const nepGebruiker = () => window.dispatchEvent(new CustomEvent('bes:auth', { detail: { user: { id: '00000000-0000-4000-8000-000000000000' } } }));
+
+      const form = byId('psy-form');
+      const email = byId('psy-email');
+      const wachtwoord = byId('psy-wachtwoord');
+      const knop = byId('psy-knop');
+      const fout = byId('psy-fout');
+      const knopTekst = knop.innerHTML;
+      const meld = (tekst, veld, html) => {
+        if (html) fout.innerHTML = html; else fout.textContent = tekst;
+        fout.hidden = false;
+        if (veld) veld.focus();
+      };
+      let bezig = false;
+      form.addEventListener('submit', async event => {
+        event.preventDefault();
+        if (bezig) return;
+        fout.hidden = true;
+        const adres = email.value.trim();
+        if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(adres)) { meld('Vul een geldig e-mailadres in.', email); return; }
+        if (wachtwoord.value.length < 8) { meld('Je wachtwoord moet minstens 8 tekens hebben.', wachtwoord); return; }
+        bezig = true;
+        knop.disabled = true;
+        knop.textContent = 'Even geduld…';
+        zetRichting();
+        try {
+          // Na het account toont boeken.js vanzelf stap 2 (het boekformulier) op deze pagina.
+          if (demo) { await new Promise(klaar => window.setTimeout(klaar, 600)); nepGebruiker(); }
+          else await window.BES.auth.aanmeldenSnel(adres, wachtwoord.value);
+        } catch (failure) {
+          if (failure?.code === 'duplicate') meld('', email, 'Er is al een account met dit e-mailadres. <a class="tekstlink" href="../../inloggen.html" data-terug-psy>Log in</a>');
+          else if (failure?.code === 'confirmation_required') meld('Je account is gemaakt. Bevestig het via de mail die je kreeg en kom dan terug via deze link.', null);
+          else meld(failure?.message || 'Account maken lukte niet. Probeer het opnieuw.', failure?.code === 'weak_password' ? wachtwoord : null);
+        } finally {
+          bezig = false;
+          knop.disabled = false;
+          knop.innerHTML = knopTekst;
+        }
+      });
+
+      // Inloggen of Google: daarna terug naar deze pagina, niet naar je space.
+      document.addEventListener('click', event => {
+        if (event.target.closest('#boeken-inloggen, [data-terug-psy]')) {
+          zetRichting();
+          try { window.sessionStorage.setItem('bes_terug', TERUG); } catch {}
+        }
+      });
+      const google = byId('psy-google');
+      google.addEventListener('click', async () => {
+        if (bezig) return;
+        fout.hidden = true;
+        zetRichting();
+        try { window.sessionStorage.setItem('bes_terug', TERUG); } catch {}
+        if (demo) { nepGebruiker(); return; }
+        bezig = true;
+        google.disabled = true;
+        try { await window.BES.auth.metGoogle(); }
+        catch (failure) {
+          meld(failure?.code === 'google_unavailable' ? 'Inloggen met Google lukt nu niet. Gebruik je e-mail.' : (failure?.message || 'Google lukte niet. Probeer het opnieuw.'), null);
+          bezig = false;
+          google.disabled = false;
+        }
+      });
+
+      // Wisselen tussen stap 1, 2 en 3 met een zachte overgang.
+      const toegang = byId('boeken-toegang');
+      const inhoud = byId('boeken-inhoud');
+      const stap2 = byId('boek-toevoegen');
+      const klaar = byId('psy-klaar');
+      new MutationObserver(() => { if (!inhoud.hidden) { zacht(inhoud); window.scrollTo({ top: 0 }); } }).observe(inhoud, { attributes: true, attributeFilter: ['hidden'] });
+      const toonKlaar = () => {
+        stap2.hidden = true;
+        klaar.hidden = false;
+        zacht(klaar);
+        window.scrollTo({ top: 0 });
+        byId('klaar-titel').focus({ preventScroll: true });
+      };
+      // boeken.js meldt een gelukte plaatsing in #boek-resultaat; dan tonen we het klaar-scherm.
+      const resultaat = byId('boek-resultaat');
+      new MutationObserver(() => { if (/staat erbij/.test(resultaat.textContent)) toonKlaar(); }).observe(resultaat, { childList: true, characterData: true, subtree: true });
+      byId('psy-nog-een').addEventListener('click', () => {
+        resultaat.hidden = true;
+        resultaat.textContent = '';
+        klaar.hidden = true;
+        stap2.hidden = false;
+        zacht(stap2);
+        window.scrollTo({ top: 0 });
+        byId('boek-vak').focus();
+      });
+      // In de demo plaatst de knop niets echt: meteen naar het klaar-scherm.
+      if (demo) byId('boek-form').addEventListener('submit', event => {
+        event.preventDefault();
+        event.stopImmediatePropagation();
+        if (byId('boek-form').reportValidity()) toonKlaar();
+      }, true);
+    })();
+  </script>
 </body>
 </html>
