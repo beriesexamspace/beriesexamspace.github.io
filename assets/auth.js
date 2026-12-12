@@ -491,6 +491,21 @@
       return data.user;
     },
 
+    // Snel aanmelden (psy/index.html): alleen e-mail en wachtwoord. De naam vult de student later aan bij Profiel.
+    async aanmeldenSnel(email, wachtwoord) {
+      if (String(wachtwoord).length < 8) throw failure('weak_password');
+      const data = await request(api => api.signUp({
+        email: String(email).trim(),
+        password: wachtwoord,
+        options: { data: { snel: true } }
+      }), 15000, laatIngelogd('aanmelden'));
+      if (data?.user?.identities?.length === 0) throw failure('duplicate');
+      if (!data?.session || !data?.user) throw failure('confirmation_required');
+      setUser(data.user);
+      bindMapChoice(data.user);
+      return data.user;
+    },
+
     // Start het inloggen via Google; Supabase stuurt de gebruiker daarna terug naar de hub
     async metGoogle() {
       const redirectTo = new URL(pagePrefix + 'inloggen.html?google=terug', window.location.href).href;

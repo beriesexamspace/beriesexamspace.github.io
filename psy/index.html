@@ -1,0 +1,192 @@
+<!doctype html>
+<html lang="nl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <link rel="apple-touch-icon" href="/assets/icoon-180.png">
+  <link rel="manifest" href="/manifest.webmanifest">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Berie's Exam Space">
+  <meta property="og:title" content="Psychologie VUB | Berie's Exam Space">
+  <meta property="og:description" content="Stuur je samenvatting in en oefen met vragen van jouw vakken. Account in 10 seconden.">
+  <meta property="og:image" content="https://beriesexamspace.com/assets/deel.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:url" content="https://beriesexamspace.com/psy/">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="description" content="Stuur je samenvatting in en oefen met vragen van jouw vakken. Account in 10 seconden.">
+  <meta name="theme-color" content="#FFFFFF">
+  <script>
+    (() => {
+      let keuze;
+      try { keuze = window.localStorage.getItem('bes_thema'); } catch {}
+      const donker = keuze === 'donker' || (keuze !== 'licht' && window.matchMedia('(prefers-color-scheme: dark)').matches);
+      document.documentElement.dataset.theme = donker ? 'dark' : 'light';
+      document.querySelector('meta[name="theme-color"]').content = donker ? '#0B0B0C' : '#FFFFFF';
+    })();
+  </script>
+  <title>Psychologie VUB | Berie's Exam Space</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../assets/style.css?v=96">
+  <script src="../assets/app.js?v=97" defer></script>
+  <script src="../assets/config.js?v=89" defer></script>
+  <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.45.4/dist/umd/supabase.js" defer></script>
+  <script src="../assets/auth.js?v=102" defer></script>
+  <style>
+    .psy-wrap { width: min(480px, calc(100% - 40px)); margin: 0 auto; padding: clamp(40px, 9vh, 96px) 0 64px; }
+    .psy-stap[hidden] { display: none; }
+    .psy-label { display: inline-block; margin: 0 0 16px; padding: 4px 12px; border-radius: var(--pill); background: var(--teal-zacht); color: var(--teal-tekst); font-size: .8125rem; font-weight: 600; }
+    .psy-wrap h1 { margin: 0 0 12px; font-size: clamp(2rem, 6vw, 2.75rem); line-height: 1.1; text-wrap: balance; }
+    .psy-intro { margin: 0 0 28px; color: var(--ink-soft); font-size: 1.0625rem; line-height: 1.55; }
+    .psy-wrap .auth-form .knop { width: 100%; margin-top: 20px; justify-content: center; }
+    .psy-help { margin: 6px 0 0; color: var(--ink-soft); font-size: .8125rem; }
+    .psy-links { display: flex; flex-direction: column; align-items: center; gap: 10px; margin-top: 22px; }
+    .psy-punten { display: grid; gap: 10px; margin: 28px 0 0; padding: 0; list-style: none; color: var(--ink-soft); font-size: .9375rem; }
+    .psy-punten li { display: flex; gap: 10px; align-items: flex-start; }
+    .psy-punten svg { flex: 0 0 18px; width: 18px; height: 18px; margin-top: 2px; fill: none; stroke: var(--teal); stroke-width: 2.4; stroke-linecap: round; stroke-linejoin: round; }
+    .psy-keuzes { display: grid; gap: 14px; }
+    .psy-keuzes .kaart { display: flex; align-items: center; gap: 16px; text-decoration: none; }
+    .psy-keuzes .kaart.is-hoofd { border: 2px solid var(--accent); box-shadow: 0 14px 34px var(--shadow-primary-color); }
+  </style>
+</head>
+<body>
+  <a class="skip-link" href="#inhoud">Ga naar inhoud</a>
+  <header class="site-header">
+    <nav class="navigation" aria-label="Hoofdnavigatie">
+      <a class="brand" href="../index.html" aria-label="Berie's Exam Space, startpagina">
+        <span class="brand-symbol" aria-hidden="true">B</span>
+        <span class="brand-name"><span>Berie's</span> <span>Exam Space</span></span>
+      </a>
+      <a class="pill login-button" href="../inloggen.html">Inloggen&nbsp; →</a>
+    </nav>
+  </header>
+
+  <main id="inhoud" class="psy-wrap">
+    <!-- Stap 1: account met alleen e-mail en wachtwoord. -->
+    <section class="psy-stap" id="stap-account" aria-labelledby="account-titel">
+      <p class="psy-label">Psychologie · VUB</p>
+      <h1 id="account-titel" tabindex="-1">Stuur je samenvatting in.</h1>
+      <p class="psy-intro">Maak in 10 seconden je account. Alleen je e-mail en een wachtwoord, daarna kan je meteen insturen.</p>
+      <form class="auth-form" id="psy-form" novalidate>
+        <div class="auth-field">
+          <label for="psy-email">E-mailadres</label>
+          <input class="auth-input" id="psy-email" type="email" placeholder="naam@voorbeeld.be" autocomplete="email" autocapitalize="none" spellcheck="false" enterkeyhint="next" aria-describedby="psy-fout" required>
+        </div>
+        <div class="auth-field">
+          <label for="psy-wachtwoord">Wachtwoord</label>
+          <input class="auth-input" id="psy-wachtwoord" type="password" placeholder="Minstens 8 tekens" autocomplete="new-password" minlength="8" enterkeyhint="go" aria-describedby="psy-fout" required>
+        </div>
+        <p class="auth-error" id="psy-fout" role="alert" hidden></p>
+        <button class="knop" id="psy-knop" type="submit">Maak account en stuur in&nbsp; →</button>
+      </form>
+      <div class="psy-links">
+        <a class="tekstlink" href="../inloggen.html">Heb je al een account? Log in</a>
+      </div>
+      <ul class="psy-punten">
+        <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg>Oefen met vragen van jouw vakken in de 1ste bachelor.</li>
+        <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg>Jouw samenvatting helpt nieuwe vakken online te krijgen.</li>
+        <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg>Je naam en de rest vul je later aan, als je wil.</li>
+      </ul>
+    </section>
+
+    <!-- Stap 3: na het insturen (of overslaan) kiezen wat je nu doet. -->
+    <section class="psy-stap" id="stap-klaar" aria-labelledby="klaar-titel" hidden>
+      <p class="psy-label">Psychologie · VUB</p>
+      <h1 id="klaar-titel" tabindex="-1">Wat wil je nu doen?</h1>
+      <p class="psy-intro">Je account is klaar. Kies waar je wil beginnen.</p>
+      <div class="psy-keuzes">
+        <a class="kaart kaart-pijl is-hoofd" href="../hub.html">
+          <span class="kaart-tekst">
+            <span class="kaart-titel">Begin met leren</span>
+            <span class="kaart-sub">Oefen meteen met vragen van jouw vakken.</span>
+          </span>
+          <span class="pijl" aria-hidden="true">→</span>
+        </a>
+        <a class="kaart kaart-pijl" href="../boeken.html">
+          <span class="kaart-tekst">
+            <span class="kaart-titel">Verkoop je boeken</span>
+            <span class="kaart-sub">Zet je studieboeken te koop voor andere studenten.</span>
+          </span>
+          <span class="pijl" aria-hidden="true">→</span>
+        </a>
+        <a class="kaart kaart-pijl" href="../insturen/formulier?school=vub&amp;richting=psychologie&amp;van=psy">
+          <span class="kaart-tekst">
+            <span class="kaart-titel">Toch iets insturen</span>
+            <span class="kaart-sub">Stuur een samenvatting of notities in.</span>
+          </span>
+          <span class="pijl" aria-hidden="true">→</span>
+        </a>
+      </div>
+    </section>
+  </main>
+
+  <script>
+    (() => {
+      const INSTUREN = '../insturen/formulier?school=vub&richting=psychologie&van=psy';
+      const params = new URLSearchParams(window.location.search);
+      // Alleen op je eigen computer (localhost): ?demo=1 doet alsof het account gemaakt is, zonder echt account.
+      const demo = /^(localhost|127\.0\.0\.1)$/.test(window.location.hostname) && params.get('demo') === '1';
+      const stappen = { account: document.getElementById('stap-account'), klaar: document.getElementById('stap-klaar') };
+      const toon = naam => {
+        Object.entries(stappen).forEach(([sleutel, stap]) => { stap.hidden = sleutel !== naam; });
+        if (!window.matchMedia('(prefers-reduced-motion: reduce)').matches) stappen[naam].animate([{ opacity: 0, transform: 'translateY(8px)' }, { opacity: 1, transform: 'none' }], { duration: 260, easing: 'cubic-bezier(.2,.8,.2,1)' });
+      };
+      toon(params.get('stap') === 'klaar' ? 'klaar' : 'account');
+
+      // De richting staat vast: Psychologie aan de VUB. auth.js koppelt die keuze aan het nieuwe account.
+      const zetRichting = () => {
+        try {
+          window.sessionStorage.setItem('bes_keuze', JSON.stringify({ school: 'vub', richting: 'vub-psychologie' }));
+          window.localStorage.setItem('bes_richting', 'vub-psychologie');
+        } catch {}
+      };
+
+      const form = document.getElementById('psy-form');
+      const email = document.getElementById('psy-email');
+      const wachtwoord = document.getElementById('psy-wachtwoord');
+      const knop = document.getElementById('psy-knop');
+      const fout = document.getElementById('psy-fout');
+      const knopTekst = knop.innerHTML;
+      const meld = (tekst, veld, html) => {
+        if (html) fout.innerHTML = html; else fout.textContent = tekst;
+        fout.hidden = false;
+        if (veld) veld.focus();
+      };
+      let bezig = false;
+      form.addEventListener('submit', async event => {
+        event.preventDefault();
+        if (bezig) return;
+        fout.hidden = true;
+        const adres = email.value.trim();
+        if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(adres)) { meld('Vul een geldig e-mailadres in.', email); return; }
+        if (wachtwoord.value.length < 8) { meld('Je wachtwoord moet minstens 8 tekens hebben.', wachtwoord); return; }
+        bezig = true;
+        knop.disabled = true;
+        knop.textContent = 'Even geduld…';
+        zetRichting();
+        try {
+          if (demo) await new Promise(klaar => window.setTimeout(klaar, 600));
+          else await window.BES.auth.aanmeldenSnel(adres, wachtwoord.value);
+          window.location.assign(INSTUREN);
+        } catch (failure) {
+          if (failure?.code === 'duplicate') meld('', email, 'Er is al een account met dit e-mailadres. <a class="tekstlink" href="../inloggen.html">Log in</a>');
+          else if (failure?.code === 'confirmation_required') meld('', null, 'Je account is gemaakt. Bevestig het via de mail die je kreeg. <a class="tekstlink" href="' + INSTUREN + '">Stuur nu al in →</a>');
+          else meld(failure?.message || 'Account maken lukte niet. Probeer het opnieuw.', failure?.code === 'weak_password' ? wachtwoord : null);
+        } finally {
+          bezig = false;
+          knop.disabled = false;
+          knop.innerHTML = knopTekst;
+        }
+      });
+
+      // Al ingelogd: niet nog eens een account maken, meteen naar insturen (behalve op het keuzescherm).
+      document.addEventListener('DOMContentLoaded', () => {
+        if (demo || params.get('stap') === 'klaar') return;
+        Promise.resolve(window.BES?.auth?.gereed).then(user => { if (user) window.location.replace(INSTUREN); }).catch(() => {});
+      });
+    })();
+  </script>
+</body>
+</html>
