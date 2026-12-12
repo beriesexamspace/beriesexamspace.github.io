@@ -181,6 +181,9 @@
     let screen = 'keuzes';
     let currentTab = 'paneel-oefenen';
     let chapterFromUrl = new URL(window.location.href).searchParams.get('hoofdstuk');
+    // Vanaf de kaart Ga verder op de startpagina: ?verder=1 begint meteen dezelfde soort ronde als de vorige keer.
+    let verderUitUrl = new URL(window.location.href).searchParams.get('verder') === '1';
+    const gaVerderSleutel = () => `bes_ga_verder_${context?.owner || 'gast'}`;
     let lastRun = null;
     let loggedSyncError = false;
     let lastSyncSent = 0;
@@ -196,6 +199,11 @@
     checkAnswer.type = 'button';
     checkAnswer.hidden = true;
     byId('volgende-vraag').before(checkAnswer);
+    // Naast "Vraag 4 van 10": hoeveel vragen er nog komen en hoeveel er goed waren.
+    const tellerRij = create('div', 'teller-rij');
+    byId('vraag-teller').before(tellerRij);
+    const nogTeller = create('span', 'teller-nog');
+    tellerRij.append(byId('vraag-teller'), nogTeller);
     // De uitleg wordt voorgelezen via een live-region die altijd in de pagina staat; een blok dat pas bij het tonen verschijnt, wordt vaak niet aangekondigd.
     // De kaart zelf is geen live-region meer, zodat de gedeelde melding-animatie (app.js) hem niet laat knipperen bij elke tekstwissel.
     const uitlegLive = create('p', 'vak-sr-only');
@@ -824,7 +832,43 @@
         url.searchParams.delete('hoofdstuk');
         window.history.replaceState(window.history.state, '', url);
       }
+      if (verderUitUrl) {
+        verderUitUrl = false;
+        gaVerder();
+      }
       laadFouten();
+    }
+
+    // Kaart Ga verder: zelfde modus, niveau, tijd en hoofdstukken als de vorige ronde van dit vak.
+    function gaVerder() {
+      let vorige = null;
+      try { vorige = JSON.parse(window.localStorage.getItem(gaVerderSleutel())); } catch {}
+      const url = new URL(window.location.href);
+      url.searchParams.delete('verder');
+      window.history.replaceState(window.history.state, '', url);
+      if (!vorige || vorige.vak !== data.id) return;
+      setLevel(vorige.niveau === 'hard' && hasLevels && data.hardVragen.length ? 'hard' : 'normaal');
+      setMode(vorige.modus === 'simulatie' ? 'simulatie' : 'training');
+      const pool = questionsFor(level);
+      let questions;
+      if (mode === 'simulatie') questions = shuffle(pool).slice(0, 20);
+      else {
+        const ids = new Set(Array.isArray(vorige.hoofdstukken) ? vorige.hoofdstukken : []);
+        questions = pool.filter(question => ids.has(question.h));
+        if (questions.length) {
+          selected.clear();
+          ids.forEach(id => { if (counts[id]) selected.add(id); });
+          renderChapters();
+        } else questions = pool.filter(question => selected.has(question.h));
+      }
+      const seconden = Number(vorige.sec) || 0;
+      if (seconden) {
+        secondsPerQuestion = seconden;
+        if (byId('tijd-per-vraag')) byId('tijd-per-vraag').value = String(seconden);
+        setTime('met');
+      }
+      updateStart();
+      start(questions, mode, level, seconden);
     }
 
     function setLevel(value) {
@@ -1156,6 +1200,15 @@
       if (context.owner) {
         try { window.localStorage.setItem(`bes_laatst_geoefend_${context.owner}`, JSON.stringify({ vak: data.id, t: new Date().toISOString() })); } catch {}
       }
+      try {
+        const ids = [...new Set(questions.map(question => question.h))];
+        const beschikbaar = data.hoofdstukken.filter(chapter => questionsFor(runLevel).some(question => question.h === chapter.id)).length;
+        window.localStorage.setItem(gaVerderSleutel(), JSON.stringify({
+          vak: data.id, naam: data.naam, pad: window.location.pathname, modus: runMode, niveau: runLevel, sec: runSeconds,
+          hoofdstukken: ids, hoofdstukNaam: ids.length === 1 ? chapterNames[ids[0]] || '' : '', alle: ids.length >= beschikbaar,
+          t: new Date().toISOString()
+        }));
+      } catch {}
       stopClock();
       session = {
         mode: runMode, level: runLevel, owner: context, index: 0,
@@ -1188,7 +1241,7 @@
       byId('vraag-balk').setAttribute('aria-valuemin', '0');
       byId('vraag-balk').setAttribute('aria-valuemax', String(session.questions.length));
       byId('vraag-balk').setAttribute('aria-valuenow', String(session.index));
-      byId('vraag-balk').querySelector('span').style.width = `${session.index / session.questions.length * 100}%`;
+      tekenBalk();
       byId('simulatie-melding').hidden = session.mode !== 'simulatie';
       byId('uitleg').hidden = true;
       byId('uitleg-tekst').textContent = '';
@@ -1220,6 +1273,34 @@
       fade(byId('opties'));
       byId('vraag-tekst').focus({ preventScroll: true });
       byId('oefenscherm').scrollIntoView({ block: 'start', behavior: 'instant' });
+    }
+
+    // Balk met een blokje per vraag (goed, fout, nu). Bij meer dan 40 vragen één doorlopende balk in de kleuren goed en fout.
+    // In een simulatie zie je geen goed of fout, alleen welke vragen af zijn.
+    function tekenBalk() {
+      if (!session) return;
+      const balk = byId('vraag-balk');
+      const training = session.mode === 'training';
+      const totaal = session.questions.length;
+      const standen = session.questions.map((entry, index) => entry.selected !== null
+        ? (!training ? 'klaar' : correctAnswer(entry) ? 'goed' : 'fout')
+        : index === session.index ? 'nu' : '');
+      const beantwoord = standen.filter(stand => stand && stand !== 'nu').length;
+      const goed = standen.filter(stand => stand === 'goed').length;
+      if (totaal <= 40) {
+        balk.classList.add('is-delen');
+        if (balk.children.length !== totaal || balk.firstElementChild?.tagName !== 'I') balk.replaceChildren(...standen.map(() => create('i')));
+        [...balk.children].forEach((deel, index) => { deel.className = standen[index] ? `is-${standen[index]}` : ''; });
+      } else {
+        balk.classList.remove('is-delen');
+        if (balk.children.length !== 1 || balk.firstElementChild.tagName !== 'SPAN') balk.replaceChildren(create('span'));
+        const deel = balk.firstElementChild;
+        deel.style.width = `${beantwoord / totaal * 100}%`;
+        const grens = beantwoord ? goed / beantwoord * 100 : 0;
+        deel.style.background = training ? `linear-gradient(90deg, var(--teal) ${grens}%, var(--fout) ${grens}%)` : '';
+      }
+      const over = totaal - beantwoord;
+      nogTeller.textContent = (over ? `nog ${over} ${over === 1 ? 'vraag' : 'vragen'}` : 'alle vragen gedaan') + (training ? ` · ${goed} goed` : '');
     }
 
     function answer(index) {
@@ -1272,7 +1353,7 @@
         }
       });
       byId('vraag-balk').setAttribute('aria-valuenow', String(session.index + 1));
-      byId('vraag-balk').querySelector('span').style.width = `${(session.index + 1) / session.questions.length * 100}%`;
+      tekenBalk();
       if (training) {
         byId('uitleg-tekst').textContent = current.question.u;
         toonHackBijFout(current);
@@ -1338,6 +1419,10 @@
       const name = typeof BES.naamOphalen === 'function' ? (BES.naamOphalen() || '').trim() : '';
       const procent = answers.length ? Math.round(good / answers.length * 100) : 0;
       byId('score-kop').textContent = `${good} van ${answers.length} goed.`;
+      try {
+        const vorige = JSON.parse(window.localStorage.getItem(gaVerderSleutel()));
+        if (vorige?.vak === data.id) window.localStorage.setItem(gaVerderSleutel(), JSON.stringify({ ...vorige, goed: good, totaal: answers.length, t: new Date().toISOString() }));
+      } catch {}
       toonScoreBericht(procent, name);
       if (hasLevels && byId('score-niveau')) byId('score-niveau').textContent = `${modeLabel(session.mode)} · ${levelLabel(session.level)}`;
       byId('score-hoofdstukken').replaceChildren();

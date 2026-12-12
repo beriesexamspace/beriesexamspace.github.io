@@ -233,7 +233,7 @@
       // Na het wissen blijft er op dit toestel niets van het gewiste account achter (auth.uitloggen doet dit voor twee sleutels, wissen niet).
       const lokaalOpruimen = eigenaar => {
         try {
-          ['bes_versie_gezien', 'bes_comit_voorgesteld', 'bes_studieactiviteit_' + eigenaar, 'bes_laatst_geoefend_' + eigenaar].forEach(sleutel => window.localStorage.removeItem(sleutel));
+          ['bes_versie_gezien', 'bes_comit_voorgesteld', 'bes_studieactiviteit_' + eigenaar, 'bes_laatst_geoefend_' + eigenaar, 'bes_ga_verder_' + eigenaar].forEach(sleutel => window.localStorage.removeItem(sleutel));
           for (let i = window.localStorage.length - 1; i >= 0; i -= 1) {
             const sleutel = window.localStorage.key(i);
             if (!sleutel || !sleutel.startsWith('bes_voortgang_')) continue;
