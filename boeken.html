@@ -32,7 +32,7 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="assets/style.css?v=98">
-  <link rel="stylesheet" href="assets/boeken.css?v=99">
+  <link rel="stylesheet" href="assets/boeken.css?v=100">
   <script src="assets/app.js?v=97" defer></script>
   <script src="assets/config.js?v=89" defer></script>
   <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.45.4/dist/umd/supabase.js" defer></script>
@@ -40,7 +40,7 @@
   <script src="assets/plan.js?v=90" defer></script>
   <script src="assets/vakken.js?v=95" defer></script>
   <script src="assets/activiteit.js?v=90" defer></script>
-  <script src="assets/boeken.js?v=95" defer></script>
+  <script src="assets/boeken.js?v=96" defer></script>
   <script src="assets/keuzelijst.js?v=1" defer></script>
 </head>
 <body data-nav="vast">
@@ -112,6 +112,11 @@
           <form class="kaart boeken-form" id="boek-form">
             <fieldset id="boek-velden">
               <div class="boeken-formrooster">
+                <div class="boeken-veld boeken-breed">
+                  <label for="boek-verkoper">Je naam</label>
+                  <input class="auth-input" id="boek-verkoper" name="verkoper" type="text" required maxlength="30" autocomplete="nickname" autocapitalize="words" placeholder="Bijvoorbeeld Sara" aria-describedby="boek-verkoper-uitleg">
+                  <p class="auth-help" id="boek-verkoper-uitleg">Kopers zien deze naam bij je boek.</p>
+                </div>
                 <div class="boeken-veld boeken-breed">
                   <label for="boek-vak">Vak</label>
                   <select class="auth-input" data-mooi id="boek-vak" name="vak" required><option value="">Kies een vak</option></select>

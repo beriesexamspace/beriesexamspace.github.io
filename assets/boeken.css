@@ -25,7 +25,7 @@
 .boek-info { display: grid; gap: 8px; }
 .boek-info h3 { margin: 0; font-size: 1.125rem; line-height: 1.4; }
 .boek-info p { margin: 0; line-height: 1.5; }
-.boek-vak, .boek-plek, .boek-datum { color: var(--muted); font-size: .875rem; }
+.boek-vak, .boek-plek, .boek-datum, .boek-verkoper { color: var(--muted); font-size: .875rem; }
 .boek-prijs { font-size: 1.125rem; font-weight: 600; }
 .boek-staat { color: var(--muted); font-size: .875rem; }
 .boek-status { justify-self: start; padding: 5px 10px; border-radius: var(--pill); color: var(--muted); background: var(--surface); font-size: .8125rem; }

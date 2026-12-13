@@ -29,7 +29,7 @@
   const uuidPattern = /^[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$/i;
   const phonePattern = /^\+(32|31)[0-9]{8,10}$/;
   const allowedImages = new Set(['image/jpeg', 'image/png', 'image/webp', 'image/avif', 'image/heic', 'image/heif']);
-  const columns = 'id,user_id,vak,titel,staat,prijs,plek,fotos,whatsapp,contact,gemaakt,verloopt,verkocht,verkocht_op';
+  const columns = 'id,user_id,vak,titel,staat,prijs,plek,fotos,whatsapp,contact,gemaakt,verloopt,verkocht,verkocht_op,verkoper';
   let user = null;
   let rows = [];
   let year = 'alle';
@@ -405,7 +405,9 @@
     addPhotos(card, row);
     const info = element('div', 'boek-info');
     // Het vak is de naam van het boek; de tekst van de verkoper is de beschrijving.
-    info.append(element('h3', '', subjectName(row)), element('p', 'boek-beschrijving-tekst', row.titel));
+    info.append(element('h3', '', subjectName(row)));
+    if (row.verkoper) info.append(element('p', 'boek-verkoper', 'Verkoper: ' + row.verkoper));
+    info.append(element('p', 'boek-beschrijving-tekst', row.titel));
     info.append(element('p', 'boek-prijs', priceText(row.prijs)), element('p', 'boek-staat', conditions[row.staat] || 'Gebruikt'));
     if (row.plek) info.append(element('p', 'boek-plek', row.plek));
     const date = dateText(row.gemaakt);
@@ -668,7 +670,12 @@
     }));
   };
   photos.addEventListener('change', toonFotos);
-  form.addEventListener('reset', () => window.setTimeout(toonFotos));
+  // Je naam staat er al in (bijnaam of voornaam uit je profiel); je kunt hem per boek aanpassen.
+  const vulNaam = () => {
+    const veld = byId('boek-verkoper');
+    if (veld && !veld.value && user) veld.value = (auth?.naamGegevens?.(user)?.aanspreeknaam || '').slice(0, 30);
+  };
+  form.addEventListener('reset', () => window.setTimeout(() => { toonFotos(); vulNaam(); }));
   form.addEventListener('submit', async event => {
     event.preventDefault();
     if (placing || !user || !client) return;
@@ -684,6 +691,7 @@
       staat: byId('boek-staat').value,
       prijs: prijsWaarde(),
       plek: byId('boek-plek').value.trim() || null,
+      verkoper: byId('boek-verkoper').value.trim(),
       contact: viaBerichten() ? 'berichten' : 'whatsapp',
       whatsapp: viaBerichten() ? null : normalPhone(),
       toestemming: consent.checked,
@@ -808,6 +816,7 @@
     access.hidden = Boolean(user);
     accessText.textContent = 'Log in om boeken te bekijken of er een te plaatsen.';
     login.hidden = false;
+    vulNaam();
     updateForm();
     if (user) load();
     // Via de psy-link (psy/boeken): meteen naar het formulier om je boek te plaatsen.
