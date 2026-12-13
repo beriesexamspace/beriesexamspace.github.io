@@ -61,7 +61,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="assets/style.css?v=95">
+  <link rel="stylesheet" href="assets/style.css?v=97">
   <link rel="stylesheet" href="assets/intro.css?v=96">
   <script src="assets/meten.js?v=2"></script>
   <script src="assets/app.js?v=97"></script>
@@ -258,6 +258,17 @@
         <h1 id="begroeting">Welkom.</h1>
         <p id="hub-vraag">In welk jaar zit je?</p>
       </header>
+
+      <section class="ga-verder" id="ga-verder" aria-labelledby="ga-verder-vak" hidden>
+        <div class="kaart ga-verder-kaart">
+          <div class="ga-verder-tekst">
+            <p class="eyebrow">Ga verder waar je stopte</p>
+            <p class="ga-verder-vak" id="ga-verder-vak"></p>
+            <p class="ga-verder-sub" id="ga-verder-sub"></p>
+          </div>
+          <a class="knop" id="ga-verder-knop" href="#">Ga verder →</a>
+        </div>
+      </section>
 
       <section class="rijst hub-sectie" id="kies-je-jaar" aria-label="Kies je jaar">
         <div class="rooster-3" id="hub-jaren">
@@ -493,6 +504,41 @@
       };
       updateBegroeting();
       window.addEventListener('bes:auth', event => updateBegroeting(event.detail?.user));
+
+      // Kaart Ga verder: de laatste ronde van dit account op dit toestel (bewaard door assets/vak.js).
+      const gaVerder = document.getElementById('ga-verder');
+      const wanneer = iso => {
+        const dag = new Date(iso);
+        if (Number.isNaN(dag.getTime())) return '';
+        const begin = d => new Date(d.getFullYear(), d.getMonth(), d.getDate()).getTime();
+        const dagen = Math.round((begin(new Date()) - begin(dag)) / 86400000);
+        if (dagen <= 0) return 'vandaag';
+        if (dagen === 1) return 'gisteren';
+        if (dagen < 7) return dagen + ' dagen geleden';
+        return 'op ' + dag.toLocaleDateString('nl-BE', { day: 'numeric', month: 'long' });
+      };
+      const toonGaVerder = user => {
+        let vorige = null;
+        try { vorige = JSON.parse(window.localStorage.getItem('bes_ga_verder_' + (user?.id || 'gast'))); } catch {}
+        const goed = vorige && typeof vorige.naam === 'string' && typeof vorige.pad === 'string' && /^\/vak\/[a-z0-9-]+\/$/.test(vorige.pad);
+        if (!goed) { gaVerder.hidden = true; return; }
+        const n = Array.isArray(vorige.hoofdstukken) ? vorige.hoofdstukken.length : 0;
+        const simulatie = vorige.modus === 'simulatie';
+        const hoofdstukken = simulatie ? '' : vorige.alle ? 'alle hoofdstukken' : n === 1 && vorige.hoofdstukNaam ? vorige.hoofdstukNaam : n + ' hoofdstukken';
+        const tijd = wanneer(vorige.t);
+        const uitslag = Number.isInteger(vorige.totaal) && vorige.totaal > 0 ? vorige.goed + ' van ' + vorige.totaal + ' goed' : 'nog niet afgemaakt';
+        document.getElementById('ga-verder-vak').textContent = vorige.naam;
+        document.getElementById('ga-verder-sub').textContent = [simulatie ? 'Examensimulatie' : 'Examen Training', hoofdstukken, (tijd ? tijd + ' ' : '') + uitslag].filter(Boolean).join(' · ');
+        document.getElementById('ga-verder-knop').href = vorige.pad + '?verder=1';
+        if (gaVerder.hidden) {
+          gaVerder.hidden = false;
+          if (!motion.matches) gaVerder.animate([{ opacity: 0, transform: 'translateY(8px)' }, { opacity: 1, transform: 'none' }], { duration: 260, easing: 'cubic-bezier(.2,.8,.2,1)' });
+        }
+      };
+      window.addEventListener('bes:auth', event => toonGaVerder(event.detail?.user));
+      document.addEventListener('DOMContentLoaded', () => {
+        Promise.resolve(window.BES.auth?.gereed).then(() => window.BES.auth?.gebruiker?.()).then(toonGaVerder, () => toonGaVerder(null));
+      });
 
 
       const kaarten = Array.from(document.querySelectorAll('.jaar[data-jaar]'));
