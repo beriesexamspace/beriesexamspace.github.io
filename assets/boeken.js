@@ -238,7 +238,7 @@
     input.required = true;
     input.maxLength = 1000;
     input.rows = 3;
-    input.value = 'Hoi, ik zag je boek "' + row.titel + '". Is het nog te koop?';
+    input.value = 'Hoi, ik zag je boek voor ' + subjectName(row) + '. Is het nog te koop?';
     const label = element('label', '', 'Je bericht aan de verkoper');
     label.htmlFor = input.id;
     const send = button('Versturen', 'knop');
@@ -399,7 +399,8 @@
     card.dataset.boekId = row.id;
     addPhotos(card, row);
     const info = element('div', 'boek-info');
-    info.append(element('h3', '', row.titel), element('p', 'boek-vak', subjectName(row)));
+    // Het vak is de naam van het boek; de tekst van de verkoper is de beschrijving.
+    info.append(element('h3', '', subjectName(row)), element('p', 'boek-beschrijving-tekst', row.titel));
     info.append(element('p', 'boek-prijs', priceText(row.prijs)), element('p', 'boek-staat', conditions[row.staat] || 'Gebruikt'));
     if (row.plek) info.append(element('p', 'boek-plek', row.plek));
     const date = dateText(row.gemaakt);
@@ -414,7 +415,7 @@
       if (row.contact === 'berichten') berichtPaneel(row, actions);
       else if (phonePattern.test(row.whatsapp)) {
         const contact = element('a', 'knop', 'Stuur een WhatsApp');
-        const message = 'Hoi, ik zag je boek "' + row.titel + '" op Berie\'s Exam Space. Is het nog te koop?';
+        const message = 'Hoi, ik zag je boek voor ' + subjectName(row) + ' op Berie\'s Exam Space. Is het nog te koop?';
         contact.href = 'https://wa.me/' + row.whatsapp.slice(1) + '?text=' + encodeURIComponent(message);
         contact.addEventListener('click', event => {
           if (!user || !active(row)) { event.preventDefault(); render(); }
@@ -522,7 +523,15 @@
     }
   };
 
-  const normalPhone = () => phone.value.replace(/\s/g, '');
+  // Gewoon intypen zoals je het kent (0470 12 34 56 of 06 12345678); wij maken er +32 of +31 van.
+  const normalPhone = () => {
+    let n = phone.value.replace(/[\s.\-\/()]/g, '');
+    if (n.startsWith('00')) n = '+' + n.slice(2);
+    else if (/^04[0-9]{8}$/.test(n)) n = '+32' + n.slice(1);
+    else if (/^06[0-9]{8}$/.test(n)) n = '+31' + n.slice(1);
+    else if (/^(32|31)[0-9]{8,10}$/.test(n)) n = '+' + n;
+    return n;
+  };
   // De verkoper kiest: WhatsApp-nummer tonen, of alleen berichten via de site (dan geen nummer).
   const viaBerichten = () => form.querySelector('[name="contact"]:checked')?.value === 'berichten';
   const updateForm = () => {
@@ -533,8 +542,8 @@
     const consentTekst = byId('boek-toestemming-tekst');
     if (consentTekst) consentTekst.textContent = berichten ? 'Mijn boek mag zichtbaar zijn voor ingelogde studenten. Zij sturen me een bericht via Berie\'s Exam Space.' : 'Mijn nummer mag zichtbaar zijn voor ingelogde studenten bij dit boek.';
     const validNumber = berichten || phonePattern.test(normalPhone());
-    phone.setCustomValidity(validNumber ? '' : 'Vul een geldig nummer met +32 of +31 in.');
-    byId('boek-titel').setCustomValidity(byId('boek-titel').value.trim() ? '' : 'Vul een titel in.');
+    phone.setCustomValidity(validNumber ? '' : 'Vul een geldig gsm-nummer in, zoals 0470 12 34 56.');
+    byId('boek-titel').setCustomValidity(byId('boek-titel').value.trim() ? '' : 'Schrijf een korte beschrijving.');
     const files = [...photos.files];
     const imageError = files.length > 3 ? 'Kies maximaal 3 foto’s.' : files.some(file => !allowedImages.has(file.type)) ? 'Kies foto’s in een ondersteund afbeeldingsformaat.' : '';
     photos.setCustomValidity(imageError);
@@ -542,7 +551,7 @@
     byId('boek-fotos-hint').classList.toggle('is-fout', Boolean(imageError));
     submit.disabled = placing || !user || (!pendingPlacement && (!validNumber || !consent.checked));
     submit.textContent = pendingPlacement ? 'Controleer plaatsing' : placing ? 'Bezig…' : 'Boek plaatsen →';
-    hint.textContent = pendingPlacement ? 'Controleer eerst of dit boek is geplaatst voordat je opnieuw probeert.' : placing ? 'Je boek wordt geplaatst…' : !validNumber && !consent.checked ? 'Vul een geldig nummer met +32 of +31 in en geef toestemming om je boek te plaatsen.' : !validNumber ? 'Vul een geldig nummer met +32 of +31 in.' : !consent.checked ? (berichten ? 'Vink aan dat je boek zichtbaar mag zijn.' : 'Vink aan dat je nummer zichtbaar mag zijn voor ingelogde studenten.') : berichten ? 'Kopers sturen je een bericht. Je leest het bij Berichten en krijgt een mail.' : 'Je nummer is alleen bij dit boek zichtbaar voor ingelogde studenten.';
+    hint.textContent = pendingPlacement ? 'Controleer eerst of dit boek is geplaatst voordat je opnieuw probeert.' : placing ? 'Je boek wordt geplaatst…' : !validNumber && !consent.checked ? 'Vul je gsm-nummer in en vink het vakje aan.' : !validNumber ? 'Vul een geldig gsm-nummer in, zoals 0470 12 34 56.' : !consent.checked ? (berichten ? 'Vink aan dat je boek zichtbaar mag zijn.' : 'Vink aan dat je nummer zichtbaar mag zijn voor ingelogde studenten.') : berichten ? 'Kopers sturen je een bericht. Je leest het bij Berichten en krijgt een mail.' : 'Je nummer is alleen bij dit boek zichtbaar voor ingelogde studenten.';
   };
 
   const placementExists = async (ctx, id) => {
@@ -624,6 +633,27 @@
 
   form.addEventListener('input', updateForm);
   form.addEventListener('change', updateForm);
+  // Gekozen foto's: aantal als tekst en kleine voorbeelden, in plaats van het standaard bestandsveld.
+  const fotoNaam = byId('boek-fotos-naam');
+  const fotoVoorbeeld = byId('boek-fotos-voorbeeld');
+  let fotoUrls = [];
+  const toonFotos = () => {
+    fotoUrls.forEach(url => URL.revokeObjectURL(url));
+    fotoUrls = [];
+    const files = [...photos.files];
+    if (fotoNaam) fotoNaam.textContent = !files.length ? 'Nog geen foto gekozen' : files.length === 1 ? '1 foto gekozen' : files.length + ' foto’s gekozen';
+    if (!fotoVoorbeeld) return;
+    fotoVoorbeeld.replaceChildren(...files.slice(0, 3).filter(file => allowedImages.has(file.type)).map(file => {
+      const img = element('img');
+      const url = URL.createObjectURL(file);
+      fotoUrls.push(url);
+      img.src = url;
+      img.alt = '';
+      return img;
+    }));
+  };
+  photos.addEventListener('change', toonFotos);
+  form.addEventListener('reset', () => window.setTimeout(toonFotos));
   form.addEventListener('submit', async event => {
     event.preventDefault();
     if (placing || !user || !client) return;

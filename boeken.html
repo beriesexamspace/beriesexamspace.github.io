@@ -32,7 +32,7 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="assets/style.css?v=95">
-  <link rel="stylesheet" href="assets/boeken.css?v=92">
+  <link rel="stylesheet" href="assets/boeken.css?v=96">
   <script src="assets/app.js?v=97" defer></script>
   <script src="assets/config.js?v=89" defer></script>
   <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.45.4/dist/umd/supabase.js" defer></script>
@@ -40,7 +40,8 @@
   <script src="assets/plan.js?v=90" defer></script>
   <script src="assets/vakken.js?v=95" defer></script>
   <script src="assets/activiteit.js?v=90" defer></script>
-  <script src="assets/boeken.js?v=92" defer></script>
+  <script src="assets/boeken.js?v=93" defer></script>
+  <script src="assets/keuzelijst.js?v=1" defer></script>
 </head>
 <body data-nav="vast">
   <a class="skip-link" href="#inhoud">Ga naar inhoud</a>
@@ -113,15 +114,15 @@
               <div class="boeken-formrooster">
                 <div class="boeken-veld boeken-breed">
                   <label for="boek-vak">Vak</label>
-                  <select class="auth-input" id="boek-vak" name="vak" required><option value="">Kies een vak</option></select>
+                  <select class="auth-input" data-mooi id="boek-vak" name="vak" required><option value="">Kies een vak</option></select>
                 </div>
                 <div class="boeken-veld boeken-breed">
-                  <label for="boek-titel">Titel</label>
-                  <input class="auth-input" id="boek-titel" name="titel" type="text" required maxlength="120">
+                  <label for="boek-titel">Beschrijving</label>
+                  <textarea class="auth-input boek-beschrijving" id="boek-titel" name="titel" rows="3" required maxlength="120" placeholder="Bijvoorbeeld: 3de druk, weinig gebruikt, een paar notities in potlood"></textarea>
                 </div>
                 <div class="boeken-veld">
                   <label for="boek-staat">Staat</label>
-                  <select class="auth-input" id="boek-staat" name="staat" required>
+                  <select class="auth-input" data-mooi id="boek-staat" name="staat" required>
                     <option value="">Kies de staat</option>
                     <option value="nieuw">Nieuw</option>
                     <option value="als-nieuw">Als nieuw</option>
@@ -138,8 +139,13 @@
                   <input class="auth-input" id="boek-plek" name="plek" type="text" maxlength="60" placeholder="Bijvoorbeeld de campus">
                 </div>
                 <div class="boeken-veld boeken-breed">
-                  <label for="boek-fotos">Foto's (optioneel, maximaal 3)</label>
-                  <input class="auth-input" id="boek-fotos" name="fotos" type="file" accept="image/jpeg,image/png,image/webp,image/avif,image/heic,image/heif" multiple aria-describedby="boek-fotos-hint">
+                  <span class="boeken-label" id="boek-fotos-label">Foto's (optioneel, maximaal 3)</span>
+                  <div class="foto-kies">
+                    <label class="knop-secundair foto-knop" for="boek-fotos"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 8h3l2-3h6l2 3h3v11H4z"/><circle cx="12" cy="13" r="3.5"/></svg>Kies foto's</label>
+                    <span class="foto-naam" id="boek-fotos-naam">Nog geen foto gekozen</span>
+                  </div>
+                  <div class="foto-voorbeelden" id="boek-fotos-voorbeeld" aria-hidden="true"></div>
+                  <input class="foto-echt" aria-labelledby="boek-fotos-label" id="boek-fotos" name="fotos" type="file" accept="image/jpeg,image/png,image/webp,image/avif,image/heic,image/heif" multiple aria-describedby="boek-fotos-hint">
                   <p class="auth-help" id="boek-fotos-hint">We verkleinen je foto's voor je ze plaatst.</p>
                 </div>
                 <fieldset class="boeken-veld boeken-breed boek-contact">
@@ -148,9 +154,9 @@
                   <label class="boek-contact-optie"><input type="radio" name="contact" value="berichten"><span><strong>Alleen via Berie's Exam Space</strong>Geen nummer. Kopers sturen je een bericht op de site.</span></label>
                 </fieldset>
                 <div class="boeken-veld boeken-breed" id="boek-nummer-veld">
-                  <label for="boek-whatsapp">WhatsApp-nummer</label>
-                  <input class="auth-input" id="boek-whatsapp" name="whatsapp" type="tel" autocomplete="tel" required maxlength="30" aria-describedby="boek-nummer-hint boek-plaats-hint">
-                  <p class="auth-help" id="boek-nummer-hint">Met landcode, zoals +32 470 12 34 56.</p>
+                  <label for="boek-whatsapp">Telefoonnummer</label>
+                  <input class="auth-input" id="boek-whatsapp" name="whatsapp" type="tel" inputmode="tel" autocomplete="tel" required maxlength="30" placeholder="0470 12 34 56" aria-describedby="boek-nummer-hint boek-plaats-hint">
+                  <p class="auth-help" id="boek-nummer-hint">Het nummer waarop kopers je via WhatsApp bereiken.</p>
                 </div>
                 <label class="boeken-toestemming boeken-breed" for="boek-toestemming">
                   <input id="boek-toestemming" name="toestemming" type="checkbox" required>
