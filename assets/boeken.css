@@ -171,3 +171,7 @@
 .prijs-veld .auth-input { padding-left: 38px; font-variant-numeric: tabular-nums; }
 .boeken-pagina input[type="number"] { appearance: textfield; -moz-appearance: textfield; }
 .boeken-pagina input[type="number"]::-webkit-inner-spin-button, .boeken-pagina input[type="number"]::-webkit-outer-spin-button { -webkit-appearance: none; margin: 0; }
+/* Lange vaknamen: knop blijft binnen het formulier, tekst krijgt puntjes. */
+.boeken-veld, .keuze { min-width: 0; }
+.keuze-knop { box-sizing: border-box; width: 100%; max-width: 100%; min-width: 0; }
+.keuze-tekst { flex: 1 1 auto; min-width: 0; }
