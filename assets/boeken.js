@@ -534,7 +534,15 @@
   };
   // De verkoper kiest: WhatsApp-nummer tonen, of alleen berichten via de site (dan geen nummer).
   const viaBerichten = () => form.querySelector('[name="contact"]:checked')?.value === 'berichten';
+  // Prijs zoals je hem typt: 15, 15,50 of 15.50. Hooguit 500 euro en twee cijfers na de komma.
+  const prijsWaarde = () => {
+    const tekst = byId('boek-prijs').value.trim().replace(/^€\s*/, '').replace(',', '.');
+    if (!/^[0-9]{1,3}([.][0-9]{1,2})?$/.test(tekst)) return NaN;
+    const getal = Number(tekst);
+    return getal >= 0 && getal <= 500 ? getal : NaN;
+  };
   const updateForm = () => {
+    byId('boek-prijs').setCustomValidity(Number.isNaN(prijsWaarde()) ? 'Vul een prijs in tot 500 euro, zoals 15 of 12,50.' : '');
     const berichten = viaBerichten();
     const nummerVeld = byId('boek-nummer-veld');
     if (nummerVeld) nummerVeld.hidden = berichten;
@@ -667,7 +675,7 @@
       vak: byId('boek-vak').value,
       titel: byId('boek-titel').value.trim(),
       staat: byId('boek-staat').value,
-      prijs: Number(byId('boek-prijs').value),
+      prijs: prijsWaarde(),
       plek: byId('boek-plek').value.trim() || null,
       contact: viaBerichten() ? 'berichten' : 'whatsapp',
       whatsapp: viaBerichten() ? null : normalPhone(),

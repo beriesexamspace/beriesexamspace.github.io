@@ -30,13 +30,13 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="../../assets/style.css?v=96">
-  <link rel="stylesheet" href="../../assets/boeken.css?v=96">
+  <link rel="stylesheet" href="../../assets/boeken.css?v=97">
   <script src="../../assets/app.js?v=97" defer></script>
   <script src="../../assets/config.js?v=89" defer></script>
   <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.45.4/dist/umd/supabase.js" defer></script>
   <script src="../../assets/auth.js?v=102" defer></script>
   <script src="../../assets/vakken.js?v=95" defer></script>
-  <script src="../../assets/boeken.js?v=93" defer></script>
+  <script src="../../assets/boeken.js?v=94" defer></script>
   <script src="../../assets/keuzelijst.js?v=1" defer></script>
   <style>
     .psy-wrap { width: min(480px, calc(100% - 40px)); margin: 0 auto; padding: clamp(40px, 9vh, 96px) 0 64px; }
@@ -134,8 +134,8 @@
                 </select>
               </div>
               <div class="boeken-veld">
-                <label for="boek-prijs">Prijs in euro</label>
-                <input class="auth-input" id="boek-prijs" name="prijs" type="number" min="0" max="500" step="0.01" inputmode="decimal" required>
+                <label for="boek-prijs">Prijs</label>
+                <div class="prijs-veld"><span class="prijs-teken" aria-hidden="true">€</span><input class="auth-input" id="boek-prijs" name="prijs" type="text" inputmode="decimal" autocomplete="off" maxlength="7" placeholder="15" required></div>
               </div>
               <div class="boeken-veld boeken-breed">
                 <label for="boek-plek">Plek (optioneel)</label>

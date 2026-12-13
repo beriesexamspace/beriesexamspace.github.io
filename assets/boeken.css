@@ -164,3 +164,10 @@
 .boek-contact-optie input:checked { border-color: var(--accent); }
 .boek-contact-optie input:checked::after { transform: scale(1); }
 .boek-contact-optie input:focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; }
+
+/* Prijs: euroteken in het veld, geen pijltjes. */
+.prijs-veld { position: relative; }
+.prijs-teken { position: absolute; left: 18px; top: 50%; transform: translateY(-50%); color: var(--ink-soft); font-size: 1.0625rem; font-weight: 500; pointer-events: none; }
+.prijs-veld .auth-input { padding-left: 38px; font-variant-numeric: tabular-nums; }
+.boeken-pagina input[type="number"] { appearance: textfield; -moz-appearance: textfield; }
+.boeken-pagina input[type="number"]::-webkit-inner-spin-button, .boeken-pagina input[type="number"]::-webkit-outer-spin-button { -webkit-appearance: none; margin: 0; }
