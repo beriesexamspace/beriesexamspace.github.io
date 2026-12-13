@@ -69,3 +69,109 @@
   .boeken-pagina *, .boeken-pagina *::before, .boeken-pagina *::after { animation: none !important; transition: none !important; }
   .boeken-pagina button:is(:hover, :active) { transform: none !important; }
 }
+
+/* Bij een boek van iemand anders: het nummer staat erbij, onder de knoppen. */
+.boek-nummer { flex: 1 1 100%; margin: 0; color: var(--ink-soft); font-size: .875rem; }
+
+/* Keuze: WhatsApp-nummer tonen of alleen berichten via de site. */
+.boek-contact { display: grid; gap: 10px; margin: 0; padding: 0; border: 0; min-width: 0; }
+.boek-contact legend { margin-bottom: 8px; padding: 0; font-weight: 600; }
+.boek-contact-optie { display: flex; gap: 12px; align-items: flex-start; padding: 14px 16px; border: 1px solid var(--line); border-radius: var(--radius, 14px); cursor: pointer; transition: border-color .2s ease, background-color .2s ease, transform .15s ease; }
+.boek-contact-optie:hover { border-color: var(--accent); }
+.boek-contact-optie:active { transform: scale(.99); }
+.boek-contact-optie:has(input:checked) { border-color: var(--accent); background: color-mix(in srgb, var(--accent) 8%, transparent); }
+.boek-contact-optie input { flex: 0 0 auto; width: 18px; height: 18px; margin: 2px 0 0; accent-color: var(--accent); }
+.boek-contact-optie span { display: grid; gap: 2px; color: var(--ink-soft); font-size: .875rem; line-height: 1.45; }
+.boek-contact-optie strong { color: var(--ink); font-size: .9375rem; }
+#boek-nummer-veld[hidden] { display: none; }
+.boek-bericht { flex: 1 1 100%; }
+.boek-bericht textarea { min-height: 84px; resize: vertical; }
+
+/* Berichten: lijst met gesprekken en één gesprek. */
+.skip-label { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
+.berichten-lijst { display: grid; gap: 12px; }
+.gesprek-kaart { display: flex; align-items: center; gap: 16px; width: 100%; font: inherit; color: inherit; text-align: left; cursor: pointer; }
+.gesprek-kaart .kaart-tekst { display: grid; gap: 3px; min-width: 0; flex: 1; }
+.gesprek-kaart .kaart-sub { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.gesprek-kaart.is-nieuw { border-color: var(--accent); }
+.gesprek-rol { margin: 0; color: var(--teal-tekst, var(--ink-soft)); font-size: .8125rem; font-weight: 600; }
+.gesprek-tijd { flex: 0 0 auto; color: var(--ink-soft); font-size: .8125rem; }
+.gesprek-teller { display: inline-grid; place-items: center; min-width: 20px; height: 20px; margin-left: 8px; padding: 0 6px; border-radius: 999px; background: var(--accent); color: #fff; font-size: .75rem; font-weight: 700; vertical-align: 2px; }
+.gesprek { display: grid; gap: 16px; }
+.gesprek-kop { display: grid; gap: 14px; }
+.gesprek-kop h2 { margin: 0 0 2px; font-size: 1.25rem; }
+.gesprek-terug { justify-self: start; width: auto; }
+.gesprek-berichten { display: flex; flex-direction: column; gap: 8px; max-height: min(55vh, 520px); overflow-y: auto; padding: 4px 2px; }
+.bericht { align-self: flex-start; max-width: 82%; padding: 10px 14px; border-radius: 18px 18px 18px 6px; background: color-mix(in srgb, var(--ink) 7%, transparent); }
+.bericht.is-mijn { align-self: flex-end; border-radius: 18px 18px 6px 18px; background: var(--accent); color: #fff; }
+.bericht p { margin: 0; white-space: pre-wrap; overflow-wrap: anywhere; line-height: 1.45; }
+.bericht-tijd { display: block; margin-top: 4px; font-size: .6875rem; opacity: .7; text-align: right; }
+.gesprek-form { display: flex; gap: 10px; align-items: flex-end; }
+.gesprek-form textarea { flex: 1; width: 100%; min-width: 0; min-height: 48px; max-height: 160px; resize: vertical; }
+.gesprek-form .knop { width: auto; flex: 0 0 auto; }
+
+/* Eigen keuzelijst (keuzelijst.js): zelfde rand en radius als de invoervelden. */
+.keuze { position: relative; }
+.keuze-echt { position: absolute; left: 0; bottom: 0; width: 100%; height: 1px; opacity: 0; pointer-events: none; }
+.keuze-knop { display: flex; align-items: center; justify-content: space-between; gap: 12px; text-align: left; cursor: pointer; transition: border-color .2s ease, transform .15s ease; }
+.keuze-knop:hover { border-color: var(--accent); }
+.keuze-knop:active { transform: scale(.995); }
+.keuze-knop.is-leeg .keuze-tekst { color: var(--muted); }
+.keuze-knop.is-fout { border-color: var(--fout); }
+.keuze-knop:disabled { cursor: default; opacity: .6; }
+.keuze-tekst { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.keuze-pijl { flex: 0 0 18px; width: 18px; height: 18px; fill: none; stroke: currentColor; stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; color: var(--muted); transition: transform .2s ease; }
+.keuze.is-open .keuze-pijl { transform: rotate(180deg); }
+.keuze-lijst { position: absolute; z-index: 30; top: calc(100% + 8px); left: 0; right: 0; max-height: min(320px, 50vh); margin: 0; padding: 6px; overflow-y: auto; list-style: none; border: 1px solid var(--line); border-radius: 16px; background: var(--card); box-shadow: 0 18px 44px rgba(0,0,0,.22); overscroll-behavior: contain; }
+.keuze-lijst[hidden] { display: none; }
+.keuze-groep { padding: 12px 12px 6px; color: var(--muted); font-size: .75rem; font-weight: 600; letter-spacing: .02em; }
+.keuze-optie { position: relative; padding: 10px 36px 10px 12px; border-radius: 10px; color: var(--ink); font-size: .9375rem; line-height: 1.35; cursor: pointer; transition: background-color .12s ease; }
+.keuze-optie.is-actief { background: var(--surface); }
+.keuze-optie[aria-selected="true"] { color: var(--accent); font-weight: 600; }
+.keuze-optie[aria-selected="true"]::after { content: ""; position: absolute; right: 14px; top: 50%; width: 6px; height: 11px; margin-top: -7px; border: solid var(--accent); border-width: 0 2px 2px 0; transform: rotate(45deg); }
+
+/* Foto's kiezen: eigen knop in plaats van het standaard bestandsveld. */
+.boeken-label { display: block; margin-bottom: 8px; font-weight: 600; }
+.foto-kies { display: flex; align-items: center; gap: 12px; flex-wrap: wrap; }
+.foto-knop { display: inline-flex; align-items: center; gap: 8px; width: auto; cursor: pointer; transition: border-color .2s ease, background-color .2s ease, transform .15s ease; }
+.foto-knop:active { transform: scale(.98); }
+.foto-knop svg { width: 18px; height: 18px; fill: none; stroke: currentColor; stroke-width: 1.6; stroke-linecap: round; stroke-linejoin: round; }
+.foto-naam { color: var(--muted); font-size: .9375rem; }
+.foto-echt { position: absolute; width: 1px; height: 1px; opacity: 0; overflow: hidden; }
+.boeken-veld:has(.foto-echt:focus-visible) .foto-knop { outline: 2px solid var(--accent); outline-offset: 3px; }
+.foto-voorbeelden { display: flex; gap: 8px; }
+.foto-voorbeelden:empty { display: none; }
+.foto-voorbeelden img { width: 64px; height: 64px; margin-top: 12px; border: 1px solid var(--line); border-radius: 12px; object-fit: cover; animation: foto-in .2s cubic-bezier(.2,.8,.2,1); }
+@keyframes foto-in { from { opacity: 0; transform: translateY(4px); } }
+.boeken-veld { position: relative; }
+
+/* Vinkje in de stijl van de site, zelfde maat als de keuzerondjes. */
+.boeken-toestemming { align-items: flex-start; padding: 14px 16px; border: 1px solid var(--line); border-radius: 16px; transition: border-color .2s ease, background-color .2s ease; }
+.boeken-toestemming:has(input:checked) { border-color: var(--accent); background: color-mix(in srgb, var(--accent) 8%, transparent); }
+.boeken-toestemming input { flex: 0 0 20px; width: 20px; height: 20px; margin: 2px 0 0; border-radius: 6px; }
+.boeken-toestemming span { color: var(--ink-soft); font-size: .9375rem; }
+.boek-beschrijving { min-height: 96px; resize: vertical; }
+.boek-beschrijving-tekst { margin: 4px 0 0; color: var(--ink-soft); font-size: .9375rem; line-height: 1.45; overflow-wrap: anywhere; }
+/* Eigen vinkje: zelfde kaart als de keuze WhatsApp of berichten erboven. */
+.boeken-toestemming input { appearance: none; -webkit-appearance: none; display: grid; place-items: center; border: 1.5px solid var(--line); background: var(--input-bg); cursor: pointer; transition: background-color .15s ease, border-color .15s ease; }
+.boeken-toestemming input::after { content: ""; width: 5px; height: 10px; margin-top: -2px; border: solid #fff; border-width: 0 2px 2px 0; transform: rotate(45deg) scale(0); transition: transform .15s ease; }
+.boeken-toestemming input:checked { border-color: var(--accent); background: var(--accent); }
+.boeken-toestemming input:checked::after { transform: rotate(45deg) scale(1); }
+.boeken-toestemming input:focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; }
+.boeken-toestemming:hover { border-color: var(--accent); }
+.boek-contact-optie input { appearance: none; -webkit-appearance: none; display: grid; place-items: center; border: 1.5px solid var(--line); border-radius: 50%; background: var(--input-bg); cursor: pointer; transition: border-color .15s ease; }
+.boek-contact-optie input::after { content: ""; width: 10px; height: 10px; border-radius: 50%; background: var(--accent); transform: scale(0); transition: transform .15s ease; }
+.boek-contact-optie input:checked { border-color: var(--accent); }
+.boek-contact-optie input:checked::after { transform: scale(1); }
+.boek-contact-optie input:focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; }
+
+/* Prijs: euroteken in het veld, geen pijltjes. */
+.prijs-veld { position: relative; }
+.prijs-teken { position: absolute; left: 18px; top: 50%; transform: translateY(-50%); color: var(--ink-soft); font-size: 1.0625rem; font-weight: 500; pointer-events: none; }
+.prijs-veld .auth-input { padding-left: 38px; font-variant-numeric: tabular-nums; }
+.boeken-pagina input[type="number"] { appearance: textfield; -moz-appearance: textfield; }
+.boeken-pagina input[type="number"]::-webkit-inner-spin-button, .boeken-pagina input[type="number"]::-webkit-outer-spin-button { -webkit-appearance: none; margin: 0; }
+/* Lange vaknamen: knop blijft binnen het formulier, tekst krijgt puntjes. */
+.boeken-veld, .keuze { min-width: 0; }
+.keuze-knop { box-sizing: border-box; width: 100%; max-width: 100%; min-width: 0; }
+.keuze-tekst { flex: 1 1 auto; min-width: 0; }

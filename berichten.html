@@ -1,0 +1,115 @@
+<!doctype html>
+<html lang="nl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <script src="assets/deur.js?v=92"></script>
+  <link rel="apple-touch-icon" href="/assets/icoon-180.png">
+  <link rel="manifest" href="/manifest.webmanifest">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Berie's Exam Space">
+  <meta property="og:title" content="Berichten | Berie's Exam Space">
+  <meta property="og:description" content="Geef je studieboeken een volgende plek. Bekijk boeken en spreek samen de koop af.">
+  <meta property="og:image" content="https://beriesexamspace.com/assets/deel.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:url" content="https://beriesexamspace.com/berichten.html">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="description" content="Geef je studieboeken een volgende plek. Bekijk boeken en spreek samen de koop af.">
+  <meta name="theme-color" content="#FFFFFF">
+  <meta name="robots" content="noindex">
+  <script>
+    (() => {
+      let keuze;
+      try { keuze = window.localStorage.getItem('bes_thema'); } catch {}
+      const donker = keuze === 'donker' || (keuze !== 'licht' && window.matchMedia('(prefers-color-scheme: dark)').matches);
+      document.documentElement.dataset.theme = donker ? 'dark' : 'light';
+      document.querySelector('meta[name="theme-color"]').content = donker ? '#0B0B0C' : '#FFFFFF';
+    })();
+  </script>
+  <title>Berichten | Berie's Exam Space</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/style.css?v=98">
+  <link rel="stylesheet" href="assets/boeken.css?v=92">
+  <script src="assets/app.js?v=97" defer></script>
+  <script src="assets/config.js?v=89" defer></script>
+  <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.45.4/dist/umd/supabase.js" defer></script>
+  <script src="assets/auth.js?v=101" defer></script>
+  <script src="assets/berichten.js?v=1" defer></script>
+</head>
+<body data-nav="vast">
+  <a class="skip-link" href="#inhoud">Ga naar inhoud</a>
+  <header class="site-header">
+    <nav class="navigation" aria-label="Hoofdnavigatie">
+      <a class="brand" href="index.html" aria-label="Berie's Exam Space, startpagina">
+        <span class="brand-symbol" aria-hidden="true">B</span>
+        <span class="brand-name"><span>Berie's</span> <span>Exam Space</span></span>
+      </a>
+      <a class="home-knop" href="hub.html" aria-label="Home" title="Home">
+        <svg width="18" height="18" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 10.5 12 3l9 7.5M5 9v12h5v-7h4v7h5V9"/></svg>
+      </a>
+      <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="site-menu">Menu</button>
+      <ul class="navigation-links" id="site-menu">
+        <li><a href="hub.html#hoe-werkt-het">Hoe werkt het</a></li>
+        <li><a href="hub.html#wie-is-berie">Over mij</a></li>
+        <li><a href="whatsapp.html">WhatsApp-groep</a></li>
+        <li><a href="insturen/formulier.html">Insturen</a></li>
+      </ul>
+      <a class="pill login-button" href="inloggen.html">Inloggen →</a>
+    </nav>
+  </header>
+
+  <main id="inhoud" class="pagina boeken-pagina" aria-labelledby="berichten-titel">
+    <div class="wrap">
+      <a class="terug tekstlink" href="boeken.html" data-terug="boeken.html" data-terug-tekst="Terug">← Terug</a>
+      <header class="pagina-kop">
+        <h1 id="berichten-titel">Berichten</h1>
+        <p class="pagina-sub">Je gesprekken over boeken. Alleen jij en de ander zien ze.</p>
+      </header>
+
+      <div class="kaart boeken-melding" id="berichten-toegang" role="status">
+        <p id="berichten-toegang-tekst">Je berichten worden geladen…</p>
+        <a class="tekstlink" id="berichten-inloggen" href="inloggen.html?terug=berichten.html" hidden>Log in om je berichten te lezen →</a>
+      </div>
+
+      <!-- Lijst met gesprekken -->
+      <section id="berichten-lijst-blok" hidden aria-label="Gesprekken">
+        <div class="berichten-lijst" id="berichten-lijst"></div>
+        <div class="kaart boeken-leeg" id="berichten-leeg" hidden>
+          <p>Je hebt nog geen berichten. Wil je een boek? Stuur de verkoper een bericht bij het boek.</p>
+          <a class="tekstlink" href="boeken.html">Naar de boeken →</a>
+        </div>
+      </section>
+
+      <!-- Eén gesprek -->
+      <section class="kaart gesprek" id="gesprek" hidden aria-labelledby="gesprek-titel">
+        <div class="gesprek-kop">
+          <button class="knop-secundair gesprek-terug" id="gesprek-terug" type="button">← Alle gesprekken</button>
+          <div>
+            <h2 id="gesprek-titel"></h2>
+            <p class="gesprek-rol" id="gesprek-rol"></p>
+          </div>
+        </div>
+        <div class="gesprek-berichten" id="gesprek-berichten" aria-live="polite"></div>
+        <form class="gesprek-form" id="gesprek-form">
+          <label class="skip-label" for="gesprek-tekst">Je antwoord</label>
+          <textarea class="auth-input" id="gesprek-tekst" rows="2" maxlength="1000" placeholder="Schrijf een bericht" required></textarea>
+          <button class="knop" id="gesprek-stuur" type="submit">Versturen</button>
+        </form>
+        <p class="boeken-resultaat" id="gesprek-resultaat" role="status" hidden></p>
+        <p class="auth-help">Spreek samen af hoe je betaalt en waar je het boek overhandigt. Deel nooit je wachtwoord of bankgegevens.</p>
+      </section>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <p class="footer-brand">Berie's Exam Space</p>
+    <div class="footer-details">
+      <p>Duidelijk leren. Rustig groeien.</p>
+      <p class="project-label">Een project van MB Industries</p>
+    </div>
+  </footer>
+</body>
+</html>

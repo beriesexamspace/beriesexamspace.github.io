@@ -31,7 +31,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="assets/style.css?v=95">
+  <link rel="stylesheet" href="assets/style.css?v=98">
   <script src="assets/app.js?v=97" defer></script>
   <script src="assets/config.js?v=89" defer></script>
   <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.45.4/dist/umd/supabase.js" defer></script>
@@ -233,7 +233,7 @@
       // Na het wissen blijft er op dit toestel niets van het gewiste account achter (auth.uitloggen doet dit voor twee sleutels, wissen niet).
       const lokaalOpruimen = eigenaar => {
         try {
-          ['bes_versie_gezien', 'bes_comit_voorgesteld', 'bes_studieactiviteit_' + eigenaar, 'bes_laatst_geoefend_' + eigenaar].forEach(sleutel => window.localStorage.removeItem(sleutel));
+          ['bes_versie_gezien', 'bes_comit_voorgesteld', 'bes_studieactiviteit_' + eigenaar, 'bes_laatst_geoefend_' + eigenaar, 'bes_ga_verder_' + eigenaar].forEach(sleutel => window.localStorage.removeItem(sleutel));
           for (let i = window.localStorage.length - 1; i >= 0; i -= 1) {
             const sleutel = window.localStorage.key(i);
             if (!sleutel || !sleutel.startsWith('bes_voortgang_')) continue;

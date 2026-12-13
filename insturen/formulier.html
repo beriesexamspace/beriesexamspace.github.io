@@ -30,7 +30,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="../assets/style.css?v=95">
+  <link rel="stylesheet" href="../assets/style.css?v=98">
   <script src="../assets/app.js?v=97" defer></script>
   <script src="../assets/config.js?v=89" defer></script>
   <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.45.4/dist/umd/supabase.js" defer></script>
@@ -298,6 +298,7 @@
     .ins-bedankt { display: grid; justify-items: start; gap: 10px; max-width: none; margin-inline: 0; }
     .ins-bedankt h2 { margin: 6px 0 0; font-size: 1.375rem; font-weight: 700; line-height: 1.2; text-wrap: balance; }
     .ins-bedankt p { margin: 0; color: var(--muted); font-size: 1rem; line-height: 1.55; }
+    .ins-overslaan { display: inline-block; margin-top: 12px; }
     .ins-knoppen { display: grid; grid-template-columns: minmax(0, 1fr); gap: 10px; width: 100%; margin-top: 10px; }
     .ins-knoppen :is(.knop, .knop-secundair) { gap: 10px; width: 100%; max-width: none; min-height: 52px; margin: 0; padding: 0 22px; }
     .ins-nogiets { min-height: 44px; margin-top: 2px; padding: 10px 0; border: 0; background: none; cursor: pointer; }
@@ -1251,6 +1252,38 @@
       event.preventDefault();
       window.location.assign('../hub.html');
     });
+  </script>
+  <script>
+    // Via de psychologie-link (psy/index.html, ?van=psy): een knop om over te slaan, en na het insturen meteen de keuze
+    // tussen leren en boeken verkopen in plaats van de gewone knoppen.
+    (() => {
+      if (new URLSearchParams(window.location.search).get('van') !== 'psy') return;
+      const keuze = '<a class="knop" href="../hub.html">Naar je eigen space&nbsp; →</a><a class="knop-secundair" href="../boeken.html">Verkoop je boeken</a>';
+      const kop = document.querySelector('.ins-form-kop');
+      if (kop) {
+        const over = document.createElement('a');
+        over.className = 'tekstlink ins-overslaan';
+        over.href = '../psy/?stap=klaar';
+        over.textContent = 'Nu niet, sla over →';
+        kop.append(over);
+      }
+      const vervang = () => {
+        ['#insturen-bedankt', '#bedank-dialoog'].forEach(plek => {
+          const doos = document.querySelector(plek);
+          if (!doos) return;
+          doos.querySelectorAll('.ins-knoppen[data-account-sessie]').forEach(blok => blok.remove());
+          const blok = doos.querySelector('.ins-knoppen');
+          if (!blok) return;
+          blok.removeAttribute('data-account-opties');
+          blok.hidden = false;
+          blok.innerHTML = keuze;
+        });
+        const zin = document.querySelector('#dialoog-tekst [data-account-opties]');
+        if (zin) zin.remove();
+      };
+      if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', vervang, { once: true });
+      else vervang();
+    })();
   </script>
 </body>
 </html>

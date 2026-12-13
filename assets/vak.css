@@ -368,3 +368,22 @@ html.is-examen .thema-knop.is-los { display: none; }
   .hoofdstuk-detail-kop { font-size: 1.3125rem; }
   .hoofdstuk-oefen { max-width: none; }
 }
+
+/* Oefenscherm: balk met een blokje per vraag en een teller "nog X vragen". */
+.voortgang-balk.is-delen { display: flex; gap: 3px; height: 6px; overflow: visible; background: none; }
+.voortgang-balk.is-delen > i { flex: 1 1 0; min-width: 0; border-radius: var(--pill); background: var(--surface); transition: background-color 200ms var(--ease); }
+.voortgang-balk.is-delen > i.is-goed { background: var(--teal); }
+.voortgang-balk.is-delen > i.is-fout { background: var(--fout); }
+.voortgang-balk.is-delen > i.is-nu { background: var(--accent); }
+.voortgang-balk.is-delen > i.is-klaar { background: color-mix(in srgb, var(--accent) 45%, var(--surface)); }
+.teller-rij { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 8px 12px; margin: 24px 0 12px; }
+.oefenscherm .teller-rij .eyebrow { margin: 0; }
+.teller-nog { padding: 3px 12px; border-radius: var(--pill); background: var(--teal-zacht); color: var(--teal-tekst); font-size: .8125rem; font-weight: 600; line-height: 1.5; white-space: nowrap; }
+.teller-nog:empty { display: none; }
+
+/* Telefoon: Volgende en Controleer staan vast onderaan in beeld, ook bij een lange uitleg. */
+@media (max-width: 640px) {
+  .oefenscherm .vak-volgende:has(> .knop:not([hidden])) { position: sticky; bottom: 0; z-index: 5; flex-wrap: nowrap; margin-top: 16px; padding: 20px 0 calc(14px + env(safe-area-inset-bottom)); background: linear-gradient(180deg, color-mix(in srgb, var(--bg) 0%, transparent), var(--bg) 32%); }
+  .oefenscherm .vak-volgende > .knop { flex: 1 1 auto; justify-content: center; min-height: 52px; }
+  .oefenscherm .vak-volgende .vraag-melden { flex: 0 0 auto; }
+}

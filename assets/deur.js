@@ -2,6 +2,8 @@
 // Laad dit bestand in de <head> (zonder defer) op elke pagina die achter de deur hoort.
 // Zonder sessie in de browser: meteen naar inloggen.html met de weg terug. Met sessie: pagina even verborgen tot auth.js het account bevestigt.
 (() => {
+  // Alleen op je eigen computer: ?demo=1 laat een testversie zien zonder in te loggen.
+  if (/^(localhost|127\.0\.0\.1)$/.test(window.location.hostname) && new URLSearchParams(window.location.search).get('demo') === '1') return;
   const script = document.currentScript;
   const prefix = (script?.getAttribute('src') || '').split('assets/deur.js')[0];
   const terug = window.location.pathname.split('/').slice(-1 - (prefix.split('../').length - 1)).join('/') + window.location.search + window.location.hash;
