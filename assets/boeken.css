@@ -175,3 +175,7 @@
 .boeken-veld, .keuze { min-width: 0; }
 .keuze-knop { box-sizing: border-box; width: 100%; max-width: 100%; min-width: 0; }
 .keuze-tekst { flex: 1 1 auto; min-width: 0; }
+/* Verkocht: kopers zien het boek nog 6 uur, wat grijzer, met Verkocht erbij. */
+.boek-kaart.is-verkocht .boek-fotos, .boek-kaart.is-verkocht .boek-geen-foto { opacity: .55; filter: grayscale(.7); transition: opacity 200ms var(--ease); }
+.boek-kaart.is-verkocht .boek-prijs { color: var(--muted); text-decoration: line-through; }
+.boek-verkocht-tekst { margin: auto 0 0; color: var(--muted); font-size: .875rem; }
