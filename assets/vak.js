@@ -1307,7 +1307,22 @@
       if (!session || screen !== 'oefenen' || currentTab !== 'paneel-oefenen' || !byId('stop-bevestiging').hidden) return;
       if (timeExpired()) return;
       const current = session.questions[session.index];
-      if (current.selected !== null || !current.options[index]) return;
+      if (!current.options[index]) return;
+      if (current.selected !== null) {
+        // In een simulatie mag je tot Volgende nog van antwoord wisselen; in Training ligt het vast (je zag de uitleg al).
+        if (session.mode === 'training') return;
+        // Het bevestigde antwoord blijft bewaard tot je opnieuw bevestigt (ook als de tijd intussen afloopt of je stopt).
+        current.bevestigd = current.selected;
+        current.pending = new Set(Array.isArray(current.question.a) ? current.selected : []);
+        current.selected = null;
+        [...byId('opties').children].forEach(button => { button.classList.remove('is-gekozen'); button.removeAttribute('aria-label'); });
+        if (Array.isArray(current.question.a)) {
+          if (document.activeElement === byId('volgende-vraag')) byId('opties').children[index]?.focus({ preventScroll: true });
+          byId('volgende-vraag').hidden = true;
+          byId('vraag-balk').setAttribute('aria-valuenow', String(session.index));
+          tekenBalk();
+        }
+      }
       if (Array.isArray(current.question.a)) {
         if (current.pending.has(index)) current.pending.delete(index);
         else current.pending.add(index);
@@ -1335,11 +1350,13 @@
       const expected = Array.isArray(current.question.a) ? current.question.a.length : 1;
       if (current.selected !== null || current.pending.size !== expected) return;
       current.selected = [...current.pending];
+      current.bevestigd = null;
       checkAnswer.hidden = true;
       const training = session.mode === 'training';
       [...byId('opties').children].forEach((button, optionIndex) => {
         const chosen = current.selected.includes(optionIndex);
-        button.disabled = true;
+        // Simulatie: knoppen blijven klikbaar, zodat je nog kunt wisselen.
+        button.disabled = training;
         if (!training) {
           button.classList.toggle('is-gekozen', chosen);
           if (chosen) button.setAttribute('aria-label', `${current.options[optionIndex].text}, gekozen`);
@@ -1349,6 +1366,7 @@
           button.setAttribute('aria-label', `${current.options[optionIndex].text}, juiste keuze`);
         } else if (chosen) {
           button.classList.add('is-fout');
+          if (Array.isArray(current.question.a)) button.querySelector('.optie-letter').textContent = '✕';
           button.setAttribute('aria-label', `${current.options[optionIndex].text}, onjuiste keuze`);
         }
       });
@@ -1394,6 +1412,14 @@
       else { session.index += 1; renderQuestion(); }
     }
 
+    // Simulatie: was je aan het wisselen zonder opnieuw te bevestigen, dan telt je vorige bevestigde antwoord.
+    function herstelBevestigd() {
+      session?.questions.forEach(entry => {
+        if (entry.selected === null && entry.bevestigd) { entry.selected = entry.bevestigd; entry.pending = new Set(entry.bevestigd); }
+        entry.bevestigd = null;
+      });
+    }
+
     function finish(expired = false) {
       if (!session || session.owner !== context || screen !== 'oefenen' || session.endedAt !== null) return;
       stopClock();
@@ -1401,6 +1427,7 @@
       expired = expired || Boolean(session.durationMs && now >= session.startedAt + session.durationMs);
       session.endedAt = session.durationMs ? Math.min(now, session.startedAt + session.durationMs) : now;
       const answers = session.questions;
+      herstelBevestigd();
       if (expired) {
         answers.filter(entry => entry.selected === null).forEach(entry => {
           entry.unanswered = true;
@@ -2150,6 +2177,7 @@
     byId('stop-ja').addEventListener('click', () => {
       if (timeExpired()) return;
       // Ook een afgebroken ronde: de fouten tot nu toe komen op de foutenlijst (alleen vragen met een bevestigd antwoord).
+      herstelBevestigd();
       if (session?.owner === context) bewaarFouten(session.questions.filter(entry => entry.selected !== null), correctAnswer);
       session = null;
       showScreen('keuzes');
@@ -2170,7 +2198,8 @@
       const target = event.target;
       if (target.closest?.('input, textarea, select, [contenteditable="true"]')) return;
       if (/^[0-9]$/.test(event.key)) { event.preventDefault(); answer(event.key === '0' ? 9 : Number(event.key) - 1); }
-      else if (event.key === 'Enter' && !target.closest?.('a, button, summary, [role="tab"], [role="radio"], [role="checkbox"]')) {
+      // Enter op een antwoord bij een vraag met meerdere antwoorden: bevestigen in plaats van de optie weer uit te zetten.
+      else if (event.key === 'Enter' && (!target.closest?.('a, button, summary, [role="tab"], [role="radio"], [role="checkbox"]') || (target.closest?.('#opties') && !checkAnswer.hidden))) {
         event.preventDefault();
         if (!checkAnswer.hidden) confirmAnswer();
         else next();
