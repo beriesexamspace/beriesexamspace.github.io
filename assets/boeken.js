@@ -670,10 +670,19 @@
     }));
   };
   photos.addEventListener('change', toonFotos);
-  // Je naam staat er al in (bijnaam of voornaam uit je profiel); je kunt hem per boek aanpassen.
+  // De naam bij je boek komt uit je profiel: je bijnaam, anders je voornaam.
+  // Alleen als je profiel nog geen naam heeft, vul je hem hier zelf in.
+  const profielNaam = () => {
+    const namen = user ? auth?.naamGegevens?.(user) : null;
+    return (namen?.bijnaam || namen?.voornaam || (namen?.volledig || '').split(' ')[0] || '').slice(0, 30);
+  };
   const vulNaam = () => {
     const veld = byId('boek-verkoper');
-    if (veld && !veld.value && user) veld.value = (auth?.naamGegevens?.(user)?.aanspreeknaam || '').slice(0, 30);
+    const wrap = byId('boek-verkoper-veld');
+    if (!veld || !wrap) return;
+    const naam = profielNaam();
+    if (naam) veld.value = naam;
+    wrap.hidden = Boolean(naam);
   };
   form.addEventListener('reset', () => window.setTimeout(() => { toonFotos(); vulNaam(); }));
   form.addEventListener('submit', async event => {
