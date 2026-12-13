@@ -62,8 +62,10 @@
     berichten = r.data || [];
     const ids = [...new Set(berichten.map(b => b.boek_id))].filter(id => uuid.test(id) && !titels.has(id));
     if (ids.length) {
-      const t = await auth.client.from('boeken').select('id,titel').in('id', ids);
-      (t.data || []).forEach(b => titels.set(b.id, b.titel));
+      const t = await auth.client.from('boeken').select('id,vak,titel').in('id', ids);
+      // Het vak is de naam van het boek, net als op de boekenmarkt.
+      const vakken = new Map((window.BES_VAKKEN || []).map(v => [v.id, v.naam]));
+      (t.data || []).forEach(b => titels.set(b.id, vakken.get(b.vak) || b.titel));
     }
   };
 

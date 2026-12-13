@@ -39,6 +39,7 @@
   let placing = false;
   let loaded = false;
   let expiryTimer = 0;
+  let geladenOp = 0;
   let suspended = false;
   let pendingPlacement = null;
   const mutations = new Set();
@@ -366,8 +367,8 @@
       assertCurrent(ctx);
       Object.assign(row, values);
     };
-    sold.addEventListener('click', () => run(ctx => update(ctx, { verkocht: true }).then(() => { row.verkocht_op = new Date().toISOString(); }), 'Je boek staat op verkocht. Kopers zien het nog 6 uur met Verkocht erbij, daarna gaat het van de markt.'));
-    extend.addEventListener('click', () => run(ctx => update(ctx, { verloopt: new Date(Date.now() + 60 * 24 * 60 * 60 * 1000).toISOString() }), 'Je boek is met 60 dagen vanaf vandaag verlengd.'));
+    sold.addEventListener('click', () => run(ctx => update(ctx, { verkocht: true }).then(() => { row.verkocht_op = new Date().toISOString(); }), 'Je boek is als verkocht gemarkeerd. Kopers zien het nog 6 uur met Verkocht erbij, daarna gaat het van de markt.'));
+    extend.addEventListener('click', () => run(ctx => update(ctx, { verloopt: new Date(Date.now() + 60 * 24 * 60 * 60 * 1000).toISOString() }), 'Je boek is verlengd. Het staat nu nog 60 dagen online.'));
     edit.addEventListener('click', () => {
       const open = edit.getAttribute('aria-expanded') !== 'true';
       zetPaneel(priceForm, open);
@@ -520,6 +521,7 @@
       }
       rows = [...fetched.values()];
       loaded = true;
+      geladenOp = Date.now();
       render();
       opruimen(ctx, ticket);
     } catch {
@@ -674,7 +676,7 @@
   // Alleen als je profiel nog geen naam heeft, vul je hem hier zelf in.
   const profielNaam = () => {
     const namen = user ? auth?.naamGegevens?.(user) : null;
-    return (namen?.bijnaam || namen?.voornaam || (namen?.volledig || '').split(' ')[0] || '').slice(0, 30);
+    return Array.from(namen?.bijnaam || namen?.voornaam || (namen?.volledig || '').split(' ')[0] || '').slice(0, 30).join('').trim();
   };
   const vulNaam = () => {
     const veld = byId('boek-verkoper');
@@ -684,6 +686,7 @@
     if (naam) veld.value = naam;
     wrap.hidden = Boolean(naam);
   };
+  byId('boek-verkoper')?.addEventListener('input', event => event.target.setCustomValidity(event.target.value.trim() ? '' : 'Vul je naam in.'));
   form.addEventListener('reset', () => window.setTimeout(() => { toonFotos(); vulNaam(); }));
   form.addEventListener('submit', async event => {
     event.preventDefault();
@@ -743,6 +746,8 @@
             await placementDone();
             return;
           }
+          // Na een time-out kan de plaatsing nog onderweg zijn: foto's dan niet wissen, eerst later controleren.
+          if (failure?.message === 'timeout') throw failure;
         } catch {
           if (current(ctx)) {
             pendingPlacement = { id: payload.id, paths: [...attempted] };
@@ -801,7 +806,8 @@
 
   const applyUser = value => {
     const next = value && uuidPattern.test(value.id) ? value : null;
-    if (next?.id === user?.id && (next || !content.hidden)) return;
+    // Zelfde account, maar misschien een nieuwe naam (bijvoorbeeld na Google): alleen de naam bijwerken.
+    if (next?.id === user?.id && (next || !content.hidden)) { if (next) { user = next; vulNaam(); } return; }
     generation++;
     request++;
     window.clearTimeout(expiryTimer);
@@ -839,6 +845,13 @@
     suspended = true;
     authRevision++;
     applyUser(null);
+  });
+  // Terug naar een tab die lang open stond: de boeken opnieuw ophalen, zodat net verkochte boeken kloppen.
+  // Niet als je net iets aan het typen bent in een paneel.
+  document.addEventListener('visibilitychange', () => {
+    if (document.visibilityState !== 'visible' || !user || !loaded || Date.now() - geladenOp < 120000) return;
+    if (document.querySelector('#boeken-lijst .boeken-paneel:not([hidden]), #mijn-boeken-lijst .boeken-paneel:not([hidden])') || placing || mutations.size) return;
+    load();
   });
   window.addEventListener('pageshow', event => {
     if (event.persisted) { suspended = false; initialize(); }
