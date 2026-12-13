@@ -29,7 +29,7 @@
   const uuidPattern = /^[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$/i;
   const phonePattern = /^\+(32|31)[0-9]{8,10}$/;
   const allowedImages = new Set(['image/jpeg', 'image/png', 'image/webp', 'image/avif', 'image/heic', 'image/heif']);
-  const columns = 'id,user_id,vak,titel,staat,prijs,plek,fotos,whatsapp,contact,gemaakt,verloopt,verkocht';
+  const columns = 'id,user_id,vak,titel,staat,prijs,plek,fotos,whatsapp,contact,gemaakt,verloopt,verkocht,verkocht_op,verkoper';
   let user = null;
   let rows = [];
   let year = 'alle';
@@ -39,6 +39,7 @@
   let placing = false;
   let loaded = false;
   let expiryTimer = 0;
+  let geladenOp = 0;
   let suspended = false;
   let pendingPlacement = null;
   const mutations = new Set();
@@ -59,6 +60,10 @@
   const assertCurrent = ctx => { if (!current(ctx)) throw new Error('session_changed'); };
   const subjectName = row => subjectMap.get(row.vak)?.naam || 'Ander vak';
   const active = row => !row.verkocht && Date.parse(row.verloopt) > Date.now();
+  // Een verkocht boek blijft nog 6 uur op de markt staan met Verkocht erbij; daarna gaat het er vanzelf af.
+  const VERKOCHT_ZICHTBAAR = 6 * 60 * 60 * 1000;
+  const soldUntil = row => row.verkocht ? Date.parse(row.verkocht_op) + VERKOCHT_ZICHTBAAR : NaN;
+  const recentSold = row => soldUntil(row) > Date.now();
   const priceText = value => Number(value).toLocaleString('nl-BE', { maximumFractionDigits: 2 }) + ' euro';
   const dateText = value => {
     const date = new Date(value);
@@ -287,9 +292,10 @@
 
   const ownActions = (row, card) => {
     const actions = element('div', 'boeken-acties');
-    const sold = button('Verkocht');
+    const sold = button(row.verkocht ? 'Verkocht' : 'Markeer als verkocht');
     sold.dataset.action = 'verkocht';
     sold.disabled = Boolean(row.verkocht);
+    sold.hidden = Boolean(row.verkocht);
     const edit = button('Prijs aanpassen');
     edit.dataset.action = 'prijs';
     const extend = button('Verlengen');
@@ -361,8 +367,8 @@
       assertCurrent(ctx);
       Object.assign(row, values);
     };
-    sold.addEventListener('click', () => run(ctx => update(ctx, { verkocht: true }), 'Je boek staat als verkocht.'));
-    extend.addEventListener('click', () => run(ctx => update(ctx, { verloopt: new Date(Date.now() + 60 * 24 * 60 * 60 * 1000).toISOString() }), 'Je boek is met 60 dagen vanaf vandaag verlengd.'));
+    sold.addEventListener('click', () => run(ctx => update(ctx, { verkocht: true }).then(() => { row.verkocht_op = new Date().toISOString(); }), 'Je boek is als verkocht gemarkeerd. Kopers zien het nog 6 uur met Verkocht erbij, daarna gaat het van de markt.'));
+    extend.addEventListener('click', () => run(ctx => update(ctx, { verloopt: new Date(Date.now() + 60 * 24 * 60 * 60 * 1000).toISOString() }), 'Je boek is verlengd. Het staat nu nog 60 dagen online.'));
     edit.addEventListener('click', () => {
       const open = edit.getAttribute('aria-expanded') !== 'true';
       zetPaneel(priceForm, open);
@@ -395,21 +401,25 @@
   };
 
   const bookCard = (row, own) => {
-    const card = element('article', 'kaart boek-kaart');
+    const card = element('article', 'kaart boek-kaart' + (!own && row.verkocht ? ' is-verkocht' : ''));
     card.dataset.boekId = row.id;
     addPhotos(card, row);
     const info = element('div', 'boek-info');
     // Het vak is de naam van het boek; de tekst van de verkoper is de beschrijving.
-    info.append(element('h3', '', subjectName(row)), element('p', 'boek-beschrijving-tekst', row.titel));
+    info.append(element('h3', '', subjectName(row)));
+    if (row.verkoper) info.append(element('p', 'boek-verkoper', 'Verkoper: ' + row.verkoper));
+    info.append(element('p', 'boek-beschrijving-tekst', row.titel));
     info.append(element('p', 'boek-prijs', priceText(row.prijs)), element('p', 'boek-staat', conditions[row.staat] || 'Gebruikt'));
     if (row.plek) info.append(element('p', 'boek-plek', row.plek));
     const date = dateText(row.gemaakt);
     if (date) info.append(element('p', 'boek-datum', 'Geplaatst op ' + date));
+    if (!own && row.verkocht) info.prepend(element('span', 'boek-status is-verkocht', 'Verkocht'));
     if (own) {
       info.append(element('span', 'boek-status' + (row.verkocht ? ' is-verkocht' : ''), row.verkocht ? 'Verkocht' : active(row) ? 'Te koop' : 'Verlopen'));
     }
     card.append(info);
     if (own) ownActions(row, card);
+    else if (row.verkocht) card.append(element('p', 'boek-verkocht-tekst', 'Dit boek is al verkocht.'));
     else {
       const actions = element('div', 'boeken-acties');
       if (row.contact === 'berichten') berichtPaneel(row, actions);
@@ -448,7 +458,7 @@
     if (!user || !loaded) return;
     const query = search.value.trim().toLocaleLowerCase('nl');
     // Je eigen boeken staan onder Mijn boeken; onder Boeken te koop staan alleen die van anderen.
-    const matches = rows.filter(row => row.user_id !== user.id && active(row) && (year === 'alle' || (subjectMap.get(row.vak)?.jaar || 'ander') === year) && (row.titel + ' ' + subjectName(row)).toLocaleLowerCase('nl').includes(query));
+    const matches = rows.filter(row => row.user_id !== user.id && (active(row) || recentSold(row)) && (year === 'alle' || (subjectMap.get(row.vak)?.jaar || 'ander') === year) && (row.titel + ' ' + subjectName(row)).toLocaleLowerCase('nl').includes(query));
     matches.forEach(row => list.append(bookCard(row, false)));
     empty.hidden = matches.length !== 0;
     byId('boeken-leeg-tekst').textContent = query || year !== 'alle' ? 'Geen boeken gevonden. Probeer een ander vak of een andere zoekterm.' : 'Er staan nog geen boeken te koop. Jouw boek kan het eerste zijn.';
@@ -459,7 +469,7 @@
       ownStatus.textContent = own.length ? '' : 'Je hebt nog geen boeken geplaatst.';
     }
     // Ook in een lang geopend tabblad verdwijnen verlopen contactlinks tijdig.
-    const deadlines = rows.filter(active).map(row => Date.parse(row.verloopt));
+    const deadlines = rows.filter(active).map(row => Date.parse(row.verloopt)).concat(rows.filter(recentSold).map(soldUntil));
     if (deadlines.length) expiryTimer = window.setTimeout(render, Math.min(2147483647, Math.max(50, Math.min(...deadlines) - Date.now() + 50)));
     signAndRender();
   };
@@ -511,6 +521,7 @@
       }
       rows = [...fetched.values()];
       loaded = true;
+      geladenOp = Date.now();
       render();
       opruimen(ctx, ticket);
     } catch {
@@ -661,7 +672,22 @@
     }));
   };
   photos.addEventListener('change', toonFotos);
-  form.addEventListener('reset', () => window.setTimeout(toonFotos));
+  // De naam bij je boek komt uit je profiel: je bijnaam, anders je voornaam.
+  // Alleen als je profiel nog geen naam heeft, vul je hem hier zelf in.
+  const profielNaam = () => {
+    const namen = user ? auth?.naamGegevens?.(user) : null;
+    return Array.from(namen?.bijnaam || namen?.voornaam || (namen?.volledig || '').split(' ')[0] || '').slice(0, 30).join('').trim();
+  };
+  const vulNaam = () => {
+    const veld = byId('boek-verkoper');
+    const wrap = byId('boek-verkoper-veld');
+    if (!veld || !wrap) return;
+    const naam = profielNaam();
+    if (naam) veld.value = naam;
+    wrap.hidden = Boolean(naam);
+  };
+  byId('boek-verkoper')?.addEventListener('input', event => event.target.setCustomValidity(event.target.value.trim() ? '' : 'Vul je naam in.'));
+  form.addEventListener('reset', () => window.setTimeout(() => { toonFotos(); vulNaam(); }));
   form.addEventListener('submit', async event => {
     event.preventDefault();
     if (placing || !user || !client) return;
@@ -677,6 +703,7 @@
       staat: byId('boek-staat').value,
       prijs: prijsWaarde(),
       plek: byId('boek-plek').value.trim() || null,
+      verkoper: byId('boek-verkoper').value.trim(),
       contact: viaBerichten() ? 'berichten' : 'whatsapp',
       whatsapp: viaBerichten() ? null : normalPhone(),
       toestemming: consent.checked,
@@ -719,6 +746,8 @@
             await placementDone();
             return;
           }
+          // Na een time-out kan de plaatsing nog onderweg zijn: foto's dan niet wissen, eerst later controleren.
+          if (failure?.message === 'timeout') throw failure;
         } catch {
           if (current(ctx)) {
             pendingPlacement = { id: payload.id, paths: [...attempted] };
@@ -777,7 +806,8 @@
 
   const applyUser = value => {
     const next = value && uuidPattern.test(value.id) ? value : null;
-    if (next?.id === user?.id && (next || !content.hidden)) return;
+    // Zelfde account, maar misschien een nieuwe naam (bijvoorbeeld na Google): alleen de naam bijwerken.
+    if (next?.id === user?.id && (next || !content.hidden)) { if (next) { user = next; vulNaam(); } return; }
     generation++;
     request++;
     window.clearTimeout(expiryTimer);
@@ -801,6 +831,7 @@
     access.hidden = Boolean(user);
     accessText.textContent = 'Log in om boeken te bekijken of er een te plaatsen.';
     login.hidden = false;
+    vulNaam();
     updateForm();
     if (user) load();
     // Via de psy-link (psy/boeken): meteen naar het formulier om je boek te plaatsen.
@@ -814,6 +845,13 @@
     suspended = true;
     authRevision++;
     applyUser(null);
+  });
+  // Terug naar een tab die lang open stond: de boeken opnieuw ophalen, zodat net verkochte boeken kloppen.
+  // Niet als je net iets aan het typen bent in een paneel.
+  document.addEventListener('visibilitychange', () => {
+    if (document.visibilityState !== 'visible' || !user || !loaded || Date.now() - geladenOp < 120000) return;
+    if (document.querySelector('#boeken-lijst .boeken-paneel:not([hidden]), #mijn-boeken-lijst .boeken-paneel:not([hidden])') || placing || mutations.size) return;
+    load();
   });
   window.addEventListener('pageshow', event => {
     if (event.persisted) { suspended = false; initialize(); }
