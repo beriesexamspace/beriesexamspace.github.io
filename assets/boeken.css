@@ -179,3 +179,10 @@
 .boek-kaart.is-verkocht .boek-fotos, .boek-kaart.is-verkocht .boek-geen-foto { opacity: .55; filter: grayscale(.7); transition: opacity 200ms var(--ease); }
 .boek-kaart.is-verkocht .boek-prijs { color: var(--muted); text-decoration: line-through; }
 .boek-verkocht-tekst { margin: auto 0 0; color: var(--muted); font-size: .875rem; }
+/* Vinkje en keuzebolletje: niet uitrekken door de 44px-regel bovenaan; vast vierkant en rond. */
+.boeken-pagina .boeken-toestemming input, .boeken-pagina .boek-contact-optie input, .boeken-toestemming input, .boek-contact-optie input { box-sizing: border-box; flex: 0 0 22px; width: 22px; height: 22px; min-height: 0; padding: 0; align-self: flex-start; margin: 1px 0 0; }
+.boeken-toestemming input { border-radius: 7px; }
+.boeken-toestemming input::after { width: 6px; height: 11px; }
+.boek-contact-optie input::after { width: 10px; height: 10px; }
+.boeken-toestemming:active, .boek-contact-optie:active { transform: scale(.99); }
+.boeken-toestemming { transition: border-color .2s ease, background-color .2s ease, transform .15s ease; }
