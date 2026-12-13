@@ -595,7 +595,7 @@ window.BES_VAK = {
         1,
         2
       ],
-      "u": "Bij deze vraag hoort nog geen extra uitleg. Kijk het na in je cursus of vraag het in de WhatsApp-groep."
+      "u": "Goffman ziet mensen als acteurs die los staan van hun rollen (roldistantie). Mead ziet het zelf juist ontstaan doordat je de rollen van anderen leert spelen. Daarom vindt Mead Goffman te individualistisch: voor Mead besta je dankzij je rollen. B klopt omdat beiden vertrekken vanuit de actor en zijn rollen."
     },
     {
       "h": "h5",
