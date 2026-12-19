@@ -1689,6 +1689,546 @@ window.BES_VAK = {
    ],
    "a": 1,
    "u": "Het cognitieve perspectief erkent bewuste en onbewuste niveaus, maar ziet het onbewuste functioneler dan Freuds verdringingsmodel."
+  },
+  {
+   "h": "h1",
+   "q": "Wat is in het Hempel-Oppenheim-model het verschil tussen explanans en explanandum?",
+   "o": [
+    "Het explanans is de waarneming, het explanandum de theorie die ze voorspelt",
+    "Het explanans is de verklaring met de wetmatigheid, het explanandum wat verklaard moet worden",
+    "Het explanans is een kansuitspraak, het explanandum een strikte natuurwet",
+    "Het explanans is de conclusie van het syllogisme, het explanandum de premisse"
+   ],
+   "a": 1,
+   "u": "Het explanans bevat de verklaring, zoals de wet dat metaal uitzet bij warmte. Het explanandum is het fenomeen dat verklaard moet worden. Het explanandum mag niet al in het explanans vervat zitten, anders wordt de verklaring circulair."
+  },
+  {
+   "h": "h1",
+   "q": "De stand van de zon en de lengte van een stok verklaren de schaduw, maar niet omgekeerd. Welk probleem van het D-N-model toont dit voorbeeld?",
+   "o": [
+    "Niet elke deductie is een verklaring: voorspellen is symmetrisch, verklaren asymmetrisch",
+    "Observaties zijn nooit theorie-neutraal en dus altijd gekleurd door een bril",
+    "Dispositionele termen kunnen niet volledig empirisch geverifieerd worden",
+    "Inductie op basis van een paar waarnemingen levert geen algemene wet op"
+   ],
+   "a": 0,
+   "u": "Uit de stok en de schaduw kun je de stand van de zon wel afleiden, maar ze verklaren die stand niet. Het D-N-model maakt geen onderscheid tussen deductie en verklaring, en stelt verklaren gelijk aan voorspellen."
+  },
+  {
+   "h": "h1",
+   "q": "Voor welk gevaar bij functionele verklaringen in de biologie waarschuwt de cursus met de term adaptationisme?",
+   "o": [
+    "Dat men de evolutionaire oorsprong van een kenmerk volledig negeert",
+    "Dat men functies enkel zoekt op het niveau van losse moleculen",
+    "Dat men alles verklaart vanuit adaptatie, terwijl veel kenmerken bijproduct of toeval zijn",
+    "Dat men biologische doelen gelijkstelt aan bewuste bedoelingen van het organisme"
+   ],
+   "a": 2,
+   "u": "Adaptationisme is de gedachte dat natuurlijke selectie de enige oorzaak van fenotypische kenmerken is. Veel kenmerken zijn echter bijproducten of toeval, dus niet alles kan zo verklaard worden."
+  },
+  {
+   "h": "h1",
+   "q": "Wat onderscheidt een mechanistische verklaring van een gewone functionele verklaring?",
+   "o": [
+    "Ze beschrijft enkel de input en output van een systeem en laat de onderdelen buiten beschouwing",
+    "Ze zoekt naar één algemene wet waaruit het gedrag van het systeem deductief volgt",
+    "Ze verklaart een systeem vanuit het doel waarvoor het in de evolutie geselecteerd werd",
+    "Ze verwerpt de autonomie van niveaus en verklaart via interlevel verklaringen"
+   ],
+   "a": 3,
+   "u": "Mechanicisme gaat verder dan functionalisme: het kijkt zowel naar het hogere niveau van de omgeving als naar het lagere niveau van de componenten. De niveaus staan niet los van elkaar, vandaar interlevel verklaringen."
+  },
+  {
+   "h": "h1",
+   "q": "Waarom richt de mechanistische benadering zich op stabiele fenomenen eerder dan op data of observaties?",
+   "o": [
+    "Omdat data rommelig zijn en veel ruis bevatten, al blijven ze nodig",
+    "Omdat data volgens deze benadering nooit iets over de werkelijkheid zeggen",
+    "Omdat observaties alleen in de humane wetenschappen bruikbaar zijn",
+    "Omdat fenomenen volgens deze benadering niet empirisch getoetst hoeven te worden"
+   ],
+   "a": 0,
+   "u": "Data zijn messy en noisy. Je hebt ze nodig, maar er is meer dan data: de vraag is of het fenomeen zelf bestaat, zoals bij parapsychologie of het frontaal lob syndroom."
+  },
+  {
+   "h": "h1",
+   "q": "Hoe omschrijft de causale benadering in de cursus wanneer je van een oorzaak kunt spreken?",
+   "o": [
+    "Als twee variabelen sterk met elkaar correleren in een grote steekproef",
+    "Als een onafhankelijke variabele een voldoende voorwaarde is voor verandering in de afhankelijke, ceteris paribus",
+    "Als een variabele een noodzakelijke voorwaarde is, ongeacht de andere omstandigheden",
+    "Als de regressievergelijking in beide richtingen even goed past bij de data"
+   ],
+   "a": 1,
+   "u": "Een oorzaak is een onafhankelijke variabele die een voldoende voorwaarde is om de afhankelijke variabele te wijzigen, onder overigens gelijke omstandigheden. Een noodzakelijke voorwaarde is iets anders dan een voldoende voorwaarde."
+  },
+  {
+   "h": "h1",
+   "q": "Hoe wordt de foutterm epsilon opgevat in een causale interpretatie van een regressievergelijking?",
+   "o": [
+    "Als een toevallige meetfout die geen betekenis heeft voor het model",
+    "Als de reductie in variantie van Y die statistisch door X verklaard wordt",
+    "Als een latente variabele die staat voor weggelaten variabelen",
+    "Als het directe causale effect van Y terug op X"
+   ],
+   "a": 2,
+   "u": "In de causale interpretatie is epsilon geen residuele fout maar een latente variabele, namelijk weggelaten variabelen. Spelen die echt een rol, dan zijn de beta's gebiased."
+  },
+  {
+   "h": "h1",
+   "q": "Wat betekent een ontbrekende pijl tussen twee variabelen in een DAG?",
+   "o": [
+    "Dat het verband tussen beide variabelen nog niet gemeten werd",
+    "Dat de relatie tussen beide variabelen niet-lineair verloopt",
+    "Dat beide variabelen een gemeenschappelijke oorzaak hebben",
+    "Een scherpe assumptie dat er geen direct causaal effect is"
+   ],
+   "a": 3,
+   "u": "Pijlen staan voor mogelijke directe causale effecten. Ontbrekende pijlen zijn scherpe assumpties over de afwezigheid van causale effecten, waardoor het model niet gesatureerd is."
+  },
+  {
+   "h": "h1",
+   "q": "Aantrekkelijkheid en acteertalent zijn onafhankelijk en zijn samen de enige oorzaken van succes. Je bekijkt alleen succesvolle actrices. Welk principe speelt hier?",
+   "o": [
+    "Conditioneren op een collider deblokkeert het pad en schept een verband",
+    "Conditioneren op een niet-collider blokkeert het pad tussen beide oorzaken",
+    "Een gemeenschappelijke oorzaak zorgt voor confounding tussen beide variabelen",
+    "Een collider waarop niet geconditioneerd wordt, draagt een associatie over"
+   ],
+   "a": 0,
+   "u": "Succes is een collider: er komen twee pijlen op toe. Door enkel succesvolle actrices te bekijken, conditioneer je op die collider. Daardoor ontstaat een verband tussen aantrekkelijkheid en talent dat er in de hele groep niet is."
+  },
+  {
+   "h": "h1",
+   "q": "Een medicijn helpt mannen en vrouwen apart, maar lijkt schadelijk in de hele groep. Wat is volgens de cursus de les van deze Simpson's paradox?",
+   "o": [
+    "Je moet altijd de cijfers van de totale groep volgen, niet die van subgroepen",
+    "Het antwoord zit niet in de data: je hebt kennis van het causale mechanisme nodig",
+    "De paradox verdwijnt vanzelf zodra de steekproef groot genoeg wordt",
+    "Subgroepen opsplitsen is een vorm van immunisering en dus onwetenschappelijk"
+   ],
+   "a": 1,
+   "u": "Data alleen geven geen antwoord. Je moet weten welk mechanisme de data genereerde. Hier is geslacht een storende variabele die zowel het nemen van het medicijn als het herstel beïnvloedt."
+  },
+  {
+   "h": "h1",
+   "q": "Welke rol spelen correspondentieregels in de syntactische benadering van theorieën?",
+   "o": [
+    "Ze zijn de echte theoretische begrippen die in functie van elkaar gedefinieerd worden",
+    "Ze beschrijven zo letterlijk mogelijk wat je zintuiglijk waarneemt, zoals iets bruins",
+    "Ze koppelen theoretische begrippen aan observatietermen, zoals een soort operationalisering",
+    "Ze bepalen welke theorie de minst slechte is in een competitie tussen theorieën"
+   ],
+   "a": 2,
+   "u": "De syntactische benadering onderscheidt observatietermen, correspondentieregels en axioma's. Correspondentieregels liggen ertussen, bijvoorbeeld intelligentie benoemen als de score op een intelligentietest."
+  },
+  {
+   "h": "h1",
+   "q": "Hoe lees je een latent structuurmodel zoals dat van werkgeheugen en IQ in de cursus?",
+   "o": [
+    "Rechthoeken zijn theoretische begrippen, cirkels zijn de afzonderlijke metingen",
+    "Pijlen in twee richtingen geven aan welke meting de oorzaak van het begrip is",
+    "Het model verklaart alles wat elke meting uniek maakt, los van de andere metingen",
+    "Cirkels zijn achterliggende concepten, rechthoeken metingen, en een éénrichtingspijl is oorzakelijk"
+   ],
+   "a": 3,
+   "u": "De begrippen in cirkels kun je niet rechtstreeks meten, ze zijn latent. De rechthoeken zijn metingen, zoals verbaal of visuo-spatiaal. Het model werkt enkel met wat de metingen gemeenschappelijk hebben."
+  },
+  {
+   "h": "h1",
+   "q": "Hoe verklaart de evolutionaire epistemologie verandering in de wetenschap?",
+   "o": [
+    "Via variatie, selectie en behoud van ideeën, eerder evolutie dan revolutie",
+    "Via plotse paradigmawissels nadat anomalieën zich opstapelen",
+    "Via strikte falsificatie waarbij één weerlegging een theorie meteen verwerpt",
+    "Via inhoudelijke thema's die vaak als tegenstellingen naar voren komen"
+   ],
+   "a": 0,
+   "u": "Wetenschappelijke theorieën evolueren zoals kenmerken in de natuurlijke selectie. Succesvolle theorieën worden geselecteerd en behouden, waardoor er meer sprake is van evolutie dan van revolutie."
+  },
+  {
+   "h": "h1",
+   "q": "Welk voorbeeld is volgens de cursus een geval van reductie en niet van vervanging?",
+   "o": [
+    "Het wereldbeeld van Ptolemaeus dat plaatsmaakt voor dat van Copernicus",
+    "De gaswetten die opgaan in de kinetische gastheorie",
+    "Een theorie die gefalsifieerd wordt door een nieuwe waarneming",
+    "De psychoanalyse die als pseudowetenschap wordt afgewezen"
+   ],
+   "a": 1,
+   "u": "Bij reductie gaat de ene theorie op in een meer basale theorie, maar blijft ze geldig, zoals de gaswetten in de kinetische gastheorie. Bij vervanging wordt de oude theorie fout bevonden, zoals Ptolemaeus."
+  },
+  {
+   "h": "h2",
+   "q": "In welke twee elementen kan het menselijk bewustzijn volgens hoofdstuk 2 opgesplitst worden?",
+   "o": [
+    "Het verstand en de rede",
+    "Het bewuste en het onbewuste",
+    "Bewust zijn van de wereld en bewust zijn van onszelf",
+    "Cognitieve en instrumentele rationaliteit"
+   ],
+   "a": 2,
+   "u": "De bron splitst het bewustzijn op in het bewustzijn van de wereld en het zelfbewustzijn. Dat laatste is het bewustzijn van onszelf: 'ik besta'."
+  },
+  {
+   "h": "h2",
+   "q": "Hoe ziet Nietzsche volgens de cursus het altruïsme?",
+   "o": [
+    "Als een uitbreiding van het egoïsme, dat ook overstegen moet worden",
+    "Als het juiste tegengif voor het hersenschimmige ego",
+    "Als de hoogste vorm van kosmisch gevoelde moraal",
+    "Als een natuurlijke deugd die het ik versterkt"
+   ],
+   "a": 0,
+   "u": "Nietzsche wil het altruïsme niet als tegenstelling van het egoïsme zien. Volgens hem is altruïsme een uitbreiding van het egoïsme; hij wil boven 'mij' en 'jou' uit."
+  },
+  {
+   "h": "h2",
+   "q": "Welke uitspraak over het wetenschappelijk denken klopt volgens hoofdstuk 2?",
+   "o": [
+    "Het ontstond in de Romantiek en is sterk cultureel ingebed",
+    "Het vertrekt vanuit nabijheid tot mensen en dingen",
+    "Het steunt op vertrouwdheid met gebruiken en waarden",
+    "Het vindt zijn oorsprong in de Verlichting en is cultuuronafhankelijk"
+   ],
+   "a": 3,
+   "u": "De oorsprong ligt in de Verlichting ('Denk zelf!', Kant). Omdat we objectiverend over hetzelfde kunnen denken, is het cultuuronafhankelijk en leidt het tot een waardenvrij, neutraal standpunt."
+  },
+  {
+   "h": "h2",
+   "q": "Wat noemt men in de filosofie de 'adequatio'?",
+   "o": [
+    "De kloof tussen subject en object die het bewustzijn veroorzaakt",
+    "De overeenkomst tussen wat in het subject zit en de buitenwereld",
+    "Het vertrouwen dat nodig is in een relatie tussen mensen",
+    "Het onvermogen van het subject om het object te bevatten"
+   ],
+   "a": 1,
+   "u": "Bij echte kennis is er een overeenkomst tussen subject en object: in het verstand klopt iets met de buitenwereld. Die overeenkomst heet de adequatio."
+  },
+  {
+   "h": "h2",
+   "q": "Wat illustreert Proust met het 'dunne geestelijke randje' rond de dingen die hij waarneemt?",
+   "o": [
+    "De subject-objectscheiding die het bewustzijn onvermijdelijk meebrengt",
+    "De naïeve blik waarmee een kind de wereld rechtstreeks ervaart",
+    "Het paradigma van de pijn dat ons handelen voortstuwt",
+    "De algemene wil die achter de zintuiglijke wereld schuilt"
+   ],
+   "a": 0,
+   "u": "Het bewustzijn dat je iets ziet, schuift zich tussen jou en het ding. Dat is de subject-objectscheiding of explanatory gap, een kloof die je niet kan opheffen."
+  },
+  {
+   "h": "h2",
+   "q": "Wat bedoelt Musil met de gedachte dat je hoogstens 'achter jezelf' komt, maar nooit 'in jezelf'?",
+   "o": [
+    "Dat zelfkennis enkel mogelijk is via wetenschappelijke observatie",
+    "Dat we door oefening het ik helemaal kunnen afschudden",
+    "Dat je altijd buiten jezelf blijft staan, wat je ook onderneemt",
+    "Dat kinderen zich niet bewust zijn van hun eigen bestaan"
+   ],
+   "a": 2,
+   "u": "Elke poging om jezelf te bekijken schept opnieuw iets dat kijkt. Je blijft dus altijd buiten jezelf; enkel de naïeve kinderblik kwam daar dichter bij."
+  },
+  {
+   "h": "h2",
+   "q": "Wat houdt het 'paradigma van de pijn' van Peter Sloterdijk in?",
+   "o": [
+    "Het leven is een kort uitstel van de dood en een opschorting van de pijn",
+    "Wie het leven niet als last ervaart, kent het geheim van het bestaan niet",
+    "Pijn ontstaat doordat het ik zich als middelpunt van het heelal ziet",
+    "Er is veel onbehagen in de wereld en onze acties zijn daar een reactie op"
+   ],
+   "a": 3,
+   "u": "Sloterdijk, een Duits cultuurfilosoof, stelt dat er veel onbehagen in de wereld is. Ons handelen is een reactie op dat onbehagen."
+  },
+  {
+   "h": "h2",
+   "q": "Hoe verschilt Heidegger volgens de cursus van Schopenhauer?",
+   "o": [
+    "Hij is nog pessimistischer en ziet het leven als een hachelijke zaak",
+    "Hij is positiever: mensen kunnen zich met het leven verzoenen en wennen eraan",
+    "Hij ziet de mens vooral als willend wezen gestuwd door verlangen",
+    "Hij vindt dat het ik niet gecultiveerd mag worden"
+   ],
+   "a": 1,
+   "u": "Heidegger is positiever ingesteld dan Schopenhauer. Mensen kunnen zich verzoenen met het leven, ook al is het soms zwaar; ze wennen eraan, zoals aan een heet bad."
+  },
+  {
+   "h": "h3",
+   "q": "Waarom is een kunstwerk volgens Gadamer nooit voltooid?",
+   "o": [
+    "Omdat de kunstenaar zijn bedoeling nooit volledig kan uitdrukken",
+    "Omdat er altijd andere interpretaties van mogelijk blijven",
+    "Omdat het pas af is wanneer het objectief is beschreven",
+    "Omdat alleen experts het werk correct kunnen duiden"
+   ],
+   "a": 1,
+   "u": "Gadamer stelt dat een kunstwerk nooit af is, omdat er steeds nieuwe interpretaties mogelijk zijn. Zo krijgt het begrijpen een historische dimensie."
+  },
+  {
+   "h": "h3",
+   "q": "Iemand stopt zich weg uit schaamte. Wat wil Taylor met dit voorbeeld duidelijk maken?",
+   "o": [
+    "Dat schaamte een universele reactie is die in elke cultuur gelijk is",
+    "Dat gedrag zonder context even goed als brute data te beschrijven is",
+    "Dat de respons alleen te begrijpen is door te verwijzen naar het gevoel",
+    "Dat wegstoppen uit schaamte en uit bedreiging dezelfde betekenis hebben"
+   ],
+   "a": 2,
+   "u": "Volgens Taylor heeft iets alleen betekenis in een betekenisveld. Het wegstoppen kan er hetzelfde uitzien als verstoppen bij bedreiging, maar is het niet, en je begrijpt het pas via het gevoel van schaamte."
+  },
+  {
+   "h": "h3",
+   "q": "Waarom zijn natuurwetenschappen volgens Dreyfus juist succesvol?",
+   "o": [
+    "Omdat ze de context niet meenemen en dus decontextualiseren",
+    "Omdat ze altijd de subjectieve ervaring van de onderzoeker betrekken",
+    "Omdat ze hermeneutisch werken zoals de sociale wetenschappen",
+    "Omdat ze hun gegevens steeds op meerdere manieren interpreteren"
+   ],
+   "a": 0,
+   "u": "Dreyfus stelt dat natuurwetenschappen succesvol zijn door te decontextualiseren. Sociale wetenschappen hebben die context wel nodig."
+  },
+  {
+   "h": "h3",
+   "q": "Welke vraag is volgens Billig de relevante vraag bij een argument in een wetenschappelijk debat?",
+   "o": [
+    "Waar gaat het argument precies over?",
+    "Is het argument empirisch getoetst?",
+    "Welke categorie past bij het argument?",
+    "Tegen wie is het argument gericht?"
+   ],
+   "a": 3,
+   "u": "Voor Billig staat de betekenis van woorden niet vast, maar hangt ze af van de argumentatiecontext. Daarom is de vraag tegen wie het argument gericht is relevanter dan waar het over gaat."
+  },
+  {
+   "h": "h3",
+   "q": "Hoe bekijkt de discursieve psychologie een emotie?",
+   "o": [
+    "Als een cognitieve staat die zichtbaar is in het brein",
+    "Als een interpersoonlijke discursieve praktijk",
+    "Als een stimulus-responsreactie op de omgeving",
+    "Als een biologisch instinct los van taal"
+   ],
+   "a": 1,
+   "u": "Volgens de discursieve psychologie is een emotie geen onpersoonlijke cognitieve staat maar een interpersoonlijke discursieve praktijk. Om emoties te begrijpen moet je mensen erover laten praten."
+  },
+  {
+   "h": "h3",
+   "q": "Wat wil Foucault met zijn discoursanalyse van de psychiatrie aantonen?",
+   "o": [
+    "Dat psychiatrische diagnoses objectief en neutraal tot stand komen",
+    "Dat patiënten en zorgverleners in een gelijkwaardige relatie staan",
+    "Dat de manier van aanspreken een asymmetrische relatie creëert",
+    "Dat psychiatrische instellingen patiënten vooral zelfstandig maken"
+   ],
+   "a": 2,
+   "u": "Foucault toont dat de manier waarop mensen in de psychiatrie worden aangesproken een asymmetrische relatie schept. De patiënt wordt gedefinieerd als afhankelijk van de instelling."
+  },
+  {
+   "h": "h4",
+   "q": "Wat bedoelt Schopenhauer met 'de sluier van Maya'?",
+   "o": [
+    "Ruimte en tijd als illusie die de eenheid der dingen bedekt",
+    "De goden die bewustzijn hebben zonder eronder te lijden",
+    "De kritische rede die de mens tot zelfstandig denken aanzet",
+    "Het geweten dat de mens tot moreel handelen verplicht"
+   ],
+   "a": 0,
+   "u": "Volgens Schopenhauer deelt het principe van individualisatie het leven kunstmatig op in individuen. Ruimte en tijd zijn de sluier van Maya, een illusie die de onderliggende eenheid verbergt."
+  },
+  {
+   "h": "h4",
+   "q": "Van der Heijden noemt het brein een 'anoniem geschenk' dat ook een 'tirannieke taak' is. Wat bedoelt hij daarmee?",
+   "o": [
+    "Het bewustzijn is een goddelijke gave zonder enige schaduwzijde",
+    "Het bewustzijn is enkel een last die we beter niet hadden gekregen",
+    "Het bewustzijn is pas waardevol wanneer we het met drugs versterken",
+    "Het bewustzijn heeft een positieve kant en een kwellende kant"
+   ],
+   "a": 3,
+   "u": "Het anoniem geschenk staat voor de positieve kant van het bewustzijn, de tirannieke taak voor de kwelling. Met verdovende middelen sussen we de geest in slaap om die gevolgen niet te voelen."
+  },
+  {
+   "h": "h4",
+   "q": "Wat gebeurt er volgens Nietzsche met de 'ware moraal' wanneer de mens bewust wordt?",
+   "o": [
+    "Ze wordt sterker omdat de mens nu bewust kiest voor het goede",
+    "Ze gaat verloren, want de instinctieve zekerheid van handelen verdwijnt",
+    "Ze wordt vervangen door religie als kinderziekte van het bewustzijn",
+    "Ze verandert in de humane moraal van zorg voor anderen"
+   ],
+   "a": 1,
+   "u": "Nietzsche ziet de ware moraal als instinctieve zekerheid van handelen. Bewust worden betekent dat die zekerheid naar de duivel gaat, wat past bij zijn negatieve kijk op bewustzijn."
+  },
+  {
+   "h": "h4",
+   "q": "Musil beschrijft dat binnen en buiten in zijn vroegste tijd nauwelijks gescheiden waren. Waarmee wordt dit in de cursus vergeleken?",
+   "o": [
+    "Met de Homerische helden die door de goden werden gestuurd",
+    "Met de termieten die enkel in het nu leven",
+    "Met het kind in de sensomotorische fase zonder zelfbewustzijn",
+    "Met de chimpansee die zijn groep bewust misleidt"
+   ],
+   "a": 2,
+   "u": "De cursus koppelt Musils herinnering aan de ontwikkelingspsychologie. In de sensomotorische fase is het kind nog één met zijn omgeving en heeft het nog geen zelfbewustzijn."
+  },
+  {
+   "h": "h4",
+   "q": "In welke betekenis wordt verbondenheid met de wereld en de medemens in de cursus 'religieus' genoemd?",
+   "o": [
+    "Letterlijk als 'religare', verbonden zijn met",
+    "Als het volgen van de regels van een godsdienst",
+    "Als het geloof in goden die over bewustzijn beschikken",
+    "Als het vermijden van elke vorm van zelfreflectie"
+   ],
+   "a": 0,
+   "u": "Het gaat niet om religie als godsdienst, maar om de letterlijke betekenis van religare: verbonden zijn met. Het opgaan in de wereld maakt ontroering mogelijk."
+  },
+  {
+   "h": "h4",
+   "q": "Waarom zouden mensen volgens Rushkoff superieur kunnen zijn aan plankton en witvisjes?",
+   "o": [
+    "Omdat mensen beter in groep kunnen overleven dan vissen",
+    "Omdat mensen nooit deel uitmaken van een groter geheel",
+    "Omdat mensen dankzij drugs en muziek in groepstrance komen",
+    "Omdat mensen zich bewust zijn van wat ze doen en bewust kiezen"
+   ],
+   "a": 3,
+   "u": "Plankton en witvisjes weten niet dat ze deel zijn van een rif of school. Volgens Rushkoff is het bewust zijn van wat we doen en het bewust kiezen van een organische relatie het enige dat ons superieur zou maken."
+  },
+  {
+   "h": "h5",
+   "q": "Wat beschouwt William Calvin als het voornaamste aspect van het bewustzijn?",
+   "o": [
+    "Plannen maken, alternatieven bedenken en daaruit een volgende handeling kiezen",
+    "Het samensmelten met de omgeving tot een participerend geheel",
+    "Het draaien van een virtuele machine op oude hardware van het brein",
+    "Het subjectief ervaren van pijn als privé innerlijke toestand"
+   ],
+   "a": 0,
+   "u": "Calvin beperkt zich tot de vraag 'Wat ga ik nu doen'. Bewustzijn slaat bij hem op plannen voor de toekomst, alternatieven bedenken en daaruit kiezen."
+  },
+  {
+   "h": "h5",
+   "q": "Hoe versterkte Gerrit Krol het Chinese-kamerargument van Searle?",
+   "o": [
+    "Hij toonde aan dat een rekenmachine al volstaat om het argument te maken",
+    "Hij stelde dat het systeem als geheel wel Chinees begrijpt",
+    "Hij keerde het om: een mens die zich als machine voordoet, is nog geen machine",
+    "Hij liet zien dat Eliza de Turingtest had doorstaan bij een MIT-medewerker"
+   ],
+   "a": 2,
+   "u": "Krol bedacht een omgekeerde Turingtest. Wie zich succesvol voordoet als machine, wordt daardoor nog geen machine, net zoals een machine die zich als mens voordoet nog geen inzicht heeft."
+  },
+  {
+   "h": "h5",
+   "q": "Hoe probeerde Dennett het Chinese-kamerargument te weerleggen?",
+   "o": [
+    "Door te stellen dat de proefpersoon na genoeg oefening toch Chinees leert",
+    "Door te stellen dat het systeem als geheel wel Chinees kent, ook al kent de proefpersoon het niet",
+    "Door te stellen dat de handleiding geen algoritme is maar echte betekenis bevat",
+    "Door te stellen dat bewustzijn een biologisch verschijnsel van hogere orde is"
+   ],
+   "a": 1,
+   "u": "Dennett geeft toe dat de persoon in de kamer geen Chinees kent, maar meent dat het hele systeem (persoon, dozen, handleiding) wel Chinees kent."
+  },
+  {
+   "h": "h5",
+   "q": "Bij een split-brain patiënt wordt links in het visuele veld een driehoek getoond en rechts een cirkel. Wat gebeurt er volgens de cursus?",
+   "o": [
+    "Hij zegt een driehoek te zien en tekent met de linkerhand een cirkel",
+    "Hij kan geen van beide figuren benoemen of tekenen",
+    "Hij zegt een cirkel te zien, maar tekent met de linkerhand een driehoek",
+    "Hij benoemt beide figuren correct omdat het spraakcentrum links ligt"
+   ],
+   "a": 2,
+   "u": "De cirkel rechts komt in de linkerhemisfeer met het spraakcentrum, dus hij zegt 'cirkel'. De rechterhemisfeer zag de driehoek en stuurt de linkerhand aan, wat een dissociatie tussen zeggen en zien toont."
+  },
+  {
+   "h": "h5",
+   "q": "Wat toont het experiment waarin proefpersonen op een willekeurig moment een vinger bewegen?",
+   "o": [
+    "De beslissing wordt al een halve seconde vooraf in het brein zichtbaar, wat vragen oproept over wilsvrijheid",
+    "Proefpersonen zijn zich steeds bewust van het moment waarop hun brein beslist",
+    "De vingerbeweging start pas nadat de bewuste beslissing volledig is afgerond",
+    "Elektrische signalen in het brein ontstaan pas na de feitelijke beweging"
+   ],
+   "a": 0,
+   "u": "De onderzoeker kon al een halve seconde voor de beweging aan de hersensignalen zien dat de vinger zou bewegen. Het bewustzijn komt dus iets later, wat de wilsvrijheid in vraag stelt."
+  },
+  {
+   "h": "h5",
+   "q": "Wat klopt over het programma Eliza, ontwikkeld door Weizenbaum?",
+   "o": [
+    "Het werd in de jaren 80 gebouwd als hulpmiddel bij taalonderwijs aan dove kinderen",
+    "Het voerde psychotherapeutische gesprekken volgens de principes van non-directieve therapie",
+    "Het was het eerste neurale netwerk dat met back-propagation leerde",
+    "Het werd ontworpen om de Enigma-code van Nazi-Duitsland te ontcijferen"
+   ],
+   "a": 1,
+   "u": "Eliza werd in de jaren 60 door Weizenbaum ontwikkeld en voerde aan het MIT psychotherapeutische gesprekken, geprogrammeerd op principes van non-directieve therapie."
+  },
+  {
+   "h": "h5",
+   "q": "Waarom stelt Jack Copeland dat denken niet noodzakelijk bewustzijn impliceert?",
+   "o": [
+    "Omdat machines volgens hem nooit gevoelens of vrije wil kunnen hebben",
+    "Omdat een insect met 100.000 neuronen al kan vliegen zonder te denken",
+    "Omdat bewustzijn een illusie is die door taal ontstaat",
+    "Omdat er ook tijdens de slaap geestelijke arbeid plaatsvindt zonder bewustzijn"
+   ],
+   "a": 3,
+   "u": "Volgens Copeland kan er denken zijn zonder bewustzijn, zoals de geestelijke arbeid tijdens de slaap. Hij acht machinebewustzijn ook niet onmogelijk."
+  },
+  {
+   "h": "h5",
+   "q": "Wat is een kenmerk van PDP-modellen (parallel distributed processing)?",
+   "o": [
+    "Kennis ligt opgeslagen in afzonderlijke eenheden als expliciete symbolen",
+    "Het systeem werkt uitsluitend met deterministische als-dan regels",
+    "Kennis zit gedistribueerd in de connectiegewichten tussen de units",
+    "Units zijn niet met elkaar verbonden en werken elk volledig apart"
+   ],
+   "a": 2,
+   "u": "PDP-modellen zijn subsymbolisch. Kennis ligt niet in de eenheden zelf, maar is gedistribueerd over de connectiegewichten, die tijdens het leren worden aangepast."
+  },
+  {
+   "h": "h5",
+   "q": "Wat wordt bij PDP-modellen bedoeld met 'graceful degradation'?",
+   "o": [
+    "Bij schade of te hoge eisen blijft het netwerk in de mate van het mogelijke aan de eisen voldoen",
+    "Het netwerk vergeet oude kennis zodra nieuwe input wordt aangeleerd",
+    "Herinneringen worden opgehaald via contextaanwijzingen die deel zijn van de herinnering",
+    "Het netwerk zoekt stochastisch de beste oplossing bij tegenstrijdige beperkingen"
+   ],
+   "a": 0,
+   "u": "Graceful degradation betekent dat een PDP-netwerk bij schade of te hoge eisen niet plots uitvalt, maar zo goed mogelijk blijft functioneren."
+  },
+  {
+   "h": "h5",
+   "q": "Wat leert de vergelijking van LeCun tussen een LLM en een kind van 4 jaar?",
+   "o": [
+    "Een LLM verwerkt duizend keer meer data dan een kind van 4 jaar",
+    "Een kind van 4 jaar heeft via sensorische data meer data verwerkt dan een LLM",
+    "Een kind en een LLM leren uit precies dezelfde soort teksten",
+    "Een LLM heeft minder data nodig omdat het geen lichaam heeft"
+   ],
+   "a": 1,
+   "u": "Een LLM verwerkt ongeveer 0.9E14 bytes tekst, een kind van 4 jaar via de optische zenuwvezels ongeveer 1.1E14 bytes sensorische data. Het kind heeft dus meer data verwerkt."
+  },
+  {
+   "h": "h5",
+   "q": "Wat houdt de paradox van Moravec in?",
+   "o": [
+    "Hoe meer data een AI krijgt, hoe minder goed het leert",
+    "AI kan nooit slagen voor de Turingtest zonder bewustzijn",
+    "Wat makkelijk is voor mensen is moeilijk voor AI, en omgekeerd",
+    "Intelligentie en bewustzijn nemen bij AI altijd samen toe"
+   ],
+   "a": 2,
+   "u": "Volgens Moravecs paradox zijn dingen die voor mensen eenvoudig zijn moeilijk voor AI, terwijl AI net goed is in wat voor mensen moeilijk is."
   }
  ],
  "hacks": [

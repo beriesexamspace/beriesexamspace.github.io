@@ -30,7 +30,7 @@
 
     // 2de bachelor
     { id: 'pers', jaar: '2ba', naam: 'Persoonlijkheidspsychologie', tekst: '73 oefenvragen over 8 hoofdstukken, met uitleg.', v2: true },
-    { id: 'thg', jaar: '2ba', naam: 'Theoretische en historische grondslagen van de psychologie', tekst: '112 oefenvragen over 5 hoofdstukken, met uitleg.', v2: true },
+    { id: 'thg', jaar: '2ba', naam: 'Theoretische en historische grondslagen van de psychologie', tekst: '177 oefenvragen over 5 hoofdstukken, met uitleg.', v2: true },
     { id: 'cross', jaar: '2ba', naam: 'Cross-cultural psychology', tekst: '35 oefenvragen over 5 hoofdstukken, met uitleg.', v2: true },
     { id: 'stat3', jaar: '2ba', naam: 'Statistiek III: univariate data-analyse', tekst: '54 conceptvragen: welke toets wanneer, met uitleg.', v2: true },
     { id: 'ao', jaar: '2ba', naam: 'Arbeids- en organisatiepsychologie', tekst: '45 oefenvragen over 4 hoofdstukken, met uitleg.', v2: true },
@@ -52,7 +52,7 @@
     { id: 'ppka', jaar: '3ba', naam: 'Psychopathologie van kinderen en adolescenten', tekst: '93 oefenvragen over 9 hoofdstukken, met uitleg.', v2: true },
     { id: 'hrm', jaar: '3ba', naam: 'Principles of Human Resources Management', tekst: '98 oefenvragen over 9 hoofdstukken, met uitleg.', v2: true },
     { id: 'ohv', jaar: '3ba', naam: 'Organisatie van de hulpverlening', tekst: '66 oefenvragen over 6 hoofdstukken, met uitleg.', v2: true },
-    { id: 'forensische', jaar: '3ba', naam: 'Forensische Psychiatrie', tekst: '47 oefenvragen over 6 hoofdstukken, met uitleg.', v2: true },
+    { id: 'forensische', jaar: '3ba', naam: 'Forensische Psychiatrie', tekst: '218 oefenvragen over 11 hoofdstukken, met uitleg.', v2: true },
     // Rechtsgeleerdheid, Maastricht University (eigen jaren um1 tot um3, zie jaar-um1.html)
     { id: 'um-staatsrecht', jaar: 'um1', naam: 'Staatsrecht', tekst: '87 oefenvragen over 8 hoofdstukken, met uitleg.', v2: true },
     { id: 'um-privaat', jaar: 'um1', naam: 'Privaatrecht: verbintenissen en goederen', tekst: '44 oefenvragen over 7 hoofdstukken, met uitleg.', v2: true },
