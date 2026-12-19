@@ -30,6 +30,26 @@ window.BES_VAK = {
    "naam": "Forensische instellingen, diagnostiek & overige"
   },
   {
+   "id": "h7",
+   "naam": "Inleiding forensische psychiatrie"
+  },
+  {
+   "id": "h8",
+   "naam": "Behandelcontexten & zorglandschap"
+  },
+  {
+   "id": "h9",
+   "naam": "Trauma & hechting"
+  },
+  {
+   "id": "h10",
+   "naam": "Verslavingsstoornissen & behandeling"
+  },
+  {
+   "id": "h11",
+   "naam": "Vrouwelijke plegers & gender-responsieve zorg"
+  },
+  {
    "id": "nieuw",
    "naam": "Nieuw materiaal: Forensische Psychiatrie"
   }
@@ -1306,6 +1326,1350 @@ window.BES_VAK = {
    ],
    "a": 1,
    "u": "Als de andere personen evident afwijken van de beschrijving, is de procedure waardeloos. Het expliciet vermelden dat de dader mogelijk ontbreekt, is juist een correcte werkwijze."
+  },
+  {
+   "h": "h5",
+   "q": "Welke voorwaarde hoort NIET bij de drie voorwaarden om via het vredegerecht een gedwongen opname op te leggen?",
+   "o": [
+    "Er is een psychiatrische aandoening die de wilsbekwaamheid aantast",
+    "Er is gevaar voor zichzelf of voor anderen",
+    "De persoon heeft eerder een misdrijf gepleegd",
+    "Er is geen ander alternatief mogelijk"
+   ],
+   "a": 2,
+   "u": "De drie voorwaarden zijn een psychiatrische aandoening die de wilsbekwaamheid aantast, gevaar voor zichzelf of anderen en het ontbreken van een alternatief. Een eerder misdrijf is geen voorwaarde: het is geen strafrechtelijke maatregel."
+  },
+  {
+   "h": "h5",
+   "q": "Wat veranderde de vernieuwde wetgeving rond beschermingsmaatregelen die sinds 1 januari 2025 geldt?",
+   "o": [
+    "De maatregel kan voortaan enkel nog residentieel worden uitgevoerd",
+    "De maatregel kan zowel residentieel als ambulant worden uitgevoerd",
+    "De maatregel wordt voortaan door de strafrechter opgelegd",
+    "De maatregel vereist voortaan geen gevaarscriterium meer"
+   ],
+   "a": 1,
+   "u": "De nieuwe wetgeving biedt meer flexibiliteit: de maatregel kan met opname (residentieel) of zonder opname (ambulant) worden uitgevoerd."
+  },
+  {
+   "h": "h5",
+   "q": "Waarom wordt bij bewindvoering in de praktijk vaak een advocaat als bewindvoerder gekozen in plaats van een familielid?",
+   "o": [
+    "Omdat familieleden wettelijk nooit bewindvoerder mogen zijn",
+    "Omdat een advocaat ook de medische behandeling mag bepalen",
+    "Om belangenconflicten te vermijden",
+    "Omdat de vrederechter zelf geen bewindvoerder kan aanstellen"
+   ],
+   "a": 2,
+   "u": "Een familielid mag bewindvoerder zijn, maar men kiest vaak een advocaat om belangenconflicten te vermijden."
+  },
+  {
+   "h": "h5",
+   "q": "Op welke twee domeinen kan bewindvoering betrekking hebben?",
+   "o": [
+    "Goederen en persoon",
+    "Straf en behandeling",
+    "Expertise en internering",
+    "Opname en ontslag"
+   ],
+   "a": 0,
+   "u": "Bewindvoering kan gaan over goederen (bv. financiën) of over de persoon (belangrijke persoonlijke beslissingen)."
+  },
+  {
+   "h": "h5",
+   "q": "Welke rol heeft de psychiater bij een psychiatrische expertise in opdracht van een rechtbank?",
+   "o": [
+    "Hij beslist mee over de schuld van de beklaagde",
+    "Hij legt zelf de passende maatregel of straf op",
+    "Hij levert informatie waarop de rechter zich kan baseren",
+    "Hij vertegenwoordigt de beklaagde tijdens het proces"
+   ],
+   "a": 2,
+   "u": "De psychiater neemt geen juridische beslissing. Hij onderzoekt het toestandsbeeld en vertaalt dat naar een zo helder mogelijk advies voor de rechter."
+  },
+  {
+   "h": "h7",
+   "q": "Wat bestudeert therapeutic jurisprudence?",
+   "o": [
+    "Hoe psychiatrische diagnoses juridisch geclassificeerd worden",
+    "Hoe het recht kan bijdragen aan psychologisch welzijn en herstel",
+    "Hoe de rechter de toerekeningsvatbaarheid moet beoordelen",
+    "Hoe forensische instellingen hun budget moeten verdelen"
+   ],
+   "a": 1,
+   "u": "Therapeutic jurisprudence kijkt naar het therapeutische of anti-therapeutische effect van het rechtssysteem op welzijn en herstel, zonder de rechtsprincipes uit het oog te verliezen."
+  },
+  {
+   "h": "h7",
+   "q": "Wat wordt bedoeld met de asymmetrische relatie in de forensische psychiatrie?",
+   "o": [
+    "De psychiater verdient meer dan de advocaat in dezelfde zaak",
+    "Patiënten komen vaak niet vrijwillig maar op verplichting van justitie",
+    "De rechter mag de therapie van de patiënt zelf bepalen",
+    "De patiënt kiest altijd zelf welke psychiater hem behandelt"
+   ],
+   "a": 1,
+   "u": "Patiënten worden vaak door justitie verplicht om een psychiater te raadplegen. In de reguliere zorg kiezen mensen zelf of ze hulp zoeken."
+  },
+  {
+   "h": "h7",
+   "q": "Welk verschil in denkwijze tussen recht en psychiatrie wordt beschreven?",
+   "o": [
+    "Het recht zoekt nuance, de psychiatrie zoekt duidelijke antwoorden",
+    "Het recht zoekt ja-of-nee-antwoorden, de psychiatrie werkt met nuances",
+    "Beide disciplines werken vooral met onzekerheden en kansen",
+    "Beide disciplines zoeken vooral zwart-wit antwoorden"
+   ],
+   "a": 1,
+   "u": "Rechters en advocaten zoeken vaak duidelijke ja-of-nee-antwoorden, terwijl de psychiatrie meestal met nuances en onzekerheden werkt."
+  },
+  {
+   "h": "h4",
+   "q": "Van welke vraag vertrekt het Good Lives Model (GLM)?",
+   "o": [
+    "Welke veranderbare risicofactoren verhogen de kans op herval?",
+    "Hoe hoog is de score van de dader op een risico-instrument?",
+    "Welke behoeften of levensdoelen probeert iemand via het delict te bereiken?",
+    "Welke straf is proportioneel aan het gepleegde delict?"
+   ],
+   "a": 2,
+   "u": "Het GLM vertrekt vanuit de behoeften en levensdoelen die iemand via het delict probeert te bereiken. Het RNR-model vertrekt vanuit het risico op herval."
+  },
+  {
+   "h": "h6",
+   "q": "Wat is het verschil tussen gezamenlijk en gedeeld beroepsgeheim?",
+   "o": [
+    "Gezamenlijk geldt binnen hetzelfde behandelteam, gedeeld tussen verschillende zorgverleners volgens need-to-know",
+    "Gezamenlijk geldt tussen verschillende zorgverleners, gedeeld enkel binnen hetzelfde behandelteam",
+    "Gezamenlijk vereist toestemming van de rechter, gedeeld vereist toestemming van de patiënt",
+    "Gezamenlijk geldt enkel in de gevangenis, gedeeld enkel in een FPC"
+   ],
+   "a": 0,
+   "u": "Bij gezamenlijk beroepsgeheim mag informatie binnen hetzelfde behandelteam gedeeld worden. Bij gedeeld beroepsgeheim wisselen verschillende zorgverleners enkel noodzakelijke informatie uit (need-to-know)."
+  },
+  {
+   "h": "h6",
+   "q": "Wat is het verschil tussen meldrecht en meldplicht?",
+   "o": [
+    "Bij meldrecht moet je melden, bij meldplicht mag je melden",
+    "Bij meldrecht mag je informatie delen, bij meldplicht moet je informatie delen",
+    "Meldrecht geldt enkel voor artsen, meldplicht enkel voor psychologen",
+    "Meldrecht geldt enkel bij casusoverleg, meldplicht enkel voor de rechtbank"
+   ],
+   "a": 1,
+   "u": "Bij meldrecht mag een hulpverlener informatie delen. Bij meldplicht moet dat, en niet melden kan leiden tot schuldig verzuim."
+  },
+  {
+   "h": "h6",
+   "q": "Welke situatie wordt NIET genoemd als uitzondering waarbij informatie onder het beroepsgeheim gedeeld mag worden?",
+   "o": [
+    "Met toestemming van de cliënt",
+    "In een noodtoestand",
+    "Wanneer men als getuige voor de rechtbank verschijnt",
+    "Wanneer de media om informatie vragen"
+   ],
+   "a": 3,
+   "u": "Genoemde uitzonderingen zijn toestemming van de cliënt, casusoverleg, een specifiek wettelijk mandaat, een noodtoestand en getuigen voor de rechtbank. Een vraag van de media hoort daar niet bij."
+  },
+  {
+   "h": "h6",
+   "q": "Sinds wanneer bestaat er in België een officiële erkenning als forensisch psychiater, en waarin is die verankerd?",
+   "o": [
+    "Sinds 2016, in de interneringswet",
+    "Sinds 2025, in de wet op de bescherming",
+    "Sinds 1843, in de M'Naghten Rule",
+    "Sinds 2010, in het Strafwetboek"
+   ],
+   "a": 0,
+   "u": "De officiële erkenning bestaat sinds 2016 en is verankerd in de interneringswet. Ze vereist een bijzondere beroepsbekwaamheid."
+  },
+  {
+   "h": "h6",
+   "q": "Welke reden wordt in de tekst genoemd waarom wetenschappelijk onderzoek in de forensische psychiatrie moeilijk is?",
+   "o": [
+    "Er zijn te veel forensisch psychiaters om het onderzoek te coördineren",
+    "Er zijn geen farmaceutische sponsors",
+    "Forensische psychiaters mogen hun resultaten niet publiceren",
+    "De wet verbiedt elk onderzoek bij geïnterneerde personen"
+   ],
+   "a": 1,
+   "u": "Er zijn geen farmaceutische sponsors, waardoor er geen specifieke medicatie voor het forensische werkveld wordt ontwikkeld. Ook weinig politieke interesse, ethische en praktische beperkingen en een gebrek aan langdurige opvolging maken onderzoek moeilijk."
+  },
+  {
+   "h": "h6",
+   "q": "Welke psychotherapeutische stroming legt de nadruk op de emotionele belevingswereld van de patiënt en op de relatie tussen therapeut en patiënt?",
+   "o": [
+    "Cognitieve gedragstherapie",
+    "Systeemtherapie",
+    "Experiëntiële psychotherapie",
+    "Psychodynamische therapie"
+   ],
+   "a": 2,
+   "u": "Experiëntiële psychotherapie onderzoekt welke emoties samenhangen met het ongewenste gedrag en hoe die zich tonen binnen de therapeutische relatie. CGT is protocolmatig, systeemtherapie kijkt naar relaties in systemen en psychodynamische therapie naar onbewuste processen."
+  },
+  {
+   "h": "h6",
+   "q": "Welke uitspraak over de vier grote psychotherapeutische stromingen (CGT, experiëntieel, systeem, psychodynamisch) klopt?",
+   "o": [
+    "Ze zijn gelijkwaardig; het succes hangt vooral af van de therapeut en de match met de patiënt",
+    "CGT is het meest effectief omdat ze protocolmatig werkt en terugval voorkomt",
+    "Psychodynamische therapie is het meest effectief bij forensische patiënten",
+    "Systeemtherapie is enkel zinvol wanneer medicatie geen effect heeft"
+   ],
+   "a": 0,
+   "u": "De vier stromingen worden als gelijkwaardig beschouwd: geen enkele is algemeen beter. Het succes hangt af van de expertise en voorkeur van de therapeut en van hoe goed de therapievorm bij de patiënt past."
+  },
+  {
+   "h": "h6",
+   "q": "Welk classificatiesysteem wordt in België in de praktijk vooral gebruikt?",
+   "o": [
+    "De ICD-11 van de Wereldgezondheidsorganisatie",
+    "De Amerikaanse DSM (DSM-5-TR)",
+    "Een eigen Belgisch classificatiesysteem",
+    "De ICD-11 en DSM worden in België niet gebruikt"
+   ],
+   "a": 1,
+   "u": "In België wordt vooral de Amerikaanse DSM gebruikt. De ICD is het classificatiesysteem van de WHO; de meeste diagnoses komen wel in beide systemen terug."
+  },
+  {
+   "h": "h5",
+   "q": "Hoe wordt internering in de cursus gedefinieerd?",
+   "o": [
+    "Een gevangenisstraf met een vaste duur, uitgevoerd in een psychiatrische afdeling",
+    "Een verplichte psychiatrische opname zonder dat er strafbare feiten gepleegd zijn",
+    "Een bijkomende straf die na de gevangenisstraf wordt uitgevoerd",
+    "Een strafvervangende beveiligingsmaatregel van onbepaalde duur"
+   ],
+   "a": 3,
+   "u": "Internering is geen straf maar een strafvervangende beveiligingsmaatregel van onbepaalde duur. Ze wordt toegepast wanneer iemand strafbare feiten pleegde maar door een psychiatrische aandoening niet of verminderd toerekeningsvatbaar wordt geacht."
+  },
+  {
+   "h": "h5",
+   "q": "Welke instantie volgt geïnterneerden op en evalueert regelmatig of de maatregel nog nodig is?",
+   "o": [
+    "De Kamer voor de Bescherming van de Maatschappij (KBM), onderdeel van de strafuitvoeringsrechtbank",
+    "De onderzoeksrechter die het strafonderzoek leidde",
+    "Het forensisch psychiatrisch centrum waar de persoon verblijft",
+    "De gevangenisdirecteur in samenspraak met de psychiater"
+   ],
+   "a": 0,
+   "u": "De KBM maakt deel uit van de strafuitvoeringsrechtbank (SURB) en evalueert de situatie van geïnterneerden regelmatig. Ze beslist ook over de plaatsing en een eventuele invrijheidstelling op proef."
+  },
+  {
+   "h": "h5",
+   "q": "Welk soort feit is volgens artikel 9, paragraaf 1 van de Interneringswet vereist om een internering te kunnen bevelen?",
+   "o": [
+    "Om het even welk misdrijf, ook een louter vermogensdelict",
+    "Enkel een misdaad waarop een gevangenisstraf van minstens vijf jaar staat",
+    "Een misdaad of wanbedrijf dat de fysieke of psychische integriteit van derden aantast of bedreigt",
+    "Enkel feiten die gepleegd zijn tijdens een acute psychose"
+   ],
+   "a": 2,
+   "u": "Het moet gaan om een misdaad of wanbedrijf waarbij de veiligheid, gezondheid of psychische integriteit van anderen in het gedrang komt. Niet om het even welk misdrijf volstaat."
+  },
+  {
+   "h": "h5",
+   "q": "Waarom is het criterium 'controle over de daden' vaak een grijze zone wanneer iemand onder invloed van middelen een feit pleegt?",
+   "o": [
+    "Omdat middelengebruik wettelijk altijd tot volledige ontoerekeningsvatbaarheid leidt",
+    "Omdat de discussie verschuift naar de vraag of de persoon vóór het gebruik nog kon kiezen om middelen te gebruiken",
+    "Omdat middelengebruik nooit invloed heeft op de controle over het eigen gedrag",
+    "Omdat de psychiater bij middelengebruik geen advies mag geven over controle"
+   ],
+   "a": 1,
+   "u": "Onder invloed heeft iemand minder controle, maar men vraagt zich af of de persoon vóór het gebruik nog kon oordelen. Bij verslaving is ook die keuze minder vrij, waardoor de beoordeling geen zwart-witverhaal is."
+  },
+  {
+   "h": "h5",
+   "q": "Wat bepaalt artikel 9, paragraaf 2 van de Interneringswet vooral?",
+   "o": [
+    "Dat de forensisch psychiater zelf de beslissing tot internering neemt",
+    "Dat een internering na maximaal vijf jaar automatisch eindigt",
+    "Dat een internering enkel kan in een forensisch psychiatrisch centrum",
+    "Dat een beslissing over internering niet kan zonder forensisch psychiatrisch deskundigenonderzoek of een actualisatie ervan"
+   ],
+   "a": 3,
+   "u": "Zonder (geactualiseerd) forensisch psychiatrisch deskundigenonderzoek kan er geen beslissing over internering worden genomen. De psychiater brengt advies uit, maar de rechter neemt de eindbeslissing."
+  },
+  {
+   "h": "h6",
+   "q": "Wat is het belangrijkste voordeel van een klinische observatie, bijvoorbeeld in het BKOC in Haren?",
+   "o": [
+    "De persoon wordt enkel tijdens formele gesprekken grondiger bevraagd",
+    "De persoon wordt 24 uur per dag geobserveerd, waardoor inconsistenties makkelijker opvallen",
+    "De observatie vervangt het deskundigenverslag en de beslissing van de rechter",
+    "De observatie wordt standaard bij elke verdachte toegepast"
+   ],
+   "a": 1,
+   "u": "Tijdens een klinische observatie wordt de persoon de hele dag geobserveerd, niet alleen tijdens gesprekken. Dat geeft een vollediger beeld en is vooral nuttig bij twijfel over de betrouwbaarheid van iemands informatie of over de diagnose."
+  },
+  {
+   "h": "h6",
+   "q": "Hoeveel procent van de geïnterneerden heeft ongeveer comorbiditeit, dus meer dan één psychiatrische diagnose?",
+   "o": [
+    "Ongeveer 25%",
+    "Ongeveer 50%",
+    "Ongeveer 75%",
+    "Bijna 100%"
+   ],
+   "a": 2,
+   "u": "Ongeveer 75% van de geïnterneerden heeft comorbiditeit. Daarom mag men bij de beoordeling niet focussen op één diagnose, maar moet men het volledige profiel bekijken."
+  },
+  {
+   "h": "h5",
+   "q": "Hoe evolueerde het aantal interneringen in België na de nieuwe interneringswetgeving van 2016-2017?",
+   "o": [
+    "Het steeg sterk, terwijl men net een daling had verwacht",
+    "Het daalde sterk, zoals men had verwacht",
+    "Het bleef nagenoeg gelijk in alle regio's",
+    "Het daalde enkel in Oost-Vlaanderen"
+   ],
+   "a": 0,
+   "u": "Sinds 2016-2017 is het aantal interneringen sterk gestegen, hoewel men verwachtte dat de hervorming het aantal zou doen dalen. Er zijn ook regionale verschillen, met relatief veel geïnterneerden in Oost-Vlaanderen."
+  },
+  {
+   "h": "h6",
+   "q": "Welk principe van forensisch psychiatrisch deskundigenonderzoek houdt in dat ook rechters zonder psychiatrische opleiding de redenering van de deskundige moeten kunnen volgen?",
+   "o": [
+    "Uniformiteit",
+    "Controleerbaarheid",
+    "Tegensprekelijk debat",
+    "Begrijpbaarheid"
+   ],
+   "a": 3,
+   "u": "Begrijpbaarheid betekent dat het verslag leesbaar is voor mensen zonder psychiatrische opleiding, met uitgelegde vaktermen en een heldere redenering. Uniformiteit gaat over consistente uitvoering, controleerbaarheid over transparantie."
+  },
+  {
+   "h": "h5",
+   "q": "Wat houdt het tegensprekelijk debat bij een deskundigenonderzoek in?",
+   "o": [
+    "De deskundige en de rechter discussiëren samen over de diagnose",
+    "De advocaat van de onderzochte kan opmerkingen formuleren over het verslag voordat het definitief wordt gebruikt",
+    "Twee psychiaters stellen elk een apart verslag op dat tegen elkaar wordt afgewogen",
+    "Het slachtoffer krijgt het recht om de deskundige te ondervragen"
+   ],
+   "a": 1,
+   "u": "Het tegensprekelijk debat is een onderdeel van de controleerbaarheid. De onderzochte mag zich laten bijstaan door een advocaat, die binnen een wettelijke termijn opmerkingen kan indienen op het verslag."
+  },
+  {
+   "h": "h5",
+   "q": "Waarom aanvaarden een jury of rechter een persoonlijkheidsstoornis minder snel als reden voor ontoerekeningsvatbaarheid dan een psychose?",
+   "o": [
+    "Omdat een persoonlijkheidsstoornis niet in de DSM-5 is opgenomen",
+    "Omdat deskundigen een persoonlijkheidsstoornis wettelijk niet mogen vermelden",
+    "Omdat een psychose gezien wordt als iets zonder controle, terwijl een persoonlijkheidsstoornis als karaktertrek wordt ervaren",
+    "Omdat een persoonlijkheidsstoornis altijd met middelengebruik samengaat"
+   ],
+   "a": 2,
+   "u": "Men begrijpt een psychose beter en ziet die als iets waar iemand geen controle over heeft. Een persoonlijkheidsstoornis wordt eerder als karaktertrek ervaren, waardoor dezelfde uitleg minder snel aanvaard wordt."
+  },
+  {
+   "h": "h3",
+   "q": "Wat wordt bij psychose en criminaliteit bedoeld met een 'late starter'?",
+   "o": [
+    "Iemand die pas op latere leeftijd een eerste psychotische episode doormaakt",
+    "Iemand die crimineel gedrag pas vertoont nadat de eerste psychotische symptomen zijn opgetreden",
+    "Iemand die al crimineel gedrag vertoonde voor de eerste psychotische episode",
+    "Iemand bij wie de psychose pas laat na het delict wordt vastgesteld"
+   ],
+   "a": 1,
+   "u": "Late starters vertonen het criminele gedrag pas na het optreden van de eerste psychotische symptomen. Vroege starters vertonen al problematisch of crimineel gedrag voor de eerste psychotische episode."
+  },
+  {
+   "h": "h3",
+   "q": "Welke comorbiditeit verhoogt bij mensen met een psychotische stoornis vooral het risico op crimineel gedrag?",
+   "o": [
+    "Middelenmisbruik en persoonlijkheidsstoornissen",
+    "Angststoornissen en slaapproblemen",
+    "Depressie en postpartum klachten",
+    "Dementie en niet-aangeboren hersenletsel"
+   ],
+   "a": 0,
+   "u": "Vooral middelenmisbruik en persoonlijkheidsstoornissen verhogen het risico. Iemand met een middelenprobleem heeft een grotere kans op geweld dan iemand met alleen een psychotische stoornis."
+  },
+  {
+   "h": "h3",
+   "q": "Waarom worden antipsychotica soms in depotvorm toegediend?",
+   "o": [
+    "Omdat de werking op negatieve symptomen dan veel sterker is",
+    "Omdat er dan geen bijwerkingen zoals gewichtstoename optreden",
+    "Omdat sommige patiënten moeite hebben om dagelijks hun medicatie in te nemen",
+    "Omdat de dopamine dan sneller uit het lichaam verdwijnt"
+   ],
+   "a": 2,
+   "u": "Bij depotmedicatie wordt het middel via een spierinjectie gegeven en werkt het lange tijd. Zo verkleint de kans dat doses worden overgeslagen, al blijft volledige zekerheid onmogelijk."
+  },
+  {
+   "h": "h3",
+   "q": "Op welke symptomen van psychose heeft medicatie meestal het meest gunstige effect?",
+   "o": [
+    "Op de negatieve symptomen zoals initiatiefverlies",
+    "Op de cognitieve symptomen zoals geheugenproblemen",
+    "Op alle symptomen in gelijke mate",
+    "Op de positieve symptomen zoals wanen en hallucinaties"
+   ],
+   "a": 3,
+   "u": "Antipsychotica verminderen de werking van dopamine, waardoor vooral positieve symptomen afnemen. Op negatieve symptomen is het effect veel kleiner."
+  },
+  {
+   "h": "h3",
+   "q": "Welk deel van de gedetineerden heeft naar schatting een voorgeschiedenis van traumatisch hersenletsel?",
+   "o": [
+    "Ongeveer 5 tot 10%",
+    "Ongeveer 40 tot 50%",
+    "Ongeveer 20 tot 25%",
+    "Ongeveer 70 tot 80%"
+   ],
+   "a": 1,
+   "u": "Traumatisch hersenletsel komt opvallend vaak voor in de gevangenis: naar schatting 40 tot 50% van de gedetineerden heeft het in de voorgeschiedenis."
+  },
+  {
+   "h": "h3",
+   "q": "Waardoor ontstaat het syndroom van Korsakoff?",
+   "o": [
+    "Door een chronisch tekort aan dopamine in de hersenen",
+    "Door schade aan de voorste delen van de hersenen na een ongeval",
+    "Door een ernstig tekort aan vitamine B1, vaak bij langdurig alcoholmisbruik",
+    "Door een ontstekingsreactie die het geheugen tijdelijk aantast"
+   ],
+   "a": 2,
+   "u": "Korsakoff ontstaat door een ernstig tekort aan thiamine (vitamine B1), vaak door langdurig alcoholmisbruik. Dit geeft blijvende hersenschade met vooral ernstige geheugenstoornissen."
+  },
+  {
+   "h": "h3",
+   "q": "Wat staat bij frontotemporale dementie vaak meer op de voorgrond dan geheugenproblemen?",
+   "o": [
+    "Gedrags- en persoonlijkheidsveranderingen",
+    "Bevingen en bewegingsproblemen",
+    "Visuele hallucinaties in de avonduren",
+    "Geleidelijk verlies van taal en lezen"
+   ],
+   "a": 0,
+   "u": "Bij frontotemporale dementie zijn gedrags- en persoonlijkheidsveranderingen zoals ontremming en sociaal onaangepast gedrag vaak belangrijker dan geheugenproblemen, door schade aan de voorste hersendelen."
+  },
+  {
+   "h": "h3",
+   "q": "Wat onderscheidt het excited delirium syndroom van een klassiek delirium?",
+   "o": [
+    "Het ontstaat geleidelijk over maanden in plaats van plots",
+    "Het gaat gepaard met extreme onrust, agressie en hyperactiviteit",
+    "De persoon blijft volledig georiënteerd in tijd en plaats",
+    "Het komt alleen voor tijdens alcoholontwenning"
+   ],
+   "a": 1,
+   "u": "Bij een klassiek delirium is iemand vaak verzwakt en gedesoriënteerd. Bij een excited delirium is er juist extreme onrust, agressie en hyperactiviteit, soms met nood aan intensieve medische interventie."
+  },
+  {
+   "h": "h3",
+   "q": "In welke periode kan bij epilepsie vooral problematisch gedrag optreden?",
+   "o": [
+    "In de weken voor een eerste aanval",
+    "Enkel tijdens de klassieke aanval met schokken",
+    "Tijdens de postictale verwardheid na een aanval",
+    "Pas jaren na de diagnose door hersenschade"
+   ],
+   "a": 2,
+   "u": "Vooral de postictale verwardheid, de verwarde toestand na een aanval, is belangrijk. De persoon kan dan gedesoriënteerd zijn en ongewoon gedrag vertonen zonder zich hiervan bewust te zijn."
+  },
+  {
+   "h": "h6",
+   "q": "Wat kenmerkt een bipolaire stoornis type II?",
+   "o": [
+    "Minstens één volledige manische episode met psychotische symptomen",
+    "Alleen depressieve episodes zonder verhoogde stemming",
+    "Een psychose die verdwijnt zodra een drug uit het lichaam is",
+    "Depressieve episodes samen met hypomanische episodes"
+   ],
+   "a": 3,
+   "u": "Bij type II komen depressieve en hypomanische episodes voor. Een hypomanie lijkt op een manie maar is minder ernstig: het realiteitscontact blijft meestal behouden."
+  },
+  {
+   "h": "h6",
+   "q": "Waarom zijn regelmatige bloedcontroles nodig bij behandeling met lithium?",
+   "o": [
+    "Omdat lithium op lange termijn schadelijk kan zijn voor onder andere de nieren",
+    "Omdat lithium de dopamine in de hersenen sterk verhoogt",
+    "Omdat lithium alleen werkt bij een lege maag",
+    "Omdat lithium de werking van GABA versterkt en verslavend is"
+   ],
+   "a": 0,
+   "u": "Lithium is zeer effectief bij bipolaire stoornissen, maar kan bijwerkingen geven en de nieren schaden. Bloedcontroles volgen de werking en veiligheid op."
+  },
+  {
+   "h": "h6",
+   "q": "Bij welke stoornis worden symptomen bewust geproduceerd, maar is de motivatie onbewust?",
+   "o": [
+    "Somatische symptoomstoornis",
+    "Simulatie",
+    "Nagebootste stoornis",
+    "Periodiek explosieve stoornis"
+   ],
+   "a": 2,
+   "u": "Bij de nagebootste stoornis weet de persoon dat hij klachten uitlokt of verzint, maar niet volledig waarom. Bij simulatie zijn beide bewust, bij de somatische symptoomstoornis beide onbewust."
+  },
+  {
+   "h": "h6",
+   "q": "Bij ongeveer welk deel van de strafrechtelijke zaken bestaat er naar schatting een vermoeden van simulatie?",
+   "o": [
+    "Ongeveer 5%",
+    "Ongeveer 50%",
+    "Ongeveer 35%",
+    "Ongeveer 20%"
+   ],
+   "a": 3,
+   "u": "Simulatie komt in forensische contexten relatief vaak voor. Er wordt geschat dat bij ongeveer 20% van de strafzaken een vermoeden van simulatie bestaat."
+  },
+  {
+   "h": "h6",
+   "q": "Welke uitspraak over pseudologia fantastica klopt?",
+   "o": [
+    "Het is een officiële DSM-diagnose binnen de impulscontrolestoornissen",
+    "Het is geen officiële DSM-diagnose maar eerder een symptoom of gedragskenmerk",
+    "Het gaat altijd om liegen om een straf te vermijden",
+    "De persoon gelooft nooit in de eigen verzonnen verhalen"
+   ],
+   "a": 1,
+   "u": "Pathologisch liegen is geen officiële diagnose in de DSM en wordt gezien als symptoom dat bij verschillende stoornissen kan voorkomen. Zelfmisleiding is een belangrijk kenmerk."
+  },
+  {
+   "h": "h9",
+   "q": "Welke hechtingsstijl wordt gekenmerkt door wisselen tussen vermijdend en afhankelijk gedrag en wordt vaak gezien bij mensen met persoonlijkheidsstoornissen?",
+   "o": [
+    "Vermijdende hechtingsstijl",
+    "Afhankelijke (angstige) hechtingsstijl",
+    "Gedesorganiseerde hechtingsstijl",
+    "Veilige hechtingsstijl"
+   ],
+   "a": 2,
+   "u": "Bij de gedesorganiseerde hechtingsstijl wisselt iemand tussen vermijdend en afhankelijk gedrag. Dit patroon zie je vaak bij mensen met persoonlijkheidsstoornissen, en de reactie kan zelfs van dag tot dag verschillen."
+  },
+  {
+   "h": "h9",
+   "q": "Een kind ziet thuis regelmatig hoe de ene ouder de andere mishandelt. Om welk soort trauma gaat het?",
+   "o": [
+    "Secundair trauma",
+    "Primair trauma",
+    "Eenvoudig trauma",
+    "Lichamelijk trauma"
+   ],
+   "a": 0,
+   "u": "Bij secundair trauma is iemand getuige van bijvoorbeeld mishandeling, misbruik of geweld. Bij primair trauma ervaart iemand de schokkende gebeurtenis zelf."
+  },
+  {
+   "h": "h9",
+   "q": "Wat onderscheidt complexe PTSS van gewone PTSS?",
+   "o": [
+    "Ze ontstaat altijd na een enkele, eenmalige schokkende gebeurtenis",
+    "Ze komt enkel voor als er ook lichamelijk letsel was",
+    "Ze gaat steeds gepaard met psychotische symptomen",
+    "Naast herinneringen staan ook relatieproblemen en emotionele flashbacks centraal"
+   ],
+   "a": 3,
+   "u": "Complexe PTSS komt vaker voor na langdurige of herhaalde traumatische ervaringen. Niet alleen herinneringen aan gebeurtenissen staan centraal, maar ook problemen in relaties en intense emotionele reacties zoals emotionele flashbacks."
+  },
+  {
+   "h": "h9",
+   "q": "Wat bedoelt men met uitgestelde reacties bij trauma in de kindertijd?",
+   "o": [
+    "Het kind reageert pas na therapie op de gebeurtenis",
+    "De gevolgen van het trauma worden pas jaren later zichtbaar",
+    "De ouders merken het trauma pas op nadat het kind volwassen is",
+    "De traumatische gebeurtenis vindt pas plaats na de kindertijd"
+   ],
+   "a": 1,
+   "u": "Een kind beseft niet altijd meteen dat er iets fout gebeurt, bijvoorbeeld bij seksueel misbruik. Daardoor kunnen de gevolgen pas jaren later zichtbaar worden: dat heet een uitgestelde reactie."
+  },
+  {
+   "h": "h4",
+   "q": "Hoe noemt men het aangeboren deel van de persoonlijkheid?",
+   "o": [
+    "Het karakter",
+    "De persoonlijke geschiedenis",
+    "Het temperament",
+    "De zelfsturing"
+   ],
+   "a": 2,
+   "u": "Persoonlijkheid bestaat uit een aangeboren en een aangeleerd deel. Het aangeboren deel, de natuurlijke aanleg van een persoon, heet het temperament."
+  },
+  {
+   "h": "h4",
+   "q": "Volgens de DSM-5 omvat het domein 'zelf' van het persoonlijk functioneren welke twee onderdelen?",
+   "o": [
+    "Identiteit en zelfsturing",
+    "Empathie en intimiteit",
+    "Cognities en affectiviteit",
+    "Impulsbeheersing en coping"
+   ],
+   "a": 0,
+   "u": "Het domein van het zelf omvat identiteit (Wie ben ik?) en zelfsturing. Empathie en intimiteit horen bij het interpersoonlijk functioneren."
+  },
+  {
+   "h": "h4",
+   "q": "Wat is het verschil tussen cognitieve en affectieve empathie?",
+   "o": [
+    "Cognitieve empathie is aangeboren, affectieve empathie wordt aangeleerd",
+    "Cognitieve empathie gaat over jezelf, affectieve empathie over anderen",
+    "Cognitieve empathie is stabiel, affectieve empathie verschilt per situatie",
+    "Bij cognitieve begrijp je wat de ander voelt, bij affectieve voel je emotioneel mee"
+   ],
+   "a": 3,
+   "u": "Cognitieve empathie betekent begrijpen wat een ander voelt of denkt. Affectieve empathie gaat een stap verder: je voelt emotioneel mee met de ander."
+  },
+  {
+   "h": "h4",
+   "q": "Waarom wordt een persoonlijkheidsstoornis doorgaans pas vanaf 18 jaar gediagnosticeerd?",
+   "o": [
+    "Omdat jongeren nog niet aansprakelijk zijn voor hun gedrag",
+    "Omdat de persoonlijkheid zich tijdens jeugd en adolescentie nog ontwikkelt",
+    "Omdat vragenlijsten pas vanaf 18 jaar betrouwbaar zijn",
+    "Omdat een hetero-anamnese bij minderjarigen niet mag"
+   ],
+   "a": 1,
+   "u": "De persoonlijkheid is tijdens de jeugd en adolescentie nog volop in ontwikkeling. Daarom stelt men de diagnose meestal pas vanaf 18 jaar, na onderzoek van de volledige levensloop."
+  },
+  {
+   "h": "h4",
+   "q": "Wat is juist over de paranoïde persoonlijkheidsstoornis?",
+   "o": [
+    "Het is een vorm van psychose met waanideeën over vervolging",
+    "De achterdocht komt in korte episodes voor en verdwijnt dan weer",
+    "Er is langdurige achterdocht, maar het contact met de realiteit blijft behouden",
+    "Ze hoort bij cluster B door het impulsieve en emotionele gedrag"
+   ],
+   "a": 2,
+   "u": "Bij de paranoïde persoonlijkheidsstoornis is er een stabiel patroon van wantrouwen tegenover anderen. Er is geen psychose, want het realiteitscontact blijft behouden. Ze hoort bij cluster A."
+  },
+  {
+   "h": "h4",
+   "q": "Waardoor worden cluster C-persoonlijkheidsstoornissen gekenmerkt?",
+   "o": [
+    "Een langdurig patroon van angst en onzekerheid",
+    "Vreemd, excentriek en teruggetrokken gedrag",
+    "Emotioneel, impulsief en onvoorspelbaar gedrag",
+    "Een vlak gevoelsleven en weinig angst"
+   ],
+   "a": 0,
+   "u": "Cluster C bestaat uit de vermijdende, afhankelijke en dwangmatige persoonlijkheidsstoornis. Ze hebben gemeen dat er een langdurig patroon van angst en onzekerheid is."
+  },
+  {
+   "h": "h4",
+   "q": "Met welk deel van psychopathie hangt recidive volgens onderzoek vooral samen?",
+   "o": [
+    "Het interpersoonlijke aspect, zoals charme en zelfverzekerdheid",
+    "Het affectieve aspect, zoals een kil affect",
+    "De gewetensfunctie en het morele redeneren",
+    "De tweede factor: impulsiviteit en een antisociale levensstijl"
+   ],
+   "a": 3,
+   "u": "Recidive hangt vooral samen met de tweede, gedragsmatige factor van psychopathie. Impulsiviteit en een antisociale levensstijl blijken belangrijke voorspellers van herval."
+  },
+  {
+   "h": "h4",
+   "q": "Wat is alexithymie?",
+   "o": [
+    "Het gebrek aan een geweten bij psychopathie",
+    "Moeilijk emoties herkennen, begrijpen en benoemen bij zichzelf en anderen",
+    "Het onbewust idealiseren en afwaarderen van hulpverleners",
+    "Een chronisch gevoel van leegte bij borderline"
+   ],
+   "a": 1,
+   "u": "Alexithymie is het moeilijk kunnen herkennen, begrijpen en benoemen van emoties, bij zichzelf en bij anderen. Het wordt regelmatig gezien bij persoonlijkheidsstoornissen."
+  },
+  {
+   "h": "h4",
+   "q": "Welke rol hebben psychofarmaca bij de behandeling van persoonlijkheidsstoornissen?",
+   "o": [
+    "Ze genezen de stoornis en vervangen zo psychotherapie",
+    "Ze worden enkel gebruikt bij psychopathie",
+    "Ze verminderen symptomen en kunnen stabiliseren, maar behandelen de stoornis niet",
+    "Ze zijn afgeraden omdat ze het ziekte-inzicht verlagen"
+   ],
+   "a": 2,
+   "u": "Psychotherapie is de belangrijkste behandeling. Psychofarmaca kunnen bepaalde symptomen verminderen en iemand stabiliseren om beter aan therapie deel te nemen, maar behandelen de stoornis zelf niet."
+  },
+  {
+   "h": "h6",
+   "q": "Bij welke fase van de schaal emotionele ontwikkeling hoort de vraag 'Ben jij te vertrouwen?'",
+   "o": [
+    "Socialisatiefase (6-18 maanden)",
+    "Adaptatiefase (0-6 maanden)",
+    "Eerste individuatiefase (18-36 maanden)",
+    "Identificatiefase (3-7 jaar)"
+   ],
+   "a": 0,
+   "u": "De socialisatiefase loopt van 6 tot 18 maanden en wordt samengevat met 'Ben jij te vertrouwen?'. De adaptatiefase hoort bij 'Help mij met mijn prikkels'."
+  },
+  {
+   "h": "h10",
+   "q": "Via welk werkingsmechanisme hebben alcohol, benzodiazepines en GHB een dempend effect op het centrale zenuwstelsel?",
+   "o": [
+    "Ze werken als glutamaat-antagonisten",
+    "Ze werken als GABA-agonisten",
+    "Ze werken als opioïd-agonisten",
+    "Ze werken voornamelijk via serotonine"
+   ],
+   "a": 1,
+   "u": "Alcohol, benzodiazepines en GHB zijn GABA-agonisten en werken daardoor dempend op het CZS. Glutamaat-antagonisme hoort bij lachgas en ketamine."
+  },
+  {
+   "h": "h10",
+   "q": "Welke middelen werken als glutamaat-antagonisten en geven zo een dempend en vervreemdend effect op de waarneming?",
+   "o": [
+    "Cocaïne en amfetamines",
+    "LSD en psilocybine",
+    "Lachgas en ketamine",
+    "Morfine en fentanyl"
+   ],
+   "a": 2,
+   "u": "Lachgas en ketamine onderdrukken de werking van glutamaat. Dat leidt tot een dempend en vervreemdend effect op de waarneming."
+  },
+  {
+   "h": "h10",
+   "q": "Wat is volgens de cursus een belangrijk risico van opioïden zoals heroïne, oxycodon en fentanyl?",
+   "o": [
+    "Ademhalingsdepressie, mogelijk tot ademhalingsstilstand",
+    "Blijvende verstoringen van de waarneming",
+    "Ernstige hyperagressiviteit tijdens het gebruik",
+    "Een sterk verhoogd risico op psychosen"
+   ],
+   "a": 0,
+   "u": "Opioïden grijpen in op het opioïdesysteem en kunnen de ademhaling onderdrukken. In ernstige gevallen leidt dat tot ademhalingsstilstand."
+  },
+  {
+   "h": "h10",
+   "q": "Op welk neurotransmittersysteem werken uppers, zoals cocaïne en amfetamines, vooral?",
+   "o": [
+    "Het GABA-systeem",
+    "Het endocannabinoïdesysteem",
+    "Het serotoninesysteem",
+    "Het dopaminesysteem"
+   ],
+   "a": 3,
+   "u": "Uppers werken sterk op het dopaminesysteem, dat geassocieerd wordt met beloning en verslaving. Ze verhogen bovendien het risico op psychotische symptomen."
+  },
+  {
+   "h": "h10",
+   "q": "Welke uitspraak over de designerdrug Flakka klopt volgens de cursus?",
+   "o": [
+    "Het is een zuivere upper die alleen via dopamine werkt",
+    "Tijdens ontwenning kan ernstige hyperagressiviteit optreden",
+    "Het wordt onderzocht als behandeling van trauma",
+    "Het wordt gebruikt als vervangmiddel bij heroïne"
+   ],
+   "a": 1,
+   "u": "Flakka combineert eigenschappen van uppers en downers en staat bekend als zombiedrug. Tijdens ontwenning kan ernstige hyperagressiviteit optreden."
+  },
+  {
+   "h": "h10",
+   "q": "Waarom kunnen gedragsverslavingen zoals gokken of gamen volgens de cursus als echte verslaving gelden?",
+   "o": [
+    "Omdat ze altijd tot strafbare feiten leiden",
+    "Omdat ze dezelfde fysieke ontwenning geven als alcohol",
+    "Omdat ze het beloningssysteem in de hersenen sterk activeren",
+    "Omdat iedereen die gokt uiteindelijk verslaafd raakt"
+   ],
+   "a": 2,
+   "u": "Ook gedragingen activeren het beloningssysteem sterk. Daardoor lijken ze op middelenverslaving qua controleverlies, craving en doorgaan ondanks negatieve gevolgen."
+  },
+  {
+   "h": "h10",
+   "q": "Welk symptoom staat volgens de cursus vaak centraal bij verslaving?",
+   "o": [
+    "Psychische afhankelijkheid, een sterke drang om te gebruiken",
+    "Tolerantie voor steeds kleinere hoeveelheden",
+    "Een delirium bij het eerste gebruik",
+    "Sociale isolatie die altijd aan het gebruik voorafgaat"
+   ],
+   "a": 0,
+   "u": "Psychische afhankelijkheid staat vaak centraal: de persoon ervaart een sterke drang om het middel te gebruiken of het gedrag te stellen. Die drang drijft de verslaving."
+  },
+  {
+   "h": "h10",
+   "q": "Waarom worden bij alcoholontwenning soms benzodiazepines voorgeschreven?",
+   "o": [
+    "Om het gebruik van alcohol aangenamer te maken",
+    "Omdat benzodiazepines zelf niet verslavend zijn",
+    "Om een levenslange vervangbehandeling op te starten",
+    "Om de ontwenning veiliger en geleidelijker te laten verlopen"
+   ],
+   "a": 3,
+   "u": "Een plotse stop met alcohol kan gevaarlijk zijn en zelfs tot een delirium leiden. Benzodiazepines maken de ontwenning veiliger, al zijn ze zelf ook sterk verslavend."
+  },
+  {
+   "h": "h10",
+   "q": "Welk middel kan bij heroïneverslaving als vervangmiddel worden gebruikt, soms zelfs levenslang?",
+   "o": [
+    "Benzodiazepines",
+    "Methadon",
+    "Tramadol",
+    "Ketamine"
+   ],
+   "a": 1,
+   "u": "Bij heroïneverslaving kan methadon als vervangmiddel worden ingezet. In sommige gevallen wordt dit langdurig of levenslang toegediend."
+  },
+  {
+   "h": "h10",
+   "q": "Iemand drinkt niet dagelijks, maar enkele keren per jaar extreem veel en weet daarna niet meer wat er gebeurde. Welk syndroom past hier het best bij?",
+   "o": [
+    "Afhankelijkheid",
+    "Ontwenning",
+    "Misbruik",
+    "Tolerantie"
+   ],
+   "a": 2,
+   "u": "Misbruik is problematisch gebruik met duidelijke negatieve gevolgen zonder dat er noodzakelijk afhankelijkheid is. Dit is precies het voorbeeld uit de cursus."
+  },
+  {
+   "h": "h10",
+   "q": "Welke uitspraak over het verband tussen verslaving en criminaliteit klopt?",
+   "o": [
+    "Verslaving leidt automatisch tot crimineel gedrag",
+    "Het verband loopt enkel van verslaving naar criminaliteit",
+    "Er is geen aantoonbaar verband tussen beide",
+    "Het verband is complex en kan in twee richtingen verlopen"
+   ],
+   "a": 3,
+   "u": "Verslaving en criminaliteit komen vaak samen voor en beïnvloeden elkaar wederzijds. Ze kunnen ook voortkomen uit dezelfde risicofactoren, maar het verband is niet eenvoudig oorzakelijk."
+  },
+  {
+   "h": "h10",
+   "q": "Welke drijfveer verklaart volgens de cursus waarom sommige verslaafden vermogensdelicten plegen?",
+   "o": [
+    "De economische factor: het gebruik moet gefinancierd worden",
+    "De intoxicatie zelf, die vooral tot geweld leidt",
+    "Schade aan de prefrontale cortex",
+    "Een sterk verhoogde gevoeligheid voor straf"
+   ],
+   "a": 0,
+   "u": "Verslavende middelen kunnen duur zijn. Daardoor plegen sommige personen vermogensdelicten om hun gebruik te financieren."
+  },
+  {
+   "h": "h10",
+   "q": "Wat vormt volgens de cursus het zwaartepunt van de behandeling van verslaving?",
+   "o": [
+    "Medicatie op lange termijn",
+    "Psychotherapie, vooral cognitieve gedragstherapie",
+    "Straffende en controlerende maatregelen",
+    "Enkel volledige ontwenning in een kliniek"
+   ],
+   "a": 1,
+   "u": "Psychotherapie, vooral cognitieve gedragstherapie, is het zwaartepunt. Medicatie heeft op lange termijn vaak beperkt effect zonder psychologische begeleiding."
+  },
+  {
+   "h": "h10",
+   "q": "Hoe wordt herval binnen de hervalpreventie bij verslaving bekeken?",
+   "o": [
+    "Als bewijs dat de behandeling mislukt is",
+    "Als reden om de behandeling stop te zetten",
+    "Als een mogelijk onderdeel van het herstelproces",
+    "Als teken dat de diagnose fout was"
+   ],
+   "a": 2,
+   "u": "Omdat verslaving een chronische aandoening kan zijn, ziet men herval niet als mislukking. Het kan deel uitmaken van het herstelproces."
+  },
+  {
+   "h": "h1",
+   "q": "Wat wordt bij seksueel geweld bedoeld met het grey number?",
+   "o": [
+    "Gevallen die nooit worden aangegeven en dus nergens in de statistieken verschijnen",
+    "Gevallen waarbij een onderzoek wel wordt opgestart maar niet leidt tot een veroordeling",
+    "Gevallen die wel worden veroordeeld maar waarbij de straf niet wordt uitgevoerd",
+    "Gevallen die enkel in slachtofferbevragingen en niet in justitiële cijfers opduiken"
+   ],
+   "a": 1,
+   "u": "Het dark number bestaat uit de feiten die nooit in de officiële statistieken terechtkomen. Het grey number bestaat uit feiten waarvoor wel een onderzoek start, maar die niet leiden tot een veroordeling."
+  },
+  {
+   "h": "h5",
+   "q": "Wat geldt sinds de hervorming van het Belgische seksuele strafrecht (2022) voor de seksuele meerderjarigheid?",
+   "o": [
+    "Die ligt op 16 jaar, maar bij een machts- of afhankelijkheidsrelatie kunnen contacten strafbaar blijven tot 18 jaar",
+    "Die ligt op 18 jaar, maar bij een kleine leeftijdsafstand mag het al vanaf 16 jaar",
+    "Die ligt op 14 jaar, op voorwaarde dat beide partners minderjarig zijn",
+    "Die ligt op 16 jaar, zonder uitzonderingen voor machts- of afhankelijkheidsrelaties"
+   ],
+   "a": 0,
+   "u": "De seksuele meerderjarigheid ligt in principe op 16 jaar. Bij een machts- of afhankelijkheidsrelatie, zoals leerkracht en leerling, kunnen seksuele contacten strafbaar zijn tot 18 jaar."
+  },
+  {
+   "h": "h5",
+   "q": "Wat houdt de leeftijdsuitzondering in voor jongeren tussen 14 en 16 jaar?",
+   "o": [
+    "Seksuele contacten zijn toegestaan als de ouders van beide jongeren toestemming geven",
+    "Seksuele contacten zijn altijd strafbaar, ongeacht de leeftijd van de partner",
+    "Seksuele contacten zijn enkel toegestaan als het leeftijdsverschil maximaal vier jaar bedraagt",
+    "Seksuele contacten zijn enkel toegestaan als de partner zelf ook jonger is dan 16 jaar"
+   ],
+   "a": 2,
+   "u": "Voor 14- tot 16-jarigen zijn seksuele contacten enkel toegestaan wanneer het leeftijdsverschil beperkt blijft tot maximaal vier jaar. Zo wil de wet seksuele ontwikkeling erkennen en minderjarigen beschermen."
+  },
+  {
+   "h": "h5",
+   "q": "Onder welke afdeling van het Belgische seksuele strafrecht valt grooming, het benaderen van minderjarigen voor seksuele doeleinden?",
+   "o": [
+    "Afdeling 1, de misdrijven tegen volwassenen",
+    "Afdeling 3, de misdrijven rond expliciete inhoud",
+    "Het hoofdstuk over misbruik van prostitutie",
+    "Afdeling 2, de bescherming van minderjarigen"
+   ],
+   "a": 3,
+   "u": "Afdeling 2 richt zich specifiek op de bescherming van minderjarigen. Daaronder vallen grooming, seksuele uitbuiting van minderjarigen en beelden van seksueel misbruik van minderjarigen."
+  },
+  {
+   "h": "h1",
+   "q": "Welk feit is een voorbeeld van een hands-off delict?",
+   "o": [
+    "Aantasting van de seksuele integriteit",
+    "Voyeurisme",
+    "Verkrachting",
+    "Intrafamiliaal misbruik met lichamelijk contact"
+   ],
+   "a": 1,
+   "u": "Hands-off feiten zijn gedragingen zonder rechtstreeks fysiek contact, zoals voyeurisme, exhibitionisme of het bekijken en verspreiden van misbruikbeelden. Verkrachting en aantasting van de seksuele integriteit zijn hands-on feiten."
+  },
+  {
+   "h": "h1",
+   "q": "Wat toont onderzoek aan over het hervalrisico bij plegers van intrafamiliaal misbruik?",
+   "o": [
+    "Het hervalrisico is het hoogst van alle groepen, wat de zware straffen verklaart",
+    "Het hervalrisico is gelijk aan dat van plegers met enkel meerderjarige slachtoffers",
+    "Ze worden vaak zwaarder bestraft, maar hebben vaak een relatief lager hervalrisico",
+    "Ze worden vaak lichter bestraft, terwijl hun hervalrisico juist hoger ligt"
+   ],
+   "a": 2,
+   "u": "Intrafamiliaal misbruik wordt vaak als bijzonder ernstig gezien en zwaarder bestraft, maar deze groep heeft vaak een lager hervalrisico. Strafmaat en hervalrisico vallen dus niet altijd samen."
+  },
+  {
+   "h": "h1",
+   "q": "Welk deel van de plegers van kindermisbruik heeft naar schatting een pedofiele stoornis?",
+   "o": [
+    "Ongeveer de helft",
+    "Bijna alle plegers",
+    "Ongeveer een tiende",
+    "Ongeveer een kwart"
+   ],
+   "a": 0,
+   "u": "Naar schatting heeft ongeveer de helft van de plegers van kindermisbruik een pedofiele stoornis. De andere helft heeft andere motieven, zoals een vertrouwensrelatie of opportunistische omstandigheden."
+  },
+  {
+   "h": "h1",
+   "q": "Voor welke vorm van jeugdgeweld vond Levenson et al. (2016) het grootste verschil tussen zedenplegers en de algemene bevolking?",
+   "o": [
+    "Fysiek geweld, ongeveer 2 keer meer kans",
+    "Seksueel geweld, ongeveer 3 keer meer kans",
+    "Emotioneel geweld, ongeveer 4 keer meer kans",
+    "Verbaal geweld, ongeveer 13 keer meer kans"
+   ],
+   "a": 3,
+   "u": "Zedenplegers hadden ongeveer 2 keer meer kans op fysiek, 3 keer op seksueel, 4 keer op emotioneel en 13 keer meer kans op verbaal geweld in hun jeugd. Dat betekent niet dat slachtofferschap automatisch tot daderschap leidt."
+  },
+  {
+   "h": "h1",
+   "q": "Op welke leeftijdsgroep is hebefilie gericht?",
+   "o": [
+    "Prepuberale kinderen",
+    "Jongeren in de puberteit (peripubertair)",
+    "Oudere adolescenten in een postpubertair stadium",
+    "Jongvolwassenen tussen 18 en 21 jaar"
+   ],
+   "a": 1,
+   "u": "Hebefilie is een chronofilie gericht op jongeren in de puberteit. Pedofilie richt zich op prepuberale kinderen en efebofilie op oudere adolescenten."
+  },
+  {
+   "h": "h1",
+   "q": "Welk verschil bestaat er in het geschatte aandeel vrouwelijke zedenplegers tussen justitiële cijfers en slachtofferbevragingen?",
+   "o": [
+    "Justitie ongeveer 11,6%, slachtofferbevragingen ongeveer 2,2%",
+    "Justitie ongeveer 5%, slachtofferbevragingen ongeveer 20%",
+    "Justitie ongeveer 2,2%, slachtofferbevragingen ongeveer 11,6%",
+    "Beide bronnen komen uit op ongeveer 2,2%"
+   ],
+   "a": 2,
+   "u": "Justitiële gegevens wijzen op ongeveer 2,2% vrouwelijke plegers, slachtofferbevragingen op ongeveer 11,6%. Dat verschil wijst op een mogelijk groot dark number bij misbruik door vrouwen."
+  },
+  {
+   "h": "h6",
+   "q": "Waarin verschilt het Good Lives Model (GLM) van het RNR-model bij de behandeling van zedenplegers?",
+   "o": [
+    "Het vertrekt minder vanuit risico's en meer vanuit het opbouwen van een betekenisvol leven zonder delicten",
+    "Het stemt de intensiteit van de behandeling strikt af op het ingeschatte hervalrisico",
+    "Het is wetenschappelijk beter onderzocht en heeft daardoor het RNR-model vervangen",
+    "Het richt zich uitsluitend op medicamenteuze remming van seksuele impulsen"
+   ],
+   "a": 0,
+   "u": "Het GLM focust op persoonlijke doelen, vaardigheden en levenskwaliteit in plaats van vooral op risico's. Het is minder onderzocht dan het RNR-model, maar wordt steeds vaker geïntegreerd."
+  },
+  {
+   "h": "h6",
+   "q": "Wat stelt recent onderzoek over de behandeling van zedenplegers die hun feiten (gedeeltelijk) ontkennen?",
+   "o": [
+    "Zij zijn niet behandelbaar zolang ze de feiten niet volledig erkennen",
+    "Zij kunnen enkel residentieel behandeld worden binnen een FPC",
+    "Zij kunnen ook profiteren van therapie, zelfs zonder volledige erkenning van de feiten",
+    "Zij moeten eerst hormoonremmers krijgen voor therapie kan starten"
+   ],
+   "a": 2,
+   "u": "Vroeger dacht men dat ontkenners niet behandelbaar waren, maar recent onderzoek toont dat ook zij baat hebben bij therapie. Men kan bijvoorbeeld werken rond emotieregulatie of sociale vaardigheden."
+  },
+  {
+   "h": "h6",
+   "q": "Wat kenmerkt COSA (Circles of Support and Accountability)?",
+   "o": [
+    "Een professioneel therapieprogramma van psychiaters binnen de gevangenis",
+    "Een vrijwilligerscirkel die steun biedt en de ex-delinquent aanspreekt op zijn gedrag",
+    "Een openbaar register dat buurtbewoners informeert over veroordeelde plegers",
+    "Een residentiële afdeling waar plegers onder toezicht worden behandeld"
+   ],
+   "a": 1,
+   "u": "COSA steunt op ondersteuning en verantwoordelijkheid. Vrijwilligers vormen een cirkel rond een ex-delinquent; het is geen therapie maar een gestructureerd vrijwilligersinitiatief, vergelijkbaar met een buddywerking."
+  },
+  {
+   "h": "h6",
+   "q": "Wat is het pilootproject Feniks?",
+   "o": [
+    "Een programma in Brussel waarbij deelnemers zelfstandig werken met een handboek",
+    "Een Canadees vrijwilligersnetwerk voor vrijgelaten zedenplegers",
+    "Een programma in Hasselt dat vooral pretherapeutische ondersteuning biedt",
+    "Een aparte afdeling voor zedenplegers in de gevangenis van Dendermonde"
+   ],
+   "a": 3,
+   "u": "Binnen Feniks verblijven zedenplegers op een aparte afdeling in de gevangenis van Dendermonde, met focus op behandeling en re-integratie. I.T.E.R. is het Brusselse handboekprogramma en Spectra het pretherapeutische programma in Hasselt."
+  },
+  {
+   "h": "h11",
+   "q": "Waarom wordt autisme bij vrouwen volgens de cursus vaak later of minder snel vastgesteld?",
+   "o": [
+    "Omdat autisme bij vrouwen pas na de puberteit ontstaat",
+    "Omdat meisjes hun autistische kenmerken vaak camoufleren of maskeren",
+    "Omdat vrouwen minder vaak hulp zoeken bij psychische klachten",
+    "Omdat de diagnostische criteria vooral op vrouwen gebaseerd zijn"
+   ],
+   "a": 1,
+   "u": "Meisjes worden anders gesocialiseerd en leren sociaal gedrag na te bootsen om niet op te vallen. Dat sociaal camoufleren maakt dat hun autisme minder snel herkend wordt."
+  },
+  {
+   "h": "h11",
+   "q": "Welke kenmerken typeren geweld door vrouwen volgens de cursus het best?",
+   "o": [
+    "Vaker instrumenteel en gericht op onbekende slachtoffers",
+    "Vaker planmatig en buiten de gezinscontext",
+    "Vaker reactief, indirect en binnen sociale relaties",
+    "Vaker fysiek en gericht op willekeurige voorbijgangers"
+   ],
+   "a": 2,
+   "u": "Geweld bij vrouwen ontstaat vaker als reactie op een conflict, is vaker indirect (verbaal of sociaal) en speelt zich vaak af binnen de gezinscontext."
+  },
+  {
+   "h": "h11",
+   "q": "Waarom wordt brandstichting in de cursus beschouwd als een vorm van indirect geweld?",
+   "o": [
+    "Omdat schade via vuur wordt aangericht zonder noodzakelijk direct fysiek contact",
+    "Omdat brandstichting altijd gericht is op de reputatie van het slachtoffer",
+    "Omdat brandstichting meestal door een medepleger wordt uitgevoerd",
+    "Omdat er bij brandstichting nooit menselijke slachtoffers vallen"
+   ],
+   "a": 0,
+   "u": "Bij brandstichting wordt schade toegebracht via vuur, zonder dat de dader rechtstreeks fysiek contact moet hebben met het slachtoffer."
+  },
+  {
+   "h": "h11",
+   "q": "Wat geldt volgens de cursus voor het profiel van vrouwen die feiten plegen, vergeleken met mannen?",
+   "o": [
+    "Ze beginnen vroeger aan hun criminele carrière en recidiveren vaker",
+    "Ze beginnen gemiddeld later en hebben lagere recidivecijfers",
+    "Ze beginnen later maar recidiveren gemiddeld vaker dan mannen",
+    "Ze tonen meestal een smalle problematiek met een enkel delicttype"
+   ],
+   "a": 1,
+   "u": "Vrouwen beginnen doorgaans later aan hun criminele carrière, vertonen vaak een combinatie van problemen en hebben gemiddeld lagere recidivecijfers."
+  },
+  {
+   "h": "h11",
+   "q": "Welke factor noemt de cursus NIET als iets waarmee je rekening moet houden bij het interpreteren van de lagere recidivecijfers van vrouwen?",
+   "o": [
+    "Verschillen in detentieduur en uitstroom",
+    "De hogere mortaliteit bij vrouwelijke daders",
+    "Risicotaxatie-instrumenten die niet aangepast zijn aan vrouwen",
+    "Het hogere opleidingsniveau van vrouwelijke daders"
+   ],
+   "a": 3,
+   "u": "De cursus noemt risicotaxatie, detentieduur, uitstroom en mortaliteit. Opleidingsniveau wordt niet als verklaring genoemd."
+  },
+  {
+   "h": "h11",
+   "q": "Hoe verklaart de cursus deels waarom bij vrouwelijke gedetineerden vaker borderline wordt vastgesteld en bij mannen vaker een antisociale persoonlijkheidsstoornis?",
+   "o": [
+    "Door genderbias: impulsief gedrag wordt bij vrouwen sneller als borderline gezien",
+    "Doordat borderline bij mannen biologisch onmogelijk is",
+    "Doordat vrouwen vaker zelf om een borderlinediagnose vragen",
+    "Doordat antisociaal gedrag bij vrouwen niet in de DSM staat"
+   ],
+   "a": 0,
+   "u": "Hetzelfde impulsieve gedrag wordt bij vrouwen sneller aan borderline toegeschreven en bij mannen aan een antisociale persoonlijkheidsstoornis. Die diagnostische vooroordelen kunnen echte verschillen versterken."
+  },
+  {
+   "h": "h11",
+   "q": "Hoeveel procent van de vrouwelijke forensische populatie heeft volgens de cursus ongeveer PTSS?",
+   "o": [
+    "Ongeveer 10%",
+    "Ongeveer 50%",
+    "Ongeveer 30%",
+    "Ongeveer 70%"
+   ],
+   "a": 2,
+   "u": "Ongeveer 30% van de vrouwelijke forensische populatie heeft PTSS, wat hoger ligt dan bij de mannelijke forensische populatie."
+  },
+  {
+   "h": "h11",
+   "q": "Waarom wordt diepgaande traumatherapie bij vrouwelijke forensische patiënten soms uitgesteld tot na het forensische behandelprogramma?",
+   "o": [
+    "Omdat trauma geen invloed heeft op het delictgedrag",
+    "Omdat de restrictieve setting en het gelijktijdige programma de behandeling te belastend kunnen maken",
+    "Omdat traumatherapie in de gevangenis wettelijk verboden is",
+    "Omdat patiënten eerst moeten verslechteren voordat ze kunnen herstellen"
+   ],
+   "a": 1,
+   "u": "Een gesloten instelling is sterk restrictief en er wordt al aan veel problemen tegelijk gewerkt. Intensieve traumatherapie kan dan te belastend worden, waardoor een ambulante setting soms geschikter is."
+  },
+  {
+   "h": "h4",
+   "q": "Wat zegt de cursus over de PCL-R bij vrouwelijke daders?",
+   "o": [
+    "Ze voorspelt geweld bij vrouwen beter dan bij mannen",
+    "Er is algemene consensus over een lagere cut-offscore voor vrouwen",
+    "Ze is bij vrouwen een minder goede voorspeller van gewelddadig gedrag",
+    "Ze mag bij vrouwen niet gebruikt worden voor risicotaxatie"
+   ],
+   "a": 2,
+   "u": "De voorspellende waarde van de PCL-R voor geweld is bij vrouwen beperkter. Over een lagere cut-offscore voor vrouwen bestaat geen consensus."
+  },
+  {
+   "h": "h4",
+   "q": "Wat is de Female Additional Manual (FAM)?",
+   "o": [
+    "Een aanvulling op de HCR-20 met risicofactoren die specifiek relevant zijn voor vrouwen",
+    "Een vrouwelijke versie van de PCL-R met een lagere cut-offscore",
+    "Een behandelprotocol voor zelfbeschadiging bij vrouwen",
+    "Een handleiding voor medicatie tijdens zwangerschap"
+   ],
+   "a": 0,
+   "u": "De FAM wordt als aanvulling op de HCR-20 gebruikt om vrouwspecifieke risicofactoren mee te nemen. Over de toegevoegde waarde bestaat nog discussie."
+  },
+  {
+   "h": "h11",
+   "q": "Welke beschermende factoren tegen geweld noemt de cursus specifiek bij vrouwen?",
+   "o": [
+    "Een hoge PCL-R-score, werkervaring en religie",
+    "Positieve sociale relaties, goede copingvaardigheden en intelligentie",
+    "Een lange detentie, medicatie en een strikt regime",
+    "Jonge leeftijd, moederschap en een open regime"
+   ],
+   "a": 1,
+   "u": "Bij vrouwen zijn vooral positieve sociale relaties, goede copingvaardigheden en intelligentie belangrijke beschermende factoren."
+  },
+  {
+   "h": "h11",
+   "q": "Wat houdt relationele veiligheid in, tegenover statische veiligheid?",
+   "o": [
+    "Veiligheid garanderen door strengere regels en meer controle",
+    "Patiënten volledig vrijlaten zonder afspraken",
+    "Samen met de patiënt zoeken naar manieren om veiligheid te waarborgen",
+    "De veiligheid overlaten aan medepatienten op de afdeling"
+   ],
+   "a": 2,
+   "u": "Statische veiligheid steunt op regels, beperkingen en controle. Bij relationele veiligheid zoeken behandelaars samen met de patiënt naar manieren om veiligheid te waarborgen."
+  },
+  {
+   "h": "h11",
+   "q": "Een vrouwelijke patiënt mag zelf kiezen of ze make-up gebruikt of een hoofddoek draagt. Welke pijler van relationele veiligheid is dit?",
+   "o": [
+    "Betrouwbaarheid",
+    "Samenwerking",
+    "Empowerment",
+    "Keuzevrijheid"
+   ],
+   "a": 3,
+   "u": "Keuzevrijheid gaat over patiënten in een gedwongen opname zoveel mogelijk autonomie geven, bijvoorbeeld over kleding, make-up of een hoofddoek."
+  },
+  {
+   "h": "h6",
+   "q": "Welke uitspraak over het Belgische behandellandschap voor vrouwelijke forensische patiënten klopt?",
+   "o": [
+    "Er is voor hen slechts een voorziening voor beschut wonen, in Bierbeek",
+    "Er bestaan meerdere open regimes voor vrouwelijke gedetineerden",
+    "Er zijn 9 gevangenissen die uitsluitend voor vrouwen bestemd zijn",
+    "High security voor vrouwen wordt aangeboden in Namen en Sint-Truiden"
+   ],
+   "a": 0,
+   "u": "Voor vrouwelijke forensische patiënten bestaat maar een voorziening voor beschut wonen, in Bierbeek. Er is geen open regime, de 9 gevangenissen hebben enkel vrouwenafdelingen en high security zit in FPC Antwerpen en PC Zelzate."
+  },
+  {
+   "h": "h8",
+   "q": "Hoe lang duurt de begeleiding door een mobiel crisisteam maximaal?",
+   "o": [
+    "Maximaal 2 weken",
+    "Maximaal 3 maanden",
+    "Maximaal 6 weken",
+    "Zolang de patiënt het nodig heeft"
+   ],
+   "a": 2,
+   "u": "Mobiele crisisteams bieden tijdelijke, intensieve begeleiding aan huis bij een acute crisis. Die begeleiding duurt maximaal 6 weken, zo nodig met dagelijkse bezoeken."
+  },
+  {
+   "h": "h8",
+   "q": "Wat kenmerkt een dagtherapieprogramma?",
+   "o": [
+    "Patiënten volgen overdag een intensief programma en gaan 's avonds en in het weekend naar huis",
+    "Patiënten verblijven dag en nacht in de instelling met 24 uur toezicht",
+    "Hulpverleners bezoeken de patiënt wekelijks of maandelijks thuis",
+    "Patiënten krijgen kortdurende begeleiding bij een eerstelijnspsycholoog"
+   ],
+   "a": 0,
+   "u": "Dagtherapie is een tussenvorm tussen ambulante en residentiële zorg. Patiënten krijgen overdag intensieve therapie maar hoeven niet te overnachten."
+  },
+  {
+   "h": "h8",
+   "q": "Welke uitspraak over een PAAZ (Psychiatrische Afdeling in een Algemeen Ziekenhuis) klopt?",
+   "o": [
+    "Een PAAZ biedt vooral levenslange woonbegeleiding aan mensen met chronische problemen",
+    "Een eerste psychiatrische opname gebeurt vaak op een PAAZ en is doorgaans relatief kortdurend",
+    "Een PAAZ is uitsluitend bestemd voor geïnterneerden met een hoog beveiligingsniveau",
+    "Een PAAZ is vooral betrokken bij wetenschappelijk onderzoek en behandelingen zoals ECT"
+   ],
+   "a": 1,
+   "u": "Wie voor het eerst opgenomen moet worden, komt vaak op een PAAZ terecht. De behandeling is relatief kort; bij nood aan langere of meer gespecialiseerde zorg volgt doorverwijzing naar een psychiatrisch ziekenhuis."
+  },
+  {
+   "h": "h8",
+   "q": "Wat is het belangrijkste verschil tussen een psychiatrisch verzorgingstehuis (PVT) en een psychiatrisch ziekenhuis?",
+   "o": [
+    "Een PVT is enkel toegankelijk voor patiënten jonger dan 25 jaar",
+    "Een PVT richt zich vooral op acute crisisopvang aan huis",
+    "Een PVT biedt kortere opnames met meer gespecialiseerde behandelingen",
+    "Een PVT is minder gericht op intensieve behandeling en meer op langdurige ondersteuning en verzorging"
+   ],
+   "a": 3,
+   "u": "Een PVT is bedoeld voor mensen met langdurige problemen die geen intensieve ziekenhuisbehandeling meer nodig hebben maar ook niet zelfstandig kunnen functioneren. De focus ligt op ondersteuning, verzorging en dagelijks functioneren."
+  },
+  {
+   "h": "h8",
+   "q": "Wat is het belangrijkste doel van beschut wonen?",
+   "o": [
+    "Intensieve medische opvolging tijdens een ontwenningsproces",
+    "Mensen met een acute crisis thuis opvangen om opname te voorkomen",
+    "Mensen helpen bij hun re-integratie in de samenleving",
+    "Patiënten met ernstige agressie behandelen in een beveiligde eenheid"
+   ],
+   "a": 2,
+   "u": "Beschut wonen is een begeleide woonvorm voor wie niet meer in het ziekenhuis hoeft te verblijven maar nog ondersteuning nodig heeft. Het vormt een overgang naar een zo zelfstandig mogelijk leven."
+  },
+  {
+   "h": "h8",
+   "q": "Waarom vormt de moeilijke doorstroom een knelpunt in de Vlaamse psychiatrische zorg?",
+   "o": [
+    "Patiënten blijven langer opgenomen dan nodig omdat vervolgzorg ontbreekt, wat de wachtlijsten verlengt",
+    "Patiënten worden te snel ontslagen omdat ziekenhuizen bedden willen vrijmaken",
+    "Patiënten mogen enkel hulp zoeken bij voorzieningen buiten hun eigen regio",
+    "Patiënten moeten eerst langs een kruispunt voor ze ambulante zorg krijgen"
+   ],
+   "a": 0,
+   "u": "Omdat ook de ambulante zorg overbelast is, krijgen patiënten na opname niet altijd meteen vervolgzorg. Ze blijven dan langer opgenomen, waardoor nieuwe patiënten langer moeten wachten."
+  },
+  {
+   "h": "h8",
+   "q": "Hoe werken mobiele teams voor zorgmijders?",
+   "o": [
+    "Ze leggen een gedwongen opname op wanneer iemand hulp weigert",
+    "Ze bouwen via huisbezoeken geleidelijk een vertrouwensrelatie op om de persoon te motiveren voor behandeling",
+    "Ze verwijzen de persoon onmiddellijk door naar een psychiatrisch verzorgingstehuis",
+    "Ze bieden maximaal 6 weken dagelijkse crisisbegeleiding aan huis"
+   ],
+   "a": 1,
+   "u": "Zorgmijders vermijden of weigeren hulp, vaak door weinig vertrouwen. Het team probeert via thuisbezoeken vertrouwen op te bouwen, met een eerste positieve ervaring met hulpverlening als belangrijk doel."
+  },
+  {
+   "h": "h6",
+   "q": "Waar richt het behoefteprincipe (Need) van het RNR-model zich op?",
+   "o": [
+    "Op het afstemmen van de behandeling op de cognitieve mogelijkheden van de patiënt",
+    "Op het afstemmen van de intensiteit van de behandeling op het risico op herval",
+    "Op vaste, onveranderbare factoren zoals een eerdere criminele voorgeschiedenis",
+    "Op criminogene noden: veranderbare factoren die samenhangen met crimineel gedrag"
+   ],
+   "a": 3,
+   "u": "Het behoefteprincipe stelt dat de behandeling zich richt op criminogene noden. Dat zijn veranderbare factoren zoals middelenmisbruik, impulsiviteit en antisociale denkpatronen."
+  },
+  {
+   "h": "h6",
+   "q": "Hoe verschilt de rol van de psychosociale dienst (PSD) van die van de zorgpsychiater in de gevangenis?",
+   "o": [
+    "De PSD schrijft medicatie voor, de zorgpsychiater adviseert justitie over strafuitvoering",
+    "De PSD heeft een beoordelende en adviserende functie, de zorgpsychiater een therapeutische functie",
+    "Beide hebben een therapeutische functie en wisselen vrij alle patiëntinformatie uit",
+    "De PSD biedt laagdrempelige hulp vanuit het CAW, de zorgpsychiater maakt risico-inschattingen"
+   ],
+   "a": 1,
+   "u": "De PSD beoordeelt gedetineerden en schat risico's in om justitie te adviseren. De zorgpsychiater behandelt en is gebonden aan het medisch beroepsgeheim, daarom functioneren beide gescheiden."
+  },
+  {
+   "h": "h6",
+   "q": "Wat is de kamer voor de bescherming van de maatschappij (KBM)?",
+   "o": [
+    "Een afdeling binnen de gevangenis waar geïnterneerden verblijven",
+    "Een dienst die gedetineerden met een drugsproblematiek begeleidt",
+    "Een kamer binnen de strafuitvoeringsrechtbank die bevoegd is voor beslissingen over internering",
+    "Een team van justitieassistenten dat gerechtelijke voorwaarden controleert"
+   ],
+   "a": 2,
+   "u": "De KBM mag niet verward worden met de SURB zelf. Ze maakt deel uit van de strafuitvoeringsrechtbank en beslist over de uitvoering van interneringsmaatregelen."
+  },
+  {
+   "h": "h6",
+   "q": "Waarop richt het Tandem-project zich?",
+   "o": [
+    "Op de overgang tussen de gevangenis en de reguliere verslavingszorg",
+    "Op het creëren van drugsvrije afdelingen binnen de gevangenis",
+    "Op de risico-inschatting van plegers van zedenfeiten",
+    "Op herstelgerichte gesprekken tussen slachtoffers en daders"
+   ],
+   "a": 0,
+   "u": "Het Tandem-project laat gedetineerden met verslavingsproblemen kennismaken met de hulpverlening buiten de gevangenis. Zo wil het de continuïteit van de verslavingszorg na vrijlating bevorderen."
+  },
+  {
+   "h": "h6",
+   "q": "Welke patiënten worden volgens de bron regelmatig geweigerd door instellingen met een lager beveiligingsniveau, waardoor ze langer in een FPC blijven?",
+   "o": [
+    "Patiënten met een verstandelijke beperking",
+    "Vrouwelijke geïnterneerden",
+    "Patiënten met een eetstoornis",
+    "Patiënten met een hoge psychopathiescore"
+   ],
+   "a": 3,
+   "u": "Instellingen met een lager beveiligingsniveau kiezen zelf wie ze opnemen. Vooral patiënten met een hoge psychopathiescore worden geweigerd, wat de doorstroom uit de FPC's bemoeilijkt."
+  },
+  {
+   "h": "h6",
+   "q": "Voor wie zijn forensische mobiele teams bedoeld?",
+   "o": [
+    "Voor iedereen die een strafbaar feit heeft gepleegd en psychische problemen heeft",
+    "Uitsluitend voor geïnterneerden, die ze begeleiden op hun verblijfplaats",
+    "Uitsluitend voor gedetineerden die nog in de gevangenis verblijven",
+    "Voor zorgmijders zonder gerechtelijk statuut in de eigen regio"
+   ],
+   "a": 1,
+   "u": "Forensische mobiele teams richten zich alleen op geïnterneerden en niet op wie enkel veroordeeld is. Ze komen naar de verblijfplaats van de patiënt en hebben een ruimer mandaat dan reguliere mobiele teams."
+  },
+  {
+   "h": "h6",
+   "q": "Welke rol spelen voorzieningen zoals Amanis, Itinera en Limes binnen het forensische zorglandschap?",
+   "o": [
+    "Ze zijn forensisch psychiatrische centra met een hoog beveiligingsniveau",
+    "Ze bieden ambulante daderhulp als alternatieve maatregel vanuit het CAW",
+    "Ze bieden aangepaste begeleiding aan geïnterneerden met een verstandelijke beperking",
+    "Ze zijn intensieve behandeleenheden voor patiënten met psychotische stoornissen"
+   ],
+   "a": 2,
+   "u": "Deze voorzieningen worden ondersteund door het VAPH en richten zich op geïnterneerden met een verstandelijke beperking. Bij Amanis kan het zelfs om levenslange woonbegeleiding gaan."
   }
  ],
  "hacks": [
