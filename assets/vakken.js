@@ -32,7 +32,7 @@
     { id: 'pers', jaar: '2ba', naam: 'Persoonlijkheidspsychologie', tekst: '73 oefenvragen over 8 hoofdstukken, met uitleg.', v2: true },
     { id: 'thg', jaar: '2ba', naam: 'Theoretische en historische grondslagen van de psychologie', tekst: '177 oefenvragen over 5 hoofdstukken, met uitleg.', v2: true },
     { id: 'cross', jaar: '2ba', naam: 'Cross-cultural psychology', tekst: '35 oefenvragen over 5 hoofdstukken, met uitleg.', v2: true },
-    { id: 'stat3', jaar: '2ba', naam: 'Statistiek III: univariate data-analyse', tekst: '54 conceptvragen: welke toets wanneer, met uitleg.', v2: true },
+    { id: 'stat3', jaar: '2ba', naam: 'Statistiek III: univariate data-analyse', tekst: '152 oefenvragen over 7 hoofdstukken, met uitleg.', v2: true },
     { id: 'ao', jaar: '2ba', naam: 'Arbeids- en organisatiepsychologie', tekst: '45 oefenvragen over 4 hoofdstukken, met uitleg.', v2: true },
     { id: 'ortho', jaar: '2ba', naam: 'Inleiding tot de orthopedagogiek', tekst: '118 examenvragen, met antwoorden.', v2: true },
     { id: 'biologische2', jaar: '2ba', naam: 'Biologische psychologie II: functies', tekst: '80 oefenvragen over 6 hoofdstukken, met uitleg.', v2: true },
