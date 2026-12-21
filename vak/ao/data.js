@@ -562,6 +562,666 @@ window.BES_VAK = {
    ],
    "a": 1,
    "u": "De LMX- of role-making theorie beschrijft geen aparte stijlen; de leiderschapsstijl wordt bepaald door het individu waarmee de chef geconfronteerd wordt, met unieke relaties per medewerker."
+  },
+  {
+   "h": "h1",
+   "q": "Wie wordt beschouwd als de grondlegger van het 'scientific management', de benadering die later naar hem genoemd werd?",
+   "o": [
+    "Elton Mayo",
+    "Henri Fayol",
+    "Frederick W. Taylor",
+    "Henry Ford"
+   ],
+   "a": 2,
+   "u": "Frederick W. Taylor ontwikkelde begin 20e eeuw het scientific management, dat daarom ook taylorisme heet. Mayo hoort bij de Human Relations-beweging."
+  },
+  {
+   "h": "h1",
+   "q": "In welke onderneming vonden de bekende studies plaats waaraan het Hawthorne-effect zijn naam ontleent?",
+   "o": [
+    "In de Hawthorne-fabriek van Western Electric bij Chicago",
+    "In de autofabriek van Ford in Detroit",
+    "In de staalfabriek van Bethlehem Steel",
+    "In een Brits kolenmijnbedrijf na de Tweede Wereldoorlog"
+   ],
+   "a": 0,
+   "u": "De Hawthorne-studies werden in de jaren 1920 en 1930 uitgevoerd in de Hawthorne Works van Western Electric bij Chicago. Bethlehem Steel is bekend van de experimenten van Taylor."
+  },
+  {
+   "h": "h1",
+   "q": "Welke onderzoeker wordt het sterkst geassocieerd met de Hawthorne-studies en het ontstaan van de Human Relations-beweging?",
+   "o": [
+    "Frederick W. Taylor",
+    "Frank Gilbreth",
+    "Abraham Maslow",
+    "Elton Mayo"
+   ],
+   "a": 3,
+   "u": "Elton Mayo speelde een centrale rol bij de interpretatie van de Hawthorne-studies. Zijn werk legde de basis voor de Human Relations-beweging en het beeld van de sociale mens."
+  },
+  {
+   "h": "h1",
+   "q": "Een productieleider deelt het werk op in kleine, vaste stappen, meet met een stopwatch de snelste werkwijze en betaalt per afgewerkt stuk. Welke benadering past hier het best bij?",
+   "o": [
+    "De Human Relations-benadering",
+    "Het taylorisme",
+    "De ergonomie",
+    "De visie van de sociale mens"
+   ],
+   "a": 1,
+   "u": "Standaardisering, tijdmetingen en stukloon zijn typisch voor het taylorisme. De werknemer wordt gezien als iemand die vooral door geld gemotiveerd wordt."
+  },
+  {
+   "h": "h1",
+   "q": "Na klachten over rugpijn laat een kantoor de hoogte van stoelen en bureaus aanpassen en de schermen op ooghoogte zetten. Binnen welk domein valt deze aanpak?",
+   "o": [
+    "Time and motion studies",
+    "De Human Relations-beweging",
+    "Ergonomie",
+    "Het Hawthorne-onderzoek"
+   ],
+   "a": 2,
+   "u": "Ergonomie past het werk en de werkomgeving aan aan de mogelijkheden van de werknemer. Een aangepaste werkplek tegen fysieke klachten is daar een typisch voorbeeld van."
+  },
+  {
+   "h": "h1",
+   "q": "Een onderzoeker test een nieuwe training en ziet dat de deelnemers beter presteren. Hoe kan hij best nagaan of dat niet gewoon komt doordat de groep extra aandacht kreeg?",
+   "o": [
+    "Een controlegroep opnemen die evenveel aandacht krijgt, maar niet de training",
+    "De training langer laten duren zodat het effect groter wordt",
+    "Alleen de beste presteerders na de training opnieuw meten",
+    "De deelnemers achteraf vragen of de training hen geholpen heeft"
+   ],
+   "a": 0,
+   "u": "Het Hawthorne-effect werkt zoals een placebo: aandacht alleen kan al gedrag veranderen. Een controlegroep met evenveel aandacht maakt het mogelijk het echte effect van de training te scheiden van dat aandachtseffect."
+  },
+  {
+   "h": "h1",
+   "q": "Welke taakverdeling tussen leiding en uitvoerders hoort typisch bij het taylorisme?",
+   "o": [
+    "Werknemers plannen zelf hun werk en de leiding grijpt alleen in bij problemen",
+    "Leiding en werknemers beslissen samen in overleg over de werkmethode",
+    "De werkgroep bepaalt zelf welke normen voor productie gelden",
+    "De leiding plant en ontwerpt het werk, de werknemers voeren het enkel uit"
+   ],
+   "a": 3,
+   "u": "Taylor scheidde het denkwerk van het uitvoerende werk. Het management bepaalt de beste werkmethode, de arbeider voert die zo efficiënt mogelijk uit."
+  },
+  {
+   "h": "h1",
+   "q": "In een ploeg houden werknemers hun productie bewust op een onderling afgesproken niveau, ook al zouden ze met meer stuks meer verdienen. Welk inzicht illustreert dit vooral?",
+   "o": [
+    "Dat werknemers vooral reageren op de fysieke inrichting van de werkplek",
+    "Dat stukloon de sterkste prikkel is om productie te verhogen",
+    "Dat informele groepsnormen het gedrag sterker kunnen sturen dan financiële beloningen",
+    "Dat repetitief werk vanzelf tot een hogere productie leidt"
+   ],
+   "a": 2,
+   "u": "Dit klassieke resultaat uit de Hawthorne-studies toont dat de sociale groep eigen normen oplegt. Het past bij de visie van de sociale mens en weerlegt het beeld van de puur economische mens."
+  },
+  {
+   "h": "h1",
+   "q": "Met welke onderzoekers worden bewegingsstudies (motion studies), een onderdeel van time and motion studies, vooral geassocieerd?",
+   "o": [
+    "Frank en Lillian Gilbreth",
+    "Elton Mayo en Fritz Roethlisberger",
+    "Abraham Maslow en Clayton Alderfer",
+    "Edwin Locke en Gary Latham"
+   ],
+   "a": 0,
+   "u": "Frank en Lillian Gilbreth analyseerden de bewegingen bij werktaken om overbodige handelingen te schrappen. Hun werk sluit aan bij de tayloristische focus op efficiëntie."
+  },
+  {
+   "h": "h1",
+   "q": "Welke van de volgende factoren wordt in de cursus als een externe factor beschouwd?",
+   "o": [
+    "Erkenning van het individu",
+    "Sociale behoeften",
+    "Werktevredenheid",
+    "De belichting in de werkplaats"
+   ],
+   "a": 3,
+   "u": "Externe factoren zijn prikkels van buitenaf, zoals geld, beloningen of de belichting. Erkenning, sociale behoeften en werktevredenheid zijn interne factoren."
+  },
+  {
+   "h": "h1",
+   "q": "Wat is het kernverschil tussen ergonomie en het taylorisme in hoe mens en werk op elkaar worden afgestemd?",
+   "o": [
+    "Ergonomie zoekt de snelste werkmethode, het taylorisme de meest comfortabele",
+    "Ergonomie past het werk aan de mens aan, het taylorisme laat de mens zich voegen naar een vaste, efficiënte werkmethode",
+    "Ergonomie legt de nadruk op sociale behoeften, het taylorisme op fysieke werkomstandigheden",
+    "Ergonomie gebruikt vooral geld als motivator, het taylorisme vooral erkenning"
+   ],
+   "a": 1,
+   "u": "Ergonomie vertrekt van de mogelijkheden van de werknemer en past de werkomgeving daaraan aan. Het taylorisme legt de beste werkwijze vast en verwacht dat de werknemer die volgt."
+  },
+  {
+   "h": "h2",
+   "q": "Van welke auteur komt het onderscheid tussen instrumentele en terminale waarden, dat hij uitwerkte in een bekende waardenvragenlijst?",
+   "o": [
+    "Schwartz",
+    "Hofstede",
+    "Rokeach",
+    "Holland"
+   ],
+   "a": 2,
+   "u": "Rokeach ontwikkelde de Rokeach Value Survey, met een lijst terminale waarden (einddoelen) en een lijst instrumentele waarden (manieren om die doelen te bereiken). Schwartz werkte later een circulair waardenmodel uit."
+  },
+  {
+   "h": "h2",
+   "q": "Een werknemer zegt: 'Ik ben van plan om volgende maand mijn ontslag in te dienen.' Welke attitudecomponent komt hier het duidelijkst naar voren?",
+   "o": [
+    "De cognitieve component",
+    "De conatieve component",
+    "De affectieve component",
+    "De normatieve component"
+   ],
+   "a": 1,
+   "u": "De conatieve component gaat over de gedragsintentie of de neiging om op een bepaalde manier te handelen. De cognitieve component gaat over kennis en overtuigingen, de affectieve over gevoelens."
+  },
+  {
+   "h": "h2",
+   "q": "Een werknemer schrijft zich niet in voor een vrijwillige opleiding, omdat zijn collega's en leidinggevende zulke opleidingen tijdverspilling vinden. Welke factor uit de Theory of planned behaviour speelt hier vooral?",
+   "o": [
+    "De waargenomen gedragscontrole",
+    "De attitude ten opzichte van het gedrag",
+    "De subjectieve norm",
+    "De cognitieve dissonantie"
+   ],
+   "a": 2,
+   "u": "De subjectieve norm is de waargenomen sociale druk van belangrijke anderen om het gedrag wel of niet te stellen. Hier bepaalt de mening van collega's en de chef zijn keuze."
+  },
+  {
+   "h": "h2",
+   "q": "Wat is volgens de Theory of planned behaviour van Ajzen de meest directe voorspeller van gedrag?",
+   "o": [
+    "De intentie om het gedrag te stellen",
+    "De persoonlijkheidstrekken van de persoon",
+    "De terminale waarden van de persoon",
+    "Het cohorte waartoe de persoon behoort"
+   ],
+   "a": 0,
+   "u": "In het model van Ajzen beïnvloeden attitude, subjectieve norm en waargenomen gedragscontrole samen de intentie. Die intentie is de directe voorspeller van het gedrag."
+  },
+  {
+   "h": "h2",
+   "q": "Welke zes types onderscheidt Holland in zijn theorie van de beroepspersoonlijkheid?",
+   "o": [
+    "Openheid, consciëntieusheid, extraversie, altruïsme, neuroticisme en ambitie",
+    "Realistisch, onderzoekend, artistiek, sociaal, ondernemend en conventioneel",
+    "Rationeel, sociaal, emotioneel, creatief, analytisch en praktisch",
+    "Zelfbewust, zelfsturend, sociaal, empathisch, ondernemend en conventioneel"
+   ],
+   "a": 1,
+   "u": "Holland gebruikt het RIASEC-model: realistisch, onderzoekend, artistiek, sociaal, ondernemend en conventioneel. De eerste optie lijkt op de Big Five, maar dat is een ander model."
+  },
+  {
+   "h": "h2",
+   "q": "Een medewerker werkt het liefst met duidelijke procedures, ordent graag gegevens en houdt van nauwkeurig administratief werk. Bij welk type van Holland past dit het best?",
+   "o": [
+    "Artistiek",
+    "Ondernemend",
+    "Onderzoekend",
+    "Conventioneel"
+   ],
+   "a": 3,
+   "u": "Het conventionele type houdt van structuur, regels en geordend werken met gegevens. Volgens Holland is deze persoon het meest tevreden in een job met zo'n inhoud."
+  },
+  {
+   "h": "h2",
+   "q": "Holland stelt zijn zes types voor in een zeshoek. Wat geeft die zeshoek weer?",
+   "o": [
+    "De volgorde waarin iemand de types doorloopt tijdens zijn loopbaan",
+    "Welke types het hoogst scoren op emotionele intelligentie",
+    "Hoe sterk de types op elkaar lijken: aangrenzende types zijn verwant, tegenoverliggende verschillen het meest",
+    "Welke types het best samenwerken in een team met sterke groepscohesie"
+   ],
+   "a": 2,
+   "u": "In de zeshoek van Holland liggen types die op elkaar lijken naast elkaar. Types die tegenover elkaar liggen, zoals artistiek en conventioneel, verschillen het sterkst."
+  },
+  {
+   "h": "h2",
+   "q": "Een teamleider merkt tijdens een vergadering meteen dat twee collega's gespannen zijn, ook al zeggen ze niets. Welke dimensie van emotionele intelligentie volgens Goleman toont hij hier vooral?",
+   "o": [
+    "Sociaal bewustzijn",
+    "Zelfmanagement",
+    "Zelfbewustzijn",
+    "Relatiemanagement"
+   ],
+   "a": 0,
+   "u": "Sociaal bewustzijn gaat over het aanvoelen van de emoties van anderen, zoals empathie. Relatiemanagement is de volgende stap: die kennis gebruiken om relaties goed te sturen."
+  },
+  {
+   "h": "h2",
+   "q": "Een werknemer verklaart zijn slechte prestatie door een zeldzame computerpanne waar hij niets aan kon doen. Hoe scoort die verklaring op de dimensies van de attributietheorie?",
+   "o": [
+    "Intern, stabiel en controleerbaar",
+    "Extern, instabiel en niet controleerbaar",
+    "Extern, stabiel en controleerbaar",
+    "Intern, instabiel en niet controleerbaar"
+   ],
+   "a": 1,
+   "u": "De oorzaak ligt buiten de persoon (extern), komt zelden voor (instabiel) en hij had er geen invloed op (niet controleerbaar)."
+  },
+  {
+   "h": "h2",
+   "q": "Wat houdt de fundamentele attributiefout in?",
+   "o": [
+    "De neiging om eigen successen aan geluk toe te schrijven",
+    "De neiging om in groep risicovollere beslissingen te nemen",
+    "De neiging om één kenmerk te laten doorwegen in het hele oordeel over iemand",
+    "De neiging om bij het gedrag van anderen interne oorzaken te overschatten en situationele factoren te onderschatten"
+   ],
+   "a": 3,
+   "u": "Bij de fundamentele attributiefout verklaren we het gedrag van anderen te snel vanuit hun persoon en houden we te weinig rekening met de situatie. Het laten doorwegen van één kenmerk is het halo-effect."
+  },
+  {
+   "h": "h2",
+   "q": "Een verkoper zegt na een goed kwartaal dat dit aan zijn talent ligt, maar na een slecht kwartaal dat de markt tegenzat. Welke vertekening is dit?",
+   "o": [
+    "Self-serving bias",
+    "Halo-effect",
+    "Groupshift",
+    "Cohorte-effect"
+   ],
+   "a": 0,
+   "u": "Bij de self-serving bias schrijven we successen toe aan interne oorzaken en mislukkingen aan externe oorzaken. Zo beschermen we ons zelfbeeld."
+  },
+  {
+   "h": "h2",
+   "q": "In een directieteam durft niemand kritiek te geven op een plan, waarschuwingen worden weggewuifd en iedereen gaat ervan uit dat de anderen akkoord zijn. Welk groepsfenomeen is hier aan de gang?",
+   "o": [
+    "Groupshift",
+    "Social loafing",
+    "Groupthink",
+    "Relationele demografie"
+   ],
+   "a": 2,
+   "u": "Bij groupthink streeft de groep naar unanimiteit door blind vertrouwen in de groep, waardoor kritische ideeën onderdrukt worden. Bij groupshift gaat het om extremere of risicovollere beslissingen in groep."
+  },
+  {
+   "h": "h2",
+   "q": "Een medewerker is in teamvergaderingen telkens dominant, maar tegenover klanten telkens terughoudend, steeds in hetzelfde patroon. Welk persoonlijkheidsmodel verklaart zo'n stabiel 'als-dan'-patroon het best?",
+   "o": [
+    "De beroepspersoonlijkheid van Holland",
+    "De ideografische benadering zonder vergelijking",
+    "De theory of planned behaviour",
+    "Het cognitief-affectief persoonlijkheidssysteem (CAPS)"
+   ],
+   "a": 3,
+   "u": "CAPS (Mischel) verklaart dat gedrag per situatie kan verschillen, maar dat het patroon per situatie wel stabiel blijft over de tijd. Zo combineert het individuele verschillen met stabiliteit."
+  },
+  {
+   "h": "h3",
+   "q": "Een bediende klaagt over een te laag loon en een slecht geregelde kantoorruimte. Hoe worden deze zaken in de tweefactorentheorie van Herzberg ingedeeld?",
+   "o": [
+    "Als motivatoren, omdat ze rechtstreeks tot hogere prestaties aanzetten",
+    "Als hygiënefactoren of dissatisfiers, die vooral ontevredenheid veroorzaken als ze tekortschieten",
+    "Als groeibehoeften uit de ERG-theorie, die pas spelen als de basis vervuld is",
+    "Als intrinsieke factoren, omdat ze met de inhoud van het werk zelf te maken hebben"
+   ],
+   "a": 1,
+   "u": "Loon en werkomstandigheden horen bij de context van het werk en zijn bij Herzberg hygiënefactoren (dissatisfiers). Tekortkomingen geven ontevredenheid, maar verbeteringen maken iemand niet echt gemotiveerd."
+  },
+  {
+   "h": "h3",
+   "q": "Een medewerker krijgt al jaren geen kans om door te groeien en gaat zich daarom steeds meer richten op zijn contacten met collega's. Welk principe uit de ERG-theorie van Alderfer past hierbij?",
+   "o": [
+    "Het satisfactie-progressieprincipe",
+    "Het additiviteitsprincipe",
+    "Het frustratie-regressieprincipe",
+    "Het discrepantieprincipe"
+   ],
+   "a": 2,
+   "u": "Volgens Alderfer kan iemand bij frustratie van een hogere behoefte (growth) terugvallen op een lagere behoefte (relatedness). Dat heet frustratie-regressie, iets wat de klassieke behoeftehiërarchie niet voorzag."
+  },
+  {
+   "h": "h3",
+   "q": "Welk soort taak verkiest iemand met een sterke need for achievement volgens McClelland het liefst?",
+   "o": [
+    "Een taak waarbij hij invloed en controle over anderen kan uitoefenen",
+    "Een zeer gemakkelijke taak waarbij succes zo goed als zeker is",
+    "Een taak waarbij vooral goede relaties met de groep centraal staan",
+    "Een matig moeilijke taak met persoonlijke verantwoordelijkheid en snelle feedback"
+   ],
+   "a": 3,
+   "u": "Mensen met een hoge nAch zoeken uitdagende maar haalbare taken waarbij het resultaat van hun eigen inzet afhangt en waarover ze feedback krijgen. Invloed op anderen hoort bij nPow, goede relaties bij nAff."
+  },
+  {
+   "h": "h3",
+   "q": "Een verkoper weet dat hij met extra inzet zijn target haalt en dat daar zeker een bonus op volgt, maar die bonus laat hem volledig koud. Wat voorspelt de verwachtingstheorie van Vroom?",
+   "o": [
+    "Een hoge motivatie, omdat expectancy en instrumentaliteit allebei hoog zijn",
+    "Een lage motivatie, omdat de componenten vermenigvuldigd worden en de valentie bijna nul is",
+    "Een gemiddelde motivatie, omdat de drie componenten bij elkaar opgeteld worden",
+    "Een hoge motivatie, omdat valentie in het model geen rol speelt bij geldelijke beloningen"
+   ],
+   "a": 1,
+   "u": "Bij Vroom is motivatie het product van expectancy, instrumentaliteit en valentie. Is één component (bijna) nul, dan is de totale motivatie ook (bijna) nul."
+  },
+  {
+   "h": "h3",
+   "q": "Een werknemer gelooft dat hij, hoe hard hij ook werkt, de vereiste kwaliteitsnorm toch niet kan halen. Welke component uit de verwachtingstheorie van Vroom is hier laag?",
+   "o": [
+    "Expectancy",
+    "Instrumentaliteit",
+    "Valentie",
+    "Equity"
+   ],
+   "a": 0,
+   "u": "Expectancy is de verwachte relatie tussen inspanning en prestatie. Wie denkt dat extra inzet niet tot de gewenste prestatie leidt, heeft een lage expectancy."
+  },
+  {
+   "h": "h3",
+   "q": "Een medewerkster ontdekt dat een collega met dezelfde taken en ervaring merkelijk meer verdient. Welke reactie past volgens de billijkheidstheorie van Adams bij deze ervaren onderbetaling?",
+   "o": [
+    "Ze gaat harder werken om haar achterstand op de collega goed te maken",
+    "Ze verhoogt haar verwachtingen over de eigen opbrengsten",
+    "Ze vermindert haar eigen inspanning of input om het evenwicht te herstellen",
+    "Ze gaat zich met niemand meer vergelijken, omdat vergelijken volgens Adams geen rol speelt"
+   ],
+   "a": 2,
+   "u": "Onbillijkheid geeft spanning die iemand wil wegwerken. Bij onderbetaling kan dat door de eigen input te verlagen, een hogere output te eisen, de referentiepersoon te wijzigen of de situatie te verlaten."
+  },
+  {
+   "h": "h3",
+   "q": "Een leidinggevende deelt een negatieve beoordeling mee via een kort, bot mailtje zonder uitleg, hoewel de procedure zelf correct gevolgd werd. Welke vorm van organizational justice komt hier vooral in het gedrang?",
+   "o": [
+    "Distributieve rechtvaardigheid",
+    "Procedurele rechtvaardigheid",
+    "Interactionele rechtvaardigheid",
+    "Retributieve rechtvaardigheid"
+   ],
+   "a": 2,
+   "u": "Interactionele rechtvaardigheid gaat over de ervaren eerlijkheid van het gedrag en de communicatie van de beslisser, zoals respect en uitleg. De procedure klopte hier wel, de manier van omgaan niet."
+  },
+  {
+   "h": "h3",
+   "q": "Binnen OB-Mod laat een chef de saaie wekelijkse controle vallen voor medewerkers die hun rapporten op tijd indienen, waardoor tijdig indienen vaker voorkomt. Welk principe uit de operante conditionering is dit?",
+   "o": [
+    "Positieve bekrachtiging",
+    "Negatieve bekrachtiging",
+    "Straf",
+    "Extinctie"
+   ],
+   "a": 1,
+   "u": "Bij negatieve bekrachtiging wordt een onaangename prikkel weggenomen, waardoor het gewenste gedrag toeneemt. Bij positieve bekrachtiging wordt er net iets aangenaams toegevoegd."
+  },
+  {
+   "h": "h3",
+   "q": "Welke vorm van extrinsieke motivatie is volgens de self-determination theory het meest autonoom?",
+   "o": [
+    "External regulation",
+    "Introjected regulation",
+    "Identified regulation",
+    "Integrated regulation"
+   ],
+   "a": 3,
+   "u": "Op het ZDT-continuüm loopt extrinsieke motivatie van extern en introjectie (gecontroleerd) naar identificatie en integratie (autonoom). Bij integratie is het gedrag volledig in overeenstemming met de eigen waarden en identiteit."
+  },
+  {
+   "h": "h3",
+   "q": "Een teamleider laat een medewerker zelf kiezen in welke volgorde en op welke manier hij een project aanpakt. Welke basisbehoefte uit de ZDT wordt daarmee vooral ondersteund?",
+   "o": [
+    "Autonomie",
+    "Competentie",
+    "Verbondenheid",
+    "Need for power"
+   ],
+   "a": 0,
+   "u": "Autonomie is de behoefte om zelf keuzes te maken en de eigen handelingen als zelfgekozen te ervaren. Competentie gaat over je bekwaam voelen, verbondenheid over goede relaties met anderen."
+  },
+  {
+   "h": "h3",
+   "q": "Een programmeur schrijft graag code in zijn vrije tijd. Zijn bedrijf begint hem per afgewerkte module te betalen, en daarna verliest hij zijn plezier in het programmeren. Hoe verklaart de ZDT dit?",
+   "o": [
+    "Intrinsieke en extrinsieke motivatie tellen gewoon op, dus hij zou net meer gemotiveerd moeten zijn",
+    "Een gecontroleerde extrinsieke beloning kan de ervaren autonomie verminderen en zo de intrinsieke motivatie ondermijnen",
+    "Zijn competentiebehoefte is volledig vervuld, waardoor hij geen motivatie meer nodig heeft",
+    "Hij ervaart een hoge discrepantie tussen verwachte en feitelijke opbrengsten"
+   ],
+   "a": 1,
+   "u": "Dit ondermijningseffect toont waarom de ZDT de additiviteitstheorie verwerpt. Een beloning die als controlerend ervaren wordt, verschuift de oorzaak van het gedrag naar buiten en verlaagt de intrinsieke motivatie."
+  },
+  {
+   "h": "h3",
+   "q": "Welke bron van self-efficacy geldt volgens Bandura als de sterkste?",
+   "o": [
+    "Verbale overtuiging door een leidinggevende",
+    "Het observeren van een collega die de taak goed uitvoert",
+    "De eigen fysiologische toestand, zoals rustig blijven onder druk",
+    "Eigen succeservaringen met de taak (mastery experiences)"
+   ],
+   "a": 3,
+   "u": "Bandura noemt eigen succeservaringen de krachtigste bron van self-efficacy, omdat ze het meest overtuigende bewijs geven van wat je kan. Modelleren, verbale overtuiging en fysiologische toestand hebben een zwakker effect."
+  },
+  {
+   "h": "h3",
+   "q": "Via welke mechanismen verhogen doelen volgens de doelstellingtheorie van Locke en Latham de prestatie?",
+   "o": [
+    "Ze richten de aandacht, verhogen de inspanning, verlengen de volharding en zetten aan tot het zoeken van strategieën",
+    "Ze verlagen de verwachtingen van de werknemer, zodat hij minder snel teleurgesteld raakt",
+    "Ze vervangen de nood aan feedback, omdat het doel zelf al voldoende informatie geeft",
+    "Ze werken enkel via de financiële beloning die aan het behalen van het doel gekoppeld is"
+   ],
+   "a": 0,
+   "u": "Doelen sturen de aandacht naar relevante activiteiten, mobiliseren inspanning, verhogen de volharding en stimuleren het zoeken naar taakstrategieën. Feedback blijft daarbij juist belangrijk."
+  },
+  {
+   "h": "h3",
+   "q": "Hoe verhouden de motivatoren van Herzberg zich tot de behoeftehiërarchie van Maslow?",
+   "o": [
+    "Ze sluiten aan bij de fysiologische en veiligheidsbehoeften onderaan de piramide",
+    "Ze hebben geen enkel verband met de behoeften die Maslow beschrijft",
+    "Ze sluiten vooral aan bij de hogere behoeften, zoals waardering en zelfactualisatie",
+    "Ze komen overeen met de sociale behoeften, omdat ze over contact met collega's gaan"
+   ],
+   "a": 2,
+   "u": "Motivatoren zoals erkenning, verantwoordelijkheid en groei passen bij de hogere behoeften van Maslow. Hygiënefactoren zoals loon en werkzekerheid sluiten eerder aan bij de lagere behoeften."
+  },
+  {
+   "h": "h3",
+   "q": "Wat is het belangrijkste verschil tussen de discrepantietheorie en de billijkheidstheorie van Adams?",
+   "o": [
+    "De discrepantietheorie gaat over leiderschap, de billijkheidstheorie over arbeidssatisfactie",
+    "Bij de discrepantietheorie vergelijkt men de opbrengsten met de eigen verwachtingen, bij Adams met de input-outputverhouding van een ander",
+    "De discrepantietheorie werkt enkel met financiële opbrengsten, Adams enkel met erkenning",
+    "Bij de discrepantietheorie speelt vergelijking geen rol, bij Adams vergelijkt men alleen met zichzelf in het verleden"
+   ],
+   "a": 1,
+   "u": "In de discrepantietheorie is het referentiepunt wat men zelf verwachtte. Bij Adams is dat de verhouding tussen input en output van een referentiepersoon, dus een sociale vergelijking."
+  },
+  {
+   "h": "h4",
+   "q": "Uit welk onderzoeksprogramma komen de twee leiderschapsdimensies consideration en initiating structure oorspronkelijk?",
+   "o": [
+    "De Michigan-studies naar productiegerichte afdelingen",
+    "De Hawthorne-experimenten bij Western Electric",
+    "De Ohio State-studies naar leiderschapsgedrag",
+    "De Managerial Grid-trainingen van Blake en Mouton"
+   ],
+   "a": 2,
+   "u": "Consideration en initiating structure zijn de twee gedragsdimensies die uit de Ohio State-studies naar voren kwamen. Ze beschrijven wat een leider doet, niet welke eigenschappen hij heeft."
+  },
+  {
+   "h": "h4",
+   "q": "Wie ontwikkelden de managerial grid?",
+   "o": [
+    "Blake en Mouton",
+    "Hersey en Blanchard",
+    "Graen en Dansereau",
+    "Fiedler en Chemers"
+   ],
+   "a": 0,
+   "u": "De managerial grid werd ontwikkeld door Robert Blake en Jane Mouton. Hersey en Blanchard staan voor situationeel leiderschap, Graen voor LMX."
+  },
+  {
+   "h": "h4",
+   "q": "Een leider scoort op de managerial grid 1,9: weinig aandacht voor productie, maar heel veel aandacht voor mensen. Hoe heet deze stijl?",
+   "o": [
+    "Team management",
+    "Impoverished management",
+    "Middle-of-the-road management",
+    "Country club management"
+   ],
+   "a": 3,
+   "u": "Bij 1,9 (country club management) staat een aangename, vriendelijke sfeer centraal en krijgt de taak weinig aandacht. Team management is 9,9 en impoverished management is 1,1."
+  },
+  {
+   "h": "h4",
+   "q": "Welke positie op de managerial grid beschouwden Blake en Mouton als de meest effectieve stijl?",
+   "o": [
+    "5,5: een evenwicht tussen taak en mensen op een gemiddeld niveau",
+    "9,9: hoge aandacht voor zowel productie als mensen",
+    "9,1: maximale aandacht voor productie, minimale voor mensen",
+    "Geen enkele, want de beste positie hangt af van de situatie"
+   ],
+   "a": 1,
+   "u": "Blake en Mouton zagen team management (9,9) als de ideale stijl. Daarmee is de grid een 'one best way'-benadering, in tegenstelling tot de latere contingentiebenaderingen."
+  },
+  {
+   "h": "h4",
+   "q": "Met welk instrument meet Fiedler de leiderschapsstijl van een leider?",
+   "o": [
+    "De LPC-schaal, waarop de leider zijn minst gewaardeerde collega beoordeelt",
+    "De LBDQ-vragenlijst, waarop medewerkers het gedrag van hun leider scoren",
+    "Een readiness-meting van de groep waaraan de leider leiding geeft",
+    "Een 360-gradenfeedback over de ingroup en outgroup van de leider"
+   ],
+   "a": 0,
+   "u": "Fiedler gebruikt de Least Preferred Co-worker-schaal. Wie die collega toch vrij positief beschrijft (hoge LPC), is eerder relatiegericht; wie hem negatief beschrijft (lage LPC), is eerder taakgericht."
+  },
+  {
+   "h": "h4",
+   "q": "Welke drie factoren bepalen bij Fiedler hoeveel controle een leider over de situatie heeft?",
+   "o": [
+    "Rijpheid, bekwaamheid en bereidheid van de medewerkers",
+    "Taakmotivatie, beloningssysteem en groepsgrootte",
+    "Leider-lid-relaties, taakstructuur en positiemacht",
+    "Ingroup exchange, outgroup exchange en role-making"
+   ],
+   "a": 2,
+   "u": "Situationele controle hangt bij Fiedler af van de kwaliteit van de leider-lid-relaties, de mate waarin de taak gestructureerd is en de formele positiemacht van de leider."
+  },
+  {
+   "h": "h4",
+   "q": "Volgens Fiedler presteren taakgerichte (lage LPC) leiders het best in welke situaties?",
+   "o": [
+    "Enkel in situaties met een gemiddelde controle",
+    "In situaties met zeer veel en met zeer weinig controle",
+    "Enkel wanneer de leider-lid-relaties slecht zijn",
+    "In elke situatie, zolang de taak duidelijk is"
+   ],
+   "a": 1,
+   "u": "Taakgerichte leiders doen het volgens Fiedler het best in zeer gunstige en zeer ongunstige situaties. Relatiegerichte leiders scoren beter bij een gemiddelde situationele controle."
+  },
+  {
+   "h": "h4",
+   "q": "Een leider merkt dat zijn stijl niet past bij de situatie van zijn team. Wat raadt de contingentietheorie van Fiedler dan vooral aan?",
+   "o": [
+    "De leider moet zijn stijl aanpassen aan de rijpheid van het team",
+    "De leider moet meer aandacht geven aan zowel taak als mensen",
+    "De leider moet een ingroup vormen met zijn beste medewerkers",
+    "De situatie aanpassen of een leider kiezen die bij de situatie past"
+   ],
+   "a": 3,
+   "u": "Fiedler gaat ervan uit dat de leiderschapsstijl vrij stabiel is. Daarom moet men eerder de situatie veranderen of de leider aan een passende situatie koppelen dan de stijl zelf."
+  },
+  {
+   "h": "h4",
+   "q": "Welk verschil tussen Fiedler en de situationele leiderschapstheorie van Hersey en Blanchard is juist?",
+   "o": [
+    "Bij Fiedler is de stijl vrij vast, bij Hersey en Blanchard wisselt de leider flexibel van stijl",
+    "Bij Fiedler wisselt de leider flexibel van stijl, bij Hersey en Blanchard ligt de stijl vast",
+    "Fiedler gebruikt vier stijlen, Hersey en Blanchard maar twee",
+    "Alleen Hersey en Blanchard houden rekening met de situatie"
+   ],
+   "a": 0,
+   "u": "Fiedler ziet de stijl als een vrij stabiel kenmerk van de leider. Bij Hersey en Blanchard past de leider zijn stijl net aan naargelang hoe klaar de groep is voor de taak."
+  },
+  {
+   "h": "h4",
+   "q": "Welke auteur is het meest verbonden aan de pad-doeltheorie van leiderschap?",
+   "o": [
+    "Fred Fiedler",
+    "Robert House",
+    "Paul Hersey",
+    "George Graen"
+   ],
+   "a": 1,
+   "u": "De pad-doeltheorie werd vooral door Robert House uitgewerkt. Ze bouwt voort op de verwachtingstheorie van Vroom: de leider versterkt de link tussen inspanning, prestatie en beloning."
+  },
+  {
+   "h": "h4",
+   "q": "Nieuwe medewerkers krijgen een onduidelijke, complexe taak en weten niet goed hoe eraan te beginnen. Welke stijl uit de pad-doeltheorie past hier het best?",
+   "o": [
+    "Ondersteunend",
+    "Participatief",
+    "Directief",
+    "Achievement"
+   ],
+   "a": 2,
+   "u": "Bij onervaren medewerkers en een onduidelijke taak helpt een directieve stijl: de leider geeft heldere instructies en plant het werk. Zo wordt het pad naar het doel duidelijk."
+  },
+  {
+   "h": "h4",
+   "q": "Medewerkers voeren een saaie, eentonige maar duidelijke taak uit en raken gefrustreerd. Welke stijl uit de pad-doeltheorie is dan het meest aangewezen?",
+   "o": [
+    "Directief, met extra instructies en strikte opvolging",
+    "Achievement, met hogere en uitdagendere doelen",
+    "Participatief, door hen te laten meebeslissen over de planning",
+    "Ondersteunend, met aandacht voor hun welzijn en behoeften"
+   ],
+   "a": 3,
+   "u": "Bij een duidelijke maar saaie of stresserende taak voegt meer sturing weinig toe. Een ondersteunende stijl compenseert het gebrek aan voldoening uit de taak zelf."
+  },
+  {
+   "h": "h4",
+   "q": "Wie ontwikkelden de situationele leiderschapstheorie met de stijlen telling, selling, participating en delegating?",
+   "o": [
+    "Hersey en Blanchard",
+    "Blake en Mouton",
+    "House en Mitchell",
+    "Fiedler en Garcia"
+   ],
+   "a": 0,
+   "u": "De situationele leiderschapstheorie is van Paul Hersey en Ken Blanchard. De leider kiest zijn stijl op basis van de rijpheid (readiness) van de medewerkers."
+  },
+  {
+   "h": "h4",
+   "q": "Een medewerker is gemotiveerd en wil de taak graag doen, maar mist nog de nodige vaardigheden. Welke stijl past volgens de situationele leiderschapstheorie het best?",
+   "o": [
+    "Telling: korte, duidelijke bevelen zonder uitleg",
+    "Selling: sturen op de taak en tegelijk uitleggen en motiveren",
+    "Participating: weinig sturing, vooral samen beslissen",
+    "Delegating: de verantwoordelijkheid volledig doorgeven"
+   ],
+   "a": 1,
+   "u": "Selling (coaching) combineert veel taakgericht en veel relatiegericht gedrag. Het past bij medewerkers die wel willen maar nog niet kunnen."
+  },
+  {
+   "h": "h4",
+   "q": "Een ervaren medewerker kan de taak perfect aan, maar twijfelt aan zichzelf en mist zelfvertrouwen. Welke stijl raden Hersey en Blanchard dan aan?",
+   "o": [
+    "Telling, omdat hij nood heeft aan strikte instructies",
+    "Selling, omdat hij de taak nog moet leren",
+    "Participating, met weinig sturing op de taak maar veel steun",
+    "Delegating, omdat hij de taak al beheerst"
+   ],
+   "a": 2,
+   "u": "Participating (supporting) betekent weinig taakgericht en veel relatiegericht gedrag. Het past bij medewerkers die bekwaam zijn maar onzeker of minder gemotiveerd."
+  },
+  {
+   "h": "h4",
+   "q": "Wat zijn volgens de LMX-theorie typische gevolgen voor medewerkers die tot de ingroup van hun leidinggevende horen?",
+   "o": [
+    "Ze krijgen minder aandacht, want de leider vertrouwt erop dat ze zelfstandig werken",
+    "Ze worden strikter opgevolgd omdat de leider hogere verwachtingen heeft",
+    "Ze krijgen dezelfde behandeling als de outgroup, enkel met een hoger loon",
+    "Ze krijgen meer vertrouwen en verantwoordelijkheid en zijn doorgaans tevredener"
+   ],
+   "a": 3,
+   "u": "Ingroupleden krijgen meer vertrouwen, aandacht en verantwoordelijkheid. Dat hangt samen met meer arbeidstevredenheid, betere prestaties en minder verloop dan bij de outgroup."
   }
  ],
  "hacks": [
