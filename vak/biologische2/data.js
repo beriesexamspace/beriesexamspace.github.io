@@ -990,6 +990,270 @@ window.BES_VAK = {
    ],
    "a": 1,
    "u": "Cytokines reguleren de immuunrespons, maar glucocorticoïden verstoren dit boodschappersysteem en onderdrukken zo de immuniteit, wat de wondgenezing vertraagt."
+  },
+  {
+   "h": "h6",
+   "q": "Wat is in de biologische psychologie het kenmerk van een stressor?",
+   "o": [
+    "Een prikkel of situatie die de homeostase bedreigt of zo wordt ingeschat en daardoor een stressrespons uitlokt",
+    "Een hormoon van de bijnierschors dat de stressrespons in gang zet",
+    "Een zenuwbaan die de amygdala met het bijniermerg verbindt",
+    "Een toestand van chronische vermoeidheid die ontstaat na langdurige blootstelling aan cortisol"
+   ],
+   "a": 0,
+   "u": "Een stressor is de bedreigende of uitdagende prikkel zelf, fysiek (kou, pijn) of psychologisch (dreiging, onzekerheid). De stressrespons is de reactie van het lichaam daarop, niet de prikkel."
+  },
+  {
+   "h": "h6",
+   "q": "Welke stof geven de preganglionaire sympathische neuronen af op het bijniermerg om de afgifte van adrenaline uit te lokken?",
+   "o": [
+    "Noradrenaline",
+    "Acetylcholine",
+    "Dopamine",
+    "CRH"
+   ],
+   "a": 1,
+   "u": "Het bijniermerg gedraagt zich als een omgebouwd sympathisch ganglion. Preganglionaire neuronen geven acetylcholine af, waarna de chromaffiene cellen adrenaline en noradrenaline in het bloed brengen."
+  },
+  {
+   "h": "h6",
+   "q": "Welk effect hoort bij de snelle sympathische activering tijdens een acute stressrespons?",
+   "o": [
+    "Een vertraagde hartslag en een verhoogde darmbeweeglijkheid",
+    "Een samentrekking van de pupillen en een verhoogde speekselproductie",
+    "Een verhoogde hartslag en bloeddruk, terwijl de spijsvertering wordt afgeremd",
+    "Een daling van de bloedsuikerspiegel om energie te sparen"
+   ],
+   "a": 2,
+   "u": "De sympathische activering bereidt het lichaam voor op actie: hartslag en bloeddruk stijgen, energie komt vrij en processen die niet direct nodig zijn, zoals de spijsvertering, worden onderdrukt."
+  },
+  {
+   "h": "h6",
+   "q": "Hoe bereikt ACTH de bijnierschors?",
+   "o": [
+    "Via zenuwvezels van de hypofyse naar de bijnier",
+    "Via het ruggenmerg en het sympathisch zenuwstelsel",
+    "Via het hersenvocht dat de hypofyse met de bijnier verbindt",
+    "Via de bloedbaan, nadat de hypofysevoorkwab het heeft afgegeven"
+   ],
+   "a": 3,
+   "u": "ACTH is een hormoon dat door de voorkwab van de hypofyse in het bloed wordt afgegeven. Via de bloedbaan bereikt het de bijnierschors, die daarop glucocorticoïden aanmaakt."
+  },
+  {
+   "h": "h6",
+   "q": "Hoe bereikt CRH uit de hypothalamus de hypofysevoorkwab?",
+   "o": [
+    "Via het hypofysaire poortaderstelsel, een klein netwerk van bloedvaten tussen hypothalamus en hypofysevoorkwab",
+    "Via de algemene bloedcirculatie, nadat de hypofyse het heeft afgegeven",
+    "Via de bijnierschors, die CRH aanmaakt en terugstuurt naar de hypothalamus",
+    "Via het ruggenmerg, dat CRH naar de bijnier brengt"
+   ],
+   "a": 0,
+   "u": "CRH wordt in de eminentia mediana afgegeven in het hypofysaire poortaderstelsel. Via die bloedvaten bereikt het rechtstreeks de hypofysevoorkwab, waar het de afgifte van ACTH op gang brengt."
+  },
+  {
+   "h": "h6",
+   "q": "Waarom werkt cortisol als negatieve feedback op de HPA-as?",
+   "o": [
+    "Het stimuleert de hypothalamus om meer CRH te maken, zodat de respons sneller stopt",
+    "Het bindt aan receptoren in o.a. hypothalamus en hypofyse en remt daar de afgifte van CRH en ACTH",
+    "Het breekt ACTH af in de bloedbaan voordat het de bijnierschors bereikt",
+    "Het activeert het parasympathisch zenuwstelsel, dat het bijniermerg uitschakelt"
+   ],
+   "a": 1,
+   "u": "Glucocorticoïden binden op receptoren in hersenen en hypofyse en onderdrukken zo de eigen aanmaakketen. Hierdoor keert het cortisolniveau terug naar het basale niveau."
+  },
+  {
+   "h": "h6",
+   "q": "Welk patroon vertoont het basale cortisolniveau bij een gezonde mens over een dag?",
+   "o": [
+    "Een constant niveau zonder schommelingen, tenzij er een stressor optreedt",
+    "Een piek 's avonds vlak voor het slapengaan en een dieptepunt 's ochtends",
+    "Een piek kort na het ontwaken en een daling doorheen de dag naar een laag niveau 's nachts",
+    "Een stijging bij elke maaltijd en een daling tussen de maaltijden"
+   ],
+   "a": 2,
+   "u": "Cortisol volgt een circadiaans ritme met een piek kort na het ontwaken en een lage waarde 's nachts. Een stressor komt daar bovenop. Het ritme bestaat dus ook zonder stress."
+  },
+  {
+   "h": "h6",
+   "q": "Wat is de functie van de energiemobilisatie door glucocorticoïden en adrenaline tijdens acute stress?",
+   "o": [
+    "Vetten en suikers worden opgeslagen, zodat het lichaam later energie heeft",
+    "Eiwitten worden in de spieren opgebouwd om de spierkracht te verhogen",
+    "De bloedsuikerspiegel wordt verlaagd om het brein te beschermen tegen overprikkeling",
+    "Opgeslagen energie wordt vrijgemaakt als bruikbare brandstof voor hersenen en spieren"
+   ],
+   "a": 3,
+   "u": "Tijdens acute stress mobiliseren adrenaline en glucocorticoïden energiereserves, zoals glucose uit de lever en vetzuren uit vetweefsel, zodat hersenen en spieren voldoende brandstof krijgen."
+  },
+  {
+   "h": "h6",
+   "q": "Waarom wordt de stressrespons vanuit evolutionair oogpunt als adaptief beschouwd?",
+   "o": [
+    "Omdat ze het lichaam bij een acute dreiging snel van energie voorziet, wat de overlevingskans vergroot",
+    "Omdat ze het lichaam permanent op een hoog energieniveau houdt, zodat het steeds klaar is voor gevaar",
+    "Omdat ze alle lichaamsfuncties tijdens een dreiging op gelijke voet laat doorwerken, zodat er geen reserves verloren gaan",
+    "Omdat ze vooral de lange-termijnplanning en spijsvertering bevordert, wat in onzekere omgevingen een voordeel geeft"
+   ],
+   "a": 0,
+   "u": "De stressrespons evolueerde om bij een acute dreiging (roofdier, rivaal) snel energie vrij te maken zodat vechten of vluchten lukt. Dat vergroot de overlevingskans op korte termijn."
+  },
+  {
+   "h": "h6",
+   "q": "Waarom is een stressrespons die lang aanhoudt schadelijk, terwijl dezelfde respons bij een acute dreiging nuttig is?",
+   "o": [
+    "Omdat het lichaam bij langdurige stress geen glucocorticoïden meer kan aanmaken, waardoor de energievoorziening wegvalt",
+    "Omdat de respons is ontstaan voor korte episodes en bij aanhoudende activering schade veroorzaakt aan onder meer immuunsysteem en stofwisseling",
+    "Omdat het sympathisch systeem bij chronische stress uitgeschakeld wordt, waardoor het parasympathisch systeem het overneemt",
+    "Omdat chronische stress enkel psychologische en geen lichamelijke gevolgen heeft, in tegenstelling tot acute stress"
+   ],
+   "a": 1,
+   "u": "De stressrespons is geselecteerd voor korte, acute dreigingen. Blijft ze langdurig actief, dan leidt dat tot gevolgen zoals onderdrukte immuniteit, verhoogde bloedsuiker en hoge bloeddruk."
+  },
+  {
+   "h": "h6",
+   "q": "Welke functie wordt tijdens een acute fight-or-flight-respons typisch tijdelijk onderdrukt om energie vrij te maken?",
+   "o": [
+    "De hartslag, omdat het hart tijdens stress zuiniger moet werken",
+    "De bloedtoevoer naar de skeletspieren, die pas na de dreiging terugkeert",
+    "De spijsvertering en andere niet-urgente functies, zoals groei en voortplanting",
+    "De alertheid en aandacht, zodat het lichaam zich op de spiercontractie kan richten"
+   ],
+   "a": 2,
+   "u": "Bij acute stress wordt energie naar hersenen en spieren geleid. Functies die op korte termijn niet nodig zijn, zoals spijsvertering, groei en voortplanting, worden tijdelijk geremd."
+  },
+  {
+   "h": "h6",
+   "q": "Hoe kunnen verhoogde stresshormonen bij een zwangere moeder de ontwikkeling van haar foetus beïnvloeden?",
+   "o": [
+    "Stresshormonen blijven volledig in het moederlijke bloed en bereiken de foetus nooit, zodat enkel gedrag van de moeder een rol speelt",
+    "Alleen adrenaline bereikt de foetus, terwijl glucocorticoïden altijd volledig door de placenta worden tegengehouden",
+    "Prenatale stress heeft enkel effect op het geboortegewicht en niet op de latere werking van de HPA-as",
+    "Glucocorticoïden kunnen via de placenta tot de foetus doordringen en de ontwikkeling van de stressgevoelige hersensystemen beïnvloeden"
+   ],
+   "a": 3,
+   "u": "Moederlijke glucocorticoïden kunnen, ondanks een gedeeltelijke afbraak in de placenta, de foetus bereiken. Zo kunnen ze de ontwikkeling van de HPA-as en aanverwante hersengebieden beïnvloeden."
+  },
+  {
+   "h": "h6",
+   "q": "Wat is een typisch gevolg van prenatale stress voor de stressrespons van het nageslacht, zoals vastgesteld in dierstudies?",
+   "o": [
+    "Een verlaagde HPA-reactiviteit, zodat de jongen later nauwelijks glucocorticoïden vrijgeven bij een stressor",
+    "Een verhoogde HPA-reactiviteit, met sterkere en langere glucocorticoïdenafgifte bij stress",
+    "Een volledig normale stressrespons, omdat het stresssysteem pas na de geboorte wordt aangelegd",
+    "Een uitgeschakeld SAM-systeem, waardoor er geen adrenaline meer vrijkomt bij gevaar"
+   ],
+   "a": 1,
+   "u": "Dierstudies tonen dat jongen van prenataal gestresste moeders vaak een sterkere en langere HPA-reactie hebben, met meer angstgedrag. Het stresssysteem wordt dus al voor de geboorte gevormd."
+  },
+  {
+   "h": "h6",
+   "q": "Bij ratten leidt veel moederlijke zorg (likken en verzorgen van de jongen) tot welk effect op de stressrespons van het nageslacht?",
+   "o": [
+    "Een gedempte stressrespons, mede door meer glucocorticoïdreceptoren in de hippocampus en dus sterkere negatieve feedback",
+    "Een sterkere stressrespons, omdat de jongen meer afhankelijk worden van de moeder en sneller in paniek raken",
+    "Een uitgeschakelde HPA-as, omdat de jongen geen glucocorticoïden meer nodig hebben",
+    "Een volledig onveranderde stressrespons, omdat enkel genetische factoren de HPA-as bepalen"
+   ],
+   "a": 0,
+   "u": "Jongen die veel verzorgd worden, hebben meer glucocorticoïdreceptoren in de hippocampus. Dat versterkt de negatieve feedback en geeft een gedempte stressrespons op volwassen leeftijd."
+  },
+  {
+   "h": "h6",
+   "q": "Jongen van ratten met weinig verzorgend gedrag worden onmiddellijk na de geboorte bij een zeer verzorgende pleegmoeder geplaatst (cross-fostering). Wat tonen de resultaten over de overdracht van het stressprofiel?",
+   "o": [
+    "Het stressprofiel volgt vooral de biologische moeder, omdat het volledig genetisch bepaald is",
+    "De jongen vertonen geen enkel stressprofiel meer, omdat vroege ervaringen later volledig uitgewist worden",
+    "Het stressprofiel wordt niet doorgegeven, maar ontstaat willekeurig bij elke worp",
+    "Het stressprofiel volgt grotendeels de pleegmoeder, wat aantoont dat het moederlijk gedrag zelf het effect veroorzaakt"
+   ],
+   "a": 3,
+   "u": "Bij cross-fostering nemen de jongen grotendeels het stressprofiel van de pleegmoeder over. Dat toont aan dat de ervaren zorg, en niet enkel de genen, de stressrespons mee vormt."
+  },
+  {
+   "h": "h6",
+   "q": "Wat verstaat men onder allostatische belasting?",
+   "o": [
+    "De tijdelijke energiewinst die het lichaam haalt uit een korte stressrespons",
+    "De cumulatieve slijtage van het lichaam door langdurig of herhaaldelijk activeren van de stressresponsen",
+    "De mate waarin glucocorticoïden de immuunrespons tijdelijk versterken",
+    "Het vermogen van een individu om na een stressor snel terug te keren naar een basale toestand"
+   ],
+   "a": 1,
+   "u": "Allostase is stabiliteit door verandering. Allostatische belasting is de prijs die het lichaam betaalt wanneer stresssystemen te vaak of te lang actief zijn, met slijtage van o.a. hart, vaten en hersenen als gevolg."
+  },
+  {
+   "h": "h6",
+   "q": "Bij langdurig verhoogde glucocorticoïdenwaarden worden dendrieten in de hippocampus afgebroken en neemt het hippocampusvolume af. Welk gevolg past hierbij?",
+   "o": [
+    "Een betere negatieve feedback op de HPA-as, waardoor cortisol daalt",
+    "Een verhoogde geheugenconsolidatie door sterkere LTP",
+    "Een verminderde neurogenese en een zwakkere remming van de HPA-as, waardoor de stressrespons verder ontspoort",
+    "Een toename van het aantal receptoren voor catecholamines in de amygdala"
+   ],
+   "a": 2,
+   "u": "Chronisch hoge glucocorticoïden schaden de hippocampus. Daardoor werkt de negatieve feedback minder goed en blijft de HPA-as actief, wat een vicieuze cirkel kan vormen en het geheugen aantast."
+  },
+  {
+   "h": "h6",
+   "q": "Welke bevinding is typisch voor een belangrijk deel van de patiënten met een depressie?",
+   "o": [
+    "Een verlaagde cortisolspiegel door een uitgeputte bijnierschors",
+    "Een hyperactieve HPA-as met verhoogd cortisol en een verminderde feedbackgevoeligheid",
+    "Een verhoogde hippocampale neurogenese en een groter hippocampusvolume",
+    "Een sterk verlaagde CRH-afgifte in de hypothalamus"
+   ],
+   "a": 1,
+   "u": "Veel depressieve patiënten tonen een overactieve HPA-as met verhoogd cortisol en gestoorde negatieve feedback. Een kleiner hippocampusvolume komt ook vaak voor bij langdurige depressie."
+  },
+  {
+   "h": "h6",
+   "q": "Welke bevinding wordt vaak gerapporteerd bij mensen met posttraumatische stressstoornis (PTSS)?",
+   "o": [
+    "Een groter hippocampusvolume en een overactieve prefrontale cortex",
+    "Een verminderde reactiviteit van de amygdala op bedreigende prikkels",
+    "Een kleiner hippocampusvolume en een overactieve amygdala",
+    "Een sterk verhoogde basale cortisolspiegel zonder verstoring van de feedback"
+   ],
+   "a": 2,
+   "u": "Bij PTSS zien we typisch een hyperactieve amygdala en een kleiner hippocampusvolume. Het basale cortisol is bij PTSS vaak eerder laag dan hoog, met een sterke feedback op de HPA-as."
+  },
+  {
+   "h": "h6",
+   "q": "Hoe draagt chronische stress bij aan hart- en vaatziekten?",
+   "o": [
+    "Langdurige verhoging van bloeddruk en hartslag door het sympathisch systeem belast de bloedvaten en bevordert aderverkalking",
+    "Glucocorticoïden verlagen de bloeddruk, waardoor de doorbloeding van het hart afneemt",
+    "Stress verlaagt de bloedsuiker, waardoor het hart te weinig brandstof krijgt",
+    "Stress verhoogt de parasympathische activiteit, waardoor het hart te langzaam klopt"
+   ],
+   "a": 0,
+   "u": "Bij chronische stress blijven bloeddruk en hartslag verhoogd door het sympathisch systeem. Dit beschadigt de vaatwand en bevordert atherosclerose, wat het risico op hart- en vaatziekten verhoogt."
+  },
+  {
+   "h": "h6",
+   "q": "Waarom is het onderscheid tussen acute en chronische stress belangrijk voor het immuunsysteem?",
+   "o": [
+    "Acute stress onderdrukt altijd de immuniteit, chronische stress versterkt ze",
+    "Beide vormen van stress hebben exact hetzelfde effect op het immuunsysteem",
+    "Chronische stress activeert het immuunsysteem sterker dan acute stress, waardoor infecties zeldzamer worden",
+    "Acute stress kan de immuunrespons tijdelijk voorbereiden of versterken, terwijl langdurig hoge glucocorticoïden ze onderdrukken"
+   ],
+   "a": 3,
+   "u": "Kortdurende stress kan het immuunsysteem tijdelijk activeren, bijvoorbeeld bij een verwonding. Bij chronische stress overheerst de immuunonderdrukkende werking van glucocorticoïden, waardoor je vatbaarder wordt voor infecties."
+  },
+  {
+   "h": "h6",
+   "q": "Welke bewering over de rol van de amygdala bij stressgerelateerde psychopathologie klopt?",
+   "o": [
+    "Een hyperactieve amygdala versterkt de HPA-activiteit en de angstgevoeligheid",
+    "De amygdala remt altijd de HPA-as en beschermt zo tegen angststoornissen",
+    "De amygdala speelt geen rol bij het emotionele geheugen van stresservaringen",
+    "Een kleinere amygdala verhoogt de kans op PTSS door een tekort aan angstrespons"
+   ],
+   "a": 0,
+   "u": "De amygdala stuurt de HPA-as aan en koppelt emotie aan het geheugen. Een overactieve amygdala maakt gevoelig voor angst en stress en is betrokken bij angststoornissen en PTSS."
   }
  ],
  "hacks": [
