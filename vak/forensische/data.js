@@ -6,52 +6,44 @@ window.BES_VAK = {
  "naam": "Forensische Psychiatrie",
  "hoofdstukken": [
   {
-   "id": "h1",
-   "naam": "Seksuele stoornissen & parafilieen"
-  },
-  {
-   "id": "h2",
-   "naam": "Stalking & stalkertypologie"
-  },
-  {
-   "id": "h3",
-   "naam": "Psychose, schizofrenie & hersenletsel"
-  },
-  {
-   "id": "h4",
-   "naam": "Persoonlijkheidsstoornissen, psychopathie & risicotaxatie"
+   "id": "h7",
+   "naam": "1. Inleiding: therapeutic jurisprudence"
   },
   {
    "id": "h5",
-   "naam": "Toerekeningsvatbaarheid, recht & procedure"
+   "naam": "2. Internering"
   },
   {
-   "id": "h6",
-   "naam": "Forensische instellingen, diagnostiek & overige"
+   "id": "h3",
+   "naam": "3. Psychopathologie 1"
   },
   {
-   "id": "h7",
-   "naam": "Inleiding forensische psychiatrie"
-  },
-  {
-   "id": "h8",
-   "naam": "Behandelcontexten & zorglandschap"
-  },
-  {
-   "id": "h9",
-   "naam": "Trauma & hechting"
+   "id": "h4",
+   "naam": "4. Psychopathologie 2"
   },
   {
    "id": "h10",
-   "naam": "Verslavingsstoornissen & behandeling"
+   "naam": "5. Psychopathologie 3"
+  },
+  {
+   "id": "h1",
+   "naam": "6. Zedenplegers"
   },
   {
    "id": "h11",
-   "naam": "Vrouwelijke plegers & gender-responsieve zorg"
+   "naam": "8. Vrouwelijke plegers"
+  },
+  {
+   "id": "h6",
+   "naam": "9. Behandelcontexten"
+  },
+  {
+   "id": "h2",
+   "naam": "Extra: stalking"
   },
   {
    "id": "nieuw",
-   "naam": "Nieuw materiaal: Forensische Psychiatrie"
+   "naam": "Extra: partnergeweld en rechtspsychologie"
   }
  ],
  "vragen": [
@@ -344,7 +336,7 @@ window.BES_VAK = {
    "u": "De theatrale persoonlijkheidsstoornis kenmerkt zich door aandachtzoekend, dramatisch en suggestibel gedrag met overdreven emoties. Teruggetrokken en emotioneel vlak gedrag is het tegenovergestelde en past eerder bij schizoïde trekken."
   },
   {
-   "h": "h4",
+   "h": "h5",
    "q": "Voor welke van de volgende toepassingen wordt risicotaxatie in de forensische praktijk ingezet?",
    "o": [
     "Enkel bij daders met een psychotische stoornis, omdat risicotaxatie bij andere groepen niet geldig is",
@@ -368,7 +360,7 @@ window.BES_VAK = {
    "u": "De PCL-R meet psychopathie en levert daarmee een consistente bijdrage aan de inschatting van gewelddadig, agressief en seksueel delinquent gedrag. Het is geen instrument om probleemoplossend gedrag te meten."
   },
   {
-   "h": "h4",
+   "h": "h5",
    "q": "Bij welke benadering van risicotaxatie wordt het risico bepaald via een vaste optelsom van empirisch gewogen risicofactoren, vergeleken met normgroepen?",
    "o": [
     "Gestructureerd klinisch oordeel",
@@ -380,7 +372,7 @@ window.BES_VAK = {
    "u": "Bij actuariële risicotaxatie worden empirisch onderbouwde risicofactoren gewogen en opgeteld tot een score die wordt vergeleken met normgroepen. Het gestructureerd klinisch oordeel weegt factoren per cliënt af in plaats van via vaste normtabellen."
   },
   {
-   "h": "h4",
+   "h": "h6",
    "q": "Waar richt het risicoprincipe binnen het Risk-Need-Responsivity-model (RNR) zich op?",
    "o": [
     "De leerstijl en motivatie van de pleger afstemmen op de behandeling",
@@ -476,7 +468,7 @@ window.BES_VAK = {
    "u": "Classificatiesystemen bieden vooral duidelijkheid en uniformiteit, zodat verschillende clinici tot een vergelijkbare diagnose komen en die onderling controleerbaar is. Het vaststellen van arbeidsgeschiktheid is geen doel van deze systemen."
   },
   {
-   "h": "h5",
+   "h": "h3",
    "q": "Welke worden gezien als de meest voorkomende oorzaken van amnesie binnen het strafrecht?",
    "o": [
     "Middelen of alcohol, een psychotische toestand en psychologische afweermechanismen zoals verdringing",
@@ -536,7 +528,7 @@ window.BES_VAK = {
    "u": "FPC staat voor Forensisch Psychiatrisch Centrum, de gesloten instelling waar geïnterneerden zorg en behandeling krijgen met het oog op maatschappelijke re-integratie. De overige opties zijn geen bestaande instellingsbenamingen in deze context."
   },
   {
-   "h": "h6",
+   "h": "h3",
    "q": "Welke twee vormen behoren tot de nagebootste (factitieuze) stoornissen?",
    "o": [
     "Kleptomanie en pyromanie",
@@ -548,7 +540,7 @@ window.BES_VAK = {
    "u": "De nagebootste stoornis omvat het syndroom van Münchausen, waarbij iemand symptomen bij zichzelf voorwendt, en Münchausen by proxy, waarbij symptomen bij een ander, meestal een kind, worden uitgelokt of voorgewend. Simulatie (malingering) valt hier juist buiten, omdat daar een extern voordeel het doel is."
   },
   {
-   "h": "h6",
+   "h": "h3",
    "q": "Welke twee stoornissen behoren tot de impulscontrolestoornissen?",
    "o": [
     "Necrofilie en zoöfilie",
@@ -560,7 +552,7 @@ window.BES_VAK = {
    "u": "Pyromanie (dwangmatig vuur stichten) en kleptomanie (dwangmatig stelen zonder materieel motief) zijn klassieke impulscontrolestoornissen. Wraak of een hulpkreet vormen geen diagnostische categorie binnen deze groep."
   },
   {
-   "h": "h6",
+   "h": "h5",
    "q": "Wat wordt in de forensische context bedoeld met criminogenese?",
    "o": [
     "De sporen die op de plaats delict worden aangetroffen",
@@ -572,7 +564,7 @@ window.BES_VAK = {
    "u": "Criminogenese beschrijft het ontstaansproces van het delict: hoe persoonlijkheid, psychopathologie en context samenkomen zodat de dader op een gegeven moment tot de feiten overgaat. Het gaat dus om een verklarend model, niet om forensische sporen of het strafblad."
   },
   {
-   "h": "h6",
+   "h": "h1",
    "q": "De verklaring waarbij afwijkend seksueel gedrag wordt teruggevoerd op associatief leren, naar analogie met de conditionering bij Pavlovs hond, sluit het nauwst aan bij welke benadering?",
    "o": [
     "De ontwikkelingsgerichte benadering",
@@ -584,7 +576,7 @@ window.BES_VAK = {
    "u": "Conditionering en associatief leren, zoals bij Pavlov, vormen de kern van de gedragstherapeutische of leertheoretische benadering. Psychodynamische, levensloop- en ontwikkelingsmodellen vertrekken vanuit andere verklaringsprincipes."
   },
   {
-   "h": "h6",
+   "h": "h4",
    "q": "Vanaf welke IQ-grens spreekt men doorgaans van een verstandelijke (mentale) beperking?",
    "o": [
     "Vanaf een IQ tussen 75 en 80",
@@ -596,7 +588,7 @@ window.BES_VAK = {
    "u": "Een IQ lager dan 70 geldt, samen met beperkingen in het adaptief functioneren, als grens voor een verstandelijke beperking. Een IQ tussen 85 en 115 valt binnen het gemiddelde bereik."
   },
   {
-   "h": "h6",
+   "h": "h5",
    "q": "Welke twee instrumenten worden als projectieve tests beschouwd?",
    "o": [
     "De WAIS en de WISC",
@@ -608,7 +600,7 @@ window.BES_VAK = {
    "u": "De Rorschach-inktvlekkentest en de TAT zijn klassieke projectieve tests, waarbij de betrokkene innerlijke inhoud projecteert op ambigue stimuli. De WAIS is een intelligentietest, de PCL-R een risicotaxatie-instrument en de MMPI een gestructureerde zelfrapportagevragenlijst."
   },
   {
-   "h": "h6",
+   "h": "h3",
    "q": "Katatoon gedrag uit zich in eerste instantie vooral in welk verschijnsel?",
    "o": [
     "Vlakke, afgestompte stemming",
@@ -620,7 +612,7 @@ window.BES_VAK = {
    "u": "Katatonie is een psychomotorisch syndroom dat zich onder meer uit in spierverstijving, houdingsverstarring en andere bewegingsstoornissen. Hallucinaties, affectvervlakking en wanen zijn andere symptoomdomeinen die niet de kern van katatoon gedrag vormen."
   },
   {
-   "h": "nieuw",
+   "h": "h7",
    "q": "Hoe verhoudt forensische psychologie zich tot criminologische psychologie?",
    "o": [
     "Forensische psychologie is een onderdeel van de criminologische psychologie",
@@ -632,7 +624,7 @@ window.BES_VAK = {
    "u": "Forensische psychologie wordt gezien als het brede werkveld, en criminologische psychologie is een onderdeel daarvan."
   },
   {
-   "h": "nieuw",
+   "h": "h7",
    "q": "Op welk snijpunt situeert de forensische psychologie zich?",
    "o": [
     "Tussen de psychologie en de geneeskunde",
@@ -644,7 +636,7 @@ window.BES_VAK = {
    "u": "Forensische psychologie zit op de kruising tussen de psychologie en het recht, wat soms tot communicatiefouten leidt."
   },
   {
-   "h": "nieuw",
+   "h": "h7",
    "q": "Waarop is de forensische psycholoog volgens de Vlaamse definitie vooral gespecialiseerd?",
    "o": [
     "Het opstellen van wetten en reglementen",
@@ -656,7 +648,7 @@ window.BES_VAK = {
    "u": "De forensische psycholoog is volgens het materiaal gespecialiseerd in preventie van crimineel of normoverschrijdend gedrag, forensische psychodiagnostiek en/of de behandeling van plegers of slachtoffers."
   },
   {
-   "h": "nieuw",
+   "h": "h5",
    "q": "Wanneer is iemand ontoerekeningsvatbaar?",
    "o": [
     "Wanneer hij een antisociale persoonlijkheidsstoornis heeft",
@@ -668,7 +660,7 @@ window.BES_VAK = {
    "u": "Iemand is ontoerekeningsvatbaar bij een ernstige geestesstoornis die het inzicht of de controle over het gedrag wegneemt. Een antisociale persoonlijkheidsstoornis of psychopathie worden op zichzelf zelden als reden gezien, en minderjarigheid valt onder een apart jeugdrechtelijk kader."
   },
   {
-   "h": "nieuw",
+   "h": "h7",
    "q": "Hoe verschillen juristen en psychologen vaak in hun uitgangspunt bij justitiële vragen?",
    "o": [
     "Juristen willen vooral helpen, psychologen vooral beschermen",
@@ -680,7 +672,7 @@ window.BES_VAK = {
    "u": "Juristen richten zich vooral op het beschermen van rechten, terwijl psychologen eerder vertrekken vanuit hulpverlening en het voorkomen van herhaling van gedrag."
   },
   {
-   "h": "nieuw",
+   "h": "h5",
    "q": "Welke zaak wordt vaak als beginpunt van de visie op ontoerekeningsvatbaarheid genoemd?",
    "o": [
     "De zaak van James Bulger",
@@ -692,7 +684,7 @@ window.BES_VAK = {
    "u": "Vaak wordt verwezen naar de zaak van Daniel M'Naghten, die Edward Drummond vermoordde. Die zaak wordt als beginpunt van de moderne visie op ontoerekeningsvatbaarheid gezien."
   },
   {
-   "h": "nieuw",
+   "h": "h4",
    "q": "Welke auteur schreef The Mask of Sanity en wordt als basis van het psychopathiebegrip gezien?",
    "o": [
     "Robert D. Hare",
@@ -704,7 +696,7 @@ window.BES_VAK = {
    "u": "Hervey Cleckley beschreef in The Mask of Sanity de kenmerken van psychopathie op basis van zijn klinische en forensische casussen."
   },
   {
-   "h": "nieuw",
+   "h": "h4",
    "q": "Wat zag Cleckley als het centrale kenmerk van psychopathie?",
    "o": [
     "Een hoge intelligentie gecombineerd met berekend gedrag",
@@ -716,7 +708,7 @@ window.BES_VAK = {
    "u": "Voor Cleckley was het centrale kenmerk een tekort aan diepgaande emoties. Liegen, impulsiviteit en crimineel gedrag zag hij als gevolgen daarvan."
   },
   {
-   "h": "nieuw",
+   "h": "h4",
    "q": "Welke uitspraak over crimineel gedrag geeft Cleckley volgens het materiaal weer?",
    "o": [
     "Crimineel gedrag is de kern van psychopathie",
@@ -728,7 +720,7 @@ window.BES_VAK = {
    "u": "Cleckley benadrukte dat crimineel gedrag geen kernkenmerk is, maar eerder een mogelijke uitkomst. Mensen met psychopathische kenmerken kunnen ook buiten justitie functioneren."
   },
   {
-   "h": "nieuw",
+   "h": "h4",
    "q": "Wat gebeurt er met de prevalentie van psychopathie als men de cut-off score op de PCL-R verlaagt?",
    "o": [
     "Ze daalt",
@@ -740,7 +732,7 @@ window.BES_VAK = {
    "u": "Wanneer men de grenswaarde verlaagt, stijgt de prevalentie automatisch. Daarom moet men voorzichtig zijn met hogere cijfers."
   },
   {
-   "h": "nieuw",
+   "h": "h4",
    "q": "Welke diagnose hanteert de DSM-5 in plaats van psychopathie als aparte categorie?",
    "o": [
     "Narcistische persoonlijkheidsstoornis",
@@ -752,7 +744,7 @@ window.BES_VAK = {
    "u": "In de DSM-5 wordt psychopathie niet als aparte diagnose opgenomen. In plaats daarvan gebruikt men de antisociale persoonlijkheidsstoornis."
   },
   {
-   "h": "nieuw",
+   "h": "h4",
    "q": "Welk element van Cleckley's beschrijving van psychopathie ontbreekt grotendeels in de DSM-5-criteria voor antisociale persoonlijkheidsstoornis?",
    "o": [
     "Het gedragsmatige criterium van criminaliteit",
@@ -764,7 +756,7 @@ window.BES_VAK = {
    "u": "Het adaptief vermogen, zoals charme en kameleongedrag, en de diepgaande emotionele component van Cleckley krijgen in de DSM-5-criteria weinig aandacht."
   },
   {
-   "h": "nieuw",
+   "h": "h4",
    "q": "Wat is de maximumscore op de PCL-R?",
    "o": [
     "20",
@@ -776,7 +768,7 @@ window.BES_VAK = {
    "u": "De PCL-R bevat 20 items die elk met 0, 1 of 2 worden gescoord, wat een maximum van 40 geeft."
   },
   {
-   "h": "nieuw",
+   "h": "h4",
    "q": "Waarom mag de PCL-R nooit enkel op basis van een interview gescoord worden?",
    "o": [
     "Omdat interviews te kort duren",
@@ -788,7 +780,7 @@ window.BES_VAK = {
    "u": "Leugenachtig en manipulatief gedrag is zelf een kenmerk van psychopathie. Iemand kan de beoordelaar dus misleiden of manipuleren."
   },
   {
-   "h": "nieuw",
+   "h": "h4",
    "q": "Onder welk facet van de PCL-R valt gebrek aan wroeging en schuldgevoel?",
    "o": [
     "Interpersoonlijk gedrag",
@@ -800,7 +792,7 @@ window.BES_VAK = {
    "u": "Gebrek aan wroeging en schuldgevoel behoort tot het facet affectieve kenmerken. Het interpersoonlijke facet bevat onder meer glad en oppervlakkig en grandioze eigenwaarde."
   },
   {
-   "h": "nieuw",
+   "h": "h4",
    "q": "Welk model legt de nadruk op een verminderde angstbeleving bij psychopathie?",
    "o": [
     "Het respons modulatie model van Patterson en Newman",
@@ -812,7 +804,7 @@ window.BES_VAK = {
    "u": "Het fearlessness model van Lykken (1995) legt de nadruk op problemen in de angstbeleving. Minder angst maakt gevaar minder snel herkenbaar en straf minder afschrikwekkend."
   },
   {
-   "h": "nieuw",
+   "h": "h4",
    "q": "Waar legt het respons modulatie model vooral de nadruk op?",
    "o": [
     "Op de hoeveelheid angst die iemand ervaart",
@@ -824,7 +816,7 @@ window.BES_VAK = {
    "u": "Het model benadrukt dat emoties pas effect hebben als ze worden opgemerkt. Bij psychopathie trekken emotionele signalen minder snel de aandacht."
   },
   {
-   "h": "nieuw",
+   "h": "h4",
    "q": "Welke conclusie trokken Rice en collega's uit hun onderzoek naar een therapeutische gemeenschap voor ernstige psychopathische daders?",
    "o": [
     "Psychopaten zijn onbehandelbaar",
@@ -836,7 +828,7 @@ window.BES_VAK = {
    "u": "De onderzoekers concludeerden niet dat psychopaten onbehandelbaar zijn, maar dat deze specifieke vorm van behandeling niet geschikt was voor deze doelgroep."
   },
   {
-   "h": "nieuw",
+   "h": "h4",
    "q": "Welke conclusie trekken meta-analyses over de behandelbaarheid van psychopathie?",
    "o": [
     "Psychopathie is bewezen onbehandelbaar",
@@ -848,7 +840,7 @@ window.BES_VAK = {
    "u": "Meta-analyses en reviews tonen dat er geen bewijs is voor onbehandelbaarheid, en ook niet dat behandeling schadelijk is."
   },
   {
-   "h": "nieuw",
+   "h": "h4",
    "q": "Welke aanpak past bij volwassenen met psychopathische kenmerken?",
    "o": [
     "Uitsluitend empathietraining",
@@ -860,7 +852,7 @@ window.BES_VAK = {
    "u": "Behandeling moet afgestemd zijn op de kenmerken: korte termijn doelen, opgesplitste taken en directe feedback. Puur werken rond empathie werkt minder goed."
   },
   {
-   "h": "nieuw",
+   "h": "h4",
    "q": "Waarom is een redenering problematisch die een hoog risico op nieuw geweld als vaststaand beschouwt?",
    "o": [
     "Omdat de PCL-R enkel bij jongeren gebruikt mag worden",
@@ -872,7 +864,7 @@ window.BES_VAK = {
    "u": "De redenering dat nieuw geweld vrijwel zeker is, ongeacht de omgeving of beperkingen, is deterministisch en laat weinig ruimte voor realistische of proportionele opties."
   },
   {
-   "h": "nieuw",
+   "h": "h4",
    "q": "Wat blijkt uit onderzoek over juryleden als in het dossier een hoge PCL-R-score staat vermeld?",
    "o": [
     "Ze twijfelen sneller aan de schuld",
@@ -1052,7 +1044,7 @@ window.BES_VAK = {
    "u": "Op gemeenschapsniveau kijkt men naar de ruimere leefomgeving. Armoede, werkloosheid en sociale isolatie kunnen het risico op intrafamiliaal geweld vergroten."
   },
   {
-   "h": "nieuw",
+   "h": "h5",
    "q": "Wat gebeurt er volgens het materiaal als iemand ontoerekeningsvatbaar wordt verklaard?",
    "o": [
     "Vrijstelling van gevangenisstraf, maar vaak opname in een gespecialiseerde psychiatrische strafinrichting",
@@ -1064,7 +1056,7 @@ window.BES_VAK = {
    "u": "Ontoerekeningsvatbaarheid betekent vrijstelling van gevangenisstraf, maar meestal wordt de persoon geinterneerd in een psychiatrische strafinrichting."
   },
   {
-   "h": "nieuw",
+   "h": "h5",
    "q": "Wat houdt psychische overmacht volgens het materiaal in?",
    "o": [
     "Een onweerstaanbare drang door psychische druk, waarbij elk normaal mens de misdaad zou begaan",
@@ -1076,7 +1068,7 @@ window.BES_VAK = {
    "u": "Bij psychische overmacht staat de verdachte zo onder druk dat elk normaal mens de misdaad zou begaan; dit leidt tot vrijstelling van straf."
   },
   {
-   "h": "nieuw",
+   "h": "h5",
    "q": "Welke uitspraak over het voorspellen van geweld klopt?",
    "o": [
     "Er is een inherente foutenmarge, en de voorspelling wordt onzekerder naarmate het tijdsinterval groter is",
@@ -1088,7 +1080,7 @@ window.BES_VAK = {
    "u": "Elke voorspelling van geweld heeft een inherente foutenmarge, en de onzekerheid neemt toe naarmate het tijdsinterval groter wordt."
   },
   {
-   "h": "nieuw",
+   "h": "h5",
    "q": "Welke van deze factoren is een beschermingsfactor tegen geweld?",
    "o": [
     "Therapietrouw",
@@ -1292,7 +1284,7 @@ window.BES_VAK = {
    "u": "Gehypnotiseerde proefpersonen presteerden slechter bij identificatie en waren vatbaarder voor misleidende suggesties, terwijl ze zelfverzekerder overkwamen."
   },
   {
-   "h": "nieuw",
+   "h": "h5",
    "q": "Wat is het belangrijkste verschil tussen ontoerekeningsvatbaarheid en onweerstaanbare dwang in het Belgisch recht?",
    "o": [
     "Beide leiden tot internering in een psychiatrische instelling",
@@ -1304,7 +1296,7 @@ window.BES_VAK = {
    "u": "Bij ontoerekeningsvatbaarheid is er een psychiatrische grondslag en is internering mogelijk. Bij onweerstaanbare dwang is er geen psychiatrische grondslag en volgt vrijstelling zonder internering."
   },
   {
-   "h": "nieuw",
+   "h": "h5",
    "q": "Waarom presteren psychologen die geweld bij een verdachte proberen te voorspellen beter wanneer ze een gestructureerd interview en psychologische testen gebruiken, dan wanneer ze enkel op hun klinisch oordeel afgaan?",
    "o": [
     "Gestructureerde methodes elimineren elke foutenmarge volledig",
@@ -1328,7 +1320,7 @@ window.BES_VAK = {
    "u": "Als de andere personen evident afwijken van de beschrijving, is de procedure waardeloos. Het expliciet vermelden dat de dader mogelijk ontbreekt, is juist een correcte werkwijze."
   },
   {
-   "h": "h5",
+   "h": "h7",
    "q": "Welke voorwaarde hoort NIET bij de drie voorwaarden om via het vredegerecht een gedwongen opname op te leggen?",
    "o": [
     "Er is een psychiatrische aandoening die de wilsbekwaamheid aantast",
@@ -1340,7 +1332,7 @@ window.BES_VAK = {
    "u": "De drie voorwaarden zijn een psychiatrische aandoening die de wilsbekwaamheid aantast, gevaar voor zichzelf of anderen en het ontbreken van een alternatief. Een eerder misdrijf is geen voorwaarde: het is geen strafrechtelijke maatregel."
   },
   {
-   "h": "h5",
+   "h": "h7",
    "q": "Wat veranderde de vernieuwde wetgeving rond beschermingsmaatregelen die sinds 1 januari 2025 geldt?",
    "o": [
     "De maatregel kan voortaan enkel nog residentieel worden uitgevoerd",
@@ -1352,7 +1344,7 @@ window.BES_VAK = {
    "u": "De nieuwe wetgeving biedt meer flexibiliteit: de maatregel kan met opname (residentieel) of zonder opname (ambulant) worden uitgevoerd."
   },
   {
-   "h": "h5",
+   "h": "h7",
    "q": "Waarom wordt bij bewindvoering in de praktijk vaak een advocaat als bewindvoerder gekozen in plaats van een familielid?",
    "o": [
     "Omdat familieleden wettelijk nooit bewindvoerder mogen zijn",
@@ -1364,7 +1356,7 @@ window.BES_VAK = {
    "u": "Een familielid mag bewindvoerder zijn, maar men kiest vaak een advocaat om belangenconflicten te vermijden."
   },
   {
-   "h": "h5",
+   "h": "h7",
    "q": "Op welke twee domeinen kan bewindvoering betrekking hebben?",
    "o": [
     "Goederen en persoon",
@@ -1424,7 +1416,7 @@ window.BES_VAK = {
    "u": "Rechters en advocaten zoeken vaak duidelijke ja-of-nee-antwoorden, terwijl de psychiatrie meestal met nuances en onzekerheden werkt."
   },
   {
-   "h": "h4",
+   "h": "h1",
    "q": "Van welke vraag vertrekt het Good Lives Model (GLM)?",
    "o": [
     "Welke veranderbare risicofactoren verhogen de kans op herval?",
@@ -1436,7 +1428,7 @@ window.BES_VAK = {
    "u": "Het GLM vertrekt vanuit de behoeften en levensdoelen die iemand via het delict probeert te bereiken. Het RNR-model vertrekt vanuit het risico op herval."
   },
   {
-   "h": "h6",
+   "h": "h7",
    "q": "Wat is het verschil tussen gezamenlijk en gedeeld beroepsgeheim?",
    "o": [
     "Gezamenlijk geldt binnen hetzelfde behandelteam, gedeeld tussen verschillende zorgverleners volgens need-to-know",
@@ -1448,7 +1440,7 @@ window.BES_VAK = {
    "u": "Bij gezamenlijk beroepsgeheim mag informatie binnen hetzelfde behandelteam gedeeld worden. Bij gedeeld beroepsgeheim wisselen verschillende zorgverleners enkel noodzakelijke informatie uit (need-to-know)."
   },
   {
-   "h": "h6",
+   "h": "h7",
    "q": "Wat is het verschil tussen meldrecht en meldplicht?",
    "o": [
     "Bij meldrecht moet je melden, bij meldplicht mag je melden",
@@ -1460,7 +1452,7 @@ window.BES_VAK = {
    "u": "Bij meldrecht mag een hulpverlener informatie delen. Bij meldplicht moet dat, en niet melden kan leiden tot schuldig verzuim."
   },
   {
-   "h": "h6",
+   "h": "h7",
    "q": "Welke situatie wordt NIET genoemd als uitzondering waarbij informatie onder het beroepsgeheim gedeeld mag worden?",
    "o": [
     "Met toestemming van de cliënt",
@@ -1472,7 +1464,7 @@ window.BES_VAK = {
    "u": "Genoemde uitzonderingen zijn toestemming van de cliënt, casusoverleg, een specifiek wettelijk mandaat, een noodtoestand en getuigen voor de rechtbank. Een vraag van de media hoort daar niet bij."
   },
   {
-   "h": "h6",
+   "h": "h7",
    "q": "Sinds wanneer bestaat er in België een officiële erkenning als forensisch psychiater, en waarin is die verankerd?",
    "o": [
     "Sinds 2016, in de interneringswet",
@@ -1484,7 +1476,7 @@ window.BES_VAK = {
    "u": "De officiële erkenning bestaat sinds 2016 en is verankerd in de interneringswet. Ze vereist een bijzondere beroepsbekwaamheid."
   },
   {
-   "h": "h6",
+   "h": "h7",
    "q": "Welke reden wordt in de tekst genoemd waarom wetenschappelijk onderzoek in de forensische psychiatrie moeilijk is?",
    "o": [
     "Er zijn te veel forensisch psychiaters om het onderzoek te coördineren",
@@ -1496,7 +1488,7 @@ window.BES_VAK = {
    "u": "Er zijn geen farmaceutische sponsors, waardoor er geen specifieke medicatie voor het forensische werkveld wordt ontwikkeld. Ook weinig politieke interesse, ethische en praktische beperkingen en een gebrek aan langdurige opvolging maken onderzoek moeilijk."
   },
   {
-   "h": "h6",
+   "h": "h5",
    "q": "Welke psychotherapeutische stroming legt de nadruk op de emotionele belevingswereld van de patiënt en op de relatie tussen therapeut en patiënt?",
    "o": [
     "Cognitieve gedragstherapie",
@@ -1508,7 +1500,7 @@ window.BES_VAK = {
    "u": "Experiëntiële psychotherapie onderzoekt welke emoties samenhangen met het ongewenste gedrag en hoe die zich tonen binnen de therapeutische relatie. CGT is protocolmatig, systeemtherapie kijkt naar relaties in systemen en psychodynamische therapie naar onbewuste processen."
   },
   {
-   "h": "h6",
+   "h": "h5",
    "q": "Welke uitspraak over de vier grote psychotherapeutische stromingen (CGT, experiëntieel, systeem, psychodynamisch) klopt?",
    "o": [
     "Ze zijn gelijkwaardig; het succes hangt vooral af van de therapeut en de match met de patiënt",
@@ -1520,7 +1512,7 @@ window.BES_VAK = {
    "u": "De vier stromingen worden als gelijkwaardig beschouwd: geen enkele is algemeen beter. Het succes hangt af van de expertise en voorkeur van de therapeut en van hoe goed de therapievorm bij de patiënt past."
   },
   {
-   "h": "h6",
+   "h": "h5",
    "q": "Welk classificatiesysteem wordt in België in de praktijk vooral gebruikt?",
    "o": [
     "De ICD-11 van de Wereldgezondheidsorganisatie",
@@ -1592,7 +1584,7 @@ window.BES_VAK = {
    "u": "Zonder (geactualiseerd) forensisch psychiatrisch deskundigenonderzoek kan er geen beslissing over internering worden genomen. De psychiater brengt advies uit, maar de rechter neemt de eindbeslissing."
   },
   {
-   "h": "h6",
+   "h": "h5",
    "q": "Wat is het belangrijkste voordeel van een klinische observatie, bijvoorbeeld in het BKOC in Haren?",
    "o": [
     "De persoon wordt enkel tijdens formele gesprekken grondiger bevraagd",
@@ -1604,7 +1596,7 @@ window.BES_VAK = {
    "u": "Tijdens een klinische observatie wordt de persoon de hele dag geobserveerd, niet alleen tijdens gesprekken. Dat geeft een vollediger beeld en is vooral nuttig bij twijfel over de betrouwbaarheid van iemands informatie of over de diagnose."
   },
   {
-   "h": "h6",
+   "h": "h5",
    "q": "Hoeveel procent van de geïnterneerden heeft ongeveer comorbiditeit, dus meer dan één psychiatrische diagnose?",
    "o": [
     "Ongeveer 25%",
@@ -1628,7 +1620,7 @@ window.BES_VAK = {
    "u": "Sinds 2016-2017 is het aantal interneringen sterk gestegen, hoewel men verwachtte dat de hervorming het aantal zou doen dalen. Er zijn ook regionale verschillen, met relatief veel geïnterneerden in Oost-Vlaanderen."
   },
   {
-   "h": "h6",
+   "h": "h5",
    "q": "Welk principe van forensisch psychiatrisch deskundigenonderzoek houdt in dat ook rechters zonder psychiatrische opleiding de redenering van de deskundige moeten kunnen volgen?",
    "o": [
     "Uniformiteit",
@@ -1772,7 +1764,7 @@ window.BES_VAK = {
    "u": "Vooral de postictale verwardheid, de verwarde toestand na een aanval, is belangrijk. De persoon kan dan gedesoriënteerd zijn en ongewoon gedrag vertonen zonder zich hiervan bewust te zijn."
   },
   {
-   "h": "h6",
+   "h": "h3",
    "q": "Wat kenmerkt een bipolaire stoornis type II?",
    "o": [
     "Minstens één volledige manische episode met psychotische symptomen",
@@ -1784,7 +1776,7 @@ window.BES_VAK = {
    "u": "Bij type II komen depressieve en hypomanische episodes voor. Een hypomanie lijkt op een manie maar is minder ernstig: het realiteitscontact blijft meestal behouden."
   },
   {
-   "h": "h6",
+   "h": "h3",
    "q": "Waarom zijn regelmatige bloedcontroles nodig bij behandeling met lithium?",
    "o": [
     "Omdat lithium op lange termijn schadelijk kan zijn voor onder andere de nieren",
@@ -1796,7 +1788,7 @@ window.BES_VAK = {
    "u": "Lithium is zeer effectief bij bipolaire stoornissen, maar kan bijwerkingen geven en de nieren schaden. Bloedcontroles volgen de werking en veiligheid op."
   },
   {
-   "h": "h6",
+   "h": "h3",
    "q": "Bij welke stoornis worden symptomen bewust geproduceerd, maar is de motivatie onbewust?",
    "o": [
     "Somatische symptoomstoornis",
@@ -1808,7 +1800,7 @@ window.BES_VAK = {
    "u": "Bij de nagebootste stoornis weet de persoon dat hij klachten uitlokt of verzint, maar niet volledig waarom. Bij simulatie zijn beide bewust, bij de somatische symptoomstoornis beide onbewust."
   },
   {
-   "h": "h6",
+   "h": "h3",
    "q": "Bij ongeveer welk deel van de strafrechtelijke zaken bestaat er naar schatting een vermoeden van simulatie?",
    "o": [
     "Ongeveer 5%",
@@ -1820,7 +1812,7 @@ window.BES_VAK = {
    "u": "Simulatie komt in forensische contexten relatief vaak voor. Er wordt geschat dat bij ongeveer 20% van de strafzaken een vermoeden van simulatie bestaat."
   },
   {
-   "h": "h6",
+   "h": "h3",
    "q": "Welke uitspraak over pseudologia fantastica klopt?",
    "o": [
     "Het is een officiële DSM-diagnose binnen de impulscontrolestoornissen",
@@ -1832,7 +1824,7 @@ window.BES_VAK = {
    "u": "Pathologisch liegen is geen officiële diagnose in de DSM en wordt gezien als symptoom dat bij verschillende stoornissen kan voorkomen. Zelfmisleiding is een belangrijk kenmerk."
   },
   {
-   "h": "h9",
+   "h": "h4",
    "q": "Welke hechtingsstijl wordt gekenmerkt door wisselen tussen vermijdend en afhankelijk gedrag en wordt vaak gezien bij mensen met persoonlijkheidsstoornissen?",
    "o": [
     "Vermijdende hechtingsstijl",
@@ -1844,7 +1836,7 @@ window.BES_VAK = {
    "u": "Bij de gedesorganiseerde hechtingsstijl wisselt iemand tussen vermijdend en afhankelijk gedrag. Dit patroon zie je vaak bij mensen met persoonlijkheidsstoornissen, en de reactie kan zelfs van dag tot dag verschillen."
   },
   {
-   "h": "h9",
+   "h": "h4",
    "q": "Een kind ziet thuis regelmatig hoe de ene ouder de andere mishandelt. Om welk soort trauma gaat het?",
    "o": [
     "Secundair trauma",
@@ -1856,7 +1848,7 @@ window.BES_VAK = {
    "u": "Bij secundair trauma is iemand getuige van bijvoorbeeld mishandeling, misbruik of geweld. Bij primair trauma ervaart iemand de schokkende gebeurtenis zelf."
   },
   {
-   "h": "h9",
+   "h": "h4",
    "q": "Wat onderscheidt complexe PTSS van gewone PTSS?",
    "o": [
     "Ze ontstaat altijd na een enkele, eenmalige schokkende gebeurtenis",
@@ -1868,7 +1860,7 @@ window.BES_VAK = {
    "u": "Complexe PTSS komt vaker voor na langdurige of herhaalde traumatische ervaringen. Niet alleen herinneringen aan gebeurtenissen staan centraal, maar ook problemen in relaties en intense emotionele reacties zoals emotionele flashbacks."
   },
   {
-   "h": "h9",
+   "h": "h4",
    "q": "Wat bedoelt men met uitgestelde reacties bij trauma in de kindertijd?",
    "o": [
     "Het kind reageert pas na therapie op de gebeurtenis",
@@ -1988,7 +1980,7 @@ window.BES_VAK = {
    "u": "Psychotherapie is de belangrijkste behandeling. Psychofarmaca kunnen bepaalde symptomen verminderen en iemand stabiliseren om beter aan therapie deel te nemen, maar behandelen de stoornis zelf niet."
   },
   {
-   "h": "h6",
+   "h": "h4",
    "q": "Bij welke fase van de schaal emotionele ontwikkeling hoort de vraag 'Ben jij te vertrouwen?'",
    "o": [
     "Socialisatiefase (6-18 maanden)",
@@ -2180,7 +2172,7 @@ window.BES_VAK = {
    "u": "Het dark number bestaat uit de feiten die nooit in de officiële statistieken terechtkomen. Het grey number bestaat uit feiten waarvoor wel een onderzoek start, maar die niet leiden tot een veroordeling."
   },
   {
-   "h": "h5",
+   "h": "h1",
    "q": "Wat geldt sinds de hervorming van het Belgische seksuele strafrecht (2022) voor de seksuele meerderjarigheid?",
    "o": [
     "Die ligt op 16 jaar, maar bij een machts- of afhankelijkheidsrelatie kunnen contacten strafbaar blijven tot 18 jaar",
@@ -2192,7 +2184,7 @@ window.BES_VAK = {
    "u": "De seksuele meerderjarigheid ligt in principe op 16 jaar. Bij een machts- of afhankelijkheidsrelatie, zoals leerkracht en leerling, kunnen seksuele contacten strafbaar zijn tot 18 jaar."
   },
   {
-   "h": "h5",
+   "h": "h1",
    "q": "Wat houdt de leeftijdsuitzondering in voor jongeren tussen 14 en 16 jaar?",
    "o": [
     "Seksuele contacten zijn toegestaan als de ouders van beide jongeren toestemming geven",
@@ -2204,7 +2196,7 @@ window.BES_VAK = {
    "u": "Voor 14- tot 16-jarigen zijn seksuele contacten enkel toegestaan wanneer het leeftijdsverschil beperkt blijft tot maximaal vier jaar. Zo wil de wet seksuele ontwikkeling erkennen en minderjarigen beschermen."
   },
   {
-   "h": "h5",
+   "h": "h1",
    "q": "Onder welke afdeling van het Belgische seksuele strafrecht valt grooming, het benaderen van minderjarigen voor seksuele doeleinden?",
    "o": [
     "Afdeling 1, de misdrijven tegen volwassenen",
@@ -2288,7 +2280,7 @@ window.BES_VAK = {
    "u": "Justitiële gegevens wijzen op ongeveer 2,2% vrouwelijke plegers, slachtofferbevragingen op ongeveer 11,6%. Dat verschil wijst op een mogelijk groot dark number bij misbruik door vrouwen."
   },
   {
-   "h": "h6",
+   "h": "h1",
    "q": "Waarin verschilt het Good Lives Model (GLM) van het RNR-model bij de behandeling van zedenplegers?",
    "o": [
     "Het vertrekt minder vanuit risico's en meer vanuit het opbouwen van een betekenisvol leven zonder delicten",
@@ -2300,7 +2292,7 @@ window.BES_VAK = {
    "u": "Het GLM focust op persoonlijke doelen, vaardigheden en levenskwaliteit in plaats van vooral op risico's. Het is minder onderzocht dan het RNR-model, maar wordt steeds vaker geïntegreerd."
   },
   {
-   "h": "h6",
+   "h": "h1",
    "q": "Wat stelt recent onderzoek over de behandeling van zedenplegers die hun feiten (gedeeltelijk) ontkennen?",
    "o": [
     "Zij zijn niet behandelbaar zolang ze de feiten niet volledig erkennen",
@@ -2312,7 +2304,7 @@ window.BES_VAK = {
    "u": "Vroeger dacht men dat ontkenners niet behandelbaar waren, maar recent onderzoek toont dat ook zij baat hebben bij therapie. Men kan bijvoorbeeld werken rond emotieregulatie of sociale vaardigheden."
   },
   {
-   "h": "h6",
+   "h": "h1",
    "q": "Wat kenmerkt COSA (Circles of Support and Accountability)?",
    "o": [
     "Een professioneel therapieprogramma van psychiaters binnen de gevangenis",
@@ -2324,7 +2316,7 @@ window.BES_VAK = {
    "u": "COSA steunt op ondersteuning en verantwoordelijkheid. Vrijwilligers vormen een cirkel rond een ex-delinquent; het is geen therapie maar een gestructureerd vrijwilligersinitiatief, vergelijkbaar met een buddywerking."
   },
   {
-   "h": "h6",
+   "h": "h1",
    "q": "Wat is het pilootproject Feniks?",
    "o": [
     "Een programma in Brussel waarbij deelnemers zelfstandig werken met een handboek",
@@ -2432,7 +2424,7 @@ window.BES_VAK = {
    "u": "Een gesloten instelling is sterk restrictief en er wordt al aan veel problemen tegelijk gewerkt. Intensieve traumatherapie kan dan te belastend worden, waardoor een ambulante setting soms geschikter is."
   },
   {
-   "h": "h4",
+   "h": "h11",
    "q": "Wat zegt de cursus over de PCL-R bij vrouwelijke daders?",
    "o": [
     "Ze voorspelt geweld bij vrouwen beter dan bij mannen",
@@ -2444,7 +2436,7 @@ window.BES_VAK = {
    "u": "De voorspellende waarde van de PCL-R voor geweld is bij vrouwen beperkter. Over een lagere cut-offscore voor vrouwen bestaat geen consensus."
   },
   {
-   "h": "h4",
+   "h": "h11",
    "q": "Wat is de Female Additional Manual (FAM)?",
    "o": [
     "Een aanvulling op de HCR-20 met risicofactoren die specifiek relevant zijn voor vrouwen",
@@ -2492,7 +2484,7 @@ window.BES_VAK = {
    "u": "Keuzevrijheid gaat over patiënten in een gedwongen opname zoveel mogelijk autonomie geven, bijvoorbeeld over kleding, make-up of een hoofddoek."
   },
   {
-   "h": "h6",
+   "h": "h11",
    "q": "Welke uitspraak over het Belgische behandellandschap voor vrouwelijke forensische patiënten klopt?",
    "o": [
     "Er is voor hen slechts een voorziening voor beschut wonen, in Bierbeek",
@@ -2504,7 +2496,7 @@ window.BES_VAK = {
    "u": "Voor vrouwelijke forensische patiënten bestaat maar een voorziening voor beschut wonen, in Bierbeek. Er is geen open regime, de 9 gevangenissen hebben enkel vrouwenafdelingen en high security zit in FPC Antwerpen en PC Zelzate."
   },
   {
-   "h": "h8",
+   "h": "h6",
    "q": "Hoe lang duurt de begeleiding door een mobiel crisisteam maximaal?",
    "o": [
     "Maximaal 2 weken",
@@ -2516,7 +2508,7 @@ window.BES_VAK = {
    "u": "Mobiele crisisteams bieden tijdelijke, intensieve begeleiding aan huis bij een acute crisis. Die begeleiding duurt maximaal 6 weken, zo nodig met dagelijkse bezoeken."
   },
   {
-   "h": "h8",
+   "h": "h6",
    "q": "Wat kenmerkt een dagtherapieprogramma?",
    "o": [
     "Patiënten volgen overdag een intensief programma en gaan 's avonds en in het weekend naar huis",
@@ -2528,7 +2520,7 @@ window.BES_VAK = {
    "u": "Dagtherapie is een tussenvorm tussen ambulante en residentiële zorg. Patiënten krijgen overdag intensieve therapie maar hoeven niet te overnachten."
   },
   {
-   "h": "h8",
+   "h": "h6",
    "q": "Welke uitspraak over een PAAZ (Psychiatrische Afdeling in een Algemeen Ziekenhuis) klopt?",
    "o": [
     "Een PAAZ biedt vooral levenslange woonbegeleiding aan mensen met chronische problemen",
@@ -2540,7 +2532,7 @@ window.BES_VAK = {
    "u": "Wie voor het eerst opgenomen moet worden, komt vaak op een PAAZ terecht. De behandeling is relatief kort; bij nood aan langere of meer gespecialiseerde zorg volgt doorverwijzing naar een psychiatrisch ziekenhuis."
   },
   {
-   "h": "h8",
+   "h": "h6",
    "q": "Wat is het belangrijkste verschil tussen een psychiatrisch verzorgingstehuis (PVT) en een psychiatrisch ziekenhuis?",
    "o": [
     "Een PVT is enkel toegankelijk voor patiënten jonger dan 25 jaar",
@@ -2552,7 +2544,7 @@ window.BES_VAK = {
    "u": "Een PVT is bedoeld voor mensen met langdurige problemen die geen intensieve ziekenhuisbehandeling meer nodig hebben maar ook niet zelfstandig kunnen functioneren. De focus ligt op ondersteuning, verzorging en dagelijks functioneren."
   },
   {
-   "h": "h8",
+   "h": "h6",
    "q": "Wat is het belangrijkste doel van beschut wonen?",
    "o": [
     "Intensieve medische opvolging tijdens een ontwenningsproces",
@@ -2564,7 +2556,7 @@ window.BES_VAK = {
    "u": "Beschut wonen is een begeleide woonvorm voor wie niet meer in het ziekenhuis hoeft te verblijven maar nog ondersteuning nodig heeft. Het vormt een overgang naar een zo zelfstandig mogelijk leven."
   },
   {
-   "h": "h8",
+   "h": "h6",
    "q": "Waarom vormt de moeilijke doorstroom een knelpunt in de Vlaamse psychiatrische zorg?",
    "o": [
     "Patiënten blijven langer opgenomen dan nodig omdat vervolgzorg ontbreekt, wat de wachtlijsten verlengt",
@@ -2576,7 +2568,7 @@ window.BES_VAK = {
    "u": "Omdat ook de ambulante zorg overbelast is, krijgen patiënten na opname niet altijd meteen vervolgzorg. Ze blijven dan langer opgenomen, waardoor nieuwe patiënten langer moeten wachten."
   },
   {
-   "h": "h8",
+   "h": "h6",
    "q": "Hoe werken mobiele teams voor zorgmijders?",
    "o": [
     "Ze leggen een gedwongen opname op wanneer iemand hulp weigert",
@@ -2612,7 +2604,7 @@ window.BES_VAK = {
    "u": "De PSD beoordeelt gedetineerden en schat risico's in om justitie te adviseren. De zorgpsychiater behandelt en is gebonden aan het medisch beroepsgeheim, daarom functioneren beide gescheiden."
   },
   {
-   "h": "h6",
+   "h": "h5",
    "q": "Wat is de kamer voor de bescherming van de maatschappij (KBM)?",
    "o": [
     "Een afdeling binnen de gevangenis waar geïnterneerden verblijven",
