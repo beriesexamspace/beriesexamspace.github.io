@@ -437,10 +437,10 @@ window.BES_VAK = {
     "Empirische kwaliteiten en kennisvragen",
     "Kritische ingesteldheid en afstandelijkheid",
     "Waardenvrijheid en directe waarneembaarheid",
-    "Bestaansvragen en diep vertrouwen"
+    "Betekenisvragen en diep vertrouwen"
    ],
    "a": 3,
-   "u": "In de tegenstelling wetenschap versus Lebenswelt staan bij de Lebenswelt onder meer bestaansvragen, nabijheid, hermeneutische kwaliteiten en diep vertrouwen, tegenover de kennisvragen en kritische ingesteldheid van de wetenschap."
+   "u": "In de tabel horen bestaansvragen (bestaat dyslexie?) bij de wetenschap, net als kennis, kritische ingesteldheid en afstandelijkheid. Bij de Lebenswelt stel je geen bestaansvragen maar betekenisvragen (wat is zinvol?), met nabijheid en diep vertrouwen."
   },
   {
    "h": "h2",
