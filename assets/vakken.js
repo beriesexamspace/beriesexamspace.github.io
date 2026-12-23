@@ -35,7 +35,7 @@
     { id: 'stat3', jaar: '2ba', naam: 'Statistiek III: univariate data-analyse', tekst: '152 oefenvragen over 7 hoofdstukken, met uitleg.', v2: true },
     { id: 'ao', jaar: '2ba', naam: 'Arbeids- en organisatiepsychologie', tekst: '100 oefenvragen over 4 hoofdstukken, met uitleg.', v2: true },
     { id: 'ortho', jaar: '2ba', naam: 'Inleiding tot de orthopedagogiek', tekst: '118 examenvragen, met antwoorden.', v2: true },
-    { id: 'biologische2', jaar: '2ba', naam: 'Biologische psychologie II: functies', tekst: '80 oefenvragen over 6 hoofdstukken, met uitleg.', v2: true },
+    { id: 'biologische2', jaar: '2ba', naam: 'Biologische psychologie II: functies', tekst: '102 oefenvragen over 6 hoofdstukken, met uitleg.', v2: true },
     { id: 'cogpsy', jaar: '2ba', naam: 'Cognitieve psychologie', tekst: '86 oefenvragen over 9 hoofdstukken, met uitleg.', v2: true },
     { id: 'kpsy', jaar: '2ba', naam: 'Klinische psychiatrie', tekst: '92 oefenvragen over 9 hoofdstukken, met uitleg.', v2: true },
     { id: 'rmt2', jaar: '2ba', naam: 'Research Methods and Techniques II: Quantitative Methods', tekst: '71 oefenvragen over 7 hoofdstukken, met uitleg.', v2: true },
