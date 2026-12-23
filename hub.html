@@ -70,7 +70,6 @@
   <script src="assets/config.js?v=89" defer></script>
   <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.45.4/dist/umd/supabase.js" defer></script>
   <script src="assets/auth.js?v=101" defer></script>
-  <script src="assets/duel-nieuws.js?v=2" defer></script>
   <script src="assets/plan.js?v=90" defer></script>
   <script src="assets/comit.js?v=90" defer></script>
   <script src="assets/activiteit.js?v=90" defer></script>
@@ -592,8 +591,15 @@
         Promise.race([Promise.resolve(auth?.gereed).then(() => auth?.gebruiker?.()), telaat]).then(gebruiker => {
           const bekend = gebruiker && gebruiker !== 'telaat';
           if (bekend && (auth?.versieGezien || 0) < versie) {
-            window.location.replace('nieuw.html' + window.location.hash);
-            return;
+            // Alleen een gloednieuw account (jonger dan 3 dagen) krijgt de kennismaking.
+            // Bestaande accounts slaan hem stil over, zodat ze geen pop-up meer zien bij het openen.
+            const gemaakt = Date.parse(gebruiker.created_at || '');
+            const nieuwAccount = Number.isFinite(gemaakt) && window.performance.timeOrigin - gemaakt < 3 * 24 * 60 * 60 * 1000;
+            if (nieuwAccount) {
+              window.location.replace('nieuw.html' + window.location.hash);
+              return;
+            }
+            Promise.resolve(auth.profielBijwerken?.({ versieGezien: versie })).catch(() => {});
           }
           if (bekend) { try { window.localStorage.setItem('bes_versie_gezien', String(versie)); } catch {} }
           document.documentElement.classList.remove('versie-check');
@@ -664,17 +670,6 @@
       if (typeof window.BES?.comitLogo !== "function") return;
       document.querySelectorAll("[data-hub-comit-logo]").forEach((plek) => plek.append(window.BES.comitLogo(30)));
     });
-    // Voor iedereen, één keer per toestel: de pop-up Er is geen abonnement meer (app.js).
-    // Alleen voor Psychologie: andere richtingen (zoals Maastricht) hebben nooit een abonnement gekend.
-    window.addEventListener("load", () => window.setTimeout(async () => {
-      let richting = null;
-      try { richting = window.localStorage.getItem('bes_richting'); } catch {}
-      try { richting = (await window.BES?.auth?.richting?.()) || richting; } catch {}
-      if (richting && richting !== 'vub-psychologie') return;
-      window.BES?.geenAboMelding?.();
-    }, 1500));
-    // Eén keer per toestel, alleen ingelogd: de pop-up Nieuwe feature: Duel (assets/duel-nieuws.js).
-    window.addEventListener("load", () => window.setTimeout(() => window.BES?.duelNieuws?.(), 2500));
   </script>
   <script>
     // Het aantal vakken op de jaarkaartjes van een richting telt vanzelf mee met assets/vakken.js.

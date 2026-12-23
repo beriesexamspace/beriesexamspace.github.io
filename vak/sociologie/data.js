@@ -111,7 +111,7 @@ window.BES_VAK = {
         1,
         2
       ],
-      "u": "Bij deze vraag hoort nog geen extra uitleg. Kijk het na in je cursus of vraag het in de WhatsApp-groep.",
+      "u": "Je zoekt hier de twee FOUTE uitspraken. B is fout: Habermas is juist een kind van de Verlichting en gelooft in open, redelijke communicatie. C is fout: niet Luhmann maar Habermas juicht de wetenschap toe. Luhmann zegt dat we moeten leren leven met het arbitraire, omdat een consensus onmogelijk is.",
       "kies": "fout"
     },
     {
@@ -575,11 +575,8 @@ window.BES_VAK = {
         "Roldistantie is een begrip uit de dramaturgische roltheorie; het verwijst naar situaties waarbij bewust een rol wordt gespeeld ('impression management') zonder dat het echte 'zelf' erbij betrokken is.",
         "Roldistantie treedt op wanneer aan de verwachtingen die met een bepaalde rol verbonden zijn niet langer voldaan wordt."
       ],
-      "a": [
-        0,
-        2
-      ],
-      "u": "Let op (mogelijke boekfout): het 1e gemarkeerde antwoord beschrijft eigenlijk rol-IDENTIFICATIE, niet roldistantie. Volgens Goffman is alleen 'maskers afleggen / backstage' juist. Nakijken met cursus."
+      "a": 3,
+      "u": "Roldistantie betekent dat je afstand neemt van je rol: je speelt de rol bewust, maar je laat zien dat je zelf meer bent dan die rol. Denk aan een ouder die op de speeltuin met zijn kind speelt en laat merken dat hij gewoon even meespeelt. Het hoort bij Goffmans dramaturgische theorie. Backstage (je masker afleggen) is iets anders, en je vereenzelvigen met de ander is rolidentificatie."
     },
     {
       "h": "h5",
