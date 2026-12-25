@@ -24,10 +24,6 @@ window.BES_VAK = {
   {
    "id": "h5",
    "naam": "Migratie & trauma"
-  },
-  {
-   "id": "nieuw",
-   "naam": "Nieuw materiaal: Cross-cultural psychology"
   }
  ],
  "vragen": [
@@ -452,7 +448,7 @@ window.BES_VAK = {
    "u": "Minimal impact resilience heet enkelvoudig en individueel, terwijl emergent resilience meervoudig en omgevingsgebonden is."
   },
   {
-   "h": "nieuw",
+   "h": "h2",
    "q": "Welk onderscheid tussen culturen wordt in cross-cultureel psychologisch onderzoek het vaakst gebruikt om culturen te vergelijken?",
    "o": [
     "Kapitalisme versus socialisme",
@@ -462,6 +458,174 @@ window.BES_VAK = {
    ],
    "a": 2,
    "u": "Het individualisme-collectivisme-continuüm is de meest gebruikte culturele dimensie in cross-cultureel onderzoek. Het bepaalt of het individu of de groep de basiseenheid van de samenleving is en beïnvloedt attributie, zelfconcept en motivatie."
+  },
+  {
+   "h": "h1",
+   "q": "Een beleidsmaker wil dat minderheden de normen van de meerderheid overnemen en hun dubbele etnische identiteit loslaten. Welke theorie past hierbij?",
+   "o": [
+    "Multiculturalisme",
+    "Transnationaliteit",
+    "Assimilatietheorie",
+    "Actief pluralisme"
+   ],
+   "a": 2,
+   "u": "Bij assimilatie past de minderheid zich aan de meerderheid aan en wordt een dubbele etnische identiteit verworpen. Multiculturalisme vraagt juist respect voor collectieve identiteiten."
+  },
+  {
+   "h": "h1",
+   "q": "Waaraan schrijft de sociale desorganisatietheorie (Chicago school) het verlies van sociale controle toe?",
+   "o": [
+    "Aan migratie en verstedelijking",
+    "Aan te veel aandacht voor cultuur in het beleid",
+    "Aan een gebrek aan meertalig onderwijs",
+    "Aan de opkomst van convivialiteit in steden"
+   ],
+   "a": 0,
+   "u": "De Chicago school zag het verlies van sociale controle als een gevolg van migratie en verstedelijking."
+  },
+  {
+   "h": "h1",
+   "q": "Wat is het verschil tussen herverdeling en erkenning?",
+   "o": [
+    "Herverdeling waardeert culturele verschillen, erkenning versterkt de sociaaleconomische positie",
+    "Herverdeling versterkt de sociaaleconomische positie, erkenning waardeert culturele verschillen",
+    "Herverdeling geldt voor minderheden, erkenning enkel voor de meerderheid",
+    "Beide begrippen betekenen dat iedereen zich aan de meerderheid aanpast"
+   ],
+   "a": 1,
+   "u": "Herverdeling ziet de ander als potentieel gelijke en versterkt zijn sociaaleconomische positie. Erkenning vertrekt van fundamentele verschillen in identiteit en waardeert die."
+  },
+  {
+   "h": "h2",
+   "q": "Wat bedoelt Judith Butler als ze gender 'performatief' noemt?",
+   "o": [
+    "Gender ligt vanaf de geboorte vast",
+    "Gender bestaat alleen in de kunst en op het toneel",
+    "Gender is een prestatie die je kunt meten",
+    "Gender is iets wat je doet, geen vaste eigenschap"
+   ],
+   "a": 3,
+   "u": "Volgens Butler doe je gender ('doing gender') in je gedrag. Het is dus geen vaste eigenschap die je gewoon hebt."
+  },
+  {
+   "h": "h2",
+   "q": "Wie wordt een 'kruispuntdenker avant la lettre' genoemd vanwege de speech 'Ain't I a woman'?",
+   "o": [
+    "Judith Butler",
+    "Sojourner Truth",
+    "Kimberlé Crenshaw",
+    "Simone de Beauvoir"
+   ],
+   "a": 1,
+   "u": "Sojourner Truth wees al lang voor de term bestond op de verwevenheid van gender en afkomst. Kimberlé Crenshaw voerde de term intersectionaliteit pas veel later in."
+  },
+  {
+   "h": "h2",
+   "q": "Het diversiteitsdenken ziet identiteit onder meer als statisch en eendimensionaal. Wat zet het kruispuntdenken daartegenover?",
+   "o": [
+    "Eén kenmerk bepaalt altijd de hele identiteit",
+    "Kenmerken zijn los van elkaar te ordenen naar belang",
+    "Kenmerken zijn verweven en komen samen in één persoon",
+    "Machtsverschillen spelen geen rol bij identiteit"
+   ],
+   "a": 2,
+   "u": "Het kruispuntdenken is een en-en-verhaal: deelidentiteiten kruisen elkaar en komen samen. Macht speelt daarin juist wel een rol."
+  },
+  {
+   "h": "h3",
+   "q": "Welke drie factoren gebruikt de AROPE-graad?",
+   "o": [
+    "Monetaire armoede, ernstige materiële deprivatie en zeer lage werkintensiteit",
+    "Laag opleidingsniveau, slechte gezondheid en slechte huisvesting",
+    "Schulden, werkloosheid en een klein sociaal netwerk",
+    "Subjectieve armoede, zelfstigma en gezondheidsongelijkheid"
+   ],
+   "a": 0,
+   "u": "Iemand telt mee in de AROPE-graad als minstens één van deze drie factoren geldt: monetaire armoede, ernstige materiële deprivatie of zeer lage werkintensiteit."
+  },
+  {
+   "h": "h3",
+   "q": "Iemand in armoede denkt: 'Zo ben ik nu eenmaal, ik ben een arme.' Welk begrip past hier het best bij?",
+   "o": [
+    "Culturalisme",
+    "Scarcity-induced focus",
+    "Een expressieve actie",
+    "Zelfstigma"
+   ],
+   "a": 3,
+   "u": "Bij zelfstigma ziet iemand armoede als een deel van de eigen identiteit en als een label. Culturalisme gaat over gedrag verklaren vanuit iemands cultuur."
+  },
+  {
+   "h": "h3",
+   "q": "Wanneer spreken we van gezondheidsongelijkheid tussen socio-economische groepen?",
+   "o": [
+    "Bij elk toevallig verschil in gezondheid tussen twee mensen",
+    "Bij verschillen die vooral door erfelijke aanleg ontstaan",
+    "Bij systematische verschillen die vermijdbaar en onrechtvaardig zijn",
+    "Bij verschillen die verdwijnen zodra iemand ouder wordt"
+   ],
+   "a": 2,
+   "u": "Het gaat om systematische verschillen die sociaal geproduceerd zijn. Daarom zijn ze vermijdbaar en onrechtvaardig."
+  },
+  {
+   "h": "h4",
+   "q": "Een kind scoort lager omdat het de testsituatie niet kent en gespannen is door de vreemde testleider. Welke vorm van bias is dit?",
+   "o": [
+    "Constructbias",
+    "Methodebias",
+    "Itembias",
+    "Geen bias, want de test zelf is goed"
+   ],
+   "a": 1,
+   "u": "Methodebias ontstaat door de manier van testen, zoals de testsituatie of kenmerken van de persoon. Bij constructbias verschilt het gemeten begrip zelf per cultuur."
+  },
+  {
+   "h": "h4",
+   "q": "Welke uitspraak over cultuurvrije tests klopt?",
+   "o": [
+    "Een non-verbale test is altijd volledig cultuurvrij",
+    "Een test is cultuurvrij zodra hij vertaald is",
+    "Tests kunnen cultuur-fair zijn, maar nooit voor 100 procent cultuurvrij",
+    "Cultuurvrije tests maken triangulatie overbodig"
+   ],
+   "a": 2,
+   "u": "Een test kan de invloed van cultuur verkleinen (cultuur-fair of culture-reduced), maar helemaal cultuurvrij is geen enkele test."
+  },
+  {
+   "h": "h4",
+   "q": "Wat houdt triangulatie in bij faire diagnostiek?",
+   "o": [
+    "Informatie uit meerdere bronnen combineren",
+    "Dezelfde test drie keer afnemen",
+    "Drie kinderen met elkaar vergelijken",
+    "Een test in drie talen aanbieden"
+   ],
+   "a": 0,
+   "u": "Triangulatie is een van de tien toetsstenen van faire diagnostiek: je steunt niet op één testscore, maar combineert informatie uit verschillende bronnen."
+  },
+  {
+   "h": "h5",
+   "q": "Via welke drie stappen verloopt het herstel van hechting?",
+   "o": [
+    "Vermijden, verwerken en vergeten",
+    "Aanklampen, mobiliseren en responsabiliseren",
+    "Observeren, testen en adviseren",
+    "Migratie, acculturatie en trauma"
+   ],
+   "a": 1,
+   "u": "Herstel van hechting verloopt via aanklampen, mobiliseren en responsabiliseren. Migratie, acculturatie en trauma zijn de drie uitdagingen van het kind."
+  },
+  {
+   "h": "h5",
+   "q": "Welk type veerkracht is meervoudig en hangt samen met de omgeving?",
+   "o": [
+    "Minimal impact resilience",
+    "Gestokt rouwproces",
+    "Scarcity-induced focus",
+    "Emergent resilience"
+   ],
+   "a": 3,
+   "u": "Emergent resilience is meervoudig en omgevingsgerelateerd. Minimal impact resilience is enkelvoudig en individueel."
   }
  ],
  "hacks": [
@@ -588,7 +752,6 @@ window.BES_VAK = {
   "h2": 2,
   "h3": 2,
   "h4": 2,
-  "h5": 2,
-  "nieuw": 1
+  "h5": 2
  }
 };

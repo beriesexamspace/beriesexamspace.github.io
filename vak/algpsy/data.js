@@ -47,7 +47,7 @@ window.BES_VAK = {
   },
   {
    "id": "nieuw",
-   "naam": "Nieuw materiaal: Algemene psychologie"
+   "naam": "Hersenen en zenuwstelsel"
   }
  ],
  "vragen": [
@@ -1180,7 +1180,7 @@ window.BES_VAK = {
    "u": "Theory of mind is het vermogen om te begrijpen dat anderen andere gedachten, wensen en kennis hebben dan jijzelf. Mensen met ASS hebben hier vaak moeite mee, wat blijkt uit taken zoals de Sally-Anne test (false belief)."
   },
   {
-   "h": "nieuw",
+   "h": "h5",
    "q": "Wat is transductie?",
    "o": [
     "Het omzetten van stimulusenergie in een zenuwimpuls",
@@ -1192,7 +1192,7 @@ window.BES_VAK = {
    "u": "Transductie is de omzetting van stimulusinformatie (fysische energie) in een zenuwimpuls, het neurale bericht."
   },
   {
-   "h": "nieuw",
+   "h": "h5",
    "q": "Koud water voelt na enige tijd minder koud aan, ook al blijft de temperatuur gelijk. Welk proces verklaart dit?",
    "o": [
     "Sensorische adaptatie",
@@ -1204,7 +1204,7 @@ window.BES_VAK = {
    "u": "Bij sensorische adaptatie worden receptorcellen minder gevoelig als de stimulus lang op hetzelfde niveau blijft."
   },
   {
-   "h": "nieuw",
+   "h": "h5",
    "q": "Welke uitspraak over de wet van Weber klopt?",
    "o": [
     "Het juist waarneembare verschil is evenredig met de intensiteit van de stimulus",
@@ -1216,7 +1216,7 @@ window.BES_VAK = {
    "u": "Volgens de wet van Weber is het juist waarneembaar verschil groot bij sterke stimuli en klein bij zwakke stimuli."
   },
   {
-   "h": "nieuw",
+   "h": "h5",
    "q": "Een persoon ziet in een donkere ruimte alleen grijstinten en geen kleuren. Welke fotoreceptoren zijn dan vooral actief?",
    "o": [
     "Staafjes",
@@ -1228,7 +1228,7 @@ window.BES_VAK = {
    "u": "Staafjes zijn gevoelig voor zwak licht maar niet voor kleuren; kegeltjes zijn gevoelig voor kleuren en fel licht."
   },
   {
-   "h": "nieuw",
+   "h": "h5",
    "q": "Wat is de functie van de blinde vlek in het oog?",
    "o": [
     "Daar verlaat de optische zenuw het oog en zijn geen fotoreceptoren",
@@ -1240,7 +1240,7 @@ window.BES_VAK = {
    "u": "De blinde vlek is de plaats waar de optische zenuw het oog verlaat; daar zijn geen fotoreceptoren."
   },
   {
-   "h": "nieuw",
+   "h": "h5",
    "q": "Welke theorie stelt dat kleurzicht ontstaat door drie soorten kegeltjes, gevoelig voor rood, blauw en groen?",
    "o": [
     "De trichromatische theorie van Thomas Young",
@@ -1252,7 +1252,7 @@ window.BES_VAK = {
    "u": "De trichromatische theorie van Thomas Young verklaart de initiële stadia van kleurzicht met drie soorten kegeltjes."
   },
   {
-   "h": "nieuw",
+   "h": "h5",
    "q": "Welk fysisch kenmerk van zichtbaar licht bepaalt de tint van de kleurervaring?",
    "o": [
     "De golflengte",
@@ -1264,7 +1264,7 @@ window.BES_VAK = {
    "u": "De golflengte bepaalt de tint, terwijl de amplitude (intensiteit) de helderheid bepaalt."
   },
   {
-   "h": "nieuw",
+   "h": "h5",
    "q": "Welk fysisch kenmerk van een geluidsgolf bepaalt het volume dat we horen?",
    "o": [
     "De amplitude",
@@ -1276,7 +1276,7 @@ window.BES_VAK = {
    "u": "Volume wordt bepaald door de amplitude, oftewel de intensiteit van de geluidsgolf."
   },
   {
-   "h": "nieuw",
+   "h": "h5",
    "q": "Elementen die dicht bij elkaar staan worden als groep waargenomen. Welke Gestaltwet is dit volgens het materiaal?",
    "o": [
     "Nabijheid",
@@ -1288,7 +1288,7 @@ window.BES_VAK = {
    "u": "De wet van nabijheid stelt dat elementen die dicht bij elkaar staan als een geheel worden gezien."
   },
   {
-   "h": "nieuw",
+   "h": "h5",
    "q": "Welke verwerking benadrukt de verwachtingen, concepten en herinneringen van de waarnemer?",
    "o": [
     "Top-down verwerking",
@@ -1300,7 +1300,7 @@ window.BES_VAK = {
    "u": "Top-down verwerking benadrukt de cognitieve factoren van de waarnemer, zoals verwachtingen en herinneringen."
   },
   {
-   "h": "nieuw",
+   "h": "h5",
    "q": "Welk visueel pad verwerkt informatie over waar iets zich in de ruimte bevindt?",
    "o": [
     "Het waar-pad",
@@ -1312,7 +1312,7 @@ window.BES_VAK = {
    "u": "Het 'waar'-pad, dat naar de pariëtale kwab loopt, verwerkt waar iets staat; het 'wat'-pad verwerkt kleur en vorm."
   },
   {
-   "h": "nieuw",
+   "h": "h2",
    "q": "Wat is de ongeconditioneerde stimulus in het experiment van Pavlov?",
    "o": [
     "Voedsel",
@@ -1324,7 +1324,7 @@ window.BES_VAK = {
    "u": "De ongeconditioneerde stimulus (UCS) is het voedsel dat automatisch een speekselrespons oproept."
   },
   {
-   "h": "nieuw",
+   "h": "h2",
    "q": "Wat is uitdoving bij klassieke conditionering?",
    "o": [
     "De geleidelijke afname van de geconditioneerde associatie door het uitblijven van de ongeconditioneerde stimulus",
@@ -1336,7 +1336,7 @@ window.BES_VAK = {
    "u": "Bij uitdoving neemt de respons af wanneer de ongeconditioneerde stimulus wegblijft; de associatie wordt eerder onderdrukt dan gewist."
   },
   {
-   "h": "nieuw",
+   "h": "h2",
    "q": "Iemand die angstig is voor één hond wordt ook angstig voor andere honden. Hoe noemt het materiaal dit proces?",
    "o": [
     "Stimulusgeneralisatie",
@@ -1348,7 +1348,7 @@ window.BES_VAK = {
    "u": "Stimulusgeneralisatie is de uitbreiding van een aangeleerde respons naar stimuli die lijken op de geconditioneerde stimulus."
   },
   {
-   "h": "nieuw",
+   "h": "h2",
    "q": "Wat kenmerkt aangeleerde smaakaversie volgens het materiaal?",
    "o": [
     "Na een enkele ervaring leert een organisme een voedsel te vermijden als het door ziekte werd gevolgd",
@@ -1360,7 +1360,7 @@ window.BES_VAK = {
    "u": "Aangeleerde smaakaversie is een biologische neiging om na een enkele ervaring voedsel te mijden dat met ziekte geassocieerd werd."
   },
   {
-   "h": "nieuw",
+   "h": "h2",
    "q": "Welk bekrachtigingsschema is het sterkste om gedrag vol te houden?",
    "o": [
     "Variabele ratio",
@@ -1372,7 +1372,7 @@ window.BES_VAK = {
    "u": "De variabele ratio is het sterkste schema, omdat het aantal benodigde responsen steeds verschilt."
   },
   {
-   "h": "nieuw",
+   "h": "h2",
    "q": "Een leerling krijgt een premie na elke tiende volledig afgewerkte taak. Welk schema is dit?",
    "o": [
     "Vaste ratio",
@@ -1384,7 +1384,7 @@ window.BES_VAK = {
    "u": "Bij een vaste ratio wordt de bekrachtiging na een vast aantal responsen aangeboden."
   },
   {
-   "h": "nieuw",
+   "h": "h2",
    "q": "Het weghalen van een aantrekkelijke stimulus na een respons noemt het materiaal:",
    "o": [
     "Negatieve straf",
@@ -1396,7 +1396,7 @@ window.BES_VAK = {
    "u": "Negatieve straf is het weghalen van een aantrekkelijke stimulus na een respons; het vermindert het gedrag."
   },
   {
-   "h": "nieuw",
+   "h": "h2",
    "q": "Sultan, een chimpansee, combineerde dozen en stokken om fruit te bereiken. Welk type leren beschreef Köhler hiermee?",
    "o": [
     "Inzichtelijk leren door perceptuele reorganisatie",
@@ -1408,7 +1408,7 @@ window.BES_VAK = {
    "u": "Köhler toonde aan dat de dieren door inzicht leerden: ze reorganiseerden hun perceptie van het probleem."
   },
   {
-   "h": "nieuw",
+   "h": "h2",
    "q": "Welke factoren bepalen of gedrag van een model wordt nagebootst bij leren door observatie?",
    "o": [
     "De gevolgen die het model ondervindt en de macht of het prestige van het model",
@@ -1420,7 +1420,7 @@ window.BES_VAK = {
    "u": "Bandura toonde dat de gevolgen van het model en diens macht of prestige bepalen of gedrag wordt gekopieerd."
   },
   {
-   "h": "nieuw",
+   "h": "h7",
    "q": "Welk niveau van bewustzijn volgens Freud bevat informatie die nu niet in het bewustzijn is maar die bewust gemaakt kan worden als er aandacht naar gaat?",
    "o": [
     "Onbewuste",
@@ -1432,7 +1432,7 @@ window.BES_VAK = {
    "u": "Het voorbewuste bevat informatie die op aandacht bewust gemaakt kan worden, zoals wat je gisteren op tv zag."
   },
   {
-   "h": "nieuw",
+   "h": "h7",
    "q": "Hoe vaak herhalen circadiaanse ritmes zich ongeveer?",
    "o": [
     "Ongeveer elke 24 uur",
@@ -1444,7 +1444,7 @@ window.BES_VAK = {
    "u": "Circadiaanse ritmes zijn fysiologische patronen die zich ongeveer elke 24 uur herhalen en worden gereguleerd door een interne klok in de hypothalamus."
   },
   {
-   "h": "nieuw",
+   "h": "h7",
    "q": "Wanneer vindt het dromen vooral plaats?",
    "o": [
     "Tijdens de REM-slaap",
@@ -1456,7 +1456,7 @@ window.BES_VAK = {
    "u": "Dromen vinden vooral plaats tijdens de REM-slaap, terwijl slaapwandelen bij NREM-slaap hoort."
   },
   {
-   "h": "nieuw",
+   "h": "h7",
    "q": "In welke slaapfase vinden nachtelijke paniekaanvallen (night terror) plaats?",
    "o": [
     "Stadium 4 van de NREM-slaap",
@@ -1468,7 +1468,7 @@ window.BES_VAK = {
    "u": "Night terror gebeurt in stadium 4 van de NREM-slaap; het verschilt daarom van nachtmerries, die in de REM-slaap voorkomen."
   },
   {
-   "h": "nieuw",
+   "h": "h7",
    "q": "Welke onderzoeker stelde het idee van de 'verborgen observator' voor bij hypnose?",
    "o": [
     "Hilgard",
@@ -1480,7 +1480,7 @@ window.BES_VAK = {
    "u": "Hilgard stelde dat een verborgen observator tijdens hypnose onbewust blijft, naast het normale bewustzijn."
   },
   {
-   "h": "nieuw",
+   "h": "h7",
    "q": "Wat is tolerantie volgens het materiaal?",
    "o": [
     "Een grotere dosis is nodig om hetzelfde effect te bekomen",
@@ -1492,7 +1492,7 @@ window.BES_VAK = {
    "u": "Tolerantie betekent dat steeds meer van een middel nodig is om hetzelfde effect te krijgen."
   },
   {
-   "h": "nieuw",
+   "h": "h3",
    "q": "Welke vier onderdelen vormen samen een emotie?",
    "o": [
     "Fysiologische arousal, cognitieve interpretatie, subjectieve gevoelens en gedragsmatige expressie",
@@ -1504,7 +1504,7 @@ window.BES_VAK = {
    "u": "Een emotie is een viervoudig proces van fysiologische arousal, cognitieve interpretatie, subjectieve gevoelens en gedragsmatige expressie."
   },
   {
-   "h": "nieuw",
+   "h": "h3",
    "q": "Welke zeven emoties herkennen mensen overal ter wereld volgens Ekman?",
    "o": [
     "Verdriet, angst, woede, afkeer, minachting, geluk en verrassing",
@@ -1516,7 +1516,7 @@ window.BES_VAK = {
    "u": "Ekman toonde aan dat deze zeven emoties cross-cultureel herkend worden, wat wijst op een universele biologische basis."
   },
   {
-   "h": "nieuw",
+   "h": "h3",
    "q": "Wat stelt de James-Lange theorie?",
    "o": [
     "De lichamelijke respons gaat vooraf en veroorzaakt de emotie",
@@ -1528,7 +1528,7 @@ window.BES_VAK = {
    "u": "Volgens James-Lange komen gevoelens voort uit fysieke sensaties; we zijn bang omdat we lopen, niet andersom."
   },
   {
-   "h": "nieuw",
+   "h": "h3",
    "q": "Welke theorie stelt dat een emotie ontstaat uit een cognitieve inschatting van lichamelijke arousal en een externe stimulus?",
    "o": [
     "De tweefactorentheorie van Schachter",
@@ -1540,7 +1540,7 @@ window.BES_VAK = {
    "u": "Schachter stelde dat emotie ontstaat uit de interpretatie van lichamelijke arousal in een bepaalde situatie."
   },
   {
-   "h": "nieuw",
+   "h": "h3",
    "q": "Wat zegt de omgekeerde U-functie volgens het materiaal?",
    "o": [
     "Zowel lage als hoge arousal leiden tot slechtere prestaties dan een gemiddeld niveau",
@@ -1552,7 +1552,7 @@ window.BES_VAK = {
    "u": "De omgekeerde U beschrijft dat een gemiddeld arousalniveau de beste prestaties oplevert."
   },
   {
-   "h": "nieuw",
+   "h": "h3",
    "q": "Welke van de volgende is een component van emotionele intelligentie volgens het materiaal?",
    "o": [
     "Emoties waarnemen",
@@ -1564,7 +1564,7 @@ window.BES_VAK = {
    "u": "De vier componenten zijn emoties waarnemen, gebruiken, begrijpen en controleren."
   },
   {
-   "h": "nieuw",
+   "h": "h3",
    "q": "Wat zijn uitingsregels (display rules) volgens het materiaal?",
    "o": [
     "Toegelaten manieren om emoties te tonen in een samenleving, die vroeg worden geleerd",
@@ -1576,7 +1576,7 @@ window.BES_VAK = {
    "u": "Uitingsregels zijn culturele regels over welke emoties men mag tonen en met welke intensiteit."
   },
   {
-   "h": "nieuw",
+   "h": "h5",
    "q": "Je woont naast een spoorlijn en hoort de voorbijrazende treinen na een paar weken niet meer bewust. Welk proces verklaart dit?",
    "o": [
     "Stimulusdiscriminatie",
@@ -1588,7 +1588,7 @@ window.BES_VAK = {
    "u": "Sensorische adaptatie betekent dat receptoren minder gevoelig worden bij aanhoudende, gelijkblijvende stimulatie. Dit speelt zich af op het niveau van de receptor zelf."
   },
   {
-   "h": "nieuw",
+   "h": "h5",
    "q": "Wat zegt de wet van Weber over het Juist Waarneembaar Verschil (JWV)?",
    "o": [
     "Het is een vast absoluut getal dat voor alle stimuli geldt",
@@ -1600,7 +1600,7 @@ window.BES_VAK = {
    "u": "Volgens de wet van Weber is het JWV een vaste proportie van de oorspronkelijke intensiteit, geen vast absoluut getal."
   },
   {
-   "h": "nieuw",
+   "h": "h5",
    "q": "Volgens de signaaldetectietheorie hangt het al dan niet detecteren van een zwakke stimulus af van:",
    "o": [
     "Enkel de intensiteit van de stimulus",
@@ -1612,7 +1612,7 @@ window.BES_VAK = {
    "u": "Signaaldetectietheorie stelt dat detectie geen vaste drempel is, maar een combinatie van sensatie, context en subjectieve besluitvorming."
   },
   {
-   "h": "nieuw",
+   "h": "h5",
    "q": "Wanneer je van een goed verlicht lokaal naar een donkere bioscoopzaal loopt, duurt het even voor je weer goed kunt zien. Wat verklaart dit vooral?",
    "o": [
     "De staafjes, die gevoelig zijn voor zwak licht, moeten het zicht overnemen en dat kost tijd",
@@ -1624,7 +1624,7 @@ window.BES_VAK = {
    "u": "Bij het overschakelen naar donker moeten de staafjes het werk overnemen. Dat vergt tijd, en daarom zie je in het donker moeilijker kleuren, want staafjes zijn ongevoelig voor kleur."
   },
   {
-   "h": "nieuw",
+   "h": "h5",
    "q": "Wat houdt de Gestaltwet van prägnanz (het minimumprincipe) in?",
    "o": [
     "Mensen geven voorkeur aan de interpretatie die de minste cognitieve inspanning vergt",
@@ -1636,7 +1636,7 @@ window.BES_VAK = {
    "u": "Prägnanz is het overkoepelende principe om de eenvoudigste interpretatie te kiezen. Nabijheid, gelijkenis en gemeenschappelijk lot zijn afzonderlijke Gestaltwetten."
   },
   {
-   "h": "nieuw",
+   "h": "h5",
    "q": "Welke combinatie beschrijft het juiste verband tussen de trichromatische theorie en de opponentprocestheorie van kleurenzien?",
    "o": [
     "Beide verklaren exact hetzelfde proces op hetzelfde niveau",
@@ -1648,7 +1648,7 @@ window.BES_VAK = {
    "u": "De theorieën zijn complementair: de trichromatische theorie verklaart de receptoren, de opponentprocestheorie een latere verwerkingsstap die bijvoorbeeld nabeelden verklaart."
   },
   {
-   "h": "nieuw",
+   "h": "h5",
    "q": "Een persoon heeft schade aan de 'wat'-route in de temporale kwab, maar niet aan de 'waar'-route in de pariëtale kwab. Welk verschijnsel past hier het best?",
    "o": [
     "Objecten niet kunnen lokaliseren, maar wel kunnen benoemen",
@@ -1660,7 +1660,7 @@ window.BES_VAK = {
    "u": "Schade aan de wat-route verstoort de herkenning van objecten, terwijl de waar-route en het grijpen intact blijven. Dit heet visuele vormagnosie. Blindzicht ontstaat door schade aan de primaire visuele cortex, niet aan de wat-route."
   },
   {
-   "h": "nieuw",
+   "h": "h2",
    "q": "Een hond kwijlt bij het zien van zijn etensbak, nog voordat er voedsel in zit, omdat hij heeft geleerd dat de bak het voedsel voorspelt. Wat is in dit voorbeeld de geconditioneerde stimulus?",
    "o": [
     "Het voedsel",
@@ -1672,7 +1672,7 @@ window.BES_VAK = {
    "u": "De bak was oorspronkelijk neutraal en werd door associatie met voedsel een geconditioneerde stimulus. Het voedsel is de ongeconditioneerde stimulus."
   },
   {
-   "h": "nieuw",
+   "h": "h2",
    "q": "Iemand wordt ernstig ziek na het eten van garnalen en ontwikkelt daarna blijvende weerzin tegen garnalen. Welk fenomeen verklaart waarom deze conditionering zo snel en hardnekkig optreedt?",
    "o": [
     "Stimulusgeneralisatie",
@@ -1684,7 +1684,7 @@ window.BES_VAK = {
    "u": "Organismen zijn evolutionair voorbereid om bepaalde associaties, zoals smaak en ziekte, snel te leren, ook met een vertraging van uren. Bij gewone klassieke conditionering is zo'n vertraging meestal te groot."
   },
   {
-   "h": "nieuw",
+   "h": "h2",
    "q": "Een kind krijgt een snoepje telkens het zijn kamer opruimt. Later krijgt het maar af en toe, onvoorspelbaar, een snoepje. Wat is het effect ten opzichte van continue bekrachtiging?",
    "o": [
     "Het gedrag verdwijnt sneller",
@@ -1696,7 +1696,7 @@ window.BES_VAK = {
    "u": "Intermitterende bekrachtiging maakt gedrag resistenter tegen extinctie dan continue bekrachtiging, omdat het organisme het wegvallen van de beloning minder snel opmerkt."
   },
   {
-   "h": "nieuw",
+   "h": "h2",
    "q": "Een leraar wil een verlegen leerling stap voor stap leren een vraag te stellen. Eerst beloont hij het opsteken van de hand, dan het zeggen van iets, en uiteindelijk een volledige, relevante vraag. Dit is een voorbeeld van:",
    "o": [
     "Premack-principe",
@@ -1708,7 +1708,7 @@ window.BES_VAK = {
    "u": "Shaping is het stapsgewijs bekrachtigen van gedrag dat steeds dichter het uiteindelijke doelgedrag benadert."
   },
   {
-   "h": "nieuw",
+   "h": "h2",
    "q": "Welke situatie is een voorbeeld van negatieve bekrachtiging, en niet van straf?",
    "o": [
     "Een kind krijgt huisarrest omdat het gelogen heeft",
@@ -1720,7 +1720,7 @@ window.BES_VAK = {
    "u": "Negatieve bekrachtiging betekent het wegnemen van een onaangename stimulus, waardoor het gedrag toeneemt. Negatief betekent hier wegnemen, niet slecht."
   },
   {
-   "h": "nieuw",
+   "h": "h2",
    "q": "Tolman liet ratten een doolhof verkennen zonder beloning. Toen er later voedsel aan het einde werd gelegd, vonden de ratten onmiddellijk de kortste weg. Wat toont dit aan?",
    "o": [
     "Klassieke conditionering is sterker dan operante conditionering",
@@ -1732,7 +1732,7 @@ window.BES_VAK = {
    "u": "Latent leren toont aan dat leren kan plaatsvinden zonder zichtbare bekrachtiging en pas zichtbaar wordt wanneer er een reden is om het te tonen. Dit was een bewijs tegen het strikte behaviorisme."
   },
   {
-   "h": "nieuw",
+   "h": "h2",
    "q": "In Bandura's Bobo-pop experiment zagen kinderen een volwassen model dat beloond werd voor agressief gedrag. Die kinderen vertoonden zelf meer agressie dan kinderen die zagen dat het model gestraft werd. Welk concept verklaart dit het best?",
    "o": [
     "Klassieke conditionering",
@@ -1744,7 +1744,7 @@ window.BES_VAK = {
    "u": "Bij leren door observatie hoeft het kind zelf niet bekrachtigd te worden. Het leert door te zien welke gevolgen het gedrag van het model heeft."
   },
   {
-   "h": "nieuw",
+   "h": "h2",
    "q": "Wat is het belangrijkste verschil tussen klassieke en operante conditionering wat betreft de aard van de respons?",
    "o": [
     "Bij klassieke conditionering is de respons vrijwillig, bij operante onvrijwillig",
@@ -1756,7 +1756,7 @@ window.BES_VAK = {
    "u": "Bij klassieke conditionering wordt een bestaande reflex gekoppeld aan een nieuwe stimulus. Bij operante conditionering stelt het organisme actief gedrag dat gevolgen heeft."
   },
   {
-   "h": "nieuw",
+   "h": "h2",
    "q": "Een proefpersoon krijgt een beloning voor een drukreactie, maar de wachttijd tussen twee beschikbare beloningen varieert onvoorspelbaar: soms na 10 seconden, soms na 2 minuten. Welk bekrachtigingsschema is dit?",
    "o": [
     "Vast-ratio",
@@ -1768,7 +1768,7 @@ window.BES_VAK = {
    "u": "Interval-schema's zijn gebaseerd op tijd en niet op het aantal responsen. Een wisselende tijd hoort bij het variabel-interval. Variabel-ratio is gebaseerd op een wisselend aantal responsen."
   },
   {
-   "h": "nieuw",
+   "h": "h5",
    "q": "Wat is het kernverschil tussen sensatie en perceptie?",
    "o": [
     "Sensatie is de interpretatie van prikkels, perceptie is de fysieke registratie ervan",
@@ -1780,7 +1780,7 @@ window.BES_VAK = {
    "u": "Sensatie is het registreren en omzetten van fysieke energie in neurale signalen. Perceptie is het interpreteren en er betekenis aan geven."
   },
   {
-   "h": "nieuw",
+   "h": "h2",
    "q": "Wat is het verschil tussen positieve bekrachtiging en negatieve straf?",
    "o": [
     "Beide nemen een aangename stimulus weg",
@@ -1792,7 +1792,7 @@ window.BES_VAK = {
    "u": "Positief en negatief slaan op toevoegen of wegnemen van een stimulus, bekrachtiging en straf op versterken of verzwakken van gedrag. Zo ontstaan vier combinaties."
   },
   {
-   "h": "nieuw",
+   "h": "h7",
    "q": "Tijdens REM-slaap zijn de willekeurige spieren tijdelijk verlamd, terwijl de hersenen erg actief zijn. Hoe noemt men deze spierverlamming?",
    "o": [
     "Kataplexie",
@@ -1804,7 +1804,7 @@ window.BES_VAK = {
    "u": "Slaapverlamming tijdens REM is normaal en voorkomt dat je je dromen uitvoert. Kataplexie is de wakkere vorm die bij narcolepsie optreedt."
   },
   {
-   "h": "nieuw",
+   "h": "h7",
    "q": "Welke uitspraak over de activatie-synthesetheorie van dromen, tegenover de theorie van Freud, is correct?",
    "o": [
     "Beide theorieën stellen dat dromen betekenisloos zijn",
@@ -1816,7 +1816,7 @@ window.BES_VAK = {
    "u": "Freud zag dromen als psychologisch betekenisvol, terwijl de activatie-synthesetheorie een biologisch startpunt veronderstelt waaraan de cortex achteraf betekenis geeft."
   },
   {
-   "h": "nieuw",
+   "h": "h7",
    "q": "Wat verwijst het concept van de 'verborgen waarnemer' (hidden observer) van Hilgard bij hypnose naar?",
    "o": [
     "Het idee dat hypnose niet werkt en mensen gewoon doen alsof",
@@ -1828,7 +1828,7 @@ window.BES_VAK = {
    "u": "In Hilgards experimenten gaven gehypnotiseerde proefpersonen aan geen pijn te voelen, maar gaven via een ander kanaal aan dat een deel van hen de pijn wel registreerde."
   },
   {
-   "h": "nieuw",
+   "h": "h3",
    "q": "Welk verschil bestaat er tussen een instinct en een drijfveer (drive) als verklaring voor gemotiveerd gedrag?",
    "o": [
     "Instincten zijn aangeleerd, drijfveren zijn aangeboren",
@@ -1840,7 +1840,7 @@ window.BES_VAK = {
    "u": "Een instinct is een vast, aangeboren gedragspatroon dat onafhankelijk van leren optreedt. Een drijfveer is een spanningstoestand door een tekort die het organisme aanzet tot actie om de spanning te verminderen."
   },
   {
-   "h": "nieuw",
+   "h": "h3",
    "q": "Erica ziet haar ex-vriend en merkt dat haar hart sneller begint te kloppen. Kun je op basis van de tweefactortheorie van Schachter en Singer zeggen of ze blij of bang is?",
    "o": [
     "Ze is bang, want haar sympathische zenuwstelsel is actief",
@@ -1852,7 +1852,7 @@ window.BES_VAK = {
    "u": "De tweefactortheorie stelt dat een emotie bestaat uit fysiologische arousal en een cognitieve interpretatie. Dezelfde arousal kan als angst of als opwinding gelabeld worden, afhankelijk van de context."
   },
   {
-   "h": "nieuw",
+   "h": "h3",
    "q": "Welk motivatiebegrip past het best bij zalmen die tegen de stroom in zwemmen om kuit te schieten?",
    "o": [
     "Drijfveer (drive)",
@@ -1864,7 +1864,7 @@ window.BES_VAK = {
    "u": "Dit is een klassiek voorbeeld van een instinct: een vast, aangeboren en soortspecifiek gedragspatroon dat niet aangeleerd hoeft te worden."
   },
   {
-   "h": "nieuw",
+   "h": "h3",
    "q": "Maslows behoeftehiërarchie heeft moeite om welke situatie te verklaren?",
    "o": [
     "Een kind dat eet wanneer het honger heeft",
@@ -1876,7 +1876,7 @@ window.BES_VAK = {
    "u": "De hiërarchie stelt dat hogere behoeften pas actief worden als lagere behoeften, zoals veiligheid en overleven, bevredigd zijn. Een moeder die haar eigen leven riskeert, stelt een hogere behoefte boven overleven."
   },
   {
-   "h": "nieuw",
+   "h": "h2",
    "q": "Welke situatie is GEEN voorbeeld van operant gedrag?",
    "o": [
     "Een meisje dat haar huiswerk maakt omdat ze een compliment verwacht",
@@ -1888,7 +1888,7 @@ window.BES_VAK = {
    "u": "Knipperen bij fel licht is een reflex, een automatische en onvrijwillige respons. Operant gedrag is vrijwillig en wordt beïnvloed door de gevolgen."
   },
   {
-   "h": "nieuw",
+   "h": "h1",
    "q": "Iemand met een depressie zal het best terecht kunnen bij een ___.",
    "o": [
     "Sportpsycholoog",
@@ -1900,7 +1900,7 @@ window.BES_VAK = {
    "u": "Een klinisch psycholoog helpt mensen met psychische klachten zoals depressie."
   },
   {
-   "h": "nieuw",
+   "h": "h1",
    "q": "Wat is een formele definitie van psychologie?",
    "o": [
     "Psychologie is een filosofische reflectie over de menselijke natuur.",
@@ -1912,7 +1912,7 @@ window.BES_VAK = {
    "u": "Psychologie wordt gedefinieerd als de wetenschap van gedrag en mentale processen."
   },
   {
-   "h": "nieuw",
+   "h": "h1",
    "q": "Horoscopen en grafologie (handschriftkunde) zijn allebei een voorbeeld van ___.",
    "o": [
     "Wetenschappelijk onderzoek",
@@ -1924,7 +1924,7 @@ window.BES_VAK = {
    "u": "Horoscopen en grafologie hebben geen wetenschappelijke onderbouwing en worden daarom pseudopsychologie genoemd."
   },
   {
-   "h": "nieuw",
+   "h": "h1",
    "q": "Welke vraag kan goed worden beantwoord met de wetenschappelijke methode?",
    "o": [
     "Is het gedrag van een corrupte politieagent zondig?",
@@ -1936,7 +1936,7 @@ window.BES_VAK = {
    "u": "Een vraag die met gegevens te toetsen is, zoals of mannen gewelddadiger zijn dan vrouwen, kan wetenschappelijk worden onderzocht. Vragen over zonde of titels zijn geen empirische vragen."
   },
   {
-   "h": "nieuw",
+   "h": "h1",
    "q": "Wat houdt introspectie in?",
    "o": [
     "Het meten van hersenactiviteit met bijvoorbeeld fMRI",
@@ -1948,7 +1948,7 @@ window.BES_VAK = {
    "u": "Introspectie is het beschrijven van je eigen innerlijke gewaarwordingen, gedachten en emoties."
   },
   {
-   "h": "nieuw",
+   "h": "h1",
    "q": "Door welke benadering in de psychologie werd benadrukt dat de onbewuste geest invloed heeft op het gedrag van mensen?",
    "o": [
     "Structuralisme",
@@ -1960,7 +1960,7 @@ window.BES_VAK = {
    "u": "De psychodynamische psychologie legt de nadruk op onbewuste processen die gedrag beïnvloeden."
   },
   {
-   "h": "nieuw",
+   "h": "h1",
    "q": "Wat is het grootste verschil tussen een experiment en een correlatieonderzoek?",
    "o": [
     "Bij een correlatieonderzoek worden variabelen gemanipuleerd, bij een experiment niet.",
@@ -1972,7 +1972,7 @@ window.BES_VAK = {
    "u": "Bij een experiment manipuleert de onderzoeker een variabele. Bij correlatieonderzoek wordt de relatie tussen variabelen bestudeerd zonder dat er iets wordt gemanipuleerd."
   },
   {
-   "h": "nieuw",
+   "h": "h1",
    "q": "Welke van de volgende correlaties vertoont het sterkste verband tussen twee variabelen?",
    "o": [
     "+0,4",
@@ -1984,7 +1984,7 @@ window.BES_VAK = {
    "u": "De sterkte van een verband hangt af van de absolute waarde van de correlatiecoefficient. Een correlatie van -0,7 is het sterkst."
   },
   {
-   "h": "nieuw",
+   "h": "h1",
    "q": "Welke van de volgende definities is een operationele definitie van angst?",
    "o": [
     "Een intens gevoel van vrees en afgrijzen als we aan een dreigende situatie denken",
@@ -2116,7 +2116,7 @@ window.BES_VAK = {
    "u": "De frontaalkwab is betrokken bij beweging, denken en persoonlijkheid. Beschadiging ervan kan de persoonlijkheid veranderen."
   },
   {
-   "h": "nieuw",
+   "h": "h5",
    "q": "Welke van de onderstaande constateringen is een goed voorbeeld van de Wet van Weber?",
    "o": [
     "Als je ouder wordt, kun je steeds minder goed contrasten tussen licht en donker zien.",
@@ -2128,7 +2128,7 @@ window.BES_VAK = {
    "u": "Volgens de Wet van Weber hangt het juist waarneembare verschil af van de intensiteit van de stimulus. Drie kilo is bij een slank persoon relatief veel."
   },
   {
-   "h": "nieuw",
+   "h": "h5",
    "q": "Welke van de volgende situaties is een goed voorbeeld van sensorische adaptatie?",
    "o": [
     "Je zus, die dierenarts is, ziet eerder het verschil tussen twee buurtkatten dan jij.",
@@ -2140,7 +2140,7 @@ window.BES_VAK = {
    "u": "Sensorische adaptatie betekent dat je reactie op een constante stimulus afneemt. De muziek wordt na verloop van tijd niet meer opgemerkt."
   },
   {
-   "h": "nieuw",
+   "h": "h5",
    "q": "Welk verwerkingsproces wordt bepaald door je verwachtingen en kennis, en niet alleen door de kenmerken van de stimulus?",
    "o": [
     "Olfactie",
@@ -2152,7 +2152,7 @@ window.BES_VAK = {
    "u": "Bij top-down verwerking sturen verwachtingen en kennis de waarneming, zoals wanneer je het kattenluikje hoort en aanneemt dat het je kat is."
   },
   {
-   "h": "nieuw",
+   "h": "h5",
    "q": "Bij welke psychologische benadering hoort het idee dat een geheel percept meer is dan de som van de sensorische delen?",
    "o": [
     "Sociocultureel perspectief",
@@ -2164,7 +2164,7 @@ window.BES_VAK = {
    "u": "De gestaltpsychologie stelt dat het geheel meer is dan de som van de delen."
   },
   {
-   "h": "nieuw",
+   "h": "h5",
    "q": "Welk deel van het netvlies is de blinde vlek?",
    "o": [
     "Het deel waar je slecht kunt focussen",
@@ -2176,7 +2176,7 @@ window.BES_VAK = {
    "u": "Op de plek waar de oogzenuw het netvlies verlaat zijn geen fotoreceptoren. Dit is de blinde vlek."
   },
   {
-   "h": "nieuw",
+   "h": "h5",
    "q": "Wat is een ander woord voor het juist waarneembare verschil (JWV)?",
    "o": [
     "De absolute drempel",
@@ -2188,7 +2188,7 @@ window.BES_VAK = {
    "u": "Het juist waarneembare verschil wordt ook wel verschildrempel genoemd: het kleinste verschil in intensiteit dat je kunt waarnemen."
   },
   {
-   "h": "nieuw",
+   "h": "h5",
    "q": "Welk Gestaltprincipe zorgt ervoor dat je een doorlopende lijn ziet, ook als die door een ander element wordt onderbroken?",
    "o": [
     "De wet van gelijkenis",
@@ -2212,7 +2212,7 @@ window.BES_VAK = {
    "u": "De thalamus is het centrale koppelstation: bijna alle boodschappen die de hersenen bereiken of verlaten, gaan hier doorheen."
   },
   {
-   "h": "nieuw",
+   "h": "h2",
    "q": "Pavlov en zijn medewerkers konden de geconditioneerde responsen van hun honden weer wegpoetsen door alleen de CS aan te bieden en de UCS achterwege te laten. Hoe noemen we dit verschijnsel?",
    "o": [
     "Stimulusgeneralisatie",
@@ -2224,7 +2224,7 @@ window.BES_VAK = {
    "u": "Extinctie is de afname van een geconditioneerde associatie doordat de ongeconditioneerde stimulus afwezig is."
   },
   {
-   "h": "nieuw",
+   "h": "h2",
    "q": "Welke uitspraak over operante conditionering is waar?",
    "o": [
     "Continue bekrachtiging leidt tot gedrag dat zich langer handhaaft dan gedrag dat is geleerd door intermitterende bekrachtiging.",
@@ -2236,7 +2236,7 @@ window.BES_VAK = {
    "u": "Bij intermitterende bekrachtiging verwacht het organisme dat een bekrachtiging mogelijk komt, daarom houdt het gedrag langer stand."
   },
   {
-   "h": "nieuw",
+   "h": "h2",
    "q": "Welk verschijnsel is het leren zonder bekrachtiging en zonder zichtbaar bewijs dat er een leerproces plaatsvindt?",
    "o": [
     "Placebo leren",
@@ -2248,7 +2248,7 @@ window.BES_VAK = {
    "u": "Latent leren is het concept van Tolman: leren zonder bekrachtiging en zonder zichtbaar bewijs."
   },
   {
-   "h": "nieuw",
+   "h": "h2",
    "q": "Het verschijnsel dat we leren door naar het gedrag van anderen te kijken, heet ___.",
    "o": [
     "Inzichtelijk leren",
@@ -2260,7 +2260,7 @@ window.BES_VAK = {
    "u": "Bij sociaal leren leert iemand gedrag door anderen te observeren. Bandura toonde dit aan."
   },
   {
-   "h": "nieuw",
+   "h": "h2",
    "q": "Iemand met een allergie voor echte bloemen krijgt een niesbui als hij een papieren bloem ziet. Hoe noemen we dit verschijnsel?",
    "o": [
     "Spontaan herstel",
@@ -2272,7 +2272,7 @@ window.BES_VAK = {
    "u": "Stimulusgeneralisatie is de uitbreiding van een aangeleerde respons naar stimuli die lijken op de geconditioneerde stimulus, zoals een papieren bloem."
   },
   {
-   "h": "nieuw",
+   "h": "h8",
    "q": "Als je een geluid hoort, zetten je oren de geluidsgolven om in zenuwimpulsen die de hersenen kunnen interpreteren. In het geheugenmodel heet deze eerste stap, het omzetten van informatie in een vorm die het geheugen kan verwerken, hoe?",
    "o": [
     "Elaboratie",
@@ -2284,7 +2284,7 @@ window.BES_VAK = {
    "u": "Coderen is in het geheugenmodel de eerste stap: de stimulus wordt omgezet in een vorm die het geheugen kan verwerken."
   },
   {
-   "h": "nieuw",
+   "h": "h8",
    "q": "Als proefpersonen een rijtje letters moeten opnoemen dat ze net hebben gezien, verwarren ze vaak letters die ongeveer gelijk klinken, zoals de m en de n. Waardoor worden deze fouten veroorzaakt?",
    "o": [
     "Gebrekkige consolidatie",
@@ -2296,7 +2296,7 @@ window.BES_VAK = {
    "u": "Het werkgeheugen codeert klinkende letters akoestisch, daardoor verwar je letters die gelijk klinken."
   },
   {
-   "h": "nieuw",
+   "h": "h8",
    "q": "Jelle vraagt Naima om de woorden hoppen, moppen en kloppen te zeggen. Daarna vraagt hij wat je bij een groen verkeerslicht doet, en zij antwoordt: stoppen. Waardoor gaf ze dit antwoord?",
    "o": [
     "Door foutieve attributie",
@@ -2308,7 +2308,7 @@ window.BES_VAK = {
    "u": "Priming is het verschijnsel waarbij een eerdere prikkel het terughalen van een verwante herinnering beinvloedt zonder dat je het verband bewust opmerkt. Hier zorgen de rijmende woorden ervoor dat 'stoppen' sneller bij je opkomt."
   },
   {
-   "h": "nieuw",
+   "h": "h8",
    "q": "Wat is een voorbeeld van een taak waarbij je een beroep doet op je prospectief geheugen?",
    "o": [
     "Je probeert te onthouden dat je vanmiddag een brief moet posten als je naar de supermarkt gaat.",
@@ -2320,7 +2320,7 @@ window.BES_VAK = {
    "u": "Prospectief geheugen is het onthouden dat je later een bepaalde actie moet uitvoeren."
   },
   {
-   "h": "nieuw",
+   "h": "h4",
    "q": "Wat moet een baby volgens Erikson ontwikkelen tijdens het eerste psychosociale stadium?",
    "o": [
     "Zelfvertrouwen en initiatief",
@@ -2332,7 +2332,7 @@ window.BES_VAK = {
    "u": "Volgens Erikson ontwikkelt een baby in het eerste stadium een gevoel van vertrouwen in de omgeving."
   },
   {
-   "h": "nieuw",
+   "h": "h7",
    "q": "Tijdens REM-slaap ___.",
    "o": [
     "ervaar je korte uitbarstingen van hersenactiviteit, zogenaamde slaapspoelen",
@@ -2344,7 +2344,7 @@ window.BES_VAK = {
    "u": "Tijdens REM-slaap zijn de skeletspieren grotendeels verlamd, zodat je droombewegingen niet uitvoert. Slaapspoelen horen bij NREM-slaap."
   },
   {
-   "h": "nieuw",
+   "h": "h3",
    "q": "Wat is de term die we gebruiken voor alle processen die te maken hebben met de aanzet, de richting, de intensiteit en het volhouden van lichamelijke en psychische activiteiten?",
    "o": [
     "Arousal",
@@ -2356,7 +2356,7 @@ window.BES_VAK = {
    "u": "Motivatie omvat alle processen die gedrag activeren, richting geven, intensiteit bepalen en volhouden."
   },
   {
-   "h": "nieuw",
+   "h": "h4",
    "q": "Welke term hoort niet thuis bij de Big Five persoonlijkheidsdimensies?",
    "o": [
     "Gelijkmatig versus nerveus",
@@ -2627,7 +2627,6 @@ window.BES_VAK = {
   "h7": 1,
   "h8": 1,
   "h9": 1,
-  "h10": 1,
-  "nieuw": 1
+  "h10": 1
  }
 };

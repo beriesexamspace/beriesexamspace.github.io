@@ -23,7 +23,7 @@
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="assets/style.css?v=98">
   <script src="assets/app.js?v=97" defer></script>
-  <script src="assets/vakken.js?v=100"></script>
+  <script src="assets/vakken.js?v=101"></script>
   <script src="assets/config.js?v=89" defer></script>
   <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.45.4/dist/umd/supabase.js" defer></script>
   <script src="assets/auth.js?v=101" defer></script>
@@ -330,7 +330,7 @@
       // Elk bestand één keer; de load-gebeurtenis komt meteen na het uitvoeren, dus window.BES_VAK is dan van dit vak.
       const laadVak = id => laden[id] || (laden[id] = new Promise(resolve => {
         const script = document.createElement('script');
-        script.src = `vak/${id}/data.js?v=89`;
+        script.src = `vak/${id}/data.js?v=93`;
         script.onload = () => { gegevens[id] = window.BES_VAK && window.BES_VAK.id === id ? window.BES_VAK : null; resolve(gegevens[id]); };
         script.onerror = () => { gegevens[id] = null; resolve(null); };
         document.head.append(script);
@@ -587,7 +587,7 @@
           const rijenVak = perVak[vak.id].filter(rij => rij.laatst_totaal > 0);
           const goed = rijenVak.reduce((som, rij) => som + rij.laatst_goed, 0);
           const totaal = rijenVak.reduce((som, rij) => som + rij.laatst_totaal, 0);
-          const afgerond = rijenVak.filter(rij => rij.laatst_goed === rij.laatst_totaal).length;
+          const afgerond = rijenVak.filter(rij => rij.laatst_totaal >= 3 && rij.laatst_goed === rij.laatst_totaal).length;
           const alleHoofdstukken = data?.hoofdstukken || rijenVak.map(rij => ({ id: rij.hoofdstuk, naam: rij.hoofdstuk }));
           const score = procent(goed, totaal);
           totHoofdstukken += rijenVak.length;
@@ -620,7 +620,7 @@
             li.append(el('span', '', hoofdstuk.naam));
             if (rij) {
               const p = procent(rij.laatst_goed, rij.laatst_totaal);
-              const klaar = rij.laatst_goed === rij.laatst_totaal;
+              const klaar = rij.laatst_totaal >= 3 && rij.laatst_goed === rij.laatst_totaal;
               li.append(balk(p, klaar, true), el('span', 'stand' + (klaar ? ' is-goed' : ''), klaar ? 'Afgerond ✓' : `${rij.laatst_goed} van ${rij.laatst_totaal}`));
             } else {
               li.append(balk(0, false, true), el('span', 'stand', 'Nog niet'));

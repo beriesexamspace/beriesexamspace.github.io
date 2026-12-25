@@ -87,8 +87,8 @@ window.BES_VAK = {
    "h": "h1",
    "q": "What is the main idea behind why scientific justifications are considered special?",
    "o": [
-    "Scientists rely purely on armchair reflection like Aristotle",
-    "Scientific claims are 'battle-hardened' through empirical testing, openness to being wrong, and peer review",
+    "Scientists rely on careful armchair reflection, as Aristotle did, before they accept a claim",
+    "Claims are 'battle-hardened' by testing, openness to error and peer review",
     "Scientific knowledge is never revised",
     "Science avoids induction entirely"
    ],
@@ -123,7 +123,7 @@ window.BES_VAK = {
    "h": "h1",
    "q": "Why, according to the lecture, can't deductive reasoning generate wholly new knowledge?",
    "o": [
-    "Because it always leads to false conclusions",
+    "Because a deductive conclusion is always less certain than the premises on which it is based",
     "Because the conclusion only makes explicit what was already logically contained in the premises",
     "Because it can only be used in mathematics",
     "Because it requires empirical testing to work"
@@ -147,7 +147,7 @@ window.BES_VAK = {
    "h": "h2",
    "q": "According to naive verificationism, an inductive generalisation is justified when:",
    "o": [
-    "At least one observation supports it",
+    "At least one clear observation supports it and it was made by a trained scientist",
     "All observations accord with it and none contradict it",
     "A famous scientist proposed it",
     "It can never be tested"
@@ -160,7 +160,7 @@ window.BES_VAK = {
    "q": "What is Hume's problem of induction, as presented in the lecture?",
    "o": [
     "Induction can only be justified by using induction itself, which is circular",
-    "Induction always produces false conclusions",
+    "Induction always produces false conclusions, so it can never be used in good science",
     "Deduction is impossible without induction",
     "Scientists never use inductive reasoning"
    ],
@@ -171,7 +171,7 @@ window.BES_VAK = {
    "h": "h2",
    "q": "What was, according to the lecture, the main historical battleground for the demarcation problem around 1900?",
    "o": [
-    "Whether physics is a science",
+    "Whether physics should still be counted as a science at all in the new century",
     "Whether the new social sciences (e.g. Marxism, psychoanalysis) count as scientific",
     "Whether mathematics is empirical",
     "Whether astrology should be taught in schools"
@@ -183,7 +183,7 @@ window.BES_VAK = {
    "h": "h2",
    "q": "Why, according to Popper, is it 'too easy' to confirm theories like Marxism or psychoanalysis?",
    "o": [
-    "Because they make extremely precise, falsifiable predictions",
+    "Because they make extremely precise predictions that happen to come out right again and again",
     "Because they are so general that almost any observation can be read as confirming them",
     "Because nobody has ever tested them",
     "Because they rely only on deductive logic"
@@ -243,8 +243,8 @@ window.BES_VAK = {
    "h": "h3",
    "q": "What does 'disconfirmation' mean in Popper's framework, and why is it important?",
    "o": [
-    "An observation that supports a theory's predictions; it is unimportant",
-    "An observation that conflicts with a theory's predictions; it is highly relevant because it can force the theory to be revised or rejected",
+    "An observation that fits a theory's predictions; it matters because enough of them can finally prove the theory true",
+    "An observation that conflicts with a theory's predictions; it can force us to revise or reject the theory",
     "A statement that cannot be tested at all",
     "A theory that has been proven permanently true"
    ],
@@ -256,8 +256,8 @@ window.BES_VAK = {
    "q": "What does Popper mean when he says that, at best, a scientific theory 'is not yet disproven'?",
    "o": [
     "That science can never make progress",
-    "That a surviving theory has a strong, permanent claim to absolute truth",
-    "That a theory which has survived attempts at falsification has not been shown false yet, but this is not a strong claim to truth",
+    "That a surviving theory has earned a strong and permanent claim to being the absolute truth",
+    "That it has survived attempts at falsification so far, which is not a strong claim to truth",
     "That falsified theories are still considered scientific"
    ],
    "a": 2,
@@ -267,7 +267,7 @@ window.BES_VAK = {
    "h": "h3",
    "q": "A good scientific theory, according to Popper, should:",
    "o": [
-    "Be vague enough to fit any possible outcome",
+    "Be flexible enough to fit any possible outcome, so that no observation can ever count against it",
     "Be clear about what will NOT happen, i.e. make risky, falsifiable predictions",
     "Avoid making any predictions at all",
     "Only be evaluated by its number of confirming instances"
@@ -279,7 +279,7 @@ window.BES_VAK = {
    "h": "h4",
    "q": "In the Ptolemaic (geocentric) system, why was celestial motion assumed to be circular?",
    "o": [
-    "Because circular orbits were empirically measured to be circular",
+    "Because careful naked-eye measurements had already shown that the planets move in perfect circles",
     "Because circles were considered perfect, fitting the Aristotelian idea that the heavens are perfect",
     "Because Ptolemy could not do the mathematics for other shapes",
     "Because the Church demanded circular orbits"
@@ -291,7 +291,7 @@ window.BES_VAK = {
    "h": "h4",
    "q": "What is meant by 'saving the phenomena' in Ptolemy's astronomical project?",
    "o": [
-    "Ignoring observed phenomena that don't fit the theory",
+    "Leaving out observed astronomical phenomena that do not fit the theory, so that the model stays simple",
     "Mathematically describing (and for Ptolemy, also predicting) observed astronomical phenomena",
     "Physically preserving ancient astronomical instruments",
     "Proving that the earth does not exist"
@@ -304,18 +304,18 @@ window.BES_VAK = {
    "q": "Why, according to the lecture, did Ptolemy's geocentric system persist for so long?",
    "o": [
     "It made no predictions at all",
-    "It was empirically adequate, fit with Aristotelian physics and Christian theology, and there were no observed alternatives like stellar parallax",
+    "It was empirically adequate and fit with Aristotelian physics and Christian theology",
     "It was falsified immediately but kept for tradition",
-    "Copernicus's model was clearly worse in every respect"
+    "Copernicus's model was clearly worse in every respect, including its mathematical description"
    ],
    "a": 1,
-   "u": "Ptolemy's system worked well enough in practice, matched the dominant physical and religious worldview, and rival phenomena such as parallax simply couldn't be observed yet."
+   "u": "Ptolemy's system worked well enough in practice and matched the dominant physical and religious worldview. Evidence against it, such as stellar parallax, could not be observed yet."
   },
   {
    "h": "h4",
    "q": "What insight does the Ptolemy case illustrate about empirical success and truth?",
    "o": [
-    "Empirical success guarantees that a theory is true",
+    "Empirical success over many centuries guarantees that a theory is conceptually true",
     "A theory can predict phenomena well while still being conceptually false",
     "Only false theories can be empirically successful",
     "Empirical success is irrelevant to scientific theories"
@@ -329,7 +329,7 @@ window.BES_VAK = {
    "o": [
     "Neither model used any circles",
     "Copernicus's model still used circles upon circles and could not observe stellar parallax either",
-    "Copernicus's model was immediately far more accurate",
+    "Copernicus's model was immediately far more accurate, but it lacked any mathematical description",
     "Copernicus rejected all mathematical description"
    ],
    "a": 1,
@@ -339,7 +339,7 @@ window.BES_VAK = {
    "h": "h4",
    "q": "According to the lecture, how did Galileo's observation of the phases of Venus function as evidence?",
    "o": [
-    "It was irrelevant to the geocentrism/heliocentrism debate",
+    "It was irrelevant to the debate, because both geocentrism and heliocentrism predicted exactly the same phases",
     "It showed that Venus can be fully illuminated, which disconfirms Ptolemy's version of geocentrism",
     "It proved that the earth does not move",
     "It confirmed that circles are the only possible orbit shape"
@@ -351,8 +351,8 @@ window.BES_VAK = {
    "h": "h4",
    "q": "What does 'theory-ladenness of observation' mean in the context of the phases-of-Venus discussion?",
    "o": [
-    "Observations are made independently of any theoretical assumptions",
-    "What counts as evidence (e.g. what a telescope shows) already depends on theoretical assumptions about how the instrument works",
+    "Observations are made independently of theory and can therefore settle any scientific dispute once and for all",
+    "What counts as evidence already depends on theoretical assumptions, e.g. about how a telescope works",
     "Theories can never be tested by observation",
     "Only naked-eye observations count as scientific evidence"
    ],
@@ -363,8 +363,8 @@ window.BES_VAK = {
    "h": "h4",
    "q": "Why does the lecture suggest Kepler's analysis of Mars's motion might NOT count as a 'crucial experiment'?",
    "o": [
-    "Because Kepler manipulated Mars directly in a lab",
-    "Because Kepler analysed existing data rather than performing a controlled experiment, and the same data was compatible with more than one theoretical framework",
+    "Because Kepler manipulated the conditions himself, so that his results only held inside his own laboratory",
+    "Because he analysed existing data, and that data was compatible with more than one framework",
     "Because Mars's motion was never actually measured",
     "Because Kepler agreed completely with Ptolemy"
    ],
@@ -387,8 +387,8 @@ window.BES_VAK = {
    "h": "h5",
    "q": "What are 'exemplars' within Kuhn's disciplinary matrix?",
    "o": [
-    "Purely symbolic mathematical formulas with no examples",
-    "Concrete, shared example problems/solutions that give meaning to the community's formal tools and are used to train new scientists",
+    "Purely symbolic mathematical formulas that a community accepts without any concrete examples",
+    "Concrete, shared example problems and solutions that are used to train new scientists",
     "Metaphysical assumptions about the world",
     "Ethical values scientists should hold"
    ],
@@ -411,7 +411,7 @@ window.BES_VAK = {
    "h": "h5",
    "q": "What happens during a 'crisis' phase, in Kuhn's four phases of scientific development?",
    "o": [
-    "The community immediately abandons science altogether",
+    "The community abandons the old paradigm at the very first anomaly and stops doing science altogether",
     "Anomalies accumulate, confidence weakens, and previously fixed assumptions become open to question",
     "Everyone instantly agrees on a new paradigm",
     "Nothing changes; crisis is identical to normal science"
@@ -423,8 +423,8 @@ window.BES_VAK = {
    "h": "h5",
    "q": "What does Kuhn mean by 'incommensurability' between paradigms?",
    "o": [
-    "That paradigms can always be perfectly translated into each other's terms",
-    "That successive paradigms are not fully translatable into one another's conceptual and linguistic frameworks, e.g. key terms change meaning",
+    "That successive paradigms use different words, but can always be perfectly translated into each other's terms",
+    "That successive paradigms cannot be fully translated into each other, e.g. key terms change meaning",
     "That paradigms are commercially incompatible",
     "That only one paradigm can ever exist in the history of science"
    ],
@@ -447,8 +447,8 @@ window.BES_VAK = {
    "h": "h5",
    "q": "According to the lecture, is Kuhn's account normative or descriptive?",
    "o": [
-    "Purely normative - he tells scientists exactly what they should do",
-    "Mainly descriptive - he describes how science has historically behaved, rather than prescribing an ideal method",
+    "Purely normative - he tells scientists exactly which method they should follow",
+    "Mainly descriptive - he describes how science has historically behaved",
     "Neither normative nor descriptive - purely mathematical",
     "Identical to Popper's normative falsificationism"
    ],
@@ -461,7 +461,7 @@ window.BES_VAK = {
    "o": [
     "That normal science does not exist at all",
     "That treating a paradigm as unquestionable risks making science dogmatic",
-    "That normal science is too focused on falsification",
+    "That normal science spends too much time trying to falsify its own paradigm",
     "That Kuhn agrees with him entirely"
    ],
    "a": 1,
@@ -483,7 +483,7 @@ window.BES_VAK = {
    "h": "h6",
    "q": "In the debate about 'is' versus 'ought', what point is being made about Kuhn's approach?",
    "o": [
-    "Kuhn only talks about what science ought to be, never what it is",
+    "Kuhn only talks about what science ought to be (ought) and never about how scientists actually behave (is)",
     "Describing how scientists actually behave (is) does not by itself tell us how science ought to proceed (ought)",
     "There is no difference between is and ought in philosophy of science",
     "Popper only cares about descriptive claims"
@@ -496,8 +496,8 @@ window.BES_VAK = {
    "q": "According to the lecture, what does Lakatos try to do in relation to the Popper-Kuhn debate?",
    "o": [
     "Ignore both Popper and Kuhn completely",
-    "Combine a normative answer to the demarcation problem with a description that stays faithful to the actual history of science",
-    "Argue that science should be entirely anarchic",
+    "Combine a normative demarcation criterion with a description that fits the actual history of science",
+    "Argue that science should be entirely anarchic, because no method has ever fitted the actual history of science",
     "Prove that paradigms do not exist"
    ],
    "a": 1,
@@ -507,7 +507,7 @@ window.BES_VAK = {
    "h": "h7",
    "q": "In Lakatos's model, what is the 'hard core' of a scientific research programme (SRP)?",
    "o": [
-    "Auxiliary hypotheses that are freely revised",
+    "The auxiliary hypotheses that may be freely revised whenever an anomaly shows up",
     "The fundamental assumptions that, if given up, mean giving up the whole programme",
     "A list of falsified predictions",
     "The peer-review process itself"
@@ -519,7 +519,7 @@ window.BES_VAK = {
    "h": "h7",
    "q": "What is the function of the 'protective belt' around a research programme's hard core?",
    "o": [
-    "To make the hard core easier to falsify directly",
+    "To make the hard core easier to falsify, by deriving as many direct predictions from it as possible",
     "To absorb anomalies through auxiliary hypotheses, shielding the hard core from falsification",
     "To replace the hard core entirely",
     "To prevent any new predictions from being made"
@@ -531,8 +531,8 @@ window.BES_VAK = {
    "h": "h7",
    "q": "What distinguishes a 'positive heuristic' from a 'negative heuristic' in Lakatos's framework?",
    "o": [
-    "The positive heuristic drives the programme forward with new predictions; the negative heuristic defends the hard core from problems",
-    "The negative heuristic makes new predictions; the positive heuristic only defends the programme",
+    "The positive heuristic yields new predictions; the negative heuristic defends the hard core",
+    "The negative heuristic yields new predictions; the positive heuristic only defends the hard core",
     "They are two names for the same thing",
     "Only the negative heuristic is ever fallible"
    ],
@@ -543,8 +543,8 @@ window.BES_VAK = {
    "h": "h7",
    "q": "What makes a scientific research programme 'progressive' rather than 'degenerating', according to Lakatos?",
    "o": [
-    "It only fends off anomalies with ad hoc fixes and never predicts anything new",
-    "It generates novel predictions that get confirmed, and adjustments lead to new discoveries rather than just damage control",
+    "It fends off every anomaly with ad hoc fixes, so that its hard core never has to change",
+    "It generates novel predictions that get confirmed and lead to new discoveries",
     "It has existed for the longest amount of time",
     "It has never faced any anomalies"
    ],
@@ -555,8 +555,8 @@ window.BES_VAK = {
    "h": "h7",
    "q": "Why does Lakatos reject Popper's idea of 'instant rationality' (immediately abandoning a falsified theory)?",
    "o": [
-    "Because he agrees theories should be dropped the instant they are falsified",
-    "Because in practice scientists don't discard a theory the moment it faces anomalies, and the rationality of a research programme can only be judged over time",
+    "Because he thinks theories should be dropped even earlier, before they are actually falsified",
+    "Because a research programme can only be judged over time, not at the first anomaly",
     "Because falsification never actually happens in real science",
     "Because Lakatos denies that any theories are ever falsified"
    ],
@@ -567,8 +567,8 @@ window.BES_VAK = {
    "h": "h8",
    "q": "What does Feyerabend's slogan 'anything goes' actually claim, according to the lecture?",
    "o": [
-    "That scientists may do literally whatever they like with no need for rationality",
-    "That the normative project of finding one fixed method for demarcating science is doomed to fail, though rationality still matters, just not as one fixed rule set",
+    "That scientists may do literally whatever they like, because rationality plays no role in science",
+    "That no single fixed method can demarcate science, though rationality still matters",
     "That there is one single correct scientific method after all",
     "That falsification is always the correct method"
    ],
@@ -580,8 +580,8 @@ window.BES_VAK = {
    "q": "Feyerabend's theoretical anarchism targets which kinds of philosophical projects?",
    "o": [
     "Only Popper's falsificationism",
-    "Only Kuhn's account of paradigms",
-    "Normative attempts to demarcate science from non-science in general, including Popper's and Lakatos's approaches",
+    "Only Kuhn's account of paradigms, because it describes history instead of method",
+    "Normative attempts to demarcate science from non-science in general",
     "Only feminist philosophy of science"
    ],
    "a": 2,
@@ -591,8 +591,8 @@ window.BES_VAK = {
    "h": "h8",
    "q": "What is 'scientific pluralism', as connected to Feyerabend's ideas in the lecture?",
    "o": [
-    "The idea that there must always be exactly one unified scientific theory",
-    "The idea that having multiple, even conflicting, theories in use at the same time can be beneficial for science",
+    "The idea that competing theories must in the end be merged into exactly one unified theory",
+    "The idea that several, even conflicting, theories at once can be good for science",
     "The rejection of all scientific theories",
     "A method for guaranteeing which theory is objectively true"
    ],
@@ -615,8 +615,8 @@ window.BES_VAK = {
    "h": "h8",
    "q": "What is the distinction between the 'context of discovery' and the 'context of justification', and how did Popper use it?",
    "o": [
-    "Discovery concerns how ideas are tested; justification concerns how they are born",
-    "Discovery concerns the creative, often irrational process of coming up with ideas; justification concerns the logical testing and defending of ideas - Popper thought philosophy should only concern itself with justification",
+    "Discovery is the logical testing of ideas; justification is the creative process of finding them - only the former is philosophy's concern",
+    "Discovery is the creative process of finding ideas; justification is their logical testing - only the latter is philosophy's concern",
     "These two contexts are identical in Popper's view",
     "Feyerabend agrees they should be kept strictly separate"
    ],
@@ -628,8 +628,8 @@ window.BES_VAK = {
    "q": "In the lecture's discussion of mathematical 'cranks', what best characterises a crank?",
    "o": [
     "Someone who is always right but modest about it",
-    "Someone who fails to meet accepted standards of mathematical reasoning yet stubbornly insists they are correct and others are missing the point",
-    "A professional mathematician with a peer-reviewed publication record",
+    "Someone who fails accepted standards of reasoning yet stubbornly insists they are right",
+    "Someone with a peer-reviewed publication record who defends an unpopular but well-argued theorem",
     "Someone who has never attempted to solve a mathematical problem"
    ],
    "a": 1,
@@ -639,7 +639,7 @@ window.BES_VAK = {
    "h": "h9",
    "q": "What is the 'three-tiered model of argumentation' (exposure, attention & trust, engagement) used to explain?",
    "o": [
-    "Why any argument, however good, automatically gets adopted by the scientific community",
+    "Why any good argument, however it is presented, is automatically adopted by the scientific community in the end",
     "Why merely presenting an argument is not enough - it also needs attention, trust, and engagement before it is taken seriously",
     "The three steps of the scientific method",
     "The structure of a peer-reviewed journal article"
@@ -675,8 +675,8 @@ window.BES_VAK = {
    "h": "h9",
    "q": "What is the difference between a 'manifest' and an 'operative' concept, using the example of cranks?",
    "o": [
-    "Manifest = the hidden, implicit criteria; operative = the explicit, public definition",
-    "Manifest = the explicit/public idea (e.g. 'gets it wrong, stubborn, absurd'); operative = the implicit, actually-practiced criteria (e.g. not embedded in the literature)",
+    "Manifest = the hidden, implicit criteria used in practice; operative = the explicit, public definition",
+    "Manifest = the explicit, public idea; operative = the implicit criteria actually used in practice",
     "They mean exactly the same thing",
     "Operative concepts apply only to biological parents, not cranks"
    ],
@@ -687,8 +687,8 @@ window.BES_VAK = {
    "h": "h10",
    "q": "According to the lecture, what is a common misconception about first-wave feminism?",
    "o": [
-    "That it focused exclusively on legal and voting rights for all women worldwide equally",
-    "That it is often remembered as being about white women's rights only, even though many non-white women also worked on women's issues without as much recognition",
+    "That it won legal and voting rights for all women worldwide equally and at the same moment in history",
+    "That it was only about white women's rights, although many non-white women also took part",
     "That it happened after the second wave",
     "That it had nothing to do with voting rights"
    ],
@@ -700,8 +700,8 @@ window.BES_VAK = {
    "q": "Which of these is presented as an argument against the idea that science is completely 'value-free'?",
    "o": [
     "All scientists agree perfectly on the interpretation of every dataset",
-    "Underdetermination of theory by data: different theories can equally fit the same evidence, so evidence alone doesn't determine the 'true' theory",
-    "Research agendas are set entirely at random, independent of funding or social priorities",
+    "Underdetermination: different theories can fit the same evidence equally well",
+    "Research agendas are set at random, independent of funding or social priorities",
     "Bias can always be fully eliminated from science"
    ],
    "a": 1,
@@ -711,8 +711,8 @@ window.BES_VAK = {
    "h": "h10",
    "q": "What does 'standpoint theory' claim about knowledge, as discussed in the lecture?",
    "o": [
-    "Everyone's social location is irrelevant to what they can know",
-    "One's social location affects what one can perceive and know, and excluding certain groups can lead to incomplete or distorted knowledge",
+    "One's social location is irrelevant to what one can know, as long as one follows the right method",
+    "One's social location affects what one can know, so excluding groups can distort knowledge",
     "Only people in positions of power can produce reliable knowledge",
     "Standpoint theory denies that knowledge is ever social"
    ],
@@ -724,8 +724,8 @@ window.BES_VAK = {
    "q": "What is Sandra Harding's notion of 'strong objectivity'?",
    "o": [
     "Only dominant groups can produce truly objective knowledge",
-    "Knowledge produced from marginalised standpoints can be MORE objective because it can reveal assumptions invisible to dominant perspectives",
-    "Objectivity requires ignoring all social standpoints entirely",
+    "Knowledge from marginalised standpoints can be more objective, as it reveals hidden assumptions",
+    "Knowledge becomes more objective only when researchers ignore every social standpoint, including their own",
     "Strong objectivity means a claim can never be revised"
    ],
    "a": 1,
@@ -735,7 +735,7 @@ window.BES_VAK = {
    "h": "h10",
    "q": "According to Longino, what is the primary bearer of 'objectivity' in science?",
    "o": [
-    "An individual scientist's personal detachment from all values",
+    "The individual scientist, whose personal detachment from all values guarantees that the claims they publish are neutral",
     "The epistemic process/community that generates and critically tests a claim, not the isolated sentence or individual",
     "A single formula that eliminates all social values from research",
     "The seniority of the scientist making the claim"
@@ -771,8 +771,8 @@ window.BES_VAK = {
    "h": "h11",
    "q": "What is the key claim of scientific realism, as presented in the lecture?",
    "o": [
-    "Scientific theories are just useful fictions with no bearing on what's real",
-    "Successful scientific theories are (at least approximately) true descriptions of reality, including unobservable parts of it",
+    "Successful theories are useful fictions, so their success tells us nothing about unobservable parts of reality",
+    "Successful theories are (at least approximately) true, also about unobservable parts of reality",
     "Science should avoid talking about unobservable entities altogether",
     "Only directly observable things can be discussed by realists"
    ],
@@ -783,7 +783,7 @@ window.BES_VAK = {
    "h": "h11",
    "q": "According to anti-realism as presented in the lecture, what are scientific theories?",
    "o": [
-    "Literal, true descriptions of unobservable reality",
+    "Literal, true descriptions of reality, including the unobservable entities that they use to explain our experience",
     "Useful tools for navigating and predicting experience, not necessarily literal truths about unobservable reality",
     "Completely arbitrary stories with no predictive value",
     "Identical in status to realist theories"
@@ -795,8 +795,8 @@ window.BES_VAK = {
    "h": "h11",
    "q": "What are 'natural kinds', according to the lecture's account?",
    "o": [
-    "Arbitrary human-made categories with no basis in the world's structure, like national borders",
-    "Real categories in nature that things belong together in because of the world's own structure, not because humans invented the grouping",
+    "Useful categories that humans made for practical reasons, with no basis in the world's own structure",
+    "Real categories that exist because of the world's own structure, not because humans made them",
     "Categories that only apply to living things",
     "Categories that can never be used in scientific explanation"
    ],
@@ -808,8 +808,8 @@ window.BES_VAK = {
    "q": "In the realist vs. anti-realist debate about depression, what does the anti-realist position claim?",
    "o": [
     "That people cannot actually suffer from depression",
-    "That depression may be a heterogeneous, human-made category rather than corresponding to one single natural mechanism, which does not deny people's suffering",
-    "That depression definitely has one single biomarker waiting to be discovered",
+    "That depression may be a heterogeneous, human-made category without one single natural mechanism",
+    "That depression has one single biomarker that explains all cases and is still waiting to be discovered",
     "That depression is exactly the same kind of thing as a natural kind like water"
    ],
    "a": 1,
@@ -819,8 +819,8 @@ window.BES_VAK = {
    "h": "h11",
    "q": "What is the difference between entity realism and theory realism?",
    "o": [
-    "They are exactly the same position",
-    "Entity realism concerns whether unobservable entities (like electrons) exist and can be manipulated; theory realism concerns whether a well-confirmed theory's overall claims are approximately true",
+    "Entity realism is about whether theories are approximately true; theory realism about whether unobservable entities exist",
+    "Entity realism is about whether unobservable entities exist; theory realism about whether theories are approximately true",
     "Entity realism only applies to visible objects",
     "Theory realism denies that any entities exist"
    ],
@@ -844,8 +844,8 @@ window.BES_VAK = {
    "q": "What is Descartes' 'interaction problem' for mind-body dualism?",
    "o": [
     "How the body can affect the body",
-    "How an immaterial mind, which has no physical properties, spatial location or extension, could causally interact with a physical body",
-    "Why the mind and body never interact at all",
+    "How an immaterial mind without location or extension could causally affect a physical body",
+    "Why mind and body never influence each other at all, although we have the strong impression that they do",
     "Why dualism has no critics"
    ],
    "a": 1,
@@ -867,8 +867,8 @@ window.BES_VAK = {
    "h": "h12",
    "q": "What is the 'perfect actor' or 'stoic' objection to behaviourism?",
    "o": [
-    "It shows that behaviourism perfectly explains all mental states",
-    "It shows someone can display pain-behaviour without truly being in pain (actor), or be in pain without displaying the behaviour (stoic), separating mental state from behaviour",
+    "It shows that pain-behaviour and pain always go together, which confirms what the behaviourist claims",
+    "It shows that pain-behaviour and pain can come apart, so a mental state is not just behaviour",
     "It proves that actors cannot have mental states",
     "It has nothing to do with behaviourism"
    ],
@@ -891,8 +891,8 @@ window.BES_VAK = {
    "h": "h12",
    "q": "What does 'multiple realizability' show as a problem for identity theory?",
    "o": [
-    "That the exact same mental state (e.g. seeing red) can be produced in radically different physical systems (humans, octopuses, AI), so it cannot be identical to one specific type of brain state",
-    "That mental states can never occur in more than one species",
+    "That the same mental state can occur in very different physical systems, so it is not one type of brain state",
+    "That a mental state can only ever occur in one species, because every species has its own type of brain state",
     "That identity theory is completely correct and unchallenged",
     "That behaviourism solves the multiple realizability problem"
    ],
@@ -903,8 +903,8 @@ window.BES_VAK = {
    "h": "h12",
    "q": "What is the core idea of functionalism about mental states?",
    "o": [
-    "Mental states are identical to one specific brain-state, always the same physical structure",
-    "A mental state is defined by its causal/functional role - what causes it and what it in turn causes - rather than by what physical material realises it",
+    "A mental state is identical to one specific brain state, always with the same physical structure",
+    "A mental state is defined by its causal role, not by the physical material that realises it",
     "Mental states are purely behavioural dispositions with no internal causal role",
     "Functionalism denies that mental states exist"
    ],
@@ -915,7 +915,7 @@ window.BES_VAK = {
    "h": "h12",
    "q": "What is Searle's Chinese Room argument meant to show?",
    "o": [
-    "That any system producing correct output must genuinely understand the input",
+    "That any system which produces correct outputs (e.g. answers in Chinese) must also genuinely understand the meaning of the input",
     "That a system can produce correct outputs (e.g. answers in Chinese) via rule-following without genuinely understanding the meaning of the input",
     "That Chinese cannot be learned by computers under any circumstances",
     "That functionalism has no critics"
@@ -927,9 +927,9 @@ window.BES_VAK = {
    "h": "h12",
    "q": "What is a 'philosophical zombie' in Chalmers' argument, and what is it meant to show?",
    "o": [
-    "A creature physically and behaviourally identical to a human but with no conscious experience at all; its conceivability suggests functionalism cannot fully explain consciousness",
+    "A creature physically identical to a human but without conscious experience; it challenges functionalism",
     "A horror-movie monster used to disprove dualism",
-    "A being that behaves completely differently from humans",
+    "A creature that behaves completely differently from humans but has the same conscious experience; it supports functionalism",
     "Proof that functionalism is definitely true"
    ],
    "a": 0,
@@ -975,8 +975,8 @@ window.BES_VAK = {
    "h": "h13",
    "q": "What does the lecture mean by 'technology as a system'?",
    "o": [
-    "A single tool used in isolation",
-    "A coordinated network of artifacts, practices, people, norms, standards and infrastructure that stabilises how science is done, e.g. the entire psychological research system",
+    "A single artifact that works on its own, without depending on people, norms or the surrounding infrastructure",
+    "A coordinated network of artifacts, people, norms and infrastructure that supports how science is done",
     "Any technology that runs on electricity",
     "A system that has nothing to do with what counts as scientific knowledge"
    ],
@@ -988,9 +988,9 @@ window.BES_VAK = {
    "q": "What is wrong, according to the lecture, with the 'linear model' claiming technology is simply applied science?",
    "o": [
     "Nothing is wrong with it; it is historically accurate",
-    "It is historically false: technologies like better lenses or fMRI often came BEFORE and enabled the relevant scientific theories, rather than the reverse",
+    "Technologies like better lenses or fMRI often came before the scientific theories they made possible",
     "Technology and science have never influenced each other",
-    "Science always precedes technology in every single historical case"
+    "Science always comes before technology, so technologies like lenses or fMRI are never more than applied theory"
    ],
    "a": 1,
    "u": "The lecture gives examples (better lenses preceding cell theory, fMRI reshaping ideas about mental states) showing technology is often 'upstream' of science, contradicting the simple 'science first, then technology' picture."
@@ -999,8 +999,8 @@ window.BES_VAK = {
    "h": "h13",
    "q": "Are technologies value-neutral, according to the discussion of the 'neutrality thesis' and its critics?",
    "o": [
-    "Yes, technologies are always neutral tools; only their use carries values",
-    "Critics argue design itself embeds values - what is optimised, measured, or ignored (e.g. facial recognition trained mainly on white faces) - so technology is not simply neutral",
+    "Critics agree that technologies are neutral tools; only the way users apply them can carry values, good or bad",
+    "Critics argue that design itself embeds values, e.g. facial recognition trained mainly on white faces",
     "Only weapons carry values; all other technology is neutral",
     "Values only ever come from users, never from designers"
    ],
@@ -1012,8 +1012,8 @@ window.BES_VAK = {
    "q": "What tension does AI create for the classical scientific ideal linking explanation and prediction?",
    "o": [
     "AI has no relevance to explanation or prediction at all",
-    "AI systems can often predict outcomes (e.g. psychiatric risk) very well while explaining almost nothing about why, breaking the traditional link between explanation and prediction",
-    "AI always explains phenomena perfectly and never merely predicts",
+    "AI systems can often predict outcomes very well while explaining almost nothing about why",
+    "AI systems can often explain phenomena perfectly while being unable to predict any new outcome",
     "The classical ideal was never about explanation and prediction"
    ],
    "a": 1,

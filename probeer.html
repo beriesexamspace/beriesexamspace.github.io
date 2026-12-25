@@ -1,0 +1,246 @@
+<!doctype html>
+<html lang="nl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <link rel="apple-touch-icon" href="/assets/icoon-180.png">
+  <link rel="manifest" href="/manifest.webmanifest">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Berie's Exam Space">
+  <meta property="og:title" content="Probeer 5 vragen | Berie's Exam Space">
+  <meta property="og:description" content="Oefenvragen per vak en per hoofdstuk, met uitleg bij elk antwoord. Voor Psychologie en Criminologie aan de VUB en Rechten in Maastricht.">
+  <meta property="og:image" content="https://beriesexamspace.com/assets/deel.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:url" content="https://beriesexamspace.com/probeer.html">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="description" content="Probeer vijf oefenvragen zonder account. Na elk antwoord krijg je uitleg.">
+  <link rel="canonical" href="https://beriesexamspace.com/probeer.html">
+  <meta name="theme-color" content="#FFFFFF">
+  <script>
+    (() => {
+      let keuze;
+      try { keuze = window.localStorage.getItem('bes_thema'); } catch {}
+      const donker = keuze === 'donker' || (keuze !== 'licht' && window.matchMedia('(prefers-color-scheme: dark)').matches);
+      document.documentElement.dataset.theme = donker ? 'dark' : 'light';
+      document.querySelector('meta[name="theme-color"]').content = donker ? '#0B0B0C' : '#FFFFFF';
+    })();
+  </script>
+  <title>Probeer 5 vragen | Berie's Exam Space</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/style.css?v=98">
+  <link rel="stylesheet" href="assets/vak.css?v=92">
+  <script src="assets/app.js?v=97"></script>
+  <script src="assets/config.js?v=89" defer></script>
+  <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.45.4/dist/umd/supabase.js" defer></script>
+  <script src="assets/auth.js?v=101" defer></script>
+  <script src="assets/plan.js?v=90" defer></script>
+  <script src="assets/activiteit.js?v=90" defer></script>
+  <style>
+    .proef-wrap { max-width: 760px; }
+    .proef-wrap .pagina-kop { margin-bottom: 0; }
+    .proef-knoppen { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 28px; }
+    .proef-eind { padding: clamp(24px, 4vw, 40px); }
+    .proef-eind h2 { margin: 0 0 12px; font-size: clamp(1.5rem, 3vw, 2rem); font-weight: 600; line-height: 1.3; }
+    .proef-eind p { margin: 0; color: var(--ink-soft); line-height: 1.6; }
+    .proef-volgende { margin-top: 24px; min-height: 52px; }
+    @media (max-width: 640px) { .proef-volgende .knop, .proef-knoppen > * { width: 100%; justify-content: center; } }
+  </style>
+</head>
+<body>
+  <a class="skip-link" href="#inhoud">Ga naar inhoud</a>
+  <header class="site-header">
+    <nav class="navigation" aria-label="Hoofdnavigatie">
+      <a class="brand" href="index.html" aria-label="Berie's Exam Space, startpagina">
+        <span class="brand-symbol" aria-hidden="true">B</span>
+        <span class="brand-name"><span>Berie's</span> <span>Exam Space</span></span>
+      </a>
+      <a class="home-knop" href="hub.html" aria-label="Home" title="Home">
+        <svg width="18" height="18" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 10.5 12 3l9 7.5M5 9v12h5v-7h4v7h5V9"/></svg>
+      </a>
+      <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="site-menu">Menu</button>
+      <ul class="navigation-links" id="site-menu">
+        <li><a href="hub.html#hoe-werkt-het">Hoe werkt het</a></li>
+        <li><a href="over-mij.html" data-over-mij>Over mij</a></li>
+        <li><a href="whatsapp.html">WhatsApp-groep</a></li>
+        <li><a href="insturen/formulier.html">Insturen</a></li>
+      </ul>
+      <a class="pill login-button" href="inloggen.html">Inloggen&nbsp; →</a>
+    </nav>
+  </header>
+  <main id="inhoud" class="pagina vak-pagina" aria-labelledby="proef-titel">
+    <div class="wrap proef-wrap">
+      <a class="terug" href="index.html">← Terug</a>
+      <header class="pagina-kop">
+        <h1 id="proef-titel">Probeer 5 vragen</h1>
+        <p>Zonder account. Zo ziet oefenen er bij ons uit.</p>
+      </header>
+      <section class="oefenscherm" id="proef" aria-labelledby="proef-vraag">
+        <div class="voortgang-balk is-delen" id="proef-balk" role="progressbar" aria-label="Voortgang" aria-valuemin="0" aria-valuemax="5" aria-valuenow="0"><i></i><i></i><i></i><i></i><i></i></div>
+        <p class="eyebrow" id="proef-teller"></p>
+        <h2 id="proef-vraag" tabindex="-1"></h2>
+        <div class="opties" id="proef-opties" role="group" aria-labelledby="proef-vraag"></div>
+        <div class="kaart uitleg" id="proef-uitleg" role="status" hidden><h3></h3><p></p></div>
+        <div class="proef-volgende"><button class="knop" type="button" id="proef-volgende" hidden></button></div>
+      </section>
+      <section class="sectie kaart proef-eind" id="proef-eind" aria-labelledby="proef-score" hidden>
+        <h2 id="proef-score" tabindex="-1"></h2>
+        <p id="proef-tekst">Met een account oefen je alle vakken van jouw richting, en we bewaren hoe ver je bent.</p>
+        <div class="proef-knoppen">
+          <a class="knop" href="kaart.html">Kies je richting →</a>
+          <button class="knop-secundair" type="button" id="proef-opnieuw">Opnieuw proberen</button>
+        </div>
+      </section>
+    </div>
+  </main>
+  <footer class="site-footer">
+    <p class="footer-brand">Berie's Exam Space</p>
+    <div class="footer-details">
+      <p>Duidelijk leren. Rustig groeien.</p>
+      <p class="project-label">Een project van MB Industries</p>
+    </div>
+  </footer>
+  <script>
+    // Vijf vaste voorbeeldvragen. Er wordt niets bewaard of verstuurd.
+    (() => {
+      const vragen = [
+        {
+          "vak": "Sociale psychologie",
+          "q": "Welke onderzoeksmethode kan als enige een oorzaak en gevolg vaststellen?",
+          "o": [
+            "De observatiemethode",
+            "De correlationele methode",
+            "De experimentele methode",
+            "Archiefanalyse"
+          ],
+          "a": 2,
+          "u": "Alleen bij een experiment verandert de onderzoeker zelf één variabele en houdt hij de rest gelijk. Zo zie je wat het gevolg is."
+        },
+        {
+          "vak": "Algemene psychologie",
+          "q": "Volgens het empirisme is de geest bij de geboorte een 'tabula rasa'. Wat betekent dat?",
+          "o": [
+            "De geest bevat aangeboren kennis",
+            "De geest is een leeg blad, kennis komt uit ervaring",
+            "De geest en het lichaam zijn volledig gescheiden",
+            "De geest is het hoogste deel van de mens"
+          ],
+          "a": 1,
+          "u": "Empiristen zoals Locke en Hume vonden dat kennis niet aangeboren is. Ze ontstaat door wat je waarneemt en meemaakt."
+        },
+        {
+          "vak": "Forensische Psychiatrie",
+          "q": "Wat is het wapenfocus-effect?",
+          "o": [
+            "De getuige let op het wapen en onthoudt de dader minder goed",
+            "De getuige onthoudt het gezicht beter door de schrik",
+            "De dader let alleen nog op zijn eigen wapen",
+            "Het wapen wordt vergeten zodra de misdaad voorbij is"
+          ],
+          "a": 0,
+          "u": "Een wapen trekt alle aandacht. Daardoor kan een getuige de dader later minder goed beschrijven."
+        },
+        {
+          "vak": "Theoretische criminologie",
+          "q": "Welk principe van Merton zegt dat vakgenoten onderzoeksresultaten altijd kritisch bevragen?",
+          "o": [
+            "Communalisme",
+            "Universalisme",
+            "Belangeloosheid",
+            "Georganiseerde scepsis"
+          ],
+          "a": 3,
+          "u": "Bij georganiseerde scepsis stellen vakgenoten resultaten steeds op de proef. Communalisme gaat over kennis die van iedereen is."
+        },
+        {
+          "vak": "Privaatrecht, Maastricht",
+          "q": "A biedt B mondeling zijn fiets aan voor 100 euro en B zegt meteen \"akkoord\". Er is nog niets betaald of geleverd. Is er een overeenkomst?",
+          "o": [
+            "Nee, pas als B de prijs betaalt",
+            "Nee, daar is een schriftelijk stuk voor nodig",
+            "Ja, door aanbod en aanvaarding",
+            "Nee, pas bij levering van de fiets"
+          ],
+          "a": 2,
+          "u": "Volgens art. 6:217 lid 1 BW zijn aanbod en aanvaarding genoeg. Betalen en leveren horen bij de uitvoering."
+        }
+      ];
+      const id = naam => document.getElementById(naam);
+      const toon = el => (window.BES?.toon ? window.BES.toon(el) : (el.hidden = false));
+      const standen = [];
+      let nu = 0;
+      const balk = () => [...id('proef-balk').children].forEach((deel, i) => { deel.className = standen[i] ? 'is-' + standen[i] : i === nu ? 'is-nu' : ''; });
+      function vraag() {
+        const v = vragen[nu];
+        id('proef-teller').textContent = 'Vraag ' + (nu + 1) + ' van ' + vragen.length + ' · ' + v.vak;
+        id('proef-vraag').textContent = v.q;
+        id('proef-uitleg').hidden = true;
+        id('proef-volgende').hidden = true;
+        id('proef-balk').setAttribute('aria-valuenow', String(nu));
+        balk();
+        id('proef-opties').replaceChildren(...v.o.map((tekst, i) => {
+          const knop = document.createElement('button');
+          knop.type = 'button';
+          knop.className = 'optie';
+          const letter = document.createElement('span');
+          letter.className = 'optie-letter';
+          letter.setAttribute('aria-hidden', 'true');
+          letter.textContent = 'ABCD'[i];
+          const label = document.createElement('span');
+          label.className = 'optie-tekst';
+          label.textContent = tekst;
+          knop.append(letter, label);
+          knop.addEventListener('click', () => antwoord(i));
+          return knop;
+        }));
+      }
+      function antwoord(keuze) {
+        const v = vragen[nu];
+        const goed = keuze === v.a;
+        standen[nu] = goed ? 'goed' : 'fout';
+        [...id('proef-opties').children].forEach((knop, i) => {
+          knop.disabled = true;
+          if (i === v.a || i === keuze) {
+            knop.classList.add(i === v.a ? 'is-goed' : 'is-fout');
+            knop.firstElementChild.textContent = i === v.a ? '✓' : '✕';
+          }
+        });
+        balk();
+        id('proef-uitleg').querySelector('h3').textContent = goed ? 'Goed, dit is waarom' : 'Niet goed, dit is waarom';
+        id('proef-uitleg').querySelector('p').textContent = v.u;
+        toon(id('proef-uitleg'));
+        const volgende = id('proef-volgende');
+        volgende.textContent = nu === vragen.length - 1 ? 'Bekijk je uitslag →' : 'Volgende →';
+        volgende.hidden = false;
+        volgende.focus({ preventScroll: true });
+        // Eerst schuift de uitleg open, daarna komt Volgende in beeld als die eronder viel.
+        window.setTimeout(() => {
+          const rand = volgende.getBoundingClientRect().bottom + 24 - window.innerHeight;
+          if (rand > 0) window.scrollBy({ top: rand, behavior: window.matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth' });
+        }, 280);
+      }
+      id('proef-volgende').addEventListener('click', () => {
+        nu += 1;
+        if (nu < vragen.length) { vraag(); id('proef-vraag').focus({ preventScroll: true }); id('proef').scrollIntoView({ block: 'start', behavior: 'instant' }); return; }
+        id('proef').hidden = true;
+        id('proef-score').textContent = standen.filter(stand => stand === 'goed').length + ' van ' + vragen.length + ' goed';
+        id('proef-eind').hidden = false;
+        id('proef-score').focus({ preventScroll: true });
+        window.scrollTo({ top: 0, behavior: 'instant' });
+      });
+      id('proef-opnieuw').addEventListener('click', () => {
+        nu = 0;
+        standen.length = 0;
+        id('proef-eind').hidden = true;
+        id('proef').hidden = false;
+        vraag();
+        id('proef-vraag').focus({ preventScroll: true });
+      });
+      vraag();
+    })();
+  </script>
+  <script src="assets/meten.js?v=2"></script>
+</body>
+</html>

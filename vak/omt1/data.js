@@ -55,7 +55,7 @@ window.BES_VAK = {
   },
   {
    "id": "nieuw",
-   "naam": "Nieuw materiaal: Onderzoeksmethoden en -technieken I: psychometrie"
+   "naam": "Onderzoeksmethoden: experiment en correlatie"
   }
  ],
  "vragen": [
@@ -65,7 +65,7 @@ window.BES_VAK = {
    "o": [
     "De wetenschappelijke studie van de kwaliteit van psychologische testen",
     "Het afnemen van intelligentietesten bij kinderen",
-    "De statistiek van gemiddelden en standaarddeviaties",
+    "De statistische studie van gemiddelden, spreiding en correlaties in de bevolking",
     "Een therapie voor angststoornissen"
    ],
    "a": 0,
@@ -75,9 +75,9 @@ window.BES_VAK = {
    "h": "h1",
    "q": "Wat is het verschil tussen 'testing' en 'assessment'?",
    "o": [
-    "Testing gebruikt 1 test voor 1 conclusie; assessment combineert testen met andere technieken",
+    "Testing steunt op één test, assessment combineert testen met andere technieken",
     "Testing is voor kinderen, assessment voor volwassenen",
-    "Assessment gebruikt enkel vragenlijsten, testing enkel experimenten",
+    "Assessment gebruikt enkel vragenlijsten, testing enkel experimenten in een laboratorium",
     "Er is geen verschil"
    ],
    "a": 0,
@@ -99,10 +99,10 @@ window.BES_VAK = {
    "h": "h1",
    "q": "Waarom is standaardisatie van testafname belangrijk?",
    "o": [
-    "Zodat verschillen in scores komen door verschil in gemeten gedrag, niet door verschil in afnamewijze",
+    "Zodat verschillen in scores niet komen door een andere manier van afnemen",
     "Omdat de wet dit verplicht voor alle examens",
     "Om testen goedkoper te maken",
-    "Om altijd dezelfde testleider te kunnen gebruiken"
+    "Zodat elke testleider zelf kan kiezen welke manier van afnemen het best past"
    ],
    "a": 0,
    "u": "Testafname moet gestandaardiseerd zijn: verschillende testscores moeten het gevolg zijn van verschillen in het gemeten gedrag, en niet van verschillen in de manier waarop de test werd afgenomen."
@@ -125,7 +125,7 @@ window.BES_VAK = {
    "o": [
     "Binet & Simon, op hogere mentale processen i.p.v. sensorische testen",
     "Wundt, op reactiesnelheid",
-    "Galton, op lichaamskenmerken",
+    "Galton, op lichaamskenmerken en sensorische testen i.p.v. hogere mentale processen",
     "Cattell, op handgripkracht"
    ],
    "a": 0,
@@ -136,7 +136,7 @@ window.BES_VAK = {
    "q": "Wat ging er mis bij Wissler's onderzoek naar mentale testen van Cattell?",
    "o": [
     "Hij testte enkel topstudenten, waardoor de steekproef te homogeen was",
-    "Hij gebruikte te weinig proefpersonen",
+    "Hij gebruikte te weinig testen, waardoor hij geen enkele correlatie kon berekenen",
     "Hij vergat de studieresultaten te registreren",
     "De testen waren niet gestandaardiseerd"
    ],
@@ -147,8 +147,8 @@ window.BES_VAK = {
    "h": "h1",
    "q": "Wat is het verschil tussen fysiognomie en frenologie?",
    "o": [
-    "Fysiognomie leidt kenmerken af uit het uiterlijk/gezicht, frenologie uit knobbels op het hoofd",
-    "Fysiognomie is wetenschappelijk bewezen, frenologie niet",
+    "Fysiognomie kijkt naar het gezicht, frenologie naar knobbels op het hoofd",
+    "Fysiognomie kijkt naar knobbels op het hoofd, frenologie naar het gezicht en de houding",
     "Frenologie is ouder dan fysiognomie",
     "Beide meten intelligentie via IQ-tests"
    ],
@@ -159,8 +159,8 @@ window.BES_VAK = {
    "h": "h1",
    "q": "Wat introduceerde de IQ-formule van Stern en waarom?",
    "o": [
-    "IQ = mentale leeftijd / chronologische leeftijd, omdat mentale achterstand een andere betekenis heeft naargelang de leeftijd",
-    "IQ = ruwe score / maximumscore, om vergelijken makkelijker te maken",
+    "IQ = mentale leeftijd / chronologische leeftijd, omdat een achterstand per leeftijd iets anders betekent",
+    "IQ = ruwe score / maximumscore, omdat testen van een verschillende lengte zo onderling vergelijkbaar worden",
     "IQ = percentiel, om normen overbodig te maken",
     "IQ = gemiddelde van 5 subtests"
    ],
@@ -220,7 +220,7 @@ window.BES_VAK = {
    "q": "Waarom is 0 graden Celsius een relatief (arbitrair) nulpunt?",
    "o": [
     "Omdat het een afgesproken punt is en geen afwezigheid van temperatuur betekent",
-    "Omdat temperatuur nooit gemeten kan worden",
+    "Omdat temperatuur enkel onrechtstreeks gemeten kan worden, via de uitzetting van kwik",
     "Omdat het een ratioschaal is",
     "Omdat er geen negatieve temperaturen bestaan"
    ],
@@ -330,7 +330,7 @@ window.BES_VAK = {
     "Er wordt geen rekening gehouden met de moeilijkheid van de test",
     "Ze is afhankelijk van de steekproefgrootte",
     "Ze kan niet berekend worden bij examens",
-    "Ze vereist een normaalverdeling"
+    "Je kan er enkel mee werken wanneer de scores van de groep normaal verdeeld zijn"
    ],
    "a": 0,
    "u": "Percentage juist houdt geen rekening met de moeilijkheidsgraad van de test: je weet niet of een score van 60% normaal is voor die specifieke test."
@@ -340,7 +340,7 @@ window.BES_VAK = {
    "q": "Wat is een nadeel van rangnummers als transformatiemaat?",
    "o": [
     "Ze zijn afhankelijk van de (toevallige) samenstelling van de referentiegroep",
-    "Ze houden geen rekening met de moeilijkheid van de test",
+    "Ze kunnen alleen berekend worden als de scores normaal verdeeld zijn",
     "Ze kunnen niet berekend worden bij gelijke scores",
     "Ze zijn enkel bruikbaar bij nominale data"
    ],
@@ -352,7 +352,7 @@ window.BES_VAK = {
    "q": "Wat is een voordeel van percentiele rangen ten opzichte van rangnummers?",
    "o": [
     "De interpretatie is onafhankelijk van de steekproefgrootte",
-    "Ze respecteren de afstanden tussen ruwe scores",
+    "Ze respecteren de afstanden tussen ruwe scores, zodat je ermee mag rekenen",
     "Je mag er een gemiddelde van berekenen",
     "Ze zijn op intervalniveau gemeten"
    ],
@@ -387,8 +387,8 @@ window.BES_VAK = {
    "h": "h4",
    "q": "Wat is het verschil tussen leeftijdsnormen, klasnormen en standaardnormen?",
    "o": [
-    "Leeftijdsnormen vergelijken per leeftijd, klasnormen per leerjaar/leerstof, standaardnormen gebruiken gestandaardiseerde scores zoals T-scores",
-    "Ze zijn drie namen voor exact dezelfde norm",
+    "Leeftijdsnormen vergelijken per leeftijd, klasnormen per leerjaar, standaardnormen via bv. T-scores",
+    "Leeftijdsnormen vergelijken per leerjaar, klasnormen per leeftijd, standaardnormen enkel via ruwe scores",
     "Klasnormen gelden enkel voor volwassenen",
     "Standaardnormen zijn enkel bruikbaar bij intelligentietests"
    ],
@@ -399,8 +399,8 @@ window.BES_VAK = {
    "h": "h5",
    "q": "Hoe wordt betrouwbaarheid gedefinieerd in de klassieke testtheorie?",
    "o": [
-    "De mate waarin verschillen tussen geobserveerde scores het gevolg zijn van verschillen tussen true scores, en niet van meetfouten",
-    "De mate waarin een test meet wat ze zou moeten meten",
+    "De mate waarin scoreverschillen komen door verschillen in true scores en niet door meetfouten",
+    "De mate waarin een test werkelijk het construct meet dat ze volgens de theorie zou moeten meten",
     "De correlatie tussen twee verschillende constructen",
     "De kans dat een gokantwoord correct is"
    ],
@@ -411,10 +411,10 @@ window.BES_VAK = {
    "h": "h5",
    "q": "Wat is het verschil tussen toevallige en systematische meetfouten?",
    "o": [
-    "Toevallige fouten zijn onvoorspelbaar, systematische fouten zijn consistent en voorspelbaar",
+    "Toevallige fouten zijn onvoorspelbaar, systematische fouten zijn consistent",
     "Toevallige fouten zijn altijd groter dan systematische",
     "Systematische fouten bestaan enkel bij projectieve testen",
-    "Er is geen verschil, beide beïnvloeden de betrouwbaarheid evenveel"
+    "Er is geen verschil, want beide verlagen de betrouwbaarheid van een test even sterk"
    ],
    "a": 0,
    "u": "Toevallige meetfouten zijn onvoorspelbaar (bv. slecht geslapen hebben) en zijn cruciaal voor betrouwbaarheid. Systematische meetfouten zijn consistent en voorspelbaar (bv. rater bias, instrument bias)."
@@ -423,10 +423,10 @@ window.BES_VAK = {
    "h": "h5",
    "q": "Wat zijn de assumpties van de klassieke testtheorie over meetfouten?",
    "o": [
-    "Meetfouten zijn volledig toevallig, gemiddeld 0, en niet gecorreleerd met true scores",
+    "Ze zijn toevallig, gemiddeld 0 en niet gecorreleerd met true scores",
     "Meetfouten zijn altijd positief",
     "Meetfouten zijn gelijk aan de standaarddeviatie",
-    "Meetfouten verdwijnen bij grote steekproeven automatisch"
+    "Ze zijn systematisch, maar verdwijnen automatisch zodra de steekproef groot genoeg is"
    ],
    "a": 0,
    "u": "De klassieke testtheorie veronderstelt dat meetfouten volledig toevallig zijn, dat de gemiddelde meetfout over alle personen 0 is, en dat meetfouten niet gecorreleerd zijn met true scores."
@@ -448,7 +448,7 @@ window.BES_VAK = {
    "q": "Wanneer worden twee testen 'parallel' genoemd in de klassieke testtheorie?",
    "o": [
     "Als hun true scores gelijk zijn en de varianties van hun meetfouten gelijk zijn",
-    "Als ze exact dezelfde items bevatten",
+    "Als ze exact dezelfde items bevatten en op hetzelfde moment afgenomen worden",
     "Als ze op hetzelfde moment worden afgenomen",
     "Als hun betrouwbaarheid boven 0,70 ligt"
    ],
@@ -471,10 +471,10 @@ window.BES_VAK = {
    "h": "h6",
    "q": "Wat is een risico van test-hertestbetrouwbaarheid?",
    "o": [
-    "Uitval van participanten en hoge tijdsinvestering doordat de test 2 keer afgenomen moet worden",
+    "Uitval van participanten en veel tijd, omdat de test 2 keer wordt afgenomen",
     "Je kan de test maar 1 keer afnemen",
     "Er is geen tijdsinterval nodig tussen beide afnames",
-    "Het werkt enkel bij dichotome items"
+    "De methode werkt enkel bij dichotome items en is dus onbruikbaar bij vragenlijsten"
    ],
    "a": 0,
    "u": "Test-hertestbetrouwbaarheid vereist dat dezelfde test op 2 tijdstippen wordt afgenomen bij dezelfde mensen, wat een grote tijdsinvestering vraagt, tot uitval kan leiden en soms onmogelijk is (bv. anonieme data)."
@@ -484,7 +484,7 @@ window.BES_VAK = {
    "q": "Wat is het basisidee van split-halfbetrouwbaarheid?",
    "o": [
     "De items van een test in twee helften verdelen en deze als parallelle testen behandelen",
-    "De test twee keer op twee verschillende dagen afnemen",
+    "De test twee keer afnemen op twee verschillende dagen en daarna de scores van beide dagen vergelijken",
     "Enkel de moeilijkste items van de test gebruiken",
     "Twee verschillende testen bij dezelfde groep afnemen"
    ],
@@ -498,7 +498,7 @@ window.BES_VAK = {
     "Er zijn veel manieren om items te verdelen in subtesten, en de keuze beïnvloedt het resultaat",
     "Ze kan enkel bij dichotome items gebruikt worden",
     "Ze vereist altijd twee afnamemomenten",
-    "Ze werkt niet bij vragenlijsten met Likert-schalen"
+    "Ze werkt niet bij vragenlijsten met Likert-schalen, omdat die meer dan twee antwoordopties hebben"
    ],
    "a": 0,
    "u": "Een probleem bij split-half is dat er meerdere manieren zijn om items in twee subtesten te verdelen, en welke verdeling je kiest kan de geschatte betrouwbaarheid beïnvloeden."
@@ -519,8 +519,8 @@ window.BES_VAK = {
    "h": "h6",
    "q": "Wat is KR20 en wanneer wordt het gebruikt?",
    "o": [
-    "Een betrouwbaarheidsmaat speciaal ontwikkeld voor testen met dichotome items, mathematisch equivalent aan ruwe Cronbachs alpha",
-    "Een IRT-model voor polytome items",
+    "Een betrouwbaarheidsmaat voor testen met dichotome items",
+    "Een IRT-model dat de moeilijkheid van polytome items berekent",
     "Een maat voor sociale wenselijkheid",
     "Een correctie voor gokgedrag bij examens"
    ],
@@ -555,8 +555,8 @@ window.BES_VAK = {
    "h": "h7",
    "q": "Wat is constructvaliditeit?",
    "o": [
-    "De mate waarin bewijs en theorie de interpretatie van testscores volgens de vooropgestelde doelen ondersteunen",
-    "De mate waarin een test dezelfde resultaten geeft bij herhaling",
+    "De mate waarin bewijs en theorie de interpretatie van de testscores ondersteunen",
+    "De mate waarin een test dezelfde resultaten geeft wanneer ze later opnieuw wordt afgenomen",
     "De correlatie tussen twee subtests van dezelfde test",
     "Het percentage correct beantwoorde items"
    ],
@@ -579,8 +579,8 @@ window.BES_VAK = {
    "h": "h7",
    "q": "Wat is het verschil tussen een unidimensionele en een multidimensionele test?",
    "o": [
-    "Bij unidimensioneel correleren alle items sterk en meten ze 1 construct; bij multidimensioneel vormen items clusters/subdimensies",
-    "Unidimensioneel heeft meer items dan multidimensioneel",
+    "Unidimensioneel meet 1 construct, multidimensioneel heeft clusters van items",
+    "Unidimensioneel heeft altijd meer items en een hogere betrouwbaarheid dan multidimensioneel",
     "Multidimensioneel wordt enkel gebruikt bij intelligentietests",
     "Er is geen verschil in interne structuur"
    ],
@@ -591,8 +591,8 @@ window.BES_VAK = {
    "h": "h7",
    "q": "Wat is het verschil tussen exploratorische (EFA) en confirmatorische factoranalyse (CFA)?",
    "o": [
-    "EFA is data-driven zonder voorkennis van het aantal factoren, CFA test een vooraf bepaalde theoretische structuur",
-    "CFA is data-driven, EFA test een vooraf bepaalde structuur",
+    "EFA zoekt de factoren in de data, CFA test een vooraf bepaalde structuur",
+    "CFA zoekt de factoren in de data, EFA test een vooraf bepaalde theoretische structuur",
     "Beide zijn identiek qua doel",
     "EFA kan enkel bij dichotome items gebruikt worden"
    ],
@@ -603,8 +603,8 @@ window.BES_VAK = {
    "h": "h7",
    "q": "Wat is convergente validiteit?",
    "o": [
-    "Een (positieve of negatieve) correlatie tussen je test en een criterion variabele die er theoretisch mee zou moeten samenhangen",
-    "Een correlatie van 0 tussen twee constructen die niets met elkaar te maken hebben",
+    "Een correlatie tussen je test en een variabele die er theoretisch mee samenhangt",
+    "Een correlatie van 0 tussen je test en een variabele die er theoretisch niets mee te maken heeft",
     "De correlatie tussen twee helften van dezelfde test",
     "De mate waarin een test dezelfde score geeft bij herhaling"
    ],
@@ -615,9 +615,9 @@ window.BES_VAK = {
    "h": "h7",
    "q": "Wat is discriminante validiteit?",
    "o": [
-    "Een zwakke of afwezige correlatie tussen je test en een variabele die er theoretisch NIET mee zou moeten samenhangen",
+    "Een zwakke correlatie met een variabele die er theoretisch niet mee samenhangt",
     "Een sterke correlatie met een gerelateerd construct",
-    "Het vermogen van een test om te discrimineren tussen hoog- en laagscoorders",
+    "Het vermogen van een test om hoogscoorders en laagscoorders goed van elkaar te onderscheiden",
     "De mate waarin een test bevooroordeeld is tegen een groep"
    ],
    "a": 0,
@@ -628,7 +628,7 @@ window.BES_VAK = {
    "q": "Waarom vormt betrouwbaarheid een bovengrens voor constructvaliditeit?",
    "o": [
     "Omdat r ≤ √Rxx, dus een zwakke betrouwbaarheid beperkt hoe hoog een validiteitscorrelatie kan zijn",
-    "Omdat betrouwbaarheid en validiteit exact dezelfde formule gebruiken",
+    "Omdat betrouwbaarheid en validiteit met exact dezelfde formule berekend worden en dus altijd even groot zijn",
     "Omdat validiteit altijd hoger is dan betrouwbaarheid",
     "Omdat betrouwbaarheid geen invloed heeft op validiteit"
    ],
@@ -639,8 +639,8 @@ window.BES_VAK = {
    "h": "h8",
    "q": "Wat is een nomologisch netwerk?",
    "o": [
-    "Een weergave van de relaties tussen testscores en andere (criterium)variabelen, gebaseerd op theorie",
-    "Een netwerk van alle items binnen 1 test",
+    "Een weergave van de theoretische relaties tussen testscores en andere variabelen",
+    "Een weergave van alle correlaties tussen de items binnen één en dezelfde subschaal van een test",
     "Een grafiek van de normaalverdeling",
     "Een schema van alle mogelijke antwoordopties"
    ],
@@ -651,9 +651,9 @@ window.BES_VAK = {
    "h": "h8",
    "q": "Wat is het basisidee van de multitrait-multimethod (MTMM) methode?",
    "o": [
-    "Meerdere constructen meten met meerdere methoden om op een minder subjectieve manier bewijs voor validiteit te verzamelen",
+    "Meerdere constructen meten met meerdere methoden als bewijs voor validiteit",
     "1 construct meten met 1 methode zo vaak mogelijk",
-    "Enkel zelfrapportagevragenlijsten gebruiken voor alle constructen",
+    "Meerdere constructen meten met telkens dezelfde methode, zodat de scores goed vergelijkbaar zijn",
     "De betrouwbaarheid van een test vervangen door validiteit"
    ],
    "a": 0,
@@ -676,7 +676,7 @@ window.BES_VAK = {
    "q": "Wat is 'range restriction' en welk effect heeft het op een correlatie?",
    "o": [
     "Beperkte variantie in een variabele, waardoor de correlatie automatisch zwakker wordt",
-    "Een te grote steekproef, waardoor correlaties overschat worden",
+    "Een te grote steekproef, waardoor de correlatie automatisch sterker wordt dan ze in werkelijkheid is",
     "Het afronden van scores op hele getallen",
     "Een correctie die correlaties altijd sterker maakt"
    ],
@@ -711,8 +711,8 @@ window.BES_VAK = {
    "h": "h9",
    "q": "Wat is responsbias?",
    "o": [
-    "Een consistente neiging om inaccurate antwoorden te geven op vragen in een psychologische test",
-    "Een fout in het scoringsalgoritme van een test",
+    "Een consistente neiging om inaccurate antwoorden te geven op testvragen",
+    "Een fout in het scoringsalgoritme waardoor iedereen dezelfde punten te weinig krijgt",
     "Het gebrek aan normen bij een nieuwe test",
     "Een synoniem voor toevallige meetfouten"
    ],
@@ -736,7 +736,7 @@ window.BES_VAK = {
    "q": "Wat is acquiescence bias?",
    "o": [
     "De neiging om (niet) akkoord te gaan met een uitspraak zonder aandacht voor de inhoud",
-    "De neiging om altijd extreme antwoordopties te kiezen",
+    "De neiging om altijd de uiterste antwoordopties te kiezen, ongeacht de inhoud van de uitspraak",
     "Bewust slechter scoren dan de werkelijkheid",
     "Het gokken van antwoorden bij meerkeuzevragen"
    ],
@@ -760,7 +760,7 @@ window.BES_VAK = {
    "q": "Wat is een kenmerk van achteloze antwoorden (insufficient effort responding)?",
    "o": [
     "Gebrek aan variabiliteit in antwoorden (straight-lining) en snelle reactietijden",
-    "Extreem trage reactietijden op elke vraag",
+    "Extreem trage reactietijden en net heel veel variatie in de gekozen antwoordopties",
     "Enkel voorkomend bij mondelinge testafname",
     "Enkel voorkomend bij projectieve testen"
    ],
@@ -771,9 +771,9 @@ window.BES_VAK = {
    "h": "h9",
    "q": "Wat is het doel van een gebalanceerde schaal met reverse-scoring?",
    "o": [
-    "Effecten van acquiescence bias minimaliseren door zowel positief als negatief geformuleerde items op te nemen",
+    "Acquiescence bias beperken met positief en negatief geformuleerde items",
     "De testlengte verkorten",
-    "Sociale wenselijkheid volledig elimineren",
+    "Sociale wenselijkheid volledig elimineren door neutraal geformuleerde items",
     "Gokgedrag bij examens tegengaan"
    ],
    "a": 0,
@@ -819,8 +819,8 @@ window.BES_VAK = {
    "h": "h10",
    "q": "Wat meet de item-betrouwbaarheidsindex (si·riT)?",
    "o": [
-    "De bijdrage van een item aan de betrouwbaarheid, via de correlatie tussen itemscore en schaalscore",
-    "De correlatie tussen een item en een extern criterium",
+    "De bijdrage van een item aan de betrouwbaarheid van de schaal",
+    "De bijdrage van een item aan de voorspelling van een extern criterium",
     "Het percentage respondenten dat het item correct beantwoordt",
     "De moeilijkheidsgraad van het item"
    ],
@@ -831,8 +831,8 @@ window.BES_VAK = {
    "h": "h10",
    "q": "Wat is het verschil tussen de item-betrouwbaarheidsindex en de item-validiteitsindex?",
    "o": [
-    "De betrouwbaarheidsindex gebruikt de correlatie met de schaalscore, de validiteitsindex de correlatie met een criterion variabele",
-    "Beide gebruiken exact dezelfde correlatie",
+    "De eerste gebruikt de correlatie met de schaalscore, de tweede die met een criterium",
+    "De eerste gebruikt de correlatie met een criterium, de tweede de correlatie met de schaalscore",
     "De validiteitsindex wordt enkel gebruikt bij dichotome items",
     "De betrouwbaarheidsindex bestaat niet voor meerkeuzevragen"
    ],
@@ -891,8 +891,8 @@ window.BES_VAK = {
    "h": "h11",
    "q": "Wanneer wordt het graded response model gebruikt?",
    "o": [
-    "Bij testen met polytome items (meer dan 2 antwoordopties, zoals nooit-zelden-soms-vaak-altijd)",
-    "Bij testen met enkel dichotome items",
+    "Bij testen met polytome items (meer dan 2 antwoordopties)",
+    "Bij testen met dichotome items (juist/fout) zonder enige gokkans",
     "Enkel bij intelligentietests",
     "Enkel wanneer er geen gokkans bestaat"
    ],
@@ -903,10 +903,10 @@ window.BES_VAK = {
    "h": "h11",
    "q": "Wat is Differential Item Functioning (DIF)?",
    "o": [
-    "Wanneer item-parameters (moeilijkheid, discriminerend vermogen) verschillen tussen groepen, wat wijst op een gebrek aan fairness",
+    "Wanneer item-parameters verschillen tussen groepen, wat wijst op een gebrek aan fairness",
     "Wanneer alle items exact dezelfde moeilijkheidsgraad hebben",
     "Een synoniem voor Cronbachs alpha",
-    "Het verschil tussen twee testversies van dezelfde lengte"
+    "Wanneer twee testversies van dezelfde lengte in dezelfde groep een andere gemiddelde score geven"
    ],
    "a": 0,
    "u": "DIF onderzoekt of item-parameters verschillen tussen groepen (bv. mannen versus vrouwen), wat betekent dat een test niet even goed functioneert voor elke groep; een bedreiging voor fairness/constructvaliditeit."
@@ -916,7 +916,7 @@ window.BES_VAK = {
    "q": "Wat is het verschil tussen uniforme en non-uniforme DIF?",
    "o": [
     "Bij uniforme DIF blijven de curves parallel, bij non-uniforme DIF kunnen ze elkaar kruisen",
-    "Uniforme DIF komt enkel voor bij 1PL-modellen",
+    "Bij uniforme DIF kruisen de curves elkaar, bij non-uniforme DIF lopen ze altijd volledig parallel",
     "Non-uniforme DIF betekent dat er geen DIF is",
     "Beide termen zijn synoniemen"
    ],
@@ -963,8 +963,8 @@ window.BES_VAK = {
    "h": "h12",
    "q": "Wat is de positive predictive value?",
    "o": [
-    "De kans dat iemand met een positief testresultaat het kenmerk ook werkelijk heeft: TP / (TP + FP)",
-    "De kans dat iemand met het kenmerk een positief testresultaat krijgt",
+    "De kans dat iemand met een positief resultaat het kenmerk ook echt heeft",
+    "De kans dat iemand die het kenmerk echt heeft, ook een positief testresultaat krijgt",
     "Een ander woord voor sensitiviteit",
     "De kans dat een negatieve diagnose correct is"
    ],
@@ -999,10 +999,10 @@ window.BES_VAK = {
    "h": "h12",
    "q": "Waarom verlaagt een lagere cut-offwaarde de specificiteit maar verhoogt ze de sensitiviteit?",
    "o": [
-    "Omdat meer mensen als positief geclassificeerd worden, waardoor je meer echte positieven maar ook meer valse positieven vindt",
+    "Omdat je dan meer echte positieven vindt, maar ook meer valse positieven",
     "Omdat een lagere cut-off altijd tot minder foute diagnoses leidt",
     "Omdat sensitiviteit en specificiteit onafhankelijk zijn van de cut-off",
-    "Omdat een lagere cut-off de steekproefgrootte verandert"
+    "Omdat je dan minder mensen als positief classificeert en dus minder fouten maakt"
    ],
    "a": 0,
    "u": "Een lagere cut-off classificeert meer mensen als positief: dit vangt meer echte positieven (hogere sensitiviteit) maar ook meer valse positieven (lagere specificiteit); een klassieke trade-off."
@@ -1059,7 +1059,7 @@ window.BES_VAK = {
    "h": "nieuw",
    "q": "Waarom is een dubbelblind onderzoek beter dan een enkelblind onderzoek?",
    "o": [
-    "Het voorkomt dat proefpersonen liegen over hun symptomen",
+    "Het voorkomt dat proefpersonen bewust liegen over hun symptomen of vooraf met elkaar overleggen over de behandeling",
     "Het voorkomt dat verwachtingen van de onderzoeker de waarneming en interpretatie van resultaten beïnvloeden",
     "Het is wettelijk verplicht voor alle medisch onderzoek",
     "Het verhoogt de steekproefgrootte"
@@ -1095,9 +1095,9 @@ window.BES_VAK = {
    "h": "nieuw",
    "q": "Wat is het verschil tussen een experiment en een natuurlijke observatie als onderzoeksmethode?",
    "o": [
-    "Bij een experiment manipuleert de onderzoeker een onafhankelijke variabele in een gecontroleerde setting; bij natuurlijke observatie wordt gedrag bestudeerd zoals het spontaan voorkomt",
+    "Bij een experiment manipuleert de onderzoeker een variabele, bij natuurlijke observatie niet",
     "Beide methoden laten dezelfde causale conclusies toe",
-    "Natuurlijke observatie laat wel causale conclusies toe, een experiment niet",
+    "Bij natuurlijke observatie manipuleert de onderzoeker een variabele, bij een experiment kijkt hij alleen toe",
     "Een experiment kan enkel in een laboratorium plaatsvinden"
    ],
    "a": 0,
@@ -1342,7 +1342,6 @@ window.BES_VAK = {
   "h8": 1,
   "h9": 1,
   "h11": 1,
-  "h12": 1,
-  "nieuw": 1
+  "h12": 1
  }
 };

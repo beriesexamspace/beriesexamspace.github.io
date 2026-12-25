@@ -20,10 +20,6 @@ window.BES_VAK = {
   {
    "id": "h4",
    "naam": "Onderzoeksmethodes"
-  },
-  {
-   "id": "nieuw",
-   "naam": "Nieuw materiaal: Biologische psychologie I: inleiding"
   }
  ],
  "vragen": [
@@ -1840,7 +1836,7 @@ window.BES_VAK = {
    "u": "Het tectum (' dak') is het achterste/dorsale deel van de middenhersenen, waarop de 4 heuveltjes (colliculi superiores en inferiores) liggen."
   },
   {
-   "h": "nieuw",
+   "h": "h3",
    "q": "Hoeveel neuronen heeft een volwassen menselijk brein ongeveer?",
    "o": [
     "Tien miljoen",
@@ -1852,7 +1848,7 @@ window.BES_VAK = {
    "u": "Een volwassen menselijk brein heeft ongeveer 100 miljard neuronen."
   },
   {
-   "h": "nieuw",
+   "h": "h1",
    "q": "Wat is het genotype van een organisme?",
    "o": [
     "De waarneembare fysieke kenmerken van het organisme",
@@ -1864,7 +1860,7 @@ window.BES_VAK = {
    "u": "Het genotype is de genetische opmaak van een organisme. Het fenotype zijn de waarneembare kenmerken."
   },
   {
-   "h": "nieuw",
+   "h": "h1",
    "q": "Hoe noemt men de waarneembare fysieke kenmerken van een organisme, zoals haarkleur en lengte?",
    "o": [
     "Genotype",
@@ -1876,7 +1872,7 @@ window.BES_VAK = {
    "u": "Het fenotype is de verzameling waarneembare fysieke kenmerken van een organisme."
   },
   {
-   "h": "nieuw",
+   "h": "h1",
    "q": "Hoeveel chromosomen heeft een normale menselijke lichaamscel?",
    "o": [
     "23",
@@ -1888,7 +1884,7 @@ window.BES_VAK = {
    "u": "Een normale menselijke lichaamscel bevat 46 chromosomen, dus 23 paar."
   },
   {
-   "h": "nieuw",
+   "h": "h1",
    "q": "Wat veroorzaakt het syndroom van Down?",
    "o": [
     "Een extra 21e chromosoom",
@@ -1900,7 +1896,7 @@ window.BES_VAK = {
    "u": "Het syndroom van Down wordt veroorzaakt door een extra 21e chromosoom."
   },
   {
-   "h": "nieuw",
+   "h": "h1",
    "q": "Wat is het epigenoom?",
    "o": [
     "Het specifieke eiwit waar het DNA omheen wikkelt",
@@ -1912,7 +1908,7 @@ window.BES_VAK = {
    "u": "Het epigenoom bestaat uit chemische markeringen op het DNA die bepalen welke genen actief zijn. Ze kunnen door ervaringen worden beinvloed, wat het DNA flexibel maakt."
   },
   {
-   "h": "nieuw",
+   "h": "h1",
    "q": "Welke drijvende kracht achter evolutie zorgt ervoor dat de omgeving de best aangepaste organismen 'selecteert'?",
    "o": [
     "Natuurlijke selectie",
@@ -1924,7 +1920,7 @@ window.BES_VAK = {
    "u": "Natuurlijke selectie is de drijvende kracht achter evolutie: de omgeving selecteert de best aangepaste organismen."
   },
   {
-   "h": "nieuw",
+   "h": "h3",
    "q": "Welk type neuron brengt boodschappen van het centrale zenuwstelsel naar de spieren en klieren?",
    "o": [
     "Sensorisch neuron",
@@ -1936,7 +1932,7 @@ window.BES_VAK = {
    "u": "Motorische neuronen brengen boodschappen van het centrale zenuwstelsel naar de spieren en klieren."
   },
   {
-   "h": "nieuw",
+   "h": "h3",
    "q": "Wat betekent het alles-of-niets principe van het actiepotentiaal?",
    "o": [
     "Een neuron vuurt sterker naarmate de prikkel sterker is",
@@ -1948,7 +1944,7 @@ window.BES_VAK = {
    "u": "Een neuron vuurt volledig of helemaal niet. Een actiepotentiaal heeft steeds dezelfde sterkte; een sterkere prikkel leidt niet tot een sterker actiepotentiaal."
   },
   {
-   "h": "nieuw",
+   "h": "h3",
    "q": "Hoe heet de microscopisch kleine spleet waarlangs de communicatie tussen neuronen plaatsvindt?",
    "o": [
     "Axon",
@@ -1960,7 +1956,7 @@ window.BES_VAK = {
    "u": "De synaps is de microscopisch kleine spleet tussen neuronen waarlangs de communicatie verloopt."
   },
   {
-   "h": "nieuw",
+   "h": "h3",
    "q": "Welke neurotransmitter reguleert onder meer slaap, dromen, stemming, pijn en agressie?",
    "o": [
     "Serotonine",
@@ -1972,7 +1968,7 @@ window.BES_VAK = {
    "u": "Serotonine reguleert slaap en dromen, stemmingen, pijn, agressie, eetlust en seksueel gedrag."
   },
   {
-   "h": "nieuw",
+   "h": "h3",
    "q": "Een onevenwicht in welke neurotransmitter wordt gekoppeld aan de ziekte van Parkinson?",
    "o": [
     "Dopamine",
@@ -1984,7 +1980,7 @@ window.BES_VAK = {
    "u": "Parkinson hangt samen met een tekort aan dopamine. Bij schizofrenie speelt een disregulatie van dopamine een rol."
   },
   {
-   "h": "nieuw",
+   "h": "h3",
    "q": "Welke neurotransmitter is de meest voorkomende remmende neurotransmitter in het centrale zenuwstelsel?",
    "o": [
     "GABA",
@@ -1996,7 +1992,7 @@ window.BES_VAK = {
    "u": "GABA is de meest voorkomende remmende (blokkerende) neurotransmitter in het centrale zenuwstelsel."
   },
   {
-   "h": "nieuw",
+   "h": "h3",
    "q": "Welke functie hebben gliacellen?",
    "o": [
     "Het vormen van de myelineschede rond sommige axonen",
@@ -2008,7 +2004,7 @@ window.BES_VAK = {
    "u": "Gliacellen vormen onder meer de myelineschede rond sommige axonen. Deze isolerende laag helpt impulsen sneller te geleiden, en gliacellen geven daarnaast structurele ondersteuning."
   },
   {
-   "h": "nieuw",
+   "h": "h2",
    "q": "Welke hersenstructuur ontvangt zintuiglijke informatie en stuurt die door naar het juiste deel van de hersenen?",
    "o": [
     "Thalamus",
@@ -2020,7 +2016,7 @@ window.BES_VAK = {
    "u": "De thalamus ontvangt zintuiglijke informatie (behalve reuk) en stuurt die door naar het juiste deel van de hersenen."
   },
   {
-   "h": "nieuw",
+   "h": "h2",
    "q": "Welke hersenstructuur regelt ademhaling en hartslag?",
    "o": [
     "Medulla oblongata",
@@ -2032,7 +2028,7 @@ window.BES_VAK = {
    "u": "De medulla oblongata regelt ademhaling en hartslag binnen de hersenstam."
   },
   {
-   "h": "nieuw",
+   "h": "h2",
    "q": "Welke hersenstructuur coordineert bewegingen en het evenwicht?",
    "o": [
     "Cerebellum",
@@ -2044,7 +2040,7 @@ window.BES_VAK = {
    "u": "Het cerebellum (kleine hersenen) coordineert bewegingen en evenwicht."
   },
   {
-   "h": "nieuw",
+   "h": "h2",
    "q": "Welke hersenkwab organiseert motorische bewegingen en het nastreven van doelen?",
    "o": [
     "Occipitale kwab",
@@ -2056,7 +2052,7 @@ window.BES_VAK = {
    "u": "De frontale kwab organiseert motorische bewegingen en cognitieve activiteiten zoals beslissen en het nastreven van doelen."
   },
   {
-   "h": "nieuw",
+   "h": "h2",
    "q": "In welke hersenkwab bevindt zich de visuele cortex?",
    "o": [
     "Occipitale kwab",
@@ -2068,7 +2064,7 @@ window.BES_VAK = {
    "u": "De visuele cortex ligt in de occipitale kwab (achterhoofdskwab)."
   },
   {
-   "h": "nieuw",
+   "h": "h2",
    "q": "Wat is afasie en welke beschadiging veroorzaakt die meestal?",
    "o": [
     "Verlies van spraak door schade in de linkerhemisfeer",
@@ -2080,7 +2076,7 @@ window.BES_VAK = {
    "u": "Afasie is het verlies van spraak, meestal door hersenschade in de linkerhemisfeer."
   },
   {
-   "h": "nieuw",
+   "h": "h2",
    "q": "Welke verbinding wordt bij split-brain patiënten doorgesneden?",
    "o": [
     "Het corpus callosum",
@@ -2092,7 +2088,7 @@ window.BES_VAK = {
    "u": "Bij split-brain patiënten wordt het corpus callosum, de verbinding tussen de hemisferen, doorgesneden."
   },
   {
-   "h": "nieuw",
+   "h": "h4",
    "q": "Welk instrument registreert hersengolven met behulp van op de schedel aangebrachte elektroden?",
    "o": [
     "EEG",
@@ -2104,7 +2100,7 @@ window.BES_VAK = {
    "u": "Het EEG (elektro-encefalogram) registreert hersengolven via elektroden op de schedel."
   },
   {
-   "h": "nieuw",
+   "h": "h4",
    "q": "Welke scan meet de zuurstofrijke, actieve delen van de hersenen zonder dat een radioactieve stof moet worden ingespoten?",
    "o": [
     "fMRI",
@@ -2116,7 +2112,7 @@ window.BES_VAK = {
    "u": "Bij fMRI wordt gemeten in welke hersengebieden veel zuurstof wordt gebruikt, zonder radioactieve stof."
   },
   {
-   "h": "nieuw",
+   "h": "h2",
    "q": "Wat is plasticiteit?",
    "o": [
     "Het vermogen van het zenuwstelsel om zich aan te passen of te veranderen door ervaring",
@@ -2128,7 +2124,7 @@ window.BES_VAK = {
    "u": "Plasticiteit is het vermogen van het zenuwstelsel om zich aan te passen of te veranderen door ervaring."
   },
   {
-   "h": "nieuw",
+   "h": "h2",
    "q": "Een patiënt heeft schade aan zijn hippocampus na een ongeval. Hij herinnert zich zijn leven van voor het ongeval, maar kan na het ongeval geen nieuwe gebeurtenissen meer onthouden. Welke term beschrijft dit het best?",
    "o": [
     "Retrograde amnesie",
@@ -2140,7 +2136,7 @@ window.BES_VAK = {
    "u": "Anterograde amnesie is het onvermogen om na de hersenschade nieuwe herinneringen te vormen, zoals bij patiënt H.M. Retrograde amnesie betreft juist herinneringen van voor het trauma."
   },
   {
-   "h": "nieuw",
+   "h": "h3",
    "q": "Welke volgorde beschrijft correct het verloop van een zenuwimpuls door een neuron?",
    "o": [
     "Axon, soma, dendrieten, eindknopjes",
@@ -2152,7 +2148,7 @@ window.BES_VAK = {
    "u": "Het neuron ontvangt input via de dendrieten, die naar het cellichaam (soma) leiden. Via het axon bereikt de impuls de eindknopjes, waar neurotransmitters vrijkomen."
   },
   {
-   "h": "nieuw",
+   "h": "h2",
    "q": "Een patiënt krijgt een hersenbeschadiging waardoor hij moeite heeft met het plannen van zijn dag en impulsief gedrag vertoont. Welk hersengebied is waarschijnlijk aangetast?",
    "o": [
     "Occipitale kwab",
@@ -2164,7 +2160,7 @@ window.BES_VAK = {
    "u": "De frontale kwab is verantwoordelijk voor uitvoerende functies zoals plannen, beslissen en doelgericht gedrag, en speelt een rol bij persoonlijkheid."
   },
   {
-   "h": "nieuw",
+   "h": "h2",
    "q": "Welke uitspraak over het sympathische en het parasympathische zenuwstelsel is correct?",
    "o": [
     "Beide maken deel uit van het somatische zenuwstelsel",
@@ -2176,7 +2172,7 @@ window.BES_VAK = {
    "u": "Het sympathische systeem activeert bij stress, het parasympathische systeem zorgt voor herstel. Beide horen bij het autonome zenuwstelsel."
   },
   {
-   "h": "nieuw",
+   "h": "h4",
    "q": "Een onderzoeker plaatst elektroden op de hoofdhuid van een proefpersoon om de hersenactiviteit tijdens de slaap te meten. Welke techniek wordt gebruikt?",
    "o": [
     "fMRI",
@@ -2188,7 +2184,7 @@ window.BES_VAK = {
    "u": "Een EEG meet elektrische hersengolven via elektroden op de schedel. Het registreert snelle, continue activiteit goed, daarom is het geschikt voor slaaponderzoek."
   },
   {
-   "h": "nieuw",
+   "h": "h4",
    "q": "Waarom wordt fMRI vaker gebruikt dan PET om hersenactiviteit te bestuderen?",
    "o": [
     "fMRI is goedkoper",
@@ -2200,7 +2196,7 @@ window.BES_VAK = {
    "u": "fMRI meet zuurstofverschillen in het bloed (het BOLD-signaal) zonder radioactieve tracer, waardoor het veiliger is voor herhaald gebruik."
   },
   {
-   "h": "nieuw",
+   "h": "h2",
    "q": "Bij een split-brain patiënt wordt een voorwerp in zijn linkerhand gelegd, terwijl hij niet mag kijken. Wat gebeurt er waarschijnlijk?",
    "o": [
     "Hij kan het voorwerp perfect benoemen, want beide hersenhelften communiceren nog",
@@ -2212,7 +2208,7 @@ window.BES_VAK = {
    "u": "Bij split-brain patiënten is het corpus callosum doorgesneden. Informatie van de linkerhand bereikt de rechterhersenhelft, die niet naar het taalcentrum in de linkerhelft kan."
   },
   {
-   "h": "nieuw",
+   "h": "h3",
    "q": "Welke neurotransmitter wordt het sterkst geassocieerd met de ziekte van Parkinson en met schizofrenie, bij een onevenwicht?",
    "o": [
     "Serotonine",
@@ -2224,7 +2220,7 @@ window.BES_VAK = {
    "u": "Een tekort aan dopamine wordt geassocieerd met Parkinson, een disregulatie ervan met schizofrenie."
   },
   {
-   "h": "nieuw",
+   "h": "h2",
    "q": "Wat is het cruciale verschil tussen het zenuwstelsel en het endocriene stelsel als communicatiesystemen?",
    "o": [
     "Het zenuwstelsel gebruikt chemische signalen, het endocriene stelsel elektrische signalen",
@@ -2236,7 +2232,7 @@ window.BES_VAK = {
    "u": "Het zenuwstelsel werkt via gerichte synaptische verbindingen, het endocriene stelsel via de bloedbaan. Beide gebruiken chemische boodschappers, en de hypothalamus-hypofyse-as verbindt ze."
   },
   {
-   "h": "nieuw",
+   "h": "h2",
    "q": "Welke hersenhelft wordt in de valentiehypothese van hersenasymmetrie vooral met negatieve emoties zoals verdriet, angst en woede in verband gebracht?",
    "o": [
     "De linkerhersenhelft",
@@ -2248,7 +2244,7 @@ window.BES_VAK = {
    "u": "In de valentiehypothese van hersenasymmetrie is de rechterhersenhelft sterker betrokken bij negatieve emoties zoals verdriet, angst en woede, en de linkerhelft eerder bij positieve emoties. Dit is een vereenvoudigd model."
   },
   {
-   "h": "nieuw",
+   "h": "h2",
    "q": "Welke functie hoort bij de frontaalkwabben?",
    "o": [
     "Het verwerken van visuele informatie uit de omgeving",
@@ -2260,7 +2256,7 @@ window.BES_VAK = {
    "u": "De frontaalkwabben zijn de zetel van executieve functies zoals plannen, beslissen, impulscontrole en probleemoplossing. De occipitale kwab verwerkt visuele informatie, het cerebellum regelt evenwicht."
   },
   {
-   "h": "nieuw",
+   "h": "h1",
    "q": "Welke uitspraak over alcoholverslaving is ONJUIST?",
    "o": [
     "Alcoholverslaving is een leerproces",
@@ -2272,7 +2268,7 @@ window.BES_VAK = {
    "u": "Genetische factoren spelen een rol in de kwetsbaarheid, maar alcoholverslaving is altijd een wisselwerking tussen aanleg en omgeving, zoals beschikbaarheid, sociale context en stress."
   },
   {
-   "h": "nieuw",
+   "h": "h3",
    "q": "Welke neurotransmitter wordt door THC verhoogd, waardoor het psychoactieve effect van cannabis ontstaat?",
    "o": [
     "Serotonine",
@@ -2392,7 +2388,6 @@ window.BES_VAK = {
   "h1": 2,
   "h2": 3,
   "h3": 2,
-  "h4": 3,
-  "nieuw": 1
+  "h4": 3
  }
 };

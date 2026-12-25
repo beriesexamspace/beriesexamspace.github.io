@@ -43,7 +43,7 @@ window.BES_VAK = {
    "o": [
     "Wetenschap vertrekt vanuit een specifieke vraag die bepaalt waar de onderzoeker naar kijkt.",
     "Wetenschap neemt alle waarnemingen op zonder enige vorm van selectie.",
-    "Wetenschap zoekt eerst feiten en formuleert pas achteraf een onderzoeksvraag.",
+    "Wetenschap zoekt eerst alle feiten bij elkaar en formuleert pas daarna een onderzoeksvraag die daarop aansluit.",
     "Wetenschap vermijdt bewust elke focus op een deel van de werkelijkheid."
    ],
    "a": 0,
@@ -53,7 +53,7 @@ window.BES_VAK = {
    "h": "h1",
    "q": "Waarom is de scheiding tussen subject en object in de sociale wetenschappen niet evident?",
    "o": [
-    "De onderzoeker kan zijn eigen mening nooit volledig uitschakelen.",
+    "Sociale wetenschappers mogen geen enkele vorm van interpretatie gebruiken.",
     "Sociale wetenschappers werken altijd met te kleine steekproeven.",
     "De mens gedraagt zich even voorspelbaar als een knikker of een rat.",
     "Het object is de mens, een subjectief wezen met een eigen interpretatievermogen."
@@ -67,8 +67,8 @@ window.BES_VAK = {
    "o": [
     "Ze steunt op de rijke ervaring van één goed geplaatste getuige.",
     "Ze wordt door iedereen zonder verdere discussie aanvaard als waar.",
-    "Ze is abstract, systematisch verkregen en staat open voor georganiseerde scepsis van vakgenoten.",
-    "Ze beschrijft zo volledig mogelijk wat men toevallig heeft waargenomen."
+    "Ze is systematisch verkregen en staat open voor georganiseerde scepsis.",
+    "Ze beschrijft zo volledig mogelijk wat men toevallig heeft waargenomen in één situatie."
    ],
    "a": 2,
    "u": "Wetenschappelijke kennis is abstracte kennis over een precies omschreven deel van de werkelijkheid, systematisch verkregen en altijd open voor georganiseerde scepsis door vakgenoten."
@@ -113,7 +113,7 @@ window.BES_VAK = {
    "h": "h1",
    "q": "Wat is de kern van de criminologische verbeelding?",
    "o": [
-    "Criminaliteit verklaren vanuit de persoonlijkheid en de keuzes van de dader.",
+    "Criminaliteit verklaren vanuit de persoonlijkheid, de voorgeschiedenis en de vrije keuzes van de dader.",
     "Mogelijke toekomstige misdrijven voorspellen met behulp van statistiek.",
     "Individuele ervaringen leren situeren binnen bredere sociale en economische structuren.",
     "Het strafrecht aanvaarden als het vanzelfsprekende kader van onderzoek."
@@ -128,7 +128,7 @@ window.BES_VAK = {
     "De onderzoeker mag data bijsturen zolang het resultaat logisch blijft.",
     "Kennis moet overeenstemmen met wat het onderzochte object toelaat te zeggen.",
     "De onderzoeker moet volledig buiten het onderzochte object blijven staan.",
-    "Kennis is pas objectief als ze in een gecontroleerd labo is verkregen."
+    "Kennis is pas objectief als ze in een gecontroleerd labo is verkregen en nadien exact is herhaald."
    ],
    "a": 1,
    "u": "De onderzoeker onderwerpt zich aan het object en mag de data niet forceren of manipuleren. De reactie van het object hoort bij het resultaat."
@@ -140,7 +140,7 @@ window.BES_VAK = {
     "Ze blijft vatbaar voor controverse en nieuwe falsificatie, waardoor ze kan worden bijgesteld.",
     "Ze wordt na elke regeringswissel opnieuw vastgelegd door de overheid.",
     "Ze geldt enkel binnen het land waar het onderzoek werd uitgevoerd.",
-    "Ze verandert telkens wanneer de onderzoeker zijn persoonlijke mening wijzigt."
+    "Ze verandert telkens wanneer de onderzoeker of zijn opdrachtgever de persoonlijke mening over het thema wijzigt."
    ],
    "a": 0,
    "u": "Er heerst enkel een tijdelijke consensus. Wat vandaag robuuste kennis is, kan morgen door nieuw onderzoek verworpen of bijgesteld worden."
@@ -161,7 +161,7 @@ window.BES_VAK = {
    "h": "h1",
    "q": "Hoe omschrijft men criminologie op de vraag of ze een wetenschap is?",
    "o": [
-    "Als een monodisciplinaire wetenschap die zich beperkt tot het strafrecht.",
+    "Als een monodisciplinaire wetenschap die zich beperkt tot het strafrecht en de toepassing daarvan.",
     "Als een louter praktische vaardigheid zonder eigen methodologie.",
     "Als een multidisciplinaire wetenschap die sociologie, psychologie en recht combineert.",
     "Als een onderdeel van de psychologie dat enkel daders bestudeert."
@@ -173,7 +173,7 @@ window.BES_VAK = {
    "h": "h1",
    "q": "Welk probleem stelt de visie van Garofalo (1885) dat criminologie voortkomt uit een 'sociale noodzaak'?",
    "o": [
-    "Criminologie verliest dan elk praktisch nut voor wetgeving en administratie.",
+    "Criminologie verliest dan elk praktisch nut voor de wetgeving, de administratie en de dagelijkse werking van justitie.",
     "Criminologie wordt dan louter een instrument van de politiek om delinquentie te verminderen.",
     "Criminologie wordt dan volledig losgekoppeld van de maatschappelijke noden.",
     "Criminologie mag zich dan enkel nog met biologische oorzaken bezighouden."
@@ -186,7 +186,7 @@ window.BES_VAK = {
    "q": "Waarom noemt men criminaliteit als onderzoeksobject 'highly contested'?",
    "o": [
     "Het is een sociale constructie die afhangt van de relatie tussen gedrag en de maatschappelijke reactie.",
-    "Het is een natuurverschijnsel dat in elke samenleving even vaak voorkomt.",
+    "Het is een natuurverschijnsel dat in elke samenleving even vaak voorkomt, los van de maatschappelijke reactie.",
     "Het wordt door elke criminoloog op exact dezelfde manier gemeten.",
     "Het valt volledig samen met wat in het Strafwetboek omschreven staat."
    ],
@@ -197,7 +197,7 @@ window.BES_VAK = {
    "h": "h1",
    "q": "Wat stelt Foucault in Surveiller et punir over de functie van de criminologie?",
    "o": [
-    "Ze beschermt de rechten van de verdachte tegen de straffende macht van de staat.",
+    "Ze beschermt de rechten van de verdachte door de straffende macht van de staat te toetsen aan wetenschappelijke kennis.",
     "Ze toont aan dat straffen geen enkele invloed heeft op het gedrag van mensen.",
     "Ze vervangt het strafrecht volledig door medische behandeling van daders.",
     "Ze schrijft misdrijven in een wetenschappelijk veld in, waardoor de wet grip krijgt op wat mensen zijn."
@@ -211,8 +211,8 @@ window.BES_VAK = {
    "o": [
     "Het strafrecht is het terechte kader en er is overeenstemming over normen en straf.",
     "Criminaliteit is een objectief gegeven dat los van de wet kan worden vastgesteld.",
-    "Criminaliteit heeft geen ontologische realiteit maar is het resultaat van machtsstrijd en definities door de staat.",
-    "Criminaliteit ontstaat door biologische afwijkingen die meetbaar zijn bij daders."
+    "Criminaliteit is geen vast gegeven maar het resultaat van machtsstrijd en definities.",
+    "Criminaliteit ontstaat door biologische afwijkingen die bij daders objectief te meten zijn."
    ],
    "a": 2,
    "u": "De dissensuspositie (radicale wending) ziet criminaliteit als resultaat van machtsstrijd. De consensuspositie (mainstream) aanvaardt het strafrecht als terecht kader."
@@ -224,7 +224,7 @@ window.BES_VAK = {
     "Ze leunt te sterk op de sociologie en verwaarloost de psychologie.",
     "Ze koppelt criminaliteit en straf kunstmatig los van de staat, de cultuur en de sociale ruimte.",
     "Ze publiceert te weinig in het Engels en blijft daardoor lokaal.",
-    "Ze besteedt te veel aandacht aan de maatschappelijke context van criminaliteit."
+    "Ze besteedt te veel aandacht aan de maatschappelijke context en te weinig aan de persoon van de dader."
    ],
    "a": 1,
    "u": "Wacquant verwijt de criminologie een tunnelvisie: door misdaad los te maken van staat, cultuur en sociale ruimte negeert ze de werkelijke sociale en politieke oorzaken."
@@ -259,8 +259,8 @@ window.BES_VAK = {
    "o": [
     "Een terugkeer naar het consensusdenken over de klassieke norm.",
     "Een focus op de biologische oorzaken van individueel gedrag.",
-    "Een breuk met het consensusdenken, met aandacht voor maatschappelijke reactie en sociale controle.",
-    "Een nadruk op relatieve deprivatie en grootschalige slachtofferenquêtes."
+    "Een breuk met het consensusdenken en aandacht voor sociale controle.",
+    "Een nadruk op relatieve deprivatie en op grootschalige slachtofferenquêtes."
    ],
    "a": 2,
    "u": "De radicale wending maakt de maatschappelijke reactie en sociale controle tot onderwerp van studie, met het symbolisch interactionisme en de labelling approach."
@@ -342,7 +342,7 @@ window.BES_VAK = {
    "q": "Wat illustreert de casus van de seriemoordenaar Harold Shipman in het werk van Walklate?",
    "o": [
     "Er bestaat één duidelijke biologische verklaring voor seriemoordenaars.",
-    "De media geven een even diepgaand beeld als de wetenschap.",
+    "De media geven een even diepgaand en genuanceerd beeld van zo'n fenomeen als de wetenschap.",
     "Het slachtoffer kan buiten de analyse van het misdrijf blijven.",
     "Onder criminologen bestaat geen eenduidige manier om zo'n fenomeen te verklaren."
    ],
@@ -389,7 +389,7 @@ window.BES_VAK = {
    "h": "h3",
    "q": "Waarom is menselijk gedrag volgens G.H. Mead flexibel en creatief, anders dan dat van dieren?",
    "o": [
-    "Door instincten die sterker ontwikkeld zijn dan bij andere soorten.",
+    "Door instincten die sterker ontwikkeld zijn en zich sneller aanpassen aan de omgeving dan bij andere soorten.",
     "Door de sociale klasse waarin iemand geboren en opgevoed wordt.",
     "Door de wetgeving die het gedrag van burgers in vaste banen leidt.",
     "Door een reflexief bewustzijn en het gebruik van betekenisvolle symbolen zoals taal."
@@ -413,8 +413,8 @@ window.BES_VAK = {
    "h": "h3",
    "q": "Wat bedoelt Tannenbaum met 'tagging'?",
    "o": [
-    "De delinquent wordt door biologische factoren tot een eerste daad gedreven.",
-    "De delinquent wordt gemaakt door definiëren, identificeren en afzonderen, en gaat zich naar dat beeld gedragen.",
+    "De delinquent wordt door biologische factoren tot een eerste daad gedreven en herhaalt die.",
+    "De delinquent wordt gemaakt door definiëren, identificeren en afzonderen.",
     "De delinquent kiest zelf rationeel voor een criminele identiteit.",
     "De rechter stelt objectief vast wie wel en wie geen delinquent is."
    ],
@@ -426,7 +426,7 @@ window.BES_VAK = {
    "q": "Waarom heet het labelling-perspectief ook de school van de maatschappelijke reactie?",
    "o": [
     "De focus verschuift van de oorzaken van de daad naar de reactie van de sociale omgeving.",
-    "De focus ligt op de maatschappelijke oorzaken die de dader tot de daad brengen.",
+    "De focus ligt op de maatschappelijke oorzaken, zoals armoede, die de dader tot de daad brengen.",
     "Het onderzoekt hoe de samenleving reageert op nieuwe wetten van het parlement.",
     "Het wil de maatschappelijke reactie op criminaliteit zo streng mogelijk maken."
    ],
@@ -437,7 +437,7 @@ window.BES_VAK = {
    "h": "h3",
    "q": "Wat is retrospectieve identificatie?",
    "o": [
-    "De politie heropent oude dossiers om nieuwe daders te vinden.",
+    "De politie heropent oude dossiers om met nieuwe technieken alsnog de daders te vinden.",
     "Iemand kiest na een veroordeling bewust een nieuwe identiteit.",
     "De media herhalen oude berichtgeving over een bekende dader.",
     "Het verleden van iemand wordt herinterpreteerd in het licht van een nieuw label."
@@ -461,8 +461,8 @@ window.BES_VAK = {
    "h": "h3",
    "q": "Wat beschrijft het begrip 'moral panic' van Stanley Cohen?",
    "o": [
-    "Hoe de staat criminaliteit voorspelt en beheert met statistische risicoberekening.",
-    "Hoe media een groep als bedreiging voor maatschappelijke waarden neerzetten, wat leidt tot meer sociale controle.",
+    "Hoe de staat criminaliteit voorspelt en beheert met behulp van statistische risicoberekening.",
+    "Hoe media een groep als bedreiging voorstellen, wat leidt tot meer sociale controle.",
     "Hoe bedrijven milieuschade aanrichten zonder strafrechtelijk vervolgd te worden.",
     "Hoe slachtoffers zich verenigen om samen een rechtszaak aan te spannen."
    ],
@@ -485,10 +485,10 @@ window.BES_VAK = {
    "h": "h3",
    "q": "Wat was de bedoeling van 'The New Criminology' (1973)?",
    "o": [
-    "Een biologische verklaring van deviantie uitwerken op basis van nieuwe meetmethoden.",
+    "Een biologische verklaring van deviantie uitwerken op basis van nieuwe en meer betrouwbare meetmethoden.",
     "Het consensusdenken herstellen en het strafrecht als terecht kader bevestigen.",
     "Een beleid uitwerken dat gericht is op 'what works' en effectieve interventies.",
-    "Een 'social theory of deviance' ontwikkelen als synthese van interactionisme en een structurele analyse van de politieke economie."
+    "Een 'social theory of deviance' ontwikkelen die interactionisme en structurele analyse verbindt."
    ],
    "a": 3,
    "u": "De social theory of deviance bekijkt de totale context, van de brede economische oorsprong tot de reactie van de dader op de sanctie."
@@ -497,7 +497,7 @@ window.BES_VAK = {
    "h": "h3",
    "q": "Wat bedoelt men met de politisering van de criminologie?",
    "o": [
-    "De criminologie moet zich volledig in dienst stellen van het regeringsbeleid.",
+    "De criminologie moet zich volledig in dienst stellen van het veiligheidsbeleid van de regering.",
     "Politici moeten bepalen welke onderzoeksvragen criminologen stellen.",
     "De criminologie kan niet neutraal zijn en moet de kant van de onderdrukten kiezen.",
     "De criminologie moet zich beperken tot het bestuderen van politieke misdrijven."
@@ -545,9 +545,9 @@ window.BES_VAK = {
    "h": "h3",
    "q": "Hoe ziet de culturele criminologie (vooral jaren '90) criminaliteit?",
    "o": [
-    "Als een rationele keuze die met strengere straffen kan worden ontmoedigd.",
+    "Als een rationele keuze die met strengere straffen ontmoedigd kan worden.",
     "Als een biologische afwijking die bij individuele daders te meten is.",
-    "Als een culturele constructie en subcultureel fenomeen, met aandacht voor stijl, emoties en media.",
+    "Als een cultureel fenomeen, met aandacht voor stijl, emoties en media.",
     "Als een statistisch risico dat met actuariële technieken te beheren is."
    ],
    "a": 2,
@@ -581,10 +581,10 @@ window.BES_VAK = {
    "h": "h4",
    "q": "Hoe omschrijft Louk Hulsman het begrip criminaliteit?",
    "o": [
-    "Als een objectief feit dat in elke samenleving op dezelfde manier bestaat.",
+    "Als een objectief feit dat in elke samenleving op dezelfde manier bestaat en telt.",
     "Als een neutrale maatstaf die het gedrag van burgers betrouwbaar meet.",
     "Als een vaste juridische categorie die exact af te bakenen is.",
-    "Als een reductie en vervorming van een complexe werkelijkheid, beter te zien als een problematische situatie."
+    "Als een vervorming van een complexe werkelijkheid: een problematische situatie."
    ],
    "a": 3,
    "u": "Hulsman stelt dat criminaliteit geen ontologische realiteit heeft."
@@ -629,7 +629,7 @@ window.BES_VAK = {
    "h": "h4",
    "q": "Wat betekent 'victim precipitation' in het positivistisch victimologisch denken?",
    "o": [
-    "De algemene neiging van bepaalde groepen om slachtoffer te worden",
+    "De algemene neiging van bepaalde groepen om vaker dan anderen slachtoffer te worden",
     "Het herstel van het slachtoffer via bemiddeling met de dader",
     "De erkenning van het slachtoffer door de staat en de media",
     "Het uitlokken van de daad door de eigen levensstijl van het slachtoffer"
@@ -654,8 +654,8 @@ window.BES_VAK = {
    "q": "Waarom illustreert state crime het radicaal victimologisch perspectief?",
    "o": [
     "De slachtoffers zijn meestal ambtenaren die door burgers aangevallen worden.",
-    "De slachtoffers zijn vaak de minst machtigen en hun leed wordt ontkend door de instituties die de schade veroorzaken.",
-    "De staat erkent deze slachtoffers sneller dan slachtoffers van straatcriminaliteit.",
+    "De slachtoffers zijn vaak de minst machtigen en hun leed wordt door de instituties ontkend.",
+    "De staat erkent deze slachtoffers veel sneller dan slachtoffers van gewone straatcriminaliteit.",
     "De daders zijn altijd individuen die buiten de staatsinstellingen handelen."
    ],
    "a": 1,
@@ -678,7 +678,7 @@ window.BES_VAK = {
    "q": "Waarom verkiezen feministen het woord 'survivor' boven 'slachtoffer'?",
    "o": [
     "Het woord 'slachtoffer' heeft in het strafrecht geen juridische betekenis.",
-    "Het maakt de feiten minder ernstig en dus makkelijker bespreekbaar.",
+    "Het maakt de feiten minder ernstig en daardoor makkelijker bespreekbaar met familie en hulpverleners.",
     "Het verwijst enkel naar slachtoffers die een rechtszaak hebben gewonnen.",
     "Het benadrukt de agency en de kracht van vrouwen in het heropbouwen van hun leven."
    ],
@@ -737,9 +737,9 @@ window.BES_VAK = {
    "h": "h4",
    "q": "Wat bedoelde Stanley Cohen met 'westers centrisme'?",
    "o": [
-    "Westerse landen hebben door hun rechtssysteem de laagste criminaliteitscijfers.",
+    "Westerse landen hebben door hun rechtssysteem altijd de laagste criminaliteitscijfers.",
     "Criminologisch onderzoek moet zich eerst op westerse steden concentreren.",
-    "Comparatieve criminologie is vaak westerse criminologen die hun eigen vooronderstellingen op andere landen projecteren.",
+    "Westerse criminologen projecteren hun eigen vooronderstellingen op andere landen.",
     "Niet-westerse landen hebben eigen criminologische tradities die het Westen kopieert."
    ],
    "a": 2,
@@ -749,7 +749,7 @@ window.BES_VAK = {
    "h": "h4",
    "q": "Wat is chronocentrisme volgens Paul Rock?",
    "o": [
-    "De neiging om de eigen cultuur onbewust als normale standaard te hanteren",
+    "De neiging om de eigen cultuur onbewust als normale standaard te hanteren bij het beoordelen van andere landen",
     "De neiging om enkel recente bronnen te lezen en het criminologische verleden te vergeten",
     "De neiging om enkel niet-westerse bronnen als betrouwbaar te beschouwen",
     "De neiging om oude wetten te verkiezen boven hedendaagse wetgeving"

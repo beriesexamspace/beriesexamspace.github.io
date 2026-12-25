@@ -91,7 +91,7 @@ window.BES_VAK = {
    "o": [
     "Het formeel strafrecht bepaalt welke gedragingen strafbaar zijn",
     "Beide onderdelen staan los van elkaar en werken elk apart",
-    "Het formeel strafrecht bepaalt welke straffen worden opgelegd, los van de inhoud",
+    "Het formeel strafrecht bepaalt welke straffen op elk misdrijf staan, los van de inhoud van het materieel strafrecht",
     "Het materieel strafrecht heeft het formeel strafrecht nodig om toepassing en afdwinging te krijgen"
    ],
    "a": 3,
@@ -113,8 +113,8 @@ window.BES_VAK = {
    "h": "h1",
    "q": "Wat zijn complementaire wetten?",
    "o": [
-    "Wetten die uitsluitend het bijzonder strafrecht van boek 2 aanvullen",
-    "Wetten die aangelegenheden van het algemeen strafrecht regelen maar niet in boek 1 van het SWB zijn opgenomen",
+    "Wetten die uitsluitend het bijzonder strafrecht van boek 2 van het SWB aanvullen",
+    "Wetten over het algemeen strafrecht die niet in boek 1 van het SWB staan",
     "Wetten die enkel decreten van de gewesten omvatten",
     "Wetten die boek 1 van het SWB van 1867 vervangen"
    ],
@@ -126,8 +126,8 @@ window.BES_VAK = {
    "q": "Waarom kan het bijzonder strafrecht niet als een volledige lijst van strafbare gedragingen worden beschouwd?",
    "o": [
     "Omdat het bijzonder strafrecht uitsluitend in het strafwetboek van 1867 is opgenomen",
-    "Omdat alle strafbare gedragingen in boek 2 van het nieuwe strafwetboek zijn opgenomen",
-    "Omdat slechts een beperkt deel in het strafwetboek staat en veel strafbaarstellingen in bijzondere strafwetten zitten",
+    "Omdat alle strafbare gedragingen al in boek 2 van het nieuwe strafwetboek staan",
+    "Omdat veel strafbaarstellingen in bijzondere strafwetten staan",
     "Omdat gemeenten geen strafbaarstellingen mogen invoeren"
    ],
    "a": 2,
@@ -149,10 +149,10 @@ window.BES_VAK = {
    "h": "h1",
    "q": "Wat houdt het beginsel lex certa in?",
    "o": [
-    "De strafwet moet voldoende precies zijn zodat men de mogelijke strafrechtelijke gevolgen van een gedraging kan kennen",
+    "De strafwet moet zo precies zijn dat men de strafrechtelijke gevolgen kan kennen",
     "De rechter mag een strafwet vrij uitbreiden naar gelijkaardige gevallen",
     "Burgers mogen zelf de strafbaarheid van een gedraging bepalen",
-    "Een strafwet mag in algemene termen blijven zolang de straf maar vaststaat"
+    "Een strafwet mag in algemene termen blijven, zolang de hoogte van de straf maar vaststaat"
    ],
    "a": 0,
    "u": "Het legaliteitsbeginsel geeft alleen zekerheid als de wetgever precies aangeeft wat strafbaar is en welke straffen gelden. Dat is het beginsel lex certa."
@@ -162,9 +162,9 @@ window.BES_VAK = {
    "q": "Wat wordt bedoeld met een wet in materiële zin?",
    "o": [
     "Enkel beslissingen van de federale wetgevende macht",
-    "Beslissingen van democratisch verkozen beraadslagende organen, zoals een decreet, ordonnantie of gemeentelijk reglement",
+    "Beslissingen van democratisch verkozen organen, zoals een decreet of gemeentelijk reglement",
     "Enkel koninklijke besluiten van de federale regering",
-    "Beslissingen van de uitvoerende macht die door de rechter zijn goedgekeurd"
+    "Beslissingen van de uitvoerende macht die nadien door een onafhankelijke rechter zijn goedgekeurd"
    ],
    "a": 1,
    "u": "De term wet verwijst niet alleen naar een wet in formele zin van de federale wetgevende macht. Ook beslissingen van andere wetgevende organen, zoals een decreet, een ordonnantie of een provinciaal of gemeentelijk reglement, zijn wetten in materiële zin."
@@ -173,9 +173,9 @@ window.BES_VAK = {
    "h": "h1",
    "q": "Hoe kan de wetgever de precisering van een strafbaarstelling overlaten aan de uitvoerende macht?",
    "o": [
-    "De uitvoerende macht mag alle strafbaarstellingen zelf bepalen",
+    "De uitvoerende macht mag alle strafbaarstellingen zelf bepalen, zolang ze die maar publiceert",
     "De uitvoerende macht mag enkel straffen verzwaren maar niet de misdrijven bepalen",
-    "De wetgever legt de essentiële elementen vast en delegeert de verdere precisering aan de uitvoerende macht",
+    "De wetgever legt de essentiële elementen vast en delegeert de verdere precisering",
     "De wetgever mag nooit delegeren, ook niet voor technische details"
    ],
    "a": 2,
@@ -187,8 +187,8 @@ window.BES_VAK = {
    "o": [
     "Omdat de rechter altijd het recht heeft om nieuwe misdrijven te creëren",
     "Omdat nationale parlementen dit in de grondwet hebben toegestaan",
-    "Omdat internationale verdragen rechtstreeks nieuwe strafbaarstellingen invoeren",
-    "Omdat bepaalde gedragingen zo ernstig zijn dat ze algemeen als misdrijf worden erkend, ook zonder concrete wettekst"
+    "Omdat internationale verdragen in elk land rechtstreeks nieuwe strafbaarstellingen kunnen invoeren",
+    "Omdat sommige gedragingen zo ernstig zijn dat ze ook zonder wettekst als misdrijf gelden"
    ],
    "a": 3,
    "u": "Na de Tweede Wereldoorlog werden oorlogsmisdaden in Neurenberg en Tokio bestraft zonder dat de misdaden al in concrete wetten waren omschreven. Die bestraffing werd afgeleid uit algemene rechtsbeginselen die de volkerengemeenschap erkent."
@@ -197,13 +197,13 @@ window.BES_VAK = {
    "h": "h1",
    "q": "Waarom zijn bepalingen uit internationale verdragen volgens het handboek geen formele bron van het strafrecht?",
    "o": [
-    "Een verdragsbepaling voert op zich geen strafbaarheid in en moet eerst in nationale strafwetgeving worden omgezet",
-    "Ze gelden nooit in België, ook niet na goedkeuring",
+    "Een verdragsbepaling moet eerst in nationale strafwetgeving worden omgezet",
+    "Een verdragsbepaling geldt nooit in België, ook niet na goedkeuring door het parlement",
     "Ze kunnen nooit rechtstreeks door een rechter worden ingeroepen",
     "Ze zijn enkel van toepassing op staten die in het Europees Parlement zetelen"
    ],
    "a": 0,
-   "u": "Een bepaling uit een internationaal verdrag volstaat op zich niet om strafbaarheid in te voeren. Ze moet omgezet worden in concrete nationale strafwetgeving, zodat ze niet als door het legaliteitsbeginsel vereiste wet geldt."
+   "u": "Een bepaling uit een internationaal verdrag volstaat op zich niet om strafbaarheid in te voeren. Ze moet eerst in concrete nationale strafwetgeving worden omgezet. Zonder die omzetting is er geen wet zoals het legaliteitsbeginsel die vereist."
   },
   {
    "h": "h1",
@@ -245,10 +245,10 @@ window.BES_VAK = {
    "h": "h2",
    "q": "Waarom noemt de wetgever de wederrechtelijkheid niet expliciet als derde constitutief bestanddeel?",
    "o": [
-    "Ze wordt vermoed aanwezig te zijn wanneer het materieel en moreel bestanddeel vervuld zijn.",
+    "Ze wordt vermoed zodra het materieel en moreel bestanddeel vervuld zijn.",
     "Ze geldt enkel voor de materiële misdrijven.",
     "Ze is pas aanwezig na een veroordeling door de rechter.",
-    "Ze is een verschoningsgrond en daarom geen bestanddeel van het misdrijf."
+    "Ze is een verschoningsgrond en kan daarom geen bestanddeel van een misdrijf zijn."
    ],
    "a": 0,
    "u": "De wetgever neemt de wederrechtelijkheid niet op als apart bestanddeel, omdat ze vermoed wordt aanwezig te zijn wanneer het materieel en moreel bestanddeel vervuld zijn. Dit vermoeden is weerlegbaar."
@@ -259,7 +259,7 @@ window.BES_VAK = {
    "o": [
     "De innerlijke wil of het voornemen van de dader.",
     "Het uiterlijk waarneembare gedrag, dat een handeling of een nalaten kan zijn.",
-    "De bewuste en vrije wil om een gedraging te stellen.",
+    "De bewuste en vrije wil om een gedraging te stellen, ook als niemand die gedraging kan waarnemen.",
     "De kennis van zaken waarmee de dader handelt."
    ],
    "a": 1,
@@ -281,10 +281,10 @@ window.BES_VAK = {
    "h": "h2",
    "q": "Wanneer kan een handelingsmisdrijf via onthouding worden gepleegd?",
    "o": [
-    "Altijd, ook als de dader met zijn onthouding geen bepaald resultaat wilde bereiken",
+    "Altijd, zelfs als de dader met zijn onthouding helemaal geen resultaat wilde bereiken en de wet een handeling eist",
     "Nooit, want een handelingsmisdrijf vereist in alle gevallen een fysieke handeling",
     "Enkel bij misdrijven die de wetgever uitdrukkelijk als verzuimmisdrijf heeft omschreven",
-    "Als de onthouding de doelgerichte wil uitdrukt om een resultaat te bereiken en de wet het misdrijf niet beperkt tot een fysieke handeling"
+    "Als de dader met zijn onthouding doelgericht een resultaat wil bereiken en de wet geen fysieke handeling eist"
    ],
    "a": 3,
    "u": "Een handelingsmisdrijf kan door onthouding gepleegd worden als die onthouding voortkomt uit de doelgerichte wil om een resultaat te bereiken. Dat geldt als uit de wettekst niet met zekerheid blijkt dat het materieel bestanddeel beperkt is tot een fysieke handeling."
@@ -293,9 +293,9 @@ window.BES_VAK = {
    "h": "h2",
    "q": "Hoe luidt de equivalentieleer over het oorzakelijk verband?",
    "o": [
-    "Alle noodzakelijke voorafgaande gebeurtenissen zijn evenwaardige oorzaken, want zonder de gedraging zou het gevolg zich niet op dezelfde wijze hebben voorgedaan.",
+    "Alle noodzakelijke voorafgaande gebeurtenissen zijn evenwaardige oorzaken van het gevolg.",
     "Enkel de gedraging die het gevolg het meest waarschijnlijk veroorzaakte, is oorzaak.",
-    "Enkel oorzaken die adequaat en doeltreffend zijn ten aanzien van het gevolg, tellen mee.",
+    "Enkel oorzaken die adequaat en doeltreffend zijn ten aanzien van het gevolg, tellen mee als oorzaak.",
     "Enkel het gevolg dat de dader wilde, wordt aan hem toegerekend."
    ],
    "a": 0,
@@ -306,9 +306,9 @@ window.BES_VAK = {
    "q": "Hoe verschilt de adequatieleer van de equivalentieleer?",
    "o": [
     "De adequatieleer vereist geen noodzakelijke voorafgaande gebeurtenis.",
-    "De adequatieleer beschouwt niet alle noodzakelijke oorzaken als evenwaardig, enkel de adequate oorzaken tellen mee.",
+    "De adequatieleer laat enkel de adequate oorzaken meetellen, niet alle noodzakelijke.",
     "De adequatieleer rekent het gevolg enkel toe als de dader het wilde.",
-    "De adequatieleer telt enkel de laatste gebeurtenis voor het gevolg."
+    "De adequatieleer laat enkel de laatste gebeurtenis meetellen die aan het gevolg voorafging."
    ],
    "a": 1,
    "u": "Beide theorieën vereisen dat de oorzaak noodzakelijk is. De adequatieleer gaat verder en beschouwt enkel de oorzaken die adequaat, doeltreffend of geschikt zijn ten aanzien van het gevolg als oorzaak. Die theorie is daardoor gunstiger voor de dader."
@@ -330,9 +330,9 @@ window.BES_VAK = {
    "q": "Wat houdt de minimale schuldvorm van artikel 7 Sw in?",
    "o": [
     "De dader moet effectief bewust en uit vrije wil hebben gehandeld.",
-    "De dader moet met kennis van zaken en met het voornemen hebben gehandeld.",
+    "De dader moet met kennis van zaken en met het vooraf gevormde voornemen hebben gehandeld.",
     "De dader moet een zware fout hebben gemaakt.",
-    "De dader moet in staat zijn bewust en uit vrije wil te handelen, het hoeft niet effectief zo te zijn."
+    "De dader moet in staat zijn bewust en uit vrije wil te handelen."
    ],
    "a": 3,
    "u": "Artikel 7 Sw bepaalt voor alle misdrijven dat de dader in staat moet zijn bewust en uit vrije wil te handelen. Het is niet nodig dat hij dat daadwerkelijk doet, het volstaat dat hij daartoe in staat is."
@@ -341,9 +341,9 @@ window.BES_VAK = {
    "h": "h2",
    "q": "Hoe kan het vermoeden van de minimale schuldvorm worden weerlegd?",
    "o": [
-    "Door aan te tonen dat de dader onder onweerstaanbare dwang of onder onoverkomelijke dwaling handelde.",
+    "Door aan te tonen dat de dader onder onweerstaanbare dwang of onoverkomelijke dwaling handelde.",
     "Door te bewijzen dat de dader met bijzonder opzet handelde.",
-    "Door aan te tonen dat de gedraging bij wet niet strafbaar is gesteld.",
+    "Door aan te tonen dat de dader niet wist dat de gedraging bij wet strafbaar was gesteld en geen slachtoffer maakte.",
     "Door aan te tonen dat er geen slachtoffer was."
    ],
    "a": 0,
@@ -353,8 +353,8 @@ window.BES_VAK = {
    "h": "h2",
    "q": "Waarom verschilt de bewijslast bij reglementaire misdrijven van die bij misdrijven met algemeen opzet?",
    "o": [
-    "Bij reglementaire misdrijven moet het OM het moreel bestanddeel bewijzen, bij algemeen opzet wordt het vermoed.",
-    "Bij reglementaire misdrijven wordt het moreel bestanddeel vermoed. Algemeen opzet wordt niet vermoed en moet door het OM worden aangetoond.",
+    "Bij reglementaire misdrijven moet het OM het moreel bestanddeel aantonen, algemeen opzet wordt vermoed.",
+    "Bij reglementaire misdrijven wordt het moreel bestanddeel vermoed, algemeen opzet moet het OM aantonen.",
     "Bij beide soorten wordt het moreel bestanddeel altijd vermoed, enkel de straf verschilt.",
     "Bij beide soorten moet de dader zelf bewijzen dat hij niet opzettelijk handelde."
    ],
@@ -366,8 +366,8 @@ window.BES_VAK = {
    "q": "Wanneer handelt de dader met kennis van zaken ten aanzien van een gevolg?",
    "o": [
     "Enkel als hij het gevolg uitdrukkelijk als doel had.",
-    "Enkel wanneer hij het gevolg vooraf uitdrukkelijk had voorspeld.",
-    "Wanneer het gevolg zich zal voordoen of zou kunnen voordoen binnen het normale verloop van de gebeurtenissen.",
+    "Enkel wanneer hij het gevolg vooraf uitdrukkelijk tegen iemand had voorspeld.",
+    "Wanneer het gevolg zich bij een normaal verloop zal of kan voordoen.",
     "Wanneer een derde het gevolg heeft veroorzaakt."
    ],
    "a": 2,
@@ -404,7 +404,7 @@ window.BES_VAK = {
     "Altijd dezelfde straf als het voltooide misdrijf",
     "De straf van het onmiddellijk lagere strafniveau dan dat van het voltooide misdrijf",
     "Een straf die twee niveaus lager ligt dan het voltooide misdrijf",
-    "Een straf die steeds het hoogste strafniveau van de wet volgt"
+    "Een straf die steeds het hoogste strafniveau volgt dat de wet voor een misdrijf van die soort voorziet"
    ],
    "a": 1,
    "u": "Volgens artikel 9, eerste paragraaf, vierde lid wordt de strafbare poging bestraft met het onmiddellijk lagere strafniveau. Bij een misdrijf van niveau 1 blijft de straf dezelfde."
@@ -437,10 +437,10 @@ window.BES_VAK = {
    "h": "h3",
    "q": "Wat is de iter criminis?",
    "o": [
-    "Het pad van de misdaad: de opeenvolgende fasen van een misdrijf, van het voornemen tot de voltooiing",
+    "Het pad van de misdaad: de fasen van een misdrijf, van voornemen tot voltooiing",
     "Een wettelijke regel die bepaalt wanneer een misdrijf verjaart",
     "De strafmaat die bij een gepleegd misdrijf hoort",
-    "Een lijst van alle misdrijven uit het strafwetboek"
+    "De lijst van alle misdrijven uit het strafwetboek, geordend van laag naar hoog strafniveau"
    ],
    "a": 0,
    "u": "De iter criminis is het pad van de misdaad, de opeenvolgende fasen van het eerste voornemen tot de voltooide uitvoering. Het bepaalt vanaf welk moment handelingen strafbaar worden."
@@ -462,7 +462,7 @@ window.BES_VAK = {
    "q": "Wat legt het objectivisme in de pogingsleer vooral de nadruk op?",
    "o": [
     "Op de bedoelingen van de dader, ook zonder uitwendige daad",
-    "Op de persoon van de dader en zijn strafrechtelijk verleden",
+    "Op de persoon van de dader, met zijn bedoelingen, zijn gevaarlijkheid en zijn strafrechtelijk verleden",
     "Op de gedraging en de aantasting van een door het strafrecht beschermd rechtsgoed",
     "Op de strafmaat die het misdrijf verdient"
    ],
@@ -500,7 +500,7 @@ window.BES_VAK = {
     "Omstandigheden die de schuld van de dader uitsluiten",
     "Door de wet bepaalde omstandigheden die de wederrechtelijkheid van een gedraging opheffen",
     "Omstandigheden die de strafbaarheid na het misdrijf doen vervallen",
-    "Omstandigheden die het materieel bestanddeel van een misdrijf wegnemen"
+    "Omstandigheden die het materieel bestanddeel van een misdrijf wegnemen, zodat er geen gedraging meer is"
    ],
    "a": 1,
    "u": "Een rechtvaardigingsgrond is een door de wet bepaalde omstandigheid die de wederrechtelijkheid van de gedraging opheft. Daardoor is de gedraging geoorloofd of gerechtvaardigd."
@@ -521,10 +521,10 @@ window.BES_VAK = {
    "h": "h4",
    "q": "Wat is het gevolg wanneer een rechtvaardigingsgrond aanwezig is?",
    "o": [
-    "Het misdrijf blijft bestaan maar de straf wordt verminderd",
+    "Het misdrijf blijft bestaan, maar de rechter moet de straf wel verminderen",
     "De dader wordt wel gestraft maar niet veroordeeld",
     "Het vermoeden van wederrechtelijkheid wordt absoluut",
-    "Een van de constitutieve bestanddelen ontbreekt en de gedraging is geen misdrijf meer"
+    "Een constitutief bestanddeel ontbreekt en de gedraging is geen misdrijf"
    ],
    "a": 3,
    "u": "Wanneer een rechtvaardigingsgrond aanwezig is, ontbreekt een van de constitutieve bestanddelen. De gedraging is dan geen misdrijf meer."
@@ -533,7 +533,7 @@ window.BES_VAK = {
    "h": "h4",
    "q": "Wanneer is het vermoeden van wederrechtelijkheid absoluut?",
    "o": [
-    "Bij misdrijven waarvoor de wet rechtvaardiging uitsluit, zodra het materieel en moreel bestanddeel vervuld zijn",
+    "Bij misdrijven waarvoor de wet rechtvaardiging uitsluit",
     "Altijd, omdat elk wettelijk vermoeden in het strafrecht onweerlegbaar is",
     "Wanneer de dader als overheidsambtenaar in functie heeft gehandeld",
     "Wanneer de rechter het vermoeden in zijn vonnis uitdrukkelijk bevestigt"
@@ -546,9 +546,9 @@ window.BES_VAK = {
    "q": "Welk nut heeft de expliciete opname van het gebod of de toelating bij wet in boek 1?",
    "o": [
     "Het maakt van de noodtoestand een schuldontheffingsgrond",
-    "Het maakt specifieke rechtvaardigingsgronden mogelijk zonder de lijst van artikel 10 uit te breiden",
+    "Het maakt specifieke rechtvaardigingsgronden mogelijk zonder artikel 10 uit te breiden",
     "Het verplicht de overheid elk bevel schriftelijk te geven",
-    "Het schaft het vermoeden van wederrechtelijkheid af"
+    "Het schaft het vermoeden van wederrechtelijkheid af voor iedereen die een bevel uitvoert"
    ],
    "a": 1,
    "u": "De algemene grond gebod of toelating bij wet biedt de grondslag om bij wet specifieke rechtvaardigingsgronden te creëren. De lijst van artikel 10 moet daarvoor niet worden uitgebreid."
@@ -570,9 +570,9 @@ window.BES_VAK = {
    "q": "Waarom is de noodtoestand geen schuldontheffingsgrond?",
    "o": [
     "Omdat de noodtoestand alleen bij minderjarigen geldt",
-    "Omdat de dader zijn wilsvermogen volledig is kwijtgeraakt",
+    "Omdat de dader in een noodtoestand zijn wilsvermogen volledig is kwijtgeraakt",
     "Omdat de noodtoestand pas na het misdrijf kan worden ingeroepen",
-    "Omdat de noodtoestand een keuze is om het misdrijf te plegen, zonder uitschakeling van de wil"
+    "Omdat de dader in een noodtoestand zelf kiest en zijn wil niet uitgeschakeld is"
    ],
    "a": 3,
    "u": "De noodtoestand is een keuze voor het plegen van een misdrijf. Er is geen uitschakeling van de wil, dus ook geen dwang of overmacht. De noodtoestand is daarom een rechtvaardigingsgrond."
@@ -641,8 +641,8 @@ window.BES_VAK = {
    "h": "h5",
    "q": "Wat is rechtstreeks (onmiddellijk) daderschap?",
    "o": [
-    "Een dader gebruikt een derde persoon als instrument om het misdrijf te plegen",
-    "Een dader stelt zelf een gedraging waarin alle constitutieve bestanddelen van het misdrijf vervat zitten",
+    "Een dader gebruikt een ander als instrument om alle bestanddelen te laten vervullen",
+    "Een dader stelt zelf een gedraging die alle constitutieve bestanddelen bevat",
     "Meerdere personen vervullen samen alle bestanddelen van het misdrijf",
     "Een persoon zet een ander aan om een misdrijf te plegen"
    ],
@@ -701,9 +701,9 @@ window.BES_VAK = {
    "h": "h5",
    "q": "Wat is het verschil tussen aanzetting en middellijk daderschap?",
    "o": [
-    "Bij aanzetting is de aangezette persoon geen dader, bij middellijk daderschap wel",
+    "Bij aanzetting is de aangezette persoon geen dader, bij middellijk daderschap is de gebruikte persoon dat wel",
     "Bij beide is de aangezette of gebruikte persoon steeds geen dader",
-    "Bij aanzetting is de aangezette persoon wel dader, bij middellijk daderschap is de gebruikte persoon dat niet",
+    "Bij aanzetting is de aangezette persoon dader, bij middellijk daderschap is de gebruikte persoon dat niet",
     "Bij aanzetting is de aanzetter dader, bij middellijk daderschap is hij deelnemer"
    ],
    "a": 2,
@@ -725,8 +725,8 @@ window.BES_VAK = {
    "h": "h5",
    "q": "Waarom wordt het Belgische systeem van deelneming relatief onzelfstandig genoemd?",
    "o": [
-    "De strafbaarheid van de deelnemer hangt af van de kwalificatie die het misdrijf zou krijgen als de deelnemer zelf dader was",
-    "De strafbaarheid van de deelnemer hangt af van de kwalificatie die de dader aan het feit geeft",
+    "De strafbaarheid van de deelnemer hangt af van hoe het misdrijf zou heten als hij zelf de dader was",
+    "De strafbaarheid van de deelnemer hangt volledig af van de kwalificatie die de dader zelf aan het feit geeft",
     "De deelnemer wordt altijd gestraft, ongeacht de kwalificatie van het feit",
     "De deelnemer is nooit strafbaar voor een misdrijf dat een ander heeft gepleegd"
    ],
@@ -738,8 +738,8 @@ window.BES_VAK = {
    "q": "Hoe werken subjectieve verzwarende bestanddelen en factoren door?",
    "o": [
     "Ze werken automatisch door naar alle mededaders en deelnemers",
-    "Ze blijven persoonlijk en hebben enkel gevolgen voor de dader of deelnemer in wiens hoofde ze vervuld zijn",
-    "Ze werken door naar mededaders die er kennis van hadden",
+    "Ze blijven persoonlijk en gelden enkel voor de persoon bij wie ze vervuld zijn",
+    "Ze werken door naar alle mededaders die er kennis van hadden of moesten hebben",
     "Ze werken door naar deelnemers die het misdrijf wilden plegen"
    ],
    "a": 1,
@@ -749,9 +749,9 @@ window.BES_VAK = {
    "h": "h5",
    "q": "Wanneer werken objectieve verzwarende bestanddelen door naar een mededader of deelnemer?",
    "o": [
-    "Altijd, ook als die persoon er geen weet van had",
+    "Altijd en automatisch, ook als die persoon er geen weet van had of kon hebben tijdens de feiten",
     "Nooit, ook niet als die persoon er kennis van had",
-    "Wanneer die wist of had moeten weten dat het element aanwezig was of kon zijn, en met die kennis het misdrijf mee wilde plegen",
+    "Wanneer die wist of had moeten weten dat het element er kon zijn en toch meedeed",
     "Enkel wanneer de dader zelf een openbare functie uitoefent"
    ],
    "a": 2,
@@ -763,8 +763,8 @@ window.BES_VAK = {
    "o": [
     "Omdat een poging nooit strafbaar is, ook niet als de wet ze als misdrijf bestraft",
     "Omdat een poging tot deelname de dader geen schade toebrengt",
-    "Omdat deelneming enkel strafbaar is als de deelnemer zelf het misdrijf voltooit",
-    "Omdat het hoofdfeit een gepleegd misdrijf moet zijn en een poging om een bijdrage te leveren niet volstaat"
+    "Omdat de deelnemer zelf het misdrijf moet voltooien",
+    "Omdat het hoofdfeit een gepleegd misdrijf moet zijn"
    ],
    "a": 3,
    "u": "Deelneming vereist een bijdrage aan een concreet misdrijf dat is gepleegd, dus een poging om die bijdrage te leveren volstaat niet. Een strafbare poging is wel mogelijk als de wetgever die als bijzondere vorm van misdrijf strafbaar stelt, en dan kan er wel aan worden deelgenomen."
@@ -786,9 +786,9 @@ window.BES_VAK = {
    "q": "Kan een mededader profiteren van een schuldontheffingsgrond die bij een andere dader bestaat?",
    "o": [
     "Ja, een schuldontheffingsgrond bij een dader geldt automatisch voor alle medeplichtigen.",
-    "Nee, het bestaan van een schuldontheffingsgrond bij een dader doet het misdrijf niet het karakter van misdrijf verliezen, dus andere daders blijven strafbaar.",
+    "Nee, het feit blijft een misdrijf, dus de andere daders blijven strafbaar.",
     "Ja, maar alleen wanneer de mededader van die grond op de hoogte was.",
-    "Nee, omdat een schuldontheffingsgrond het misdrijf altijd onstraffelijk maakt voor elke deelnemer."
+    "Nee, want een schuldontheffingsgrond maakt het misdrijf voor elke deelnemer straffeloos."
    ],
    "a": 1,
    "u": "Schuldontheffingsgronden maken een gedraging niet tot een niet-misdrijf. Ze gelden alleen voor de dader bij wie ze bestaan, zodat de bestraffing van andere daders of deelnemers zonder schuldontheffingsgrond mogelijk blijft."
@@ -798,8 +798,8 @@ window.BES_VAK = {
    "q": "Wat is het verschil tussen een schuldontheffingsgrond en een grond van niet-toerekeningsvatbaarheid, met betrekking tot de indicatie van schuld?",
    "o": [
     "Beide gronden heffen de indicatie van schuld op, het verschil zit enkel in de duur van de straf.",
-    "Bij een schuldontheffingsgrond blijft de verwijtbaarheid bestaan, bij niet-toerekeningsvatbaarheid vervalt zij.",
-    "Bij een schuldontheffingsgrond vervallen de schuld en verwijtbaarheid, bij niet-toerekeningsvatbaarheid blijven de indicatie van schuld en de verwijtbaarheid bestaan.",
+    "Bij schuldontheffing blijft de indicatie van schuld bestaan, bij niet-toerekeningsvatbaarheid vervalt ze volledig.",
+    "Bij schuldontheffing vervalt de indicatie van schuld, bij niet-toerekeningsvatbaarheid blijft ze bestaan.",
     "Niet-toerekeningsvatbaarheid maakt het misdrijf onbestaande, een schuldontheffingsgrond maakt enkel de straf onmogelijk."
    ],
    "a": 2,
@@ -847,7 +847,7 @@ window.BES_VAK = {
    "o": [
     "Omdat de wet fysieke dwang uitdrukkelijk uitsluit als schuldontheffingsgrond.",
     "Omdat fysieke dwang enkel bij reglementaire misdrijven voorkomt.",
-    "Omdat meestal wordt geoordeeld dat er geen zware fout is, zodat het moreel bestanddeel al niet vervuld is.",
+    "Omdat er dan meestal al geen moreel bestanddeel is.",
     "Omdat de dader bij fysieke dwang altijd een zware fout begaat."
    ],
    "a": 2,
@@ -858,9 +858,9 @@ window.BES_VAK = {
    "q": "Wat is het verschil tussen noodtoestand en morele dwang?",
    "o": [
     "Bij noodtoestand is de dader in een zware psychische toestand, bij morele dwang in een lichte.",
-    "Bij noodtoestand is de wil van de dader volledig uitgeschakeld, bij morele dwang blijft de keuze bestaan.",
+    "Bij noodtoestand is de wil van de dader volledig uitgeschakeld, bij morele dwang kan hij nog kiezen.",
     "Bij noodtoestand heeft de dader geen keuze, bij morele dwang kiest hij bewust een hoger rechtsgoed.",
-    "Bij noodtoestand is de vrije wil van de dader nog voldoende intact om te kiezen, bij morele dwang is de vrije wil volledig uitgeschakeld."
+    "Bij noodtoestand kan de dader nog kiezen, bij morele dwang is de vrije wil volledig uitgeschakeld."
    ],
    "a": 3,
    "u": "Bij de noodtoestand kiest de dader nog vrij om een hoger rechtsgoed te vrijwaren. Bij morele dwang is de vrije wil volledig uitgeschakeld, zodat de dader niet anders kan dan het misdrijf plegen."
@@ -869,8 +869,8 @@ window.BES_VAK = {
    "h": "h6",
    "q": "Op welk moment moet de geestesstoornis aanwezig zijn om een beroep te doen op niet-toerekeningsvatbaarheid?",
    "o": [
-    "Op het moment van de feiten, want de geestesstoornis moet dan het oordeelsvermogen en de controle over de daden tenietdoen.",
-    "Op het moment van de berechting, want dan moet de dader nog steeds ontoerekeningsvatbaar zijn.",
+    "Op het moment van de feiten.",
+    "Op het moment van de berechting, niet op dat van de feiten.",
     "Op het moment van de feiten en van de berechting samen, anders is de grond niet van toepassing.",
     "Op het moment van de feiten alleen als de stoornis zelf veroorzaakt werd."
    ],
@@ -882,8 +882,8 @@ window.BES_VAK = {
    "q": "Hoe verschillen artikel 25 Sw en de interneringswet in benadering?",
    "o": [
     "Artikel 25 Sw hanteert het sociaal verweer en de interneringswet een klassieke benadering.",
-    "Artikel 25 Sw kijkt enkel naar het moment van de feiten en is dader-schuldgericht, de interneringswet is dader-gevaargericht.",
-    "Beide kijken enkel naar de toestand op het moment van de feiten.",
+    "Artikel 25 Sw is dader-schuldgericht, de interneringswet is dader-gevaargericht.",
+    "Beide kijken enkel naar de toestand van de dader op het moment van de feiten zelf.",
     "Artikel 25 Sw is dader-gevaargericht, de interneringswet is dader-schuldgericht."
    ],
    "a": 1,
@@ -894,8 +894,8 @@ window.BES_VAK = {
    "q": "Wanneer kan de beveiligingsmaatregel ter bescherming van de maatschappij worden opgelegd?",
    "o": [
     "Bij elke veroordeling tot een geldboete, voor iedere dader met een geestesstoornis.",
-    "Bij een gevangenisstraf van minstens een jaar, voor elke minderjarige met een psychische aandoening.",
-    "Bij minstens vijf jaar gevangenisstraf of opsluiting, bij een ernstige onbehandelbare psychiatrische aandoening met permanent risico op zware misdrijven.",
+    "Bij een gevangenisstraf van minstens een jaar, voor elke minderjarige of volwassene met een psychische aandoening.",
+    "Bij minstens vijf jaar gevangenisstraf en een ernstige onbehandelbare aandoening met blijvend risico.",
     "Bij een gevangenisstraf van minder dan vijf jaar, als de dader de feiten voor het eerst pleegde."
    ],
    "a": 2,
@@ -978,9 +978,9 @@ window.BES_VAK = {
    "q": "Waarom is er geen hiërarchie tussen de bijkomende straffen?",
    "o": [
     "Ze zijn volgens de wet allemaal precies even zwaar",
-    "Ze zijn enkel van toepassing als de wet dit voorschrijft en aan de voorwaarden is voldaan, en veel ervan zijn facultatief",
+    "Ze gelden enkel als de wet dit voorschrijft, en veel ervan zijn facultatief",
     "Ze kunnen alleen door het openbaar ministerie worden gevorderd",
-    "Ze gelden alleen voor natuurlijke personen en nooit voor rechtspersonen"
+    "Ze gelden alleen voor natuurlijke personen en dus nooit voor rechtspersonen"
    ],
    "a": 1,
    "u": "Bijkomende straffen gelden enkel wanneer de wet dit voorschrijft en de toepassingsvoorwaarden vervuld zijn. Een groot deel is bovendien facultatief, zodat een hiërarchie weinig zinvol is."
@@ -1014,7 +1014,7 @@ window.BES_VAK = {
    "q": "Wat is de straf onder elektronisch toezicht volgens artikel 43 van het nieuwe strafwetboek?",
    "o": [
     "Een verplichting om aanwezig te zijn op een bepaald adres, met controle op die aanwezigheid",
-    "Een verplichting om een opleiding te volgen op een vaste locatie",
+    "Een verplichting om een opleiding te volgen op een vaste locatie, met wekelijkse controle op de aanwezigheid",
     "Een verbod om het grondgebied van het land te verlaten",
     "Een werkstraf die thuis wordt uitgevoerd"
    ],
@@ -1037,7 +1037,7 @@ window.BES_VAK = {
    "h": "h7",
    "q": "Waarom is de duur van een probatiestraf beperkt tot twee jaar?",
    "o": [
-    "Omdat een probatiestraf voor rechtspersonen nooit langer mag duren dan twee jaar",
+    "Omdat een probatiestraf voor rechtspersonen volgens de wet nooit langer mag duren dan de eerste twee jaar na het vonnis",
     "Omdat de rechter na twee jaar geen bijzondere voorwaarden meer mag bepalen",
     "Omdat de ervaring leert dat een probatiestraf vooral effectief is tijdens de eerste maanden tot twee jaar",
     "Omdat de probatiestraf in de praktijk pas na drie jaar effectief wordt"
@@ -1074,7 +1074,7 @@ window.BES_VAK = {
    "q": "Welke basisregel geldt bij de combinatie van straftoemetingsregels?",
    "o": [
     "Eerst de regels over de straf, dan de regels over het misdrijf",
-    "Eerst de regels die betrekking hebben op het misdrijf, dan de regels die betrekking hebben op de straf",
+    "Eerst de regels over het misdrijf, dan de regels over de straf",
     "Enkel de regels over de straf, want die bepalen de uiteindelijke strafmaat",
     "De regel die de hoogste straf voorziet, wordt altijd als eerste toegepast"
    ],
@@ -1085,9 +1085,9 @@ window.BES_VAK = {
    "h": "h8",
    "q": "Wat betekent het legaliteitsbeginsel voor de straftoemeting?",
    "o": [
-    "De rechter mag vrij elke straf kiezen die hij gepast vindt, ook als de wet die niet toelaat",
+    "De rechter mag elke straf kiezen die hij gepast vindt, ook als de wet die niet noemt",
     "De rechter moet altijd de minimumstraf opleggen, ook als de dader eerder veroordeeld werd",
-    "De rechter legt de door de wet voor het misdrijf voorziene straf op en kan geen andere straf of maatregel opleggen",
+    "De rechter kan enkel de straf opleggen die de wet voor het misdrijf voorziet",
     "De rechter mag alleen de maximumstraf opleggen als het misdrijf zwaar is"
    ],
    "a": 2,
@@ -1122,7 +1122,7 @@ window.BES_VAK = {
    "q": "Wat geldt voor hoofdstraffen bij samenloop?",
    "o": [
     "Hoofdstraffen worden altijd volledig gecumuleerd, ook bij eendaadse samenloop",
-    "Hoofdstraffen worden bij samenloop niet gecumuleerd, de dader krijgt niet voor elk misdrijf de aangewezen hoofdstraf",
+    "Hoofdstraffen worden bij samenloop niet gecumuleerd",
     "Bij samenloop wordt de hoofdstraf van het lichtste misdrijf verdubbeld",
     "Bij samenloop wordt een hoofdstraf nooit opgelegd, enkel bijkomende straffen"
    ],
@@ -1133,7 +1133,7 @@ window.BES_VAK = {
    "h": "h8",
    "q": "Wat is het kenmerk van verzachtende omstandigheden?",
    "o": [
-    "Verplicht: de rechter moet ze altijd meenemen in zijn beslissing",
+    "Verplicht: de rechter moet ze altijd meenemen in zijn beslissing, en artikel 36 SW bepaalt de strafmaat",
     "Ze maken de gedraging geen misdrijf meer",
     "Facultatief: de rechter beslist of hij ze meeneemt, en artikel 36 SW bepaalt de gevolgen",
     "Ze gelden alleen voor misdrijven van niveau 7"
@@ -1157,10 +1157,10 @@ window.BES_VAK = {
    "h": "h8",
    "q": "Waarom is noodweerexces geen specifieke verschoningsgrond meer?",
    "o": [
-    "Omdat wettige verdediging een algemene rechtvaardigingsgrond is, geldt noodweerexces nu in beginsel voor alle misdrijven",
+    "Omdat wettige verdediging nu in beginsel voor alle misdrijven geldt, en noodweerexces dus ook",
     "Omdat noodweerexces enkel bij moord kon voorkomen, werd het specifiek gemaakt",
     "Omdat noodweerexces een strafontheffende grond is die alleen voor jongeren geldt",
-    "Omdat de rechter het niet meer mag toepassen bij gewelddadige misdrijven"
+    "Omdat de rechter het bij gewelddadige misdrijven niet meer mag toepassen, enkel nog bij vermogensmisdrijven"
    ],
    "a": 0,
    "u": "Wettige verdediging is een algemene rechtvaardigingsgrond. Daarom is noodweerexces ook algemeen gemaakt en in beginsel toepasselijk op alle misdrijven."
@@ -1170,7 +1170,7 @@ window.BES_VAK = {
    "q": "Welk deel van de gemengde objectief-subjectieve test kijkt naar de reactie van een normaal en redelijk persoon?",
    "o": [
     "Het subjectieve deel: de bijzondere gevoeligheid van de persoon in kwestie",
-    "Het objectieve deel: de gemoedsbeweging moet bij een normaal en redelijk persoon in dezelfde omstandigheden dezelfde reactie veroorzaken",
+    "Het objectieve deel: zou een normaal en redelijk persoon ook zo reageren",
     "Het dubbel causaal verband tussen de aanval en de overschrijding",
     "De eis dat de aanval op een openbare plaats plaatsvond"
    ],
@@ -1182,8 +1182,8 @@ window.BES_VAK = {
    "q": "Wat houdt het dubbel causaal verband bij noodweerexces in?",
    "o": [
     "De aanval veroorzaakt de overschrijding van het verweer, zonder tussenkomst van een gemoedsbeweging",
-    "De overschrijding veroorzaakt de aanval, die op zijn beurt de gemoedsbeweging veroorzaakt",
-    "De aanval moet de oorzaak zijn van de hevige gemoedsbeweging, en die gemoedsbeweging moet de oorzaak zijn van de overschrijding",
+    "De overschrijding veroorzaakt de aanval, en die veroorzaakt op zijn beurt de gemoedsbeweging",
+    "De aanval veroorzaakt de hevige gemoedsbeweging, en die veroorzaakt de overschrijding",
     "De gemoedsbeweging veroorzaakt de aanval en de overschrijding tegelijk"
    ],
    "a": 2,
@@ -1231,8 +1231,8 @@ window.BES_VAK = {
    "o": [
     "Omdat de verbeurdverklaring nooit teniet gaat, ook niet bij het verval van de straf.",
     "Omdat de verbeurdverklaring pas na een schorsing van de verjaring kan worden uitgesproken.",
-    "Omdat bij een veroordeling tot verbeurdverklaring de eigendom al onmiddellijk overgaat, zodat de goederen bij het definitief worden al uit het vermogen van de veroordeelde zijn.",
-    "Omdat de geldboete bij het vonnis onmiddellijk wordt betaald en dus niet meer teniet kan gaan."
+    "Omdat de eigendom bij een verbeurdverklaring al onmiddellijk overgaat.",
+    "Omdat de geldboete onmiddellijk bij het vonnis wordt betaald en dus nooit meer kan vervallen."
    ],
    "a": 2,
    "u": "Ook de verbeurdverklaring gaat teniet, maar de situatie is anders. Bij een veroordeling tot verbeurdverklaring vindt onmiddellijk een eigendomsoverdracht plaats."
@@ -1253,9 +1253,9 @@ window.BES_VAK = {
    "h": "h9",
    "q": "Wat is schorsing van de verjaring?",
    "o": [
-    "Een tijdelijke stilstand van een lopende verjaringstermijn, waarbij het reeds verworven deel behouden blijft.",
+    "Een tijdelijke stilstand van een lopende termijn, waarbij het verlopen deel blijft tellen.",
     "Een nieuwe termijn die vanaf nul begint te lopen.",
-    "Het volledig wegvallen van de reeds verstreken termijn.",
+    "Een onderbreking waarbij het verlopen deel wegvalt en er een volledig nieuwe termijn begint te lopen.",
     "Een definitief einde van de verjaring zonder verdere termijn."
    ],
    "a": 0,
@@ -1291,8 +1291,8 @@ window.BES_VAK = {
    "o": [
     "De verjaringstermijn verlengen voor feiten die in tijden van oorlog zijn gepleegd.",
     "Een nieuwe strafbaarstelling invoeren voor feiten die in tijden van oorlog zijn gepleegd.",
-    "De geldboetes van veroordeelden overdragen aan hun erfgenamen na een revolutie.",
-    "Met terugwerkende kracht de strafwaardigheid opheffen van feiten uit een periode van oorlog, revolutie of grote sociale conflicten, en zo die periode afsluiten."
+    "De geldboetes en andere straffen van veroordeelden na een revolutie overdragen aan hun wettige erfgenamen.",
+    "Met terugwerkende kracht de strafwaardigheid van feiten uit een periode van oorlog of conflict opheffen."
    ],
    "a": 3,
    "u": "Amnestiewetten hebben doorgaans betrekking op feiten uit tijden van oorlog, revolutie of grote sociale conflicten. Ze sluiten die periodes af door te bepalen dat strafbare feiten met terugwerkende kracht hun strafwaardigheid verliezen."

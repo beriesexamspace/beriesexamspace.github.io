@@ -36,10 +36,6 @@ window.BES_VAK = {
   {
    "id": "h8",
    "naam": "Mischel (cognitief-sociaal)"
-  },
-  {
-   "id": "nieuw",
-   "naam": "Nieuw materiaal: Persoonlijkheidspsychologie"
   }
  ],
  "vragen": [
@@ -920,7 +916,7 @@ window.BES_VAK = {
    "u": "Voor Mischel is de perceptie op een gebeurtenis belangrijker dan de gebeurtenis zelf. Hij benadrukt daarnaast vrije keuze, bewuste en sociale factoren, en is vooral realistisch en pragmatisch."
   },
   {
-   "h": "nieuw",
+   "h": "h1",
    "q": "Wat zorgt voor continuiteit in iemands gedrag over verschillende situaties en momenten heen?",
    "o": [
     "Psychologische kenmerken die het gedrag een zekere consistentie geven",
@@ -932,7 +928,7 @@ window.BES_VAK = {
    "u": "Persoonlijkheid zijn psychologische kenmerken die een zekere continuiteit (consistentie) aan gedrag geven."
   },
   {
-   "h": "nieuw",
+   "h": "h1",
    "q": "Welke krachten vormen iemands persoonlijkheid?",
    "o": [
     "Biologische, situationele en mentale of psychologische processen, ingebed in een socio-culturele context",
@@ -944,7 +940,7 @@ window.BES_VAK = {
    "u": "Persoonlijkheid wordt gevormd door een combinatie van biologische, situationele en psychologische krachten in een socio-culturele context."
   },
   {
-   "h": "nieuw",
+   "h": "h1",
    "q": "Welke persoonlijkheidsdisposities zijn de elementaire, erfelijke en biologische kenmerken die al in de vroege jeugd aanwezig zijn?",
    "o": [
     "Temperament",
@@ -956,7 +952,7 @@ window.BES_VAK = {
    "u": "Temperament zijn de biologische disposities die het tempo en de stemming van gedrag bepalen en al in de vroege jeugd aanwezig zijn."
   },
   {
-   "h": "nieuw",
+   "h": "h1",
    "q": "Wat toonden Kagan et al. aan over verschillen tussen baby's?",
    "o": [
     "Baby's verschillen al vroeg in de mate van verlegenheid of bevangenheid, en dit blijft grotendeels stabiel",
@@ -968,7 +964,7 @@ window.BES_VAK = {
    "u": "Kagan toonde aan dat baby's al in de eerste levensmaanden verschillen in reactiviteit en verlegenheid vertonen, die grotendeels stabiel bleven tot op latere leeftijd (ongeveer 11 jaar)."
   },
   {
-   "h": "nieuw",
+   "h": "h6",
    "q": "Welke Big Five-trek wordt ook wel omschreven als 'stabiel versus labiel'?",
    "o": [
     "Neuroticisme",
@@ -980,7 +976,7 @@ window.BES_VAK = {
    "u": "Neuroticisme wordt ook omschreven als stabiel versus labiel; de vijf trekken samen vormen het model OCEAN."
   },
   {
-   "h": "nieuw",
+   "h": "h6",
    "q": "Welke vragenlijst meet de vijf factoren van normale persoonlijkheid?",
    "o": [
     "De NEO-PI-R",
@@ -992,7 +988,7 @@ window.BES_VAK = {
    "u": "De NEO-Personality Inventory (NEO-PI-R) meet de vijf factoren van normale persoonlijkheid; de MMPI-2 meet klinische trekken."
   },
   {
-   "h": "nieuw",
+   "h": "h6",
    "q": "Welke extra dimensie voegt de HEXACO-vragenlijst toe aan de Big Five?",
    "o": [
     "Eerlijkheid of oprechtheid",
@@ -1004,7 +1000,7 @@ window.BES_VAK = {
    "u": "De HEXACO-vragenlijst voegt aan de vijf Big Five-factoren een zesde dimensie toe: eerlijkheid of oprechtheid."
   },
   {
-   "h": "nieuw",
+   "h": "h2",
    "q": "Welk deel van Freuds persoonlijkheidsstructuur werkt volgens het realiteitsprincipe en bemiddelt tussen id en superego?",
    "o": [
     "Het ego",
@@ -1016,7 +1012,7 @@ window.BES_VAK = {
    "u": "Het ego is het grotendeels bewuste, rationele deel dat werkt volgens het realiteitsprincipe en het compromis zoekt tussen Id en superego."
   },
   {
-   "h": "nieuw",
+   "h": "h2",
    "q": "Welk deel van de persoonlijkheid is volgens Freud primitief, onbewust en gericht op onmiddellijke bevrediging?",
    "o": [
     "Het id",
@@ -1028,7 +1024,7 @@ window.BES_VAK = {
    "u": "Het id bevat de fundamentele drijfveren en eist onmiddellijke bevrediging zonder rekening te houden met gevolgen."
   },
   {
-   "h": "nieuw",
+   "h": "h2",
    "q": "Op welk concept van Freud zijn projectieve testen zoals de Rorschach-test gebaseerd?",
    "o": [
     "Projectie",
@@ -1040,7 +1036,7 @@ window.BES_VAK = {
    "u": "Projectieve testen gaan ervan uit dat mensen hun verborgen processen projecteren op ambigue beelden, gebaseerd op Freuds projectie."
   },
   {
-   "h": "nieuw",
+   "h": "h4",
    "q": "Welke volgorde van behoeften geeft Maslows hiërarchie weer, van laag naar hoog?",
    "o": [
     "Biologie, veiligheid, hechting, zelfachting, zelfactualisatie",
@@ -1052,7 +1048,7 @@ window.BES_VAK = {
    "u": "Maslows behoeftehierarchie loopt van biologische behoeften tot zelfactualisatie; de hogere behoeften ontwikkelen zich pas als de lagere vervuld zijn."
   },
   {
-   "h": "nieuw",
+   "h": "h4",
    "q": "Welk begrip van Carl Rogers beschrijft liefde en zorg waarvoor men niet aan voorwaarden hoeft te voldoen?",
    "o": [
     "Onvoorwaardelijke positieve waardering",
@@ -1064,7 +1060,7 @@ window.BES_VAK = {
    "u": "Onvoorwaardelijke positieve waardering is nodig om een positief en congruent zelfconcept te ontwikkelen."
   },
   {
-   "h": "nieuw",
+   "h": "h8",
    "q": "Welk principe van Bandura beschrijft de wederzijdse beïnvloeding van persoon, gedrag en omgeving?",
    "o": [
     "Wederzijds determinisme",
@@ -1076,7 +1072,7 @@ window.BES_VAK = {
    "u": "Bij wederzijds determinisme beïnvloeden cognitie, gedrag en omgeving elkaar voortdurend."
   },
   {
-   "h": "nieuw",
+   "h": "h8",
    "q": "Iemand die gelooft dat zijn of haar beloning afhangt van eigen gedrag heeft volgens Rotter welke locus of control?",
    "o": [
     "Intern",
@@ -1088,7 +1084,7 @@ window.BES_VAK = {
    "u": "Mensen met een interne locus of control geloven dat de gevolgen van hun gedrag vooral van henzelf afhangen en nemen daarom meer verantwoordelijkheid voor hun handelen."
   },
   {
-   "h": "nieuw",
+   "h": "h2",
    "q": "Welk deel van Freuds structurele model is volledig onbewust en werkt volgens het lustprincipe?",
    "o": [
     "Het superego",
@@ -1100,7 +1096,7 @@ window.BES_VAK = {
    "u": "Het id werkt volgens het lustprincipe en wil onmiddellijke bevrediging. Het ego volgt het realiteitsprincipe en het superego bevat het geweten."
   },
   {
-   "h": "nieuw",
+   "h": "h2",
    "q": "Een cliënt ziet tijdens een Rorschachtest overal gevechten in de inktvlekken, terwijl hij zelf onderdrukte agressie heeft. Welk Freudiaans afweermechanisme illustreert dit?",
    "o": [
     "Verdringing",
@@ -1112,7 +1108,7 @@ window.BES_VAK = {
    "u": "Projectie is het onbewust toeschrijven van eigen onaanvaardbare gevoelens aan iets of iemand anders. Op dit mechanisme zijn projectieve testen zoals de Rorschach gebaseerd."
   },
   {
-   "h": "nieuw",
+   "h": "h6",
    "q": "Wat is het belangrijkste kritiekpunt op dispositionele trektheorieën van persoonlijkheid, zoals de Big Five?",
    "o": [
     "Ze zijn niet betrouwbaar te meten",
@@ -1124,7 +1120,7 @@ window.BES_VAK = {
    "u": "Dit is de kern van het persoon-situatiedebat. Trekken beschrijven consistente patronen maar verklaren niet waarom. De Big Five wordt juist als cross-cultureel relatief goed gerepliceerd beschouwd."
   },
   {
-   "h": "nieuw",
+   "h": "h4",
    "q": "Wat houdt Carl Rogers' concept van onvoorwaardelijke positieve waardering in?",
    "o": [
     "Een therapeut moet elk gedrag van de cliënt goedkeuren, ook schadelijk gedrag",
@@ -1136,7 +1132,7 @@ window.BES_VAK = {
    "u": "De waarde van de persoon is niet afhankelijk van prestaties of gedrag. Rogers benadrukte juist ook eerlijke feedback, dus goedkeuring van alle gedrag is niet de bedoeling."
   },
   {
-   "h": "nieuw",
+   "h": "h8",
    "q": "Iemand met een interne locus of control denkt bij het mislukken van een examen waarschijnlijk:",
    "o": [
     "De vragen waren gewoon oneerlijk gesteld",
@@ -1148,7 +1144,7 @@ window.BES_VAK = {
    "u": "Een interne locus of control betekent dat uitkomsten afhangen van het eigen gedrag en de inspanning. De andere opties zijn externe toeschrijvingen."
   },
   {
-   "h": "nieuw",
+   "h": "h2",
    "q": "Welke gedraging zou Freud toeschrijven aan de doodsdrift Thanatos?",
    "o": [
     "Geslachtsgemeenschap",
@@ -1160,7 +1156,7 @@ window.BES_VAK = {
    "u": "Thanatos is de doodsdrift, gericht op vernietiging en agressie. Eros, de levensdrift, is gericht op seks, liefde en overleving."
   },
   {
-   "h": "nieuw",
+   "h": "h8",
    "q": "Een student gelooft dat zijn slagingskans volledig afhangt van hoe moeilijk de professor de vragen stelt, en niet van zijn eigen inspanning. Hij heeft een:",
    "o": [
     "Interne locus of control",
@@ -1172,7 +1168,7 @@ window.BES_VAK = {
    "u": "Een externe locus of control betekent dat uitkomsten bepaald worden door externe, oncontroleerbare factoren zoals de professor of het toeval."
   },
   {
-   "h": "nieuw",
+   "h": "h8",
    "q": "Iemand gelooft dat talent alleen verbeterd kan worden door hard te oefenen en dat intelligentie niet vaststaat. Volgens Dweck heeft hij:",
    "o": [
     "Een impliciete persoonlijkheidstheorie",
@@ -1184,7 +1180,7 @@ window.BES_VAK = {
    "u": "Een growth mindset betekent dat vaardigheden door inspanning en oefening kunnen groeien. Een fixed mindset ziet talent en intelligentie als aangeboren en onveranderlijk."
   },
   {
-   "h": "nieuw",
+   "h": "h1",
    "q": "Wat is het 'redemptive self' als levensverhaal?",
    "o": [
     "Een levensverhaal dat volledig gebaseerd is op het vermijden van pijn",
@@ -1406,7 +1402,6 @@ window.BES_VAK = {
   "h4": 1,
   "h6": 1,
   "h7": 2,
-  "h8": 1,
-  "nieuw": 1
+  "h8": 1
  }
 };

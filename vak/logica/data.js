@@ -27,7 +27,7 @@ window.BES_VAK = {
   },
   {
    "id": "nieuw",
-   "naam": "Nieuw materiaal: Logica & Wetenschapsfilosofie"
+   "naam": "Geschiedenis van de filosofie"
   }
  ],
  "vragen": [
@@ -1081,8 +1081,7 @@ window.BES_VAK = {
   "h2": 2,
   "h3": 2,
   "h4": 2,
-  "h5": 2,
-  "nieuw": 1
+  "h5": 2
  },
  "hacks": [
   {

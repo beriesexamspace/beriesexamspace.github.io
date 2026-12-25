@@ -40,10 +40,6 @@ window.BES_VAK = {
   {
    "id": "h9",
    "naam": "Trauma, DSM-verdieping & chronische ziekte"
-  },
-  {
-   "id": "nieuw",
-   "naam": "Nieuw materiaal: Psychopathologie van kinderen en adolescenten"
   }
  ],
  "vragen": [
@@ -1164,7 +1160,7 @@ window.BES_VAK = {
    "u": "Slechts twee van de vier criteria kaarten het produceren of veinzen van symptomen aan, waaronder het verdwijnen van acute symptomen zodra het kind van de dader gescheiden wordt. De overige criteria, zoals hardnekkig medisch onderzoek zoeken en de oorzaak niet kennen, komen ook voor bij ouders die niet mishandelen, wat de diagnose lastig maakt."
   },
   {
-   "h": "nieuw",
+   "h": "h8",
    "q": "Waarom wordt de diagnose antisociale persoonlijkheidsstoornis bij jongeren doorgaans niet gesteld?",
    "o": [
     "Jongeren hebben nooit antisociaal gedrag",
@@ -1176,7 +1172,7 @@ window.BES_VAK = {
    "u": "Een persoonlijkheid kan nog lang in ontwikkeling zijn, daarom wordt de antisociale persoonlijkheidsstoornis niet bij jongeren vastgesteld."
   },
   {
-   "h": "nieuw",
+   "h": "h8",
    "q": "Welke drie stoornissen uit de DSM-5 worden bij jongeren vaak genoemd als externaliserende gedragsstoornissen?",
    "o": [
     "ADHD, autisme en depressie",
@@ -1188,7 +1184,7 @@ window.BES_VAK = {
    "u": "Het gaat om de oppositionele-opstandige stoornis (ODD), de periodiek explosieve stoornis en de normoverschrijdende gedragsstoornis (CD)."
   },
   {
-   "h": "nieuw",
+   "h": "h8",
    "q": "Welk gedragspatroon hoort bij de oppositionele-opstandige stoornis (ODD)?",
    "o": [
     "Plotselinge uitbarstingen die niet gepland zijn",
@@ -1200,7 +1196,7 @@ window.BES_VAK = {
    "u": "De gedragspatronen bij ODD zijn boos en prikkelbaar, ruziezoekend en openlijk ongehoorzaam, en wraakzuchtig."
   },
   {
-   "h": "nieuw",
+   "h": "h8",
    "q": "Wat kenmerkt de periodiek explosieve stoornis volgens het materiaal?",
    "o": [
     "Gepland gedrag met een duidelijk doel",
@@ -1212,7 +1208,7 @@ window.BES_VAK = {
    "u": "Kenmerkend is dat de reactie niet in verhouding staat tot de stressor en dat het gedrag niet gepland en niet doelgericht is."
   },
   {
-   "h": "nieuw",
+   "h": "h8",
    "q": "Wat onderscheidt de normoverschrijdende gedragsstoornis van de periodiek explosieve stoornis?",
    "o": [
     "Het gedrag is vaak planmatig en doelgericht",
@@ -1224,7 +1220,7 @@ window.BES_VAK = {
    "u": "Bij de normoverschrijdende gedragsstoornis gaat het vaker om planmatig gedrag, zoals bedrog of diefstal, terwijl bij de explosieve stoornis impulsiviteit centraal staat."
   },
   {
-   "h": "nieuw",
+   "h": "h8",
    "q": "Welk kenmerk hoort bij beperkte prosociale emoties?",
    "o": [
     "Overmatig schuldgevoel na fout gedrag",
@@ -1236,7 +1232,7 @@ window.BES_VAK = {
    "u": "Kinderen met beperkte prosociale emoties hebben moeite om zich schuldig te voelen of spijt te ervaren, en zijn weinig betrokken bij hun eigen prestaties."
   },
   {
-   "h": "nieuw",
+   "h": "h8",
    "q": "Welk risico is volgens onderzoek verbonden aan een normoverschrijdende gedragsstoornis met beperkte prosociale emoties?",
    "o": [
     "Een verhoogd risico op doofheid",
@@ -1248,7 +1244,7 @@ window.BES_VAK = {
    "u": "Onderzoek suggereert dat kinderen met deze combinatie een verhoogd risico hebben op psychopathische trekken op latere leeftijd."
   },
   {
-   "h": "nieuw",
+   "h": "h1",
    "q": "Welk principe verklaart dat eenzelfde uitkomst, zoals depressie, uit verschillende oorzaken kan ontstaan?",
    "o": [
     "Multifinaliteit",
@@ -1260,7 +1256,7 @@ window.BES_VAK = {
    "u": "Equifinaliteit betekent dat hetzelfde klinische beeld of gedrag het resultaat kan zijn van verschillende ontwikkelingspaden of oorzaken."
   },
   {
-   "h": "nieuw",
+   "h": "h1",
    "q": "Wat houdt multifinaliteit in?",
    "o": [
     "Meerdere oorzaken leiden tot precies dezelfde uitkomst",
@@ -1272,7 +1268,7 @@ window.BES_VAK = {
    "u": "Bij multifinaliteit kan eenzelfde risicofactor, zoals trauma, zich uiten als angststoornis, middelengebruik of zelfbeschadiging."
   },
   {
-   "h": "nieuw",
+   "h": "h1",
    "q": "Welke factor houdt problematisch gedrag in stand, zodat het blijft bestaan?",
    "o": [
     "Een trauma in het verleden",
@@ -1284,7 +1280,7 @@ window.BES_VAK = {
    "u": "Een trauma is vooral een ontwikkelingsfactor. Het ontbreken van steun is onderhoudend, omdat het gedrag blijft bestaan. Een aangeboren temperament is voorbeschikkend en de leeftijd is geen onderhoudende factor."
   },
   {
-   "h": "nieuw",
+   "h": "h1",
    "q": "Welke categorie van factoren omvat genetische kwetsbaarheid en impulsiviteit?",
    "o": [
     "Voorbeschikkende factoren",
@@ -1296,7 +1292,7 @@ window.BES_VAK = {
    "u": "Voorbeschikkende factoren maken iemand kwetsbaarder voor een probleem. Dat kunnen genetische factoren zijn, maar ook impulsiviteit of moeite met emotieregulatie."
   },
   {
-   "h": "nieuw",
+   "h": "h9",
    "q": "Welk hersengebied speelt een rol bij het afremmen van de stressreactie via negatieve feedback op de hypothalamus?",
    "o": [
     "De amygdala",
@@ -1308,7 +1304,7 @@ window.BES_VAK = {
    "u": "De hippocampus remt via negatieve feedback de stressreactie af, vooral wanneer het stressniveau te hoog wordt. De hypothalamus start de stressreactie via CRH, en de amygdala is het emotionele alarmsysteem."
   },
   {
-   "h": "nieuw",
+   "h": "h9",
    "q": "Welk hersengebied wordt bij chronische stress overactief?",
    "o": [
     "De frontale kwab",
@@ -1320,7 +1316,7 @@ window.BES_VAK = {
    "u": "De amygdala, het emotionele brein, wordt bij chronische stress overactief, wat negatieve emoties versterkt en opnieuw stress veroorzaakt."
   },
   {
-   "h": "nieuw",
+   "h": "h8",
    "q": "Welke twee groepen onderscheidt Moffitt in de ontwikkeling van antisociaal gedrag?",
    "o": [
     "Mannen en vrouwen",
@@ -1332,7 +1328,7 @@ window.BES_VAK = {
    "u": "Moffitt onderscheidt vroege starters (life-course persistent) en late starters (adolescence-limited)."
   },
   {
-   "h": "nieuw",
+   "h": "h8",
    "q": "Wat gebeurt er als adolescenten omgang hebben met antisociale peers?",
    "o": [
     "De kans daalt automatisch",
@@ -1344,7 +1340,7 @@ window.BES_VAK = {
    "u": "Bij contact met antisociale peers stijgt de kans dat jongeren zelf antisociaal of crimineel gedrag gaan stellen. Pro-sociale vrienden beperken dit gedrag meestal."
   },
   {
-   "h": "nieuw",
+   "h": "h8",
    "q": "Welke rol bepaalt volgens Patterson vooral het ontstaan van antisociaal gedrag?",
    "o": [
     "Enkel de genetische aanleg van het kind",
@@ -1356,7 +1352,7 @@ window.BES_VAK = {
    "u": "Patterson stelt dat de ouders en de interactie met het kind bepalend zijn. Het kind leert via aversieve bekrachtiging om zijn zin te krijgen."
   },
   {
-   "h": "nieuw",
+   "h": "h8",
    "q": "Hoe noemt Patterson het proces waarbij kind en ouder in een escalerende machtsstrijd terechtkomen?",
    "o": [
     "Operante extinctie",
@@ -1368,7 +1364,7 @@ window.BES_VAK = {
    "u": "Patterson noemt dit coërcieve training: het kind leert via storend of agressief gedrag controle te krijgen over de situatie."
   },
   {
-   "h": "nieuw",
+   "h": "h1",
    "q": "In welke leeftijdsperiode begint een jong kind doorgaans het eigen individu te beseffen, wat vaak leidt tot de nee-fase?",
    "o": [
     "Zes tot twaalf maanden",
@@ -1380,7 +1376,7 @@ window.BES_VAK = {
    "u": "Tussen 18 en 24 maanden begint het kind te beseffen dat het een eigen individu is, wat vaak leidt tot de nee-fase."
   },
   {
-   "h": "nieuw",
+   "h": "h8",
    "q": "Wat leert een kind bij inconsistente discipline?",
    "o": [
     "Dat gedrag kan volgehouden worden tot het zijn zin krijgt",
@@ -1392,7 +1388,7 @@ window.BES_VAK = {
    "u": "Wanneer regels en reacties wisselen, leert het kind dat het gedrag kan blijven volhouden tot het zijn zin krijgt."
   },
   {
-   "h": "nieuw",
+   "h": "h1",
    "q": "Welke signalen moet men bij kinderen ernstig nemen?",
    "o": [
     "Gedrag dat afneemt met de leeftijd",
@@ -1404,7 +1400,7 @@ window.BES_VAK = {
    "u": "Signalen om ernstig te nemen zijn gedrag dat niet afneemt, zich generaliseert naar meerdere situaties, chronisch wordt of in ernst toeneemt."
   },
   {
-   "h": "nieuw",
+   "h": "h8",
    "q": "Welk domein van de SAPROF gaat over persoonlijke vaardigheden zoals copingvaardigheden en zelfcontrole?",
    "o": [
     "Veerkracht",
@@ -1416,7 +1412,7 @@ window.BES_VAK = {
    "u": "Veerkracht (resilience) omvat persoonlijke vaardigheden zoals omgaan met problemen en emoties, zelfcontrole, copingvaardigheden en doorzettingsvermogen."
   },
   {
-   "h": "nieuw",
+   "h": "h1",
    "q": "Voor welke kinderen heeft een goede school vooral een beschermend effect?",
    "o": [
     "Voor alle kinderen op dezelfde manier",
@@ -1667,7 +1663,6 @@ window.BES_VAK = {
   "h6": 1,
   "h7": 1,
   "h8": 1,
-  "h9": 2,
-  "nieuw": 1
+  "h9": 2
  }
 };

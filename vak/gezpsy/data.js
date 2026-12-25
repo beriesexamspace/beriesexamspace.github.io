@@ -35,7 +35,7 @@ window.BES_VAK = {
   },
   {
    "id": "nieuw",
-   "naam": "Nieuw materiaal: Gezondheidspsychologie"
+   "naam": "Stress, coping en rouw"
   }
  ],
  "vragen": [
@@ -964,7 +964,7 @@ window.BES_VAK = {
    "u": "Optimisten hanteren een verklaringsstijl waarbij tegenslagen als tijdelijk, specifiek en controleerbaar worden gezien. Pessimisten zien ze als permanent en universeel."
   },
   {
-   "h": "nieuw",
+   "h": "h2",
    "q": "Welke uitspraak beschrijft de meervoudige-systemenbenadering van eten en honger correct?",
    "o": [
     "Eten wordt enkel bepaald door het bloedsuikergehalte",
@@ -1163,7 +1163,6 @@ window.BES_VAK = {
   "h3": 2,
   "h4": 1,
   "h6": 1,
-  "h7": 2,
-  "nieuw": 1
+  "h7": 2
  }
 };
