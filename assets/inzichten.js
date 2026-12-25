@@ -39,7 +39,7 @@ window.BES = window.BES || {};
       v.goed += rij.laatst_goed;
       v.totaal += rij.laatst_totaal;
       v.hoofdstukken += 1;
-      if (rij.laatst_goed === rij.laatst_totaal) v.afgerond += 1;
+      if (rij.laatst_totaal >= 3 && rij.laatst_goed === rij.laatst_totaal) v.afgerond += 1;
     }
     const geoefend = vakken.filter(vak => perVak[vak.id]).map(vak => ({ vak, ...perVak[vak.id], score: procent(perVak[vak.id].goed, perVak[vak.id].totaal) })).sort((a, b) => a.score - b.score);
 

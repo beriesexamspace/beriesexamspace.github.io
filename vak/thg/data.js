@@ -27,7 +27,7 @@ window.BES_VAK = {
   },
   {
    "id": "nieuw",
-   "naam": "Nieuw materiaal: Theoretische en historische grondslagen van de psychologie"
+   "naam": "Psychologie als wetenschap: stromingen en methode"
   }
  ],
  "vragen": [
@@ -244,8 +244,8 @@ window.BES_VAK = {
    "q": "Waarom vormden dispositionele termen zoals “breekbaar” een probleem voor het oorspronkelijke verificatieprincipe?",
    "o": [
     "Ze zijn alleen betekenisvol in de humane wetenschappen.",
-    "Ze verwijzen naar eigenschappen die kunnen bestaan zonder dat ze op dat moment geobserveerd worden.",
-    "Ze kunnen uitsluitend via introspectie worden vastgesteld.",
+    "Ze verwijzen naar eigenschappen die er ook zijn als niemand ze observeert.",
+    "Ze verwijzen naar eigenschappen die alleen via introspectie vast te stellen zijn.",
     "Ze zijn per definitie causaal en niet empirisch.",
     "Ze kunnen nooit in een theorie worden gebruikt."
    ],
@@ -283,7 +283,7 @@ window.BES_VAK = {
    "q": "Wat maakt een geselecteerde functie anders dan een loutere causale rol?",
    "o": [
     "Een geselecteerde functie verwijst naar het effect waarvoor een kenmerk evolutionair behouden werd.",
-    "Een geselecteerde functie beschrijft enkel wat een onderdeel op dit moment doet.",
+    "Een geselecteerde functie beschrijft enkel wat een onderdeel op dit moment doet, los van hoe het is ontstaan.",
     "Een geselecteerde functie vermijdt elke verwijzing naar evolutie.",
     "Een geselecteerde functie vereist dat het organisme bewust een doel nastreeft.",
     "Een geselecteerde functie is alleen bruikbaar in de psychologie."
@@ -297,7 +297,7 @@ window.BES_VAK = {
    "o": [
     "De evolutietheorie veronderstelt dat evolutie bewust naar een vooraf bepaald doel werkt.",
     "Teleologische taal kan bruikbaar lijken, maar evolutie zelf hoeft geen doelgericht proces te zijn.",
-    "Teleologische verklaringen zijn identiek aan causale mechanistische verklaringen.",
+    "Teleologische verklaringen zijn identiek aan causale verklaringen, want beide wijzen de voorafgaande oorzaak aan.",
     "Een teleologische verklaring is alleen geldig als het doel empirisch observeerbaar is.",
     "Teleologische verklaringen spelen geen rol in de biologie."
    ],
@@ -334,7 +334,7 @@ window.BES_VAK = {
    "h": "h1",
    "q": "Wat is volgens de semantische benadering het beste beeld van een wetenschappelijke theorie?",
    "o": [
-    "Een verzameling axioma’s waarvan alle theoretische termen volledig operationeel gedefinieerd moeten zijn.",
+    "Een verzameling axioma’s waarvan alle theoretische termen volledig operationeel gedefinieerd moeten zijn voor gebruik.",
     "Een model dat bepaalde aspecten van de werkelijkheid representeert zonder alles letterlijk te hoeven omvatten.",
     "Een lijst observaties zonder theoretische begrippen.",
     "Een verzameling uitspraken waarvan enkel de syntactische vorm belangrijk is.",
@@ -350,8 +350,8 @@ window.BES_VAK = {
     "Wetenschap ontwikkelt zich binnen paradigma’s.",
     "Anomalieën kunnen bijdragen aan een wetenschappelijke crisis.",
     "Wetenschappelijke verandering kan revoluties bevatten.",
-    "Er bestaan vaste, tijdloze methodologische regels waarmee elke theoriewissel rationeel wordt afgedwongen.",
-    "Historische studie van feitelijke wetenschapsontwikkeling is belangrijk."
+    "Er bestaan tijdloze regels die elke theoriewissel rationeel afdwingen.",
+    "Historische studie van hoe wetenschap feitelijk verloopt, is belangrijk."
    ],
    "a": 3,
    "u": "Kuhn ontkent juist vaste tijdloze regels. Theoriewissels verlopen via paradigma's, anomalieën, crisis en revolutie, en zijn historisch te bestuderen."
@@ -361,9 +361,9 @@ window.BES_VAK = {
    "q": "Wat is de centrale demarcatiegedachte bij Popper?",
    "o": [
     "Een theorie is wetenschappelijk als ze vaak bevestigd is.",
-    "Een theorie is wetenschappelijk als ze in principe risico loopt door waarnemingen weerlegd te worden.",
+    "Een theorie is wetenschappelijk als waarnemingen haar kunnen weerleggen.",
     "Een theorie is wetenschappelijk als ze eenvoudig is.",
-    "Een theorie is wetenschappelijk als ze door de meerderheid wordt aanvaard.",
+    "Een theorie is wetenschappelijk als de meerderheid van de vakgenoten haar aanvaardt.",
     "Een theorie is wetenschappelijk als ze alleen observeerbare termen bevat."
    ],
    "a": 1,
@@ -373,9 +373,9 @@ window.BES_VAK = {
    "h": "h1",
    "q": "Welke uitspraak ondersteunt het best het idee dat de vraag of wetenschap “de echte realiteit” onthult een schijnprobleem kan zijn?",
    "o": [
-    "Omdat waarneming soms fout is, kan correcte waarneming nooit bestaan.",
+    "Omdat waarneming soms fout is, kan er ook nooit een correcte waarneming bestaan.",
     "Dat organismen overleven toont dat waarneming onfeilbaar is.",
-    "Het begrip wetenschappelijke fout veronderstelt al de mogelijkheid tot correctie binnen wetenschappelijk onderzoek.",
+    "Het begrip fout veronderstelt al dat correctie binnen de wetenschap mogelijk is.",
     "Dubbelzinnige figuren tonen dat elke interpretatie even waar is.",
     "Realisme en antirealisme hebben exact dezelfde betekenis."
    ],
@@ -458,7 +458,7 @@ window.BES_VAK = {
    "h": "h2",
    "q": "Wat vormt de kern van het tragikomische karakter van het menselijke bestaan in hoofdstuk 2?",
    "o": [
-    "Dat mensen geen toegang hebben tot objectieve kennis.",
+    "Dat mensen naar objectieve kennis verlangen, maar daar door hun gevoelens nooit bij kunnen.",
     "Dat het individuele ik tegelijk als uiterst belangrijk en als vluchtig wordt ervaren.",
     "Dat mensen uitsluitend rationeel handelen.",
     "Dat bewustzijn enkel door taal bestaat.",
@@ -485,7 +485,7 @@ window.BES_VAK = {
    "q": "Wat bedoelt Kant in deze cursuscontext met de rede tegenover het verstand?",
    "o": [
     "De rede beperkt zich tot zintuiglijke waarneming.",
-    "De rede stelt vragen die uit onze menselijke aard voortkomen maar ons kenvermogen kunnen overstijgen.",
+    "De rede stelt vragen die ons kenvermogen kunnen overstijgen.",
     "Het verstand houdt zich alleen bezig met moraal.",
     "De rede is hetzelfde als instrumentele rationaliteit.",
     "Het verstand is volgens Kant volledig waardeloos voor wetenschap."
@@ -498,9 +498,9 @@ window.BES_VAK = {
    "q": "Wat deed Pascal volgens de cursus inzien dat het typisch menselijke niet enkel in het verstand ligt?",
    "o": [
     "Zijn ontdekking van de zwaartekracht.",
-    "Het bouwen van een rekenmachine die bepaalde mentale bewerkingen kon uitvoeren.",
+    "Het bouwen van een rekenmachine die mentale bewerkingen uitvoert.",
     "Een experiment met apen.",
-    "Zijn kritiek op de kwantumfysica.",
+    "Zijn kritiek op de psychoanalyse en de rol van het onbewuste.",
     "Zijn theorie over taalspelen."
    ],
    "a": 1,
@@ -537,9 +537,9 @@ window.BES_VAK = {
    "q": "Wat kenmerkt de Lebenswelt het best?",
    "o": [
     "Afstandelijke observatie van waardevrije feiten.",
-    "Interne vertrouwdheid met cultureel ingebedde betekenissen, gewoonten en waarden.",
+    "Vertrouwdheid met cultureel ingebedde betekenissen en gewoonten.",
     "Volledige reductie van ervaring tot hersenprocessen.",
-    "Universele wetten die onafhankelijk van context gelden.",
+    "Universele wetten die gelden los van elke context, cultuur of gewoonte.",
     "Uitsluitend logische analyse van taal."
    ],
    "a": 1,
@@ -577,7 +577,7 @@ window.BES_VAK = {
    "o": [
     "Subject en object vallen volledig samen.",
     "De afstand tussen subject en object wordt principieel als onoverbrugbaar beschouwd.",
-    "Het object wordt benaderd via een afstandelijke houding, met de bedoeling de afstand in kennis te overbruggen.",
+    "Het object wordt afstandelijk benaderd om de afstand in kennis te overbruggen.",
     "Alleen emoties kunnen de afstand overbruggen.",
     "Het object is uitsluitend een sociale constructie."
    ],
@@ -588,7 +588,7 @@ window.BES_VAK = {
    "h": "h2",
    "q": "Wat bedoelt Schopenhauer met de gedachte dat we geen “gevleugelde engelenhoofden zonder lijf” zijn?",
    "o": [
-    "Menselijke kennis is volledig onafhankelijk van het lichaam.",
+    "Onze kennis van de wereld is volledig onafhankelijk van het lichaam, dat ons alleen maar kan misleiden.",
     "Onze ervaring van de wereld is onlosmakelijk verbonden met ons lichamelijke bestaan.",
     "Het lichaam verhindert elke vorm van bewustzijn.",
     "De mens kan alleen via zuivere rede tot kennis komen.",
@@ -616,7 +616,7 @@ window.BES_VAK = {
    "o": [
     "Het ik moet zoveel mogelijk gecultiveerd worden als hoogste morele doel.",
     "Altruïsme is volledig tegengesteld aan egoïsme.",
-    "Het ik en het individualisme worden kritisch bekeken, met aandacht voor het overschrijden van het individuele.",
+    "Het individualisme wordt kritisch bekeken en moet overschreden worden.",
     "Bewustzijn is volgens hem het bewijs van een stabiele ziel.",
     "De rationele mens is voor hem het hoogste eindpunt van de evolutie."
    ],
@@ -631,7 +631,7 @@ window.BES_VAK = {
     "Van zingeving naar louter predictie.",
     "Van een afstandelijke kennisvraag naar een betekenisvraag binnen de Lebenswelt.",
     "Van hermeneutiek naar reductionisme.",
-    "Van instrumentele naar uitsluitend wiskundige rationaliteit."
+    "Van een instrumentele vraag naar een uitsluitend wiskundige vraag binnen de Verlichting."
    ],
    "a": 2,
    "u": "De vraag verschuift van hoe vaak iets voorkomt naar wat het betekent in iemands levensverhaal. Dat is de stap van kennisvraag naar betekenisvraag."
@@ -640,10 +640,10 @@ window.BES_VAK = {
    "h": "h2",
    "q": "Welke uitspraak onderscheidt een wetenschappelijke bestaansvraag het best van een vraag uit de Lebenswelt?",
    "o": [
-    "Wetenschap kan empirische of conceptuele vragen over een verschijnsel onderzoeken, maar de persoonlijke zin ervan is van een andere orde.",
+    "Wetenschap onderzoekt een verschijnsel, maar de persoonlijke zin ervan is van een andere orde.",
     "Elke bestaansvraag is per definitie empirisch toetsbaar.",
     "Lebenswelt-vragen zijn fout geformuleerde wetenschappelijke hypothesen.",
-    "Alle betekenisvragen kunnen opgelost worden door meer data te verzamelen.",
+    "Wetenschap kan alle betekenisvragen oplossen, zolang er maar genoeg data over het verschijnsel zijn.",
     "Alleen religie kan uitspraken doen over de Lebenswelt."
    ],
    "a": 0,
@@ -752,7 +752,7 @@ window.BES_VAK = {
     "Zoeken naar contextvrije universele wetten.",
     "Betekenis begrijpen vanuit geschiedenis, context en interpretatie.",
     "Alle theoretische termen operationeel definiëren.",
-    "Menselijk gedrag reduceren tot fysiologie.",
+    "Menselijk gedrag verklaren door het te herleiden tot fysiologische processen.",
     "Alleen observeerbaar gedrag beschrijven."
    ],
    "a": 1,
@@ -775,9 +775,9 @@ window.BES_VAK = {
    "h": "h3",
    "q": "Welke uitspraak over vooroordelen in de hermeneutiek is het meest correct?",
    "o": [
-    "Vooroordelen kunnen volledig worden uitgeschakeld door training.",
+    "Wie goed getraind is in interpreteren, kan al zijn vooroordelen volledig uitschakelen.",
     "Vooroordelen zijn altijd fouten en moeten verdwijnen.",
-    "Een poging om alle vooroordelen van buitenaf te herkennen veronderstelt zelf een neutraal standpunt en kan daardoor problematisch zijn.",
+    "Wie alle vooroordelen wil herkennen, veronderstelt zelf een neutraal standpunt.",
     "Vooroordelen hebben alleen betrekking op politieke overtuigingen.",
     "Vooroordelen zijn irrelevant omdat betekenissen vastliggen."
    ],
@@ -827,11 +827,11 @@ window.BES_VAK = {
    "h": "h3",
    "q": "Welke uitspraak onderscheidt Dilthey en Taylor het best van Rorty en Gadamer in de cursus?",
    "o": [
-    "Dilthey en Taylor verdedigen een onderscheid tussen verklaren in natuurwetenschappen en verstehen in humane wetenschappen.",
+    "Dilthey en Taylor scheiden verklaren (natuurwetenschappen) van verstehen (humane wetenschappen).",
     "Rorty en Gadamer verwerpen elke vorm van interpretatie.",
     "Dilthey en Taylor vinden natuurwetenschappen onwetenschappelijk.",
     "Rorty en Gadamer verdedigen uitsluitend positivisme.",
-    "Dilthey en Taylor ontkennen dat context bij mensen relevant is."
+    "Dilthey en Taylor ontkennen dat de context relevant is wanneer je het gedrag van mensen wilt begrijpen."
    ],
    "a": 0,
    "u": "Dilthey en Taylor verdedigen het onderscheid tussen verklaren in de natuurwetenschappen en verstehen in de humane wetenschappen."
@@ -841,8 +841,8 @@ window.BES_VAK = {
    "q": "Wat bedoelt universele hermeneutiek?",
    "o": [
     "Hermeneutiek is alleen geschikt voor oude religieuze teksten.",
-    "Alle wetenschappen moeten uitsluitend kwalitatief onderzoek gebruiken.",
-    "Hermeneutiek wordt opgevat als een algemene intellectuele houding die niet tot de humane wetenschappen beperkt blijft.",
+    "Hermeneutiek verplicht alle wetenschappen om uitsluitend kwalitatief onderzoek te doen.",
+    "Hermeneutiek is een algemene houding, niet beperkt tot de humane wetenschappen.",
     "Alle wetenschappelijke uitspraken zijn per definitie onwaar.",
     "Alleen psychologen mogen interpreteren."
    ],
@@ -879,7 +879,7 @@ window.BES_VAK = {
    "h": "h3",
    "q": "Welke uitspraak is een intern probleem voor radicaal relativisme?",
    "o": [
-    "Het stelt dat sommige kennis cultureel bepaald kan zijn.",
+    "De bewering dat sommige kennis cultureel bepaald is, kan nooit met voorbeelden worden ondersteund.",
     "De bewering dat alles relatief is, lijkt zelf als algemene waarheid te worden gepresenteerd.",
     "Het gebruikt te weinig experimentele data.",
     "Het accepteert de correspondentietheorie.",
@@ -905,8 +905,8 @@ window.BES_VAK = {
    "h": "h3",
    "q": "Twee theorieën zijn elk intern logisch en coherent, maar spreken elkaar tegen. Welk probleem van de coherentietheorie wordt hier zichtbaar?",
    "o": [
-    "Ze kan niet verklaren hoe empirische data worden verzameld.",
-    "Interne samenhang alleen bepaalt niet vanzelf welke van twee concurrerende coherente systemen waar is.",
+    "Samenhang alleen verklaart niet hoe de empirische data verzameld zijn.",
+    "Samenhang alleen bepaalt niet welke van beide theorieën waar is.",
     "Ze vereist altijd consensus.",
     "Ze veronderstelt een onafhankelijke werkelijkheid.",
     "Ze is identiek aan pragmatisme."
@@ -944,8 +944,8 @@ window.BES_VAK = {
    "h": "h4",
    "q": "Welke tegenstelling wordt in hoofdstuk 4 gebruikt om verschillende waarderingen van bewustzijn te tonen?",
    "o": [
-    "Nietzsche ziet bewustzijn vooral kritisch, Hans Jonas ziet het ook als een hoogtepunt van menselijke mogelijkheden.",
-    "Nietzsche ziet bewustzijn als goddelijk, Hans Jonas als een ziekte.",
+    "Nietzsche is vooral kritisch, Jonas ziet het ook als een hoogtepunt.",
+    "Nietzsche ziet bewustzijn als goddelijk, Hans Jonas ziet het als een ziekte.",
     "Beiden beschouwen bewustzijn als puur artificieel.",
     "Beiden ontkennen dat bewustzijn evolutionair ontwikkeld is.",
     "Nietzsche en Jonas verdedigen identiek behaviorisme."
@@ -958,7 +958,7 @@ window.BES_VAK = {
    "q": "Waarom worden witte bloedcellen in het hoofdstuk gebruikt als contrast met mensen?",
    "o": [
     "Omdat ze een complex zelfbewustzijn hebben zonder taal.",
-    "Omdat ze doelgericht lijken te handelen zonder zich vragen te stellen of rancune te voelen.",
+    "Omdat ze doelgericht handelen zonder zich vragen te stellen.",
     "Omdat ze morele keuzes maken.",
     "Omdat ze alternatieve toekomstscenario’s plannen.",
     "Omdat ze volgens de cursus een primitieve vorm van religie bezitten."
@@ -984,8 +984,8 @@ window.BES_VAK = {
    "q": "Waarom is bedrog bij chimpansees volgens William Calvin relevant voor het ontstaan van bewustzijn?",
    "o": [
     "Bedrog vereist alleen een reflex.",
-    "Bedrog kan erop wijzen dat een dier alternatieve scenario’s kan voorstellen en gedrag daarop afstemt.",
-    "Bedrog bewijst dat chimpansees hetzelfde zelfbewustzijn hebben als moderne mensen.",
+    "Bedrog kan erop wijzen dat een dier alternatieve scenario’s bedenkt.",
+    "Bedrog bewijst dat chimpansees hetzelfde zelfbewustzijn hebben als wij.",
     "Bedrog ontstaat alleen door menselijke training.",
     "Bedrog is een puur fysiologische reactie zonder cognitieve betekenis."
    ],
@@ -1023,10 +1023,10 @@ window.BES_VAK = {
    "q": "Welke ontwikkeling wordt gekoppeld aan de hoge middeleeuwen en renaissance?",
    "o": [
     "Het verdwijnen van individuele identiteit.",
-    "De opkomst van biografieën, persoonlijke portretten en andere vormen van zelfreflectie.",
+    "De opkomst van biografieën, portretten en zelfreflectie.",
     "Het einde van geschreven taal.",
     "De afschaffing van morele verantwoordelijkheid.",
-    "De overgang van bewustzijn naar louter reflexgedrag."
+    "De overgang van bewust gedrag naar louter reflexgedrag."
    ],
    "a": 1,
    "u": "In de hoge middeleeuwen en de renaissance komen biografie, portret en zelfreflectie op. Dat wijst op een sterker individueel zelfbesef."
@@ -1037,7 +1037,7 @@ window.BES_VAK = {
    "o": [
     "Van persoonlijke verantwoordelijkheid naar volledige goddelijke sturing.",
     "Van kritische rede naar puur mythisch denken.",
-    "Van een mens die sterk door goden wordt gestuurd naar een mens die zelf moet denken en verantwoordelijkheid draagt.",
+    "Van een mens gestuurd door goden naar een mens die zelf denkt.",
     "Van individualisme naar afwezigheid van het ik.",
     "Van taal naar uitsluitend lichamelijke communicatie."
    ],
@@ -1049,7 +1049,7 @@ window.BES_VAK = {
    "q": "Wat bedoelt Cioran met jaloezie tegenover de natuur?",
    "o": [
     "Dat de natuur technologisch geavanceerder is dan de mens.",
-    "Dat niet-bewuste natuur geen last draagt van reflectief bewustzijn zoals de mens dat doet.",
+    "Dat de natuur geen last heeft van reflectief bewustzijn.",
     "Dat dieren meer wetenschappelijke kennis hebben.",
     "Dat mensen geen deel uitmaken van de natuur.",
     "Dat bewustzijn volgens hem een objectieve illusie zonder gevolgen is."
@@ -1062,8 +1062,8 @@ window.BES_VAK = {
    "q": "Welke situatie past het best bij participerend bewustzijn?",
    "o": [
     "Je meet de lichtsterkte van een zonsondergang.",
-    "Je analyseert een muziekstuk uitsluitend op frequenties.",
-    "Je gaat tijdens muziek of een groepsritueel zo op in de ervaring dat de grens tussen jezelf en de omgeving tijdelijk minder sterk voelt.",
+    "Je analyseert een muziekstuk uitsluitend op de frequenties en de opbouw van de maten.",
+    "Je gaat zo op in muziek of een ritueel dat de grens met de omgeving vervaagt.",
     "Je berekent de gemiddelde duur van een concert.",
     "Je beschrijft enkel observeerbaar gedrag van het publiek."
    ],
@@ -1074,7 +1074,7 @@ window.BES_VAK = {
    "h": "h4",
    "q": "Wat bedoelt Nietzsche met het Dionysische in de context van verbondenheid?",
    "o": [
-    "Een strikt rationele en individuele analyse.",
+    "Een strikt rationele analyse waarin het individu zich scherp van de anderen onderscheidt.",
     "Een extatische ervaring waarin de scheiding tussen individuen tijdelijk vervaagt.",
     "Een wetenschappelijke methode voor causaliteit.",
     "Een vorm van instrumentele rationaliteit.",
@@ -1117,7 +1117,7 @@ window.BES_VAK = {
     "Omdat spanningen tussen persoonlijke en gemeenschappelijke belangen geregeld moeten worden.",
     "Omdat wetten alleen ontstaan in organismen zonder bewustzijn.",
     "Omdat cultuur door bewustzijn overbodig wordt.",
-    "Omdat individuele belangen altijd gelijk zijn aan groepsbelangen."
+    "Omdat individuele belangen in de praktijk altijd gelijk blijken te zijn aan groepsbelangen."
    ],
    "a": 1,
    "u": "Sterker individueel bewustzijn brengt spanning tussen eigen belang en groepsbelang. Moraal en recht zijn systemen die die spanning regelen."
@@ -1128,8 +1128,8 @@ window.BES_VAK = {
    "o": [
     "Bewustzijn is alleen een voordeel.",
     "Bewustzijn is alleen een biologische fout.",
-    "Bewustzijn maakt cultuur, moraal en reflectie mogelijk, maar brengt ook onrust, afstand en lijden mee.",
-    "Bewustzijn heeft geen invloed op menselijk bestaan.",
+    "Bewustzijn maakt cultuur en moraal mogelijk, maar brengt ook lijden mee.",
+    "Bewustzijn heeft geen echte invloed op de cultuur, de moraal of het lijden.",
     "Bewustzijn is uitsluitend een taalverschijnsel."
    ],
    "a": 2,
@@ -1272,8 +1272,8 @@ window.BES_VAK = {
    "h": "h5",
    "q": "Wat bedoelt Dennett met het bewustzijn als een soort virtuele machine?",
    "o": [
-    "Dat bewustzijn letterlijk buiten het brein draait.",
-    "Dat een functioneel patroon op fysieke hardware kan draaien zonder dat één specifiek materiaal essentieel hoeft te zijn.",
+    "Dat bewustzijn letterlijk buiten het brein draait, zoals een programma.",
+    "Dat een functioneel patroon niet van één specifiek materiaal afhangt.",
     "Dat hersenen geen materiële basis hebben.",
     "Dat alleen digitale computers bewust kunnen zijn.",
     "Dat bewustzijn een religieuze constructie is."
@@ -1298,8 +1298,8 @@ window.BES_VAK = {
    "h": "h5",
    "q": "Wat test de Turingtest in de klassieke betekenis vooral?",
    "o": [
-    "Of een computer dezelfde neuronen heeft als een mens.",
-    "Of een machine in interactie gedrag kan vertonen dat niet van menselijk denkgedrag te onderscheiden is.",
+    "Of de onderdelen van een computer op dezelfde manier werken als menselijke neuronen.",
+    "Of het gedrag van een machine niet van dat van een mens te onderscheiden is.",
     "Of een computer bewustzijn biologisch kan produceren.",
     "Of een computer kwantumprocessen gebruikt.",
     "Of een computer emoties daadwerkelijk voelt."
@@ -1311,8 +1311,8 @@ window.BES_VAK = {
    "h": "h5",
    "q": "Wat is het centrale punt van Searles Chinese-kamerargument?",
    "o": [
-    "Correcte symboolmanipulatie is voldoende voor werkelijk begrip.",
-    "Een systeem kan regels voor symbolen correct toepassen zonder de betekenis ervan te begrijpen.",
+    "Een systeem dat symbolen correct verwerkt, begrijpt daardoor ook hun betekenis.",
+    "Een systeem kan regels voor symbolen volgen zonder iets te begrijpen.",
     "Menselijke taal is volledig aangeleerd.",
     "Computers kunnen geen syntaxis verwerken.",
     "Bewustzijn is identiek aan een Turingmachine."
@@ -1324,8 +1324,8 @@ window.BES_VAK = {
    "h": "h5",
    "q": "Welke uitspraak past het best bij Searles opvatting?",
    "o": [
-    "Hij is een klassiek dualist die lichaam en geest volledig scheidt.",
-    "Hij ziet bewustzijn als een biologisch verschijnsel van hogere orde dat niet eenvoudig tot losse microprocessen gereduceerd kan worden.",
+    "Hij is een klassiek dualist die lichaam en geest volledig van elkaar scheidt.",
+    "Hij ziet bewustzijn als een biologisch verschijnsel van hogere orde.",
     "Hij ontkent dat het lichaam een rol speelt in bewustzijn.",
     "Hij beschouwt bewustzijn als een puur softwareprobleem.",
     "Hij verdedigt dat symbolen alleen al begrip produceren."
@@ -1339,7 +1339,7 @@ window.BES_VAK = {
    "o": [
     "Ze toont dat zien één ondeelbare functie is.",
     "Ze laat zien dat verschillende aspecten van visuele verwerking van elkaar kunnen dissociëren.",
-    "Ze bewijst dat perceptie niet door hersenen wordt beïnvloed.",
+    "Ze bewijst dat wat we waarnemen niet door de hersenen maar door de ogen alleen wordt bepaald.",
     "Ze toont dat taal noodzakelijk is om licht waar te nemen.",
     "Ze is een voorbeeld van sociaal constructionisme."
    ],
@@ -1351,7 +1351,7 @@ window.BES_VAK = {
    "q": "Welke uitspraak wordt in de cursus aan Steven Pinker gekoppeld?",
    "o": [
     "Het taalvermogen is volledig het resultaat van expliciete grammatica-instructie.",
-    "Het vermogen om taal te verwerven heeft een sterke aangeboren basis en taal is een gespecialiseerde menselijke vaardigheid.",
+    "Het vermogen om taal te verwerven heeft een sterke aangeboren basis.",
     "Taal is irrelevant voor bewustzijn.",
     "Alle talen zijn door één historische groep ontworpen.",
     "Taal bestaat alleen uit imitatie van ouders."
@@ -1363,8 +1363,8 @@ window.BES_VAK = {
    "h": "h5",
    "q": "Een kind zegt “ik heb geloopt”, hoewel volwassenen die vorm niet gebruiken. Waarom is dit voorbeeld relevant?",
    "o": [
-    "Het toont dat kinderen alleen letterlijk imiteren.",
-    "Het ondersteunt het idee dat kinderen zelf grammaticale regels toepassen en over een aangeboren taalvermogen beschikken.",
+    "Het toont dat kinderen taal alleen leren door letterlijk te imiteren.",
+    "Het toont dat kinderen zelf grammaticale regels toepassen.",
     "Het bewijst dat grammatica volledig cultureel willekeurig is.",
     "Het toont dat taal zonder fouten wordt geleerd.",
     "Het is bewijs voor het Chinese-kamerargument."
@@ -1376,8 +1376,8 @@ window.BES_VAK = {
    "h": "h5",
    "q": "Wat bedoelt Penrose in de cursuscontext met zijn kritiek op een volledig computationele verklaring van bewustzijn?",
    "o": [
-    "Menselijk denken is volledig herleidbaar tot klassieke algoritmen.",
-    "Er kunnen fysische processen betrokken zijn bij bewustzijn die niet door gewone algoritmische berekening worden uitgeput.",
+    "Menselijk denken is uiteindelijk volledig herleidbaar tot klassieke algoritmen.",
+    "Bij bewustzijn kunnen fysische processen spelen die geen algoritme zijn.",
     "Bewustzijn is alleen een sociaal taalspel.",
     "Alle intelligentie is een illusie.",
     "De Turingtest bewijst dat computers bewust zijn."
@@ -1390,10 +1390,10 @@ window.BES_VAK = {
    "q": "Welke uitspraak sluit het best aan bij Penrose en Hameroff zoals in de cursus besproken?",
    "o": [
     "Bewustzijn is uitsluitend een gevolg van klassieke software.",
-    "Bewustzijn kan samenhangen met fundamentele fysische processen die niet pas met menselijke cognitie zijn ontstaan.",
+    "Bewustzijn kan samenhangen met fundamentele fysische processen.",
     "Bewustzijn is identiek aan observeerbaar gedrag.",
     "Bewustzijn bestaat alleen door cultuur.",
-    "Bewustzijn is een consensusbegrip zonder biologische basis."
+    "Bewustzijn is een consensusbegrip zonder enige biologische basis."
    ],
    "a": 1,
    "u": "Penrose en Hameroff koppelen bewustzijn aan fundamentele fysische processen, die dus niet pas met menselijke cognitie zouden zijn ontstaan."
@@ -1402,8 +1402,8 @@ window.BES_VAK = {
    "h": "h5",
    "q": "Wat is volgens de cursus een belangrijk verschil tussen associatie, causaliteit en counterfactuals bij AI?",
    "o": [
-    "Associatie zegt wat samen voorkomt, causaliteit gaat over wat iets teweegbrengt, counterfactuals vragen wat er zou gebeuren als de situatie anders was.",
-    "Associatie en causaliteit zijn identiek.",
+    "Associatie is samen voorkomen, causaliteit is teweegbrengen, counterfactuals gaan over wat had kunnen zijn.",
+    "Associatie is teweegbrengen, causaliteit is samen voorkomen, counterfactuals gaan over wat werkelijk gebeurd is.",
     "Counterfactuals zijn eenvoudiger dan correlaties.",
     "AI werkt nu uitsluitend op counterfactual niveau.",
     "Causaliteit vereist geen informatie over veranderingen."
@@ -1428,8 +1428,8 @@ window.BES_VAK = {
    "h": "h5",
    "q": "Welke uitspraak over type- en tokenmaterialisme is het meest correct in deze cursuscontext?",
    "o": [
-    "Type-materialisme vereist dat elke mentale toestand exact aan één soort fysische toestand gelijk is, token-materialisme laat meer variatie in concrete realisaties toe.",
-    "Token-materialisme ontkent elk fysiek substraat.",
+    "Type-materialisme koppelt elke mentale toestand aan één soort fysische toestand, token-materialisme niet.",
+    "Token-materialisme koppelt elke mentale toestand aan één soort fysische toestand, type-materialisme doet dat niet.",
     "Type-materialisme is hetzelfde als dualisme.",
     "Beide posities stellen dat bewustzijn niet fysiek kan zijn.",
     "Token-materialisme is hetzelfde als sociaal constructionisme."
@@ -1441,10 +1441,10 @@ window.BES_VAK = {
    "h": "h5",
    "q": "Welke uitspraak vormt de sterkste tegenstelling tussen Dennett en Searle?",
    "o": [
-    "Dennett ziet mentale functies als volledig fysisch en sterk mechanistisch verklaarbaar, Searle benadrukt dat biologische hogere-orde-eigenschappen en betekenis niet zomaar tot formele symboolmanipulatie herleid kunnen worden.",
+    "Dennett verklaart de geest mechanistisch, Searle vindt dat betekenis niet tot symboolmanipulatie te herleiden is.",
     "Beiden verdedigen klassiek dualisme.",
     "Searle ontkent het bestaan van hersenprocessen.",
-    "Dennett stelt dat alleen menselijke biologie bewustzijn kan dragen.",
+    "Dennett stelt dat alleen menselijke biologie bewustzijn kan dragen, Searle dat elke computer met de juiste regels dat kan.",
     "Beiden beschouwen de Turingtest als definitief bewijs van bewustzijn."
    ],
    "a": 0,
@@ -1574,8 +1574,8 @@ window.BES_VAK = {
    "h": "nieuw",
    "q": "Wat is een operationele definitie volgens het materiaal?",
    "o": [
-    "Een exacte omschrijving van hoe een experiment wordt uitgevoerd en hoe resultaten worden gemeten",
-    "Een bewering die de uitkomst van een studie voorspelt",
+    "Een exacte omschrijving van hoe je iets meet of uitvoert",
+    "Een bewering die de uitkomst van een studie vooraf voorspelt",
     "Een statistische analyse van de resultaten",
     "Een tijdschrift waarin studies worden gepubliceerd"
    ],
@@ -1622,8 +1622,8 @@ window.BES_VAK = {
    "h": "nieuw",
    "q": "Wat kenmerkt een dubbel-blind onderzoek volgens het materiaal?",
    "o": [
-    "Alleen de proefpersonen weten niet welke behandeling zij krijgen",
-    "Noch de onderzoekers noch de proefpersonen weten wie welke onafhankelijke variabele krijgt",
+    "Alleen de proefpersonen weten niet welke behandeling zij zelf krijgen toegediend",
+    "Onderzoekers en proefpersonen weten niet wie welke behandeling krijgt",
     "Alle deelnemers worden vooraf over de hypothese ingelicht",
     "Het onderzoek heeft geen controlegroep"
    ],
@@ -1646,8 +1646,8 @@ window.BES_VAK = {
    "h": "nieuw",
    "q": "Wat is het doel van een controleconditie in een experiment?",
    "o": [
-    "De onderzoeker laten bewijzen dat de hypothese klopt",
-    "Een situatie bieden die op alle punten identiek is aan de experimentele conditie, behalve de speciale behandeling",
+    "De onderzoeker laten bewijzen dat de hypothese klopt, wat de data ook tonen",
+    "Een situatie bieden die gelijk is, op de speciale behandeling na",
     "De sterkste behandeling toedienen",
     "Weggelaten worden bij de analyse"
    ],
@@ -1670,8 +1670,8 @@ window.BES_VAK = {
    "h": "nieuw",
    "q": "Wat is het belangrijkste verschil tussen het structuralisme van Wundt en het functionalisme van James?",
    "o": [
-    "Wundt bestudeerde gedrag, James bestudeerde bewustzijn",
-    "Wundt zocht naar de basiselementen van bewuste ervaring, James zocht naar de adaptieve functie van mentale processen",
+    "Wundt bestudeerde de functie van gedrag, James de basiselementen van bewustzijn",
+    "Wundt zocht de basiselementen van bewustzijn, James de functie ervan",
     "Wundt gebruikte experimenten, James gebruikte enkel observatie",
     "Wundt en James verschilden niet fundamenteel"
    ],
@@ -1683,9 +1683,9 @@ window.BES_VAK = {
    "q": "Hoe verschilt het onbewuste in het hedendaagse cognitieve model van Freuds visie?",
    "o": [
     "Beide visies zijn identiek",
-    "Freud zag het onbewuste als gevuld met verdrongen, vaak bedreigende verlangens; het cognitieve model ziet vooral efficiënte, automatische informatieverwerking",
+    "Freud zag verdrongen verlangens, het cognitieve model ziet automatische verwerking",
     "Het cognitieve model ontkent het bestaan van onbewuste processen volledig",
-    "Freud zag het onbewuste als louter automatische motoriek"
+    "Freud zag louter automatische motoriek, het cognitieve model ziet verdrongen verlangens"
    ],
    "a": 1,
    "u": "Het cognitieve perspectief erkent bewuste en onbewuste niveaus, maar ziet het onbewuste functioneler dan Freuds verdringingsmodel."
@@ -2349,7 +2349,6 @@ window.BES_VAK = {
   "h2": 2,
   "h3": 2,
   "h4": 2,
-  "h5": 1,
-  "nieuw": 1
+  "h5": 1
  }
 };

@@ -387,3 +387,15 @@ html.is-examen .thema-knop.is-los { display: none; }
   .oefenscherm .vak-volgende > .knop { flex: 1 1 auto; justify-content: center; min-height: 52px; }
   .oefenscherm .vak-volgende .vraag-melden { flex: 0 0 auto; }
 }
+
+/* Telefoon: Start blijft onderaan in beeld terwijl je hoofdstukken kiest. De negatieve marge zorgt dat de balk geen lege plek achterlaat. */
+.start-balk { display: none; }
+@media (max-width: 767px) {
+  .start-balk { position: sticky; bottom: 0; z-index: 5; display: flex; align-items: center; justify-content: space-between; gap: 16px; height: calc(96px + env(safe-area-inset-bottom)); margin-top: calc(-96px - env(safe-area-inset-bottom)); padding: 28px 0 calc(16px + env(safe-area-inset-bottom)); background: linear-gradient(180deg, color-mix(in srgb, var(--bg) 0%, transparent), var(--bg) 32%); transition: opacity 200ms var(--ease); }
+  .start-balk.is-weg { opacity: 0; pointer-events: none; }
+  .start-balk-tekst { min-width: 0; color: var(--ink); font-size: .9375rem; font-weight: 600; line-height: 1.4; }
+  .vak-pagina .start-balk .knop { flex: 0 0 auto; width: auto; min-width: 148px; min-height: 52px; margin: 0; justify-content: center; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .start-balk { transition: none; }
+}

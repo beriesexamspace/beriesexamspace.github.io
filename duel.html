@@ -41,7 +41,7 @@
   <script src="assets/auth.js?v=101" defer></script>
   <script src="assets/plan.js?v=90" defer></script>
   <script src="assets/activiteit.js?v=90" defer></script>
-  <script src="assets/vakken.js?v=100"></script>
+  <script src="assets/vakken.js?v=101"></script>
   <script src="assets/duel-kamer.js?v=8" defer></script>
   <!-- duel-start.js: de lijst met hoofdstukken en aantal voor Aanpassen in de wachtkamer (zelfde als op de vakpagina). -->
   <script src="assets/duel-start.js?v=11" defer></script>
@@ -338,7 +338,7 @@
         if (!bekend || !/^[a-z0-9]+(-[a-z0-9]+)*$/.test(vak)) return;
         vakGeladen = vak;
         const script = document.createElement('script');
-        script.src = 'vak/' + vak + '/data.js?v=90';
+        script.src = 'vak/' + vak + '/data.js?v=93';
         script.async = true;
         // De wachtkamer toont Aanpassen pas als de vragen er zijn.
         script.onload = () => document.dispatchEvent(new CustomEvent('bes:vak-geladen', { detail: { vak } }));

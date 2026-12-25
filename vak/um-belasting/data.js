@@ -468,6 +468,102 @@ window.BES_VAK = {
    ],
    "a": 3,
    "u": "Bezwaar wordt gemaakt bij het bestuursorgaan dat het besluit nam, hier de inspecteur. Pas na de uitspraak op bezwaar kan de belastingplichtige in beroep bij de rechtbank."
+  },
+  {
+   "h": "h1",
+   "q": "Over wie heft de inkomstenbelasting volgens art. 1.1 Wet IB 2001?",
+   "o": [
+    "Over natuurlijke personen",
+    "Over besloten vennootschappen",
+    "Over alle ondernemingen, ook BV's",
+    "Over iedereen met een Nederlands paspoort"
+   ],
+   "a": 0,
+   "u": "De inkomstenbelasting geldt voor natuurlijke personen. Een BV betaalt vennootschapsbelasting. Je nationaliteit bepaalt de belastingplicht hier niet."
+  },
+  {
+   "h": "h2",
+   "q": "Wanneer komt een heffingskorting aan bod bij het berekenen van de belasting?",
+   "o": [
+    "Vóór het inkomen in box 1 wordt vastgesteld",
+    "Tegelijk met de persoonsgebonden aftrek",
+    "Pas nadat de verschuldigde belasting is berekend",
+    "Alleen bij een aanmerkelijk belang"
+   ],
+   "a": 2,
+   "u": "Een heffingskorting gaat van de verschuldigde belasting af. De persoonsgebonden aftrek gaat eerder al van het inkomen af."
+  },
+  {
+   "h": "h4",
+   "q": "Een werkgever betaalt zelf de pensioenpremie voor een werknemer. Hoe wordt dat voor de loonbelasting behandeld?",
+   "o": [
+    "Als loon, want het is een voordeel uit de dienstbetrekking",
+    "Het is geen loon",
+    "Als loon, maar slechts voor de helft",
+    "Als winst uit onderneming"
+   ],
+   "a": 1,
+   "u": "Premie die de werkgever betaalt, is volgens art. 11 lid 1 sub c Wet LB geen loon. Premie die de werknemer zelf betaalt, is aftrekbaar."
+  },
+  {
+   "h": "h5",
+   "q": "Een ondernemer koopt een machine van 9.000 euro, gebruikt die 4 jaar en verwacht een restwaarde van 1.000 euro. Hoeveel schrijft hij per vol jaar af?",
+   "o": [
+    "2.250 euro",
+    "2.500 euro",
+    "9.000 euro",
+    "2.000 euro"
+   ],
+   "a": 3,
+   "u": "De jaarlijkse afschrijving is (aanschaf min restwaarde) gedeeld door de levensduur: (9.000 min 1.000) / 4 = 2.000 euro."
+  },
+  {
+   "h": "h5",
+   "q": "Een winkelier koopt voor 8.000 euro voorraad in en heeft aan het einde van het jaar nog voor 3.000 euro over. Hoeveel kosten neemt hij dat jaar?",
+   "o": [
+    "5.000 euro",
+    "8.000 euro",
+    "3.000 euro",
+    "11.000 euro"
+   ],
+   "a": 0,
+   "u": "Alleen het verkochte deel van de voorraad telt als kosten: 8.000 min 3.000 = 5.000 euro."
+  },
+  {
+   "h": "h6",
+   "q": "Welke vier elementen heeft een schenking volgens de samenvatting?",
+   "o": [
+    "Aanbod, aanvaarding, betaling en levering",
+    "Verarming, verrijking, bevoordelingsbewustheid en bevoordelingswil",
+    "Vrijstelling, tarief, aangifte en aanslag",
+    "Verarming, verrijking, een notaris en een akte"
+   ],
+   "a": 1,
+   "u": "Alle vier zijn nodig. Bij een bedrag dat per ongeluk is overgemaakt, ontbreekt de wil om te bevoordelen en is er dus geen schenking."
+  },
+  {
+   "h": "h7",
+   "q": "Voor welk soort belasting gebruikt de inspecteur een navorderingsaanslag?",
+   "o": [
+    "Voor aangiftebelastingen, zoals omzetbelasting",
+    "Voor alle belastingen",
+    "Voor aanslagbelastingen, zoals inkomstenbelasting",
+    "Alleen voor loonbelasting"
+   ],
+   "a": 2,
+   "u": "Navordering (art. 16 AWR) hoort bij aanslagbelastingen. Bij aangiftebelastingen, zoals omzetbelasting en loonbelasting, volgt een naheffingsaanslag (art. 20 AWR)."
+  },
+  {
+   "h": "h7",
+   "q": "Op grond van welke bepaling mag de inspecteur een belastingplichtige om inlichtingen vragen?",
+   "o": [
+    "Art. 16 AWR",
+    "Art. 20 AWR",
+    "Art. 67c AWR",
+    "Art. 47 AWR"
+   ],
+   "a": 3,
+   "u": "Art. 47 AWR geeft de inspecteur het recht om inlichtingen te vragen, bijvoorbeeld met een vragenbrief. Art. 16 gaat over navordering, art. 20 over naheffing en art. 67c over een verzuimboete."
   }
  ],
  "hacks": [

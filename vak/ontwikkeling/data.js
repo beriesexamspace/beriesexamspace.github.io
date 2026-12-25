@@ -36,10 +36,6 @@ window.BES_VAK = {
   {
    "id": "h8",
    "naam": "Volwassenheid & ouder worden"
-  },
-  {
-   "id": "nieuw",
-   "naam": "Nieuw materiaal: Ontwikkelingspsychologie"
   }
  ],
  "vragen": [
@@ -1052,7 +1048,7 @@ window.BES_VAK = {
    "u": "De samenvatting noemt bij succesvol ouder worden drie benaderingen: disengagement (terugtrekken), activity (selectieve optimalisatie) en continuiteit. Disengagement = zich geleidelijk terugtrekken uit sociale rollen en activiteiten."
   },
   {
-   "h": "nieuw",
+   "h": "h1",
    "q": "Hoe komt ontwikkeling volgens de ontwikkelingspsychologie tot stand?",
    "o": [
     "Als een proces van groei en verandering dat wordt aangestuurd door de interactie tussen erfelijkheid en omgeving",
@@ -1064,7 +1060,7 @@ window.BES_VAK = {
    "u": "Ontwikkeling wordt altijd aangestuurd door de interactie tussen erfelijkheid en omgeving, nooit door een van beide alleen."
   },
   {
-   "h": "nieuw",
+   "h": "h1",
    "q": "Met welk soort onderzoek bij eeneiige tweelingen onderscheidt men aangeboren en aangeleerde eigenschappen?",
    "o": [
     "Tweelingonderzoek",
@@ -1076,7 +1072,7 @@ window.BES_VAK = {
    "u": "Tweelingonderzoek vergelijkt vooral eeneiige tweelingen om de genetische basis van eigenschappen te onderzoeken."
   },
   {
-   "h": "nieuw",
+   "h": "h1",
    "q": "Hoe noemt men een verwachting die uitkomt omdat ze het gedrag van mensen zelf stuurt, bijvoorbeeld wanneer een kind van wie men verwacht dat het niets zal leren daardoor ook weinig leert?",
    "o": [
     "Self-fulfilling prophecy",
@@ -1088,7 +1084,7 @@ window.BES_VAK = {
    "u": "Een verwachting die uitkomt omdat ze het gedrag stuurt, noemt men een self-fulfilling prophecy."
   },
   {
-   "h": "nieuw",
+   "h": "h3",
    "q": "Hoe lang duurt de embryonale periode van de prenatale ontwikkeling?",
    "o": [
     "De eerste acht weken na de conceptie",
@@ -1100,7 +1096,7 @@ window.BES_VAK = {
    "u": "De embryonale periode loopt van de innesteling tot ongeveer de achtste week na de conceptie."
   },
   {
-   "h": "nieuw",
+   "h": "h3",
    "q": "Hoe noemt men giftige stoffen die schade kunnen toebrengen aan het zich ontwikkelende organisme?",
    "o": [
     "Teratogenen",
@@ -1112,7 +1108,7 @@ window.BES_VAK = {
    "u": "Teratogenen zijn giftige substanties die schade toebrengen aan het ongeboren kind, zoals drugs en nicotine."
   },
   {
-   "h": "nieuw",
+   "h": "h4",
    "q": "In Harlows experimenten met babyaapjes bleek welke factor het belangrijkst voor hechting?",
    "o": [
     "Lichamelijk contact en steun",
@@ -1124,7 +1120,7 @@ window.BES_VAK = {
    "u": "Harlow toonde dat contactcomfort, oftewel fysieke steun en aanraking, belangrijker is dan enkel de voedselbron."
   },
   {
-   "h": "nieuw",
+   "h": "h4",
    "q": "Welk hechtingspatroon beschrijft kinderen die gaan huilen van angst en woede bij het vertrek van de moeder, en bij terugkeer contact zoeken maar moeilijk te troosten zijn?",
    "o": [
     "Angstige-ambivalente hechting",
@@ -1136,7 +1132,7 @@ window.BES_VAK = {
    "u": "Bij de angstige-ambivalente hechting zoeken kinderen wel contact na terugkeer, maar zijn ze boos en moeilijk te troosten."
   },
   {
-   "h": "nieuw",
+   "h": "h4",
    "q": "Welke hechtingsstijl komt bij de meerderheid van de kinderen voor?",
    "o": [
     "Veilige hechting",
@@ -1148,7 +1144,7 @@ window.BES_VAK = {
    "u": "Veilige hechting komt het vaakst voor: het kind vertrouwt erop dat de hechtingsfiguur terugkeert en gebruikt die als veilige basis."
   },
   {
-   "h": "nieuw",
+   "h": "h4",
    "q": "Wat is imprinting?",
    "o": [
     "Het hechten van jonge dieren aan het eerste bewegende ding dat ze tegenkomen, vooral bij vogels",
@@ -1160,7 +1156,7 @@ window.BES_VAK = {
    "u": "Imprinting, zoals Lorenz beschreef, komt vooral bij vogels voor en is bij mensen veel minder duidelijk aanwezig."
   },
   {
-   "h": "nieuw",
+   "h": "h4",
    "q": "Welk aangeboren systeem voor taalverwerving stelde Chomsky voor?",
    "o": [
     "Het taalverwervingssysteem (LAD)",
@@ -1172,7 +1168,7 @@ window.BES_VAK = {
    "u": "Chomsky stelde een aangeboren taalverwervingssysteem (language acquisition device) voor, met een programma voor elementaire grammaticale regels."
   },
   {
-   "h": "nieuw",
+   "h": "h4",
    "q": "Welk hersengebied is verantwoordelijk voor de spraakproductie?",
    "o": [
     "Het gebied van Broca",
@@ -1184,7 +1180,7 @@ window.BES_VAK = {
    "u": "Het gebied van Broca is verantwoordelijk voor de spraakproductie, het gebied van Wernicke voor het taalbegrip."
   },
   {
-   "h": "nieuw",
+   "h": "h2",
    "q": "Welke twee dynamische processen zijn volgens Piaget verantwoordelijk voor cognitieve groei?",
    "o": [
     "Assimilatie en accommodatie",
@@ -1196,7 +1192,7 @@ window.BES_VAK = {
    "u": "Piaget beschreef assimilatie (nieuwe informatie in bestaande schema's passen) en accommodatie (schema's aanpassen)."
   },
   {
-   "h": "nieuw",
+   "h": "h5",
    "q": "Welk stadium van Piaget beschrijft egocentrisme, animistisch denken, centratie en onomkeerbaarheid?",
    "o": [
     "Het pre-operationele stadium",
@@ -1208,7 +1204,7 @@ window.BES_VAK = {
    "u": "Het pre-operationele stadium (ongeveer 2 tot 7 jaar) kenmerkt zich door egocentrisme, animisme, centratie en onomkeerbaarheid."
   },
   {
-   "h": "nieuw",
+   "h": "h6",
    "q": "Welk kenmerk hoort bij het concreet-operationele stadium (ongeveer 7 tot 11 jaar)?",
    "o": [
     "Het besef dat een hoeveelheid gelijk blijft als de vorm verandert (conservatie)",
@@ -1220,7 +1216,7 @@ window.BES_VAK = {
    "u": "In het concreet-operationele stadium (ongeveer 7 tot 11 jaar) begrijpt het kind conservatie, maar abstract denken komt pas later."
   },
   {
-   "h": "nieuw",
+   "h": "h2",
    "q": "Hoe noemt men de leerstrategie waarbij ouders of leerkrachten hulp bieden die net boven het huidige niveau van het kind ligt?",
    "o": [
     "Scaffolding",
@@ -1232,7 +1228,7 @@ window.BES_VAK = {
    "u": "Scaffolding is tijdelijke ondersteuning die aansluit bij de zone van naaste ontwikkeling, net boven het huidige niveau van het kind."
   },
   {
-   "h": "nieuw",
+   "h": "h5",
    "q": "Welke opvoedingsstijl hoort volgens Baumrind bij kinderen die het meest onafhankelijk, nieuwsgierig en zelfbewust zijn?",
    "o": [
     "De autoritatieve of gezaghebbende ouders",
@@ -1244,7 +1240,7 @@ window.BES_VAK = {
    "u": "Gezaghebbende ouders combineren hoge aanvaarding en betrokkenheid met controle en uitleg; hun kinderen zijn meestal onafhankelijk en zelfbewust."
   },
   {
-   "h": "nieuw",
+   "h": "h7",
    "q": "Welk stadium van Kohlbergs morele ontwikkeling kenmerkt zich door het 'goed kind'-denken, waarbij goedkeuring door anderen het centrale motief is?",
    "o": [
     "Conventionele moraal, stadium 3",
@@ -1256,7 +1252,7 @@ window.BES_VAK = {
    "u": "In stadium 3, de 'goed kind'-oriëntatie, is goedkeuring door anderen het centrale motief."
   },
   {
-   "h": "nieuw",
+   "h": "h7",
    "q": "Hoe noemt men het proces waarbij een adolescent verschillende rollen uitprobeert om een samenhangend zelf te vinden?",
    "o": [
     "Het oplossen van de identiteitscrisis",
@@ -1268,7 +1264,7 @@ window.BES_VAK = {
    "u": "Adolescenten experimenteren met rollen om te ontdekken wie zij werkelijk zijn en zo een samenhangend zelf te ontwikkelen."
   },
   {
-   "h": "nieuw",
+   "h": "h5",
    "q": "Een kind van 4 jaar ziet hoe water uit een breed glas wordt overgegoten in een hoog, smal glas. Het kind beweert dat er nu meer water in zit. Welk Piagetiaans concept ontbreekt nog?",
    "o": [
     "Objectpermanentie",
@@ -1280,7 +1276,7 @@ window.BES_VAK = {
    "u": "Het kind richt zich op één dimensie tegelijk (centratie) en kan de hoogte en breedte niet mentaal compenseren. Dit is typisch voor het preoperationele stadium, van 2 tot 7 jaar."
   },
   {
-   "h": "nieuw",
+   "h": "h8",
    "q": "Volgens Erikson heeft een 25-jarige die moeite heeft zich emotioneel aan een partner te binden, waarschijnlijk een onopgeloste crisis van:",
    "o": [
     "Identiteit versus rolverwarring",
@@ -1292,7 +1288,7 @@ window.BES_VAK = {
    "u": "Het stadium intimiteit versus isolement draait om het aangaan van diepe, intieme relaties in de vroege volwassenheid."
   },
   {
-   "h": "nieuw",
+   "h": "h4",
    "q": "Een kind dat veilig gehecht is aan zijn moeder, zoals gemeten met de Strange Situation van Ainsworth, zal typisch:",
    "o": [
     "Niet geraakt worden door de scheiding en geen contact zoeken bij terugkomst",
@@ -1304,7 +1300,7 @@ window.BES_VAK = {
    "u": "Veilige hechting kenmerkt zich door vertrouwen: het kind verkent de omgeving omdat het weet dat de ouder als veilige basis terugkeert."
   },
   {
-   "h": "nieuw",
+   "h": "h4",
    "q": "Het Harlow-experiment met babyaapjes en surrogaatmoeders, een moeder van draad met voeding en een moeder van zachte stof zonder voeding, toonde vooral aan dat:",
    "o": [
     "Voeding de belangrijkste factor is in hechting",
@@ -1324,8 +1320,7 @@ window.BES_VAK = {
   "h5": 1,
   "h6": 2,
   "h7": 2,
-  "h8": 1,
-  "nieuw": 1
+  "h8": 1
  },
  "hacks": [
   {

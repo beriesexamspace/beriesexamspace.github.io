@@ -56,7 +56,7 @@ window.BES_VAK = {
     "De manier waarop een cultuur probeert te begrijpen wie ze is door naar haar verleden te kijken",
     "De exacte optelsom van alle feiten die in het verleden gebeurd zijn",
     "Een neutrale lijst van alle bronnen die over het verleden bestaan",
-    "Een verhaal met helden en schurken dat vooral door de elite wordt geschreven"
+    "Een verhaal met helden en schurken dat vooral door de elite wordt geschreven om haar eigen macht te rechtvaardigen"
    ],
    "a": 0,
    "u": "Huizinga beschouwt geschiedenis als een geestelijke vorm van cultuur. Een cultuur kijkt naar haar verleden om te begrijpen wie ze is."
@@ -77,7 +77,7 @@ window.BES_VAK = {
    "h": "h1",
    "q": "Waarom is geschiedschrijving geen neutrale weergave van de waarheid?",
    "o": [
-    "Omdat historici alleen feiten noteren die al vaststaan en niets weglaten",
+    "Omdat historici alleen feiten noteren die al vaststaan en alle andere bronnen bewust weglaten",
     "Omdat het verleden zelf nooit echt heeft plaatsgevonden",
     "Omdat ze altijd berust op een selectie en interpretatie van bronnen, keuzes en taal",
     "Omdat alleen de elite toegang heeft tot alle bronnen en documenten"
@@ -91,7 +91,7 @@ window.BES_VAK = {
    "o": [
     "Geschiedenis moet altijd een politieke of maatschappelijke les opleveren",
     "Geschiedenis is een verhaal en er is geen juiste versie van het verleden",
-    "Geschiedenis is een antropologische wetenschap die vooral de mens helpt begrijpen",
+    "Geschiedenis is een antropologische wetenschap die vooral moet helpen om de mens van vandaag te begrijpen",
     "Geschiedenis moet het verleden zo objectief mogelijk reconstrueren, zoals het werkelijk geweest is"
    ],
    "a": 3,
@@ -113,8 +113,8 @@ window.BES_VAK = {
    "h": "h1",
    "q": "Waarom kan geschiedschrijving niet zomaar alles zijn, ook al zeggen postmoderne denkers dat alles een verhaal is?",
    "o": [
-    "Omdat elk verhaal over het verleden dezelfde macht en invloed heeft",
-    "Omdat geschiedschrijving vaak als machtsmiddel wordt gebruikt en niet alle verhalen evenveel invloed hebben",
+    "Omdat elk verhaal over het verleden even waar is en dus ook evenveel macht en invloed moet krijgen",
+    "Omdat geschiedschrijving een machtsmiddel kan zijn en niet elk verhaal evenveel invloed heeft",
     "Omdat historici alleen feiten gebruiken die door iedereen erkend worden",
     "Omdat overheden het verleden nooit gebruiken voor propaganda"
    ],
@@ -149,9 +149,9 @@ window.BES_VAK = {
    "h": "h1",
    "q": "Hoe werkt het falsificatieprincipe van Karl Popper?",
    "o": [
-    "Een hypothese blijft voorlopig staan zolang niemand ze weerlegt, en je zoekt actief naar tegenbewijs",
+    "Een hypothese blijft staan zolang niemand ze weerlegt, en je zoekt naar tegenbewijs",
     "Een hypothese is bewezen zodra er bronnen zijn die haar bevestigen",
-    "Een hypothese wordt pas geldig als historici het er unaniem over eens zijn",
+    "Een hypothese wordt pas geldig als historici het er na onderzoek unaniem over eens zijn",
     "Een hypothese moet altijd met drie onafhankelijke bronnen worden bewezen"
    ],
    "a": 0,
@@ -161,8 +161,8 @@ window.BES_VAK = {
    "h": "h1",
    "q": "Waar werkt een historicus mee?",
    "o": [
-    "Met de feiten zelf, die al vaststaan en niet geïnterpreteerd hoeven te worden",
-    "Met sporen van het verleden zoals brieven, documenten en voorwerpen, die eerst geïnterpreteerd moeten worden",
+    "Met de feiten zelf, die al vaststaan en die een historicus niet meer hoeft te interpreteren",
+    "Met sporen van het verleden, zoals brieven en voorwerpen, die je moet interpreteren",
     "Met enkel officiële wetten, omdat die alle feiten al bevatten",
     "Met interviews van mensen uit het verleden, zoals die vandaag gegeven worden"
    ],
@@ -234,9 +234,9 @@ window.BES_VAK = {
    "q": "Waarom daalde het aantal kruimeldiefstallen in de 18e eeuw sterk?",
    "o": [
     "De politie stopte met het registreren van kleine diefstallen",
-    "Kleine diefstallen werden door de wet niet meer strafbaar gesteld",
+    "Kleine diefstallen werden door een nieuwe wet niet langer strafbaar gesteld",
     "De bevolking meldde kleine diefstallen niet meer uit schaamte",
-    "Magistraten weigerden deze zaken te vervolgen wegens de hoge kosten van de procedures"
+    "Magistraten vervolgden ze niet meer omdat de procedures te duur waren"
    ],
    "a": 3,
    "u": "In de 18e eeuw weigerden magistraten kleine diefstallen te vervolgen vanwege de hoge kosten van de procedures. Daardoor daalde het aantal kruimeldiefstallen enorm."
@@ -318,7 +318,7 @@ window.BES_VAK = {
    "q": "Waarom bestudeert Bosworth een historische vrouwengevangenis in Parijs?",
    "o": [
     "Om aan te tonen dat gevangenissen pas in de 19e eeuw ontstonden",
-    "Om te bewijzen dat vrouwen minder vaak gevangen worden gezet dan mannen",
+    "Om te bewijzen dat vrouwen doorheen de hele geschiedenis minder vaak gevangen zijn gezet dan mannen",
     "Om te begrijpen waarom we vandaag de dag zo veel mensen opsluiten (mass incarceration)",
     "Om de werking van het panopticon in Parijs te beschrijven"
    ],
@@ -354,7 +354,7 @@ window.BES_VAK = {
    "q": "Wat is volgens Bosworth de centrale moeilijkheid bij historisch-criminologisch onderzoek?",
    "o": [
     "De bronnen zijn volledig en makkelijk te lezen",
-    "De bronnen zijn onvolledig en fragmentarisch, zodat het verleden uit losse stukjes moet worden samengesteld",
+    "De bronnen zijn onvolledig en fragmentarisch",
     "Er zijn te veel bronnen die allemaal dezelfde informatie geven",
     "Onderzoekers krijgen geen toegang tot formele documenten"
    ],
@@ -365,9 +365,9 @@ window.BES_VAK = {
    "h": "h3",
    "q": "Waarom is historisch-criminologisch onderzoek volgens de bron nooit volledig objectief?",
    "o": [
-    "Omdat onderzoekers altijd met dezelfde bronnen werken",
+    "Omdat onderzoekers altijd met dezelfde bronnen werken en elkaar overschrijven",
     "Omdat de wet dat verbiedt",
-    "Omdat de onderzoeker selecties maakt en altijd vanuit bepaalde ideeën of overtuigingen (ideologie) vertrekt",
+    "Omdat de onderzoeker selecteert en vanuit bepaalde overtuigingen vertrekt",
     "Omdat het positivisme altijd gelijk heeft in de criminologie"
    ],
    "a": 2,
@@ -389,9 +389,9 @@ window.BES_VAK = {
    "h": "h3",
    "q": "Waartussen wordt herstelrecht volgens de bron gepresenteerd als een derde weg?",
    "o": [
-    "Tussen retributie (vergelding) en rehabilitatie (daders verbeteren of heropvoeden)",
+    "Tussen retributie (vergelding) en rehabilitatie (heropvoeding)",
     "Tussen de politie en de rechter",
-    "Tussen strafrecht en civiel recht",
+    "Tussen strafrecht (de overheid straft) en civiel recht (burgers onderling)",
     "Tussen boete en gevangenisstraf"
    ],
    "a": 0,
@@ -415,8 +415,8 @@ window.BES_VAK = {
    "o": [
     "Omdat er geen rechters meer bestaan",
     "Omdat mensen nu geen conflicten meer hebben",
-    "Omdat informele banden losser zijn geworden en de gemeenschap minder bepaalt voor iemands imago of dagelijks leven",
-    "Omdat de politie nu alle conflicten zelf oplost"
+    "Omdat de gemeenschap minder bepaalt voor iemands imago en dagelijks leven",
+    "Omdat de politie in de moderne samenleving alle conflicten zelf wil oplossen"
    ],
    "a": 2,
    "u": "Informele banden tussen mensen zijn veel losser geworden. De gemeenschap bepaalt minder over je imago of dagelijks leven, dus de informele aanpak werkt minder krachtig."
@@ -427,8 +427,8 @@ window.BES_VAK = {
    "o": [
     "Omdat de wet aangifte verbiedt",
     "Omdat er geen politie meer beschikbaar is",
-    "Omdat slachtoffers altijd kiezen voor een publieke straf",
-    "Omdat mensen conflicten liever snel en discreet zelf oplossen en weinig vertrouwen hebben in officiële instanties"
+    "Omdat slachtoffers altijd kiezen voor een publieke straf van de dader",
+    "Omdat mensen conflicten liever snel en discreet zelf oplossen"
    ],
    "a": 3,
    "u": "Informele conflictoplossing verklaart waarom veel misdrijven niet worden gemeld. Mensen willen het probleem snel en discreet oplossen, hebben weinig vertrouwen in officiële instanties en willen geen publieke schande."
@@ -474,9 +474,9 @@ window.BES_VAK = {
    "q": "Wat was het doel van de godsvrede?",
    "o": [
     "Het afschaffen van alle lokale rechtbanken ten gunste van de paus",
-    "Het invoeren van een uniform koninklijk strafrecht voor het hele rijk",
+    "Het invoeren van één uniform koninklijk strafrecht voor het hele rijk",
     "Het toestaan van wraak tussen families als laatste middel",
-    "Conflicten beheersbaar houden door ze vreedzaam en ordelijk via rechtbanken op te lossen"
+    "Conflicten vreedzaam en ordelijk via rechtbanken laten oplossen"
    ],
    "a": 3,
    "u": "De Kerk wilde conflicten beheersbaar houden. Alle gelovigen moesten conflicten vreedzaam en ordelijk oplossen, via rechtbanken en niet met geweld. Lokale heren mochten hun eigen rechtbanken opzetten, zolang er vrede werd nagestreefd."
@@ -497,7 +497,7 @@ window.BES_VAK = {
    "h": "h4",
    "q": "Wat is het belangrijkste kenmerk van het inquisitoir strafproces?",
    "o": [
-    "De partijen pleiten hun zaak zelf open voor de rechter",
+    "De partijen pleiten hun zaak zelf in het openbaar en de rechter treedt enkel op na een klacht",
     "De overheid vervolgt strafbare feiten ook zonder klacht van een slachtoffer",
     "Verzoening tussen dader en slachtoffer is het hoofddoel",
     "Het slachtoffer bepaalt zelf welke straf de dader krijgt"
@@ -559,8 +559,8 @@ window.BES_VAK = {
    "o": [
     "De politie werd onder het gezag van de Kerk geplaatst",
     "De stadswacht werd opgeheven en vervangen door het leger",
-    "Politie en justitie werden gescheiden, en er kwam een luitenant van politie als eerste hoofd van de politie in Parijs",
-    "Politiecommissarissen bleven onbetaalde adellijke vrijwilligers"
+    "Er kwam een luitenant van politie, en politie en justitie werden gescheiden",
+    "Politiecommissarissen werden vervangen door onbetaalde adellijke vrijwilligers"
    ],
    "a": 2,
    "u": "Lodewijk XIV stelde een luitenant van politie aan, het eerste hoofd van de politie in Parijs. Dat was het begin van een scheiding tussen politie, die opspoort en de orde handhaaft, en justitie, die vervolgt en bestraft."
@@ -581,7 +581,7 @@ window.BES_VAK = {
    "h": "h4",
    "q": "Wat is de kritiek op de civilisatiehypothese, de stelling 'van geweld naar diefstal'?",
    "o": [
-    "Geweld verdween niet maar veranderde van vorm, en er is geen bewijs voor een duidelijke algemene verschuiving",
+    "Geweld verdween niet maar veranderde van vorm",
     "Geweld verdween volledig, en diefstal kwam pas na 1800 voor",
     "Moord nam in heel Europa sterk toe, terwijl diefstal afnam",
     "Diefstal was een nieuw fenomeen zonder voorlopers in de middeleeuwen"
@@ -593,7 +593,7 @@ window.BES_VAK = {
    "h": "h4",
    "q": "Welke functies combineerde het Rasphuis in Amsterdam (1596)?",
    "o": [
-    "Enkel een militaire kazerne voor de provinciale troepen",
+    "Een militaire kazerne, een wapenopslag voor de provinciale troepen en een hospitaal voor zieke soldaten",
     "Een strafgevangenis, opvang voor bedelaars en een inrichting voor krankzinnigen",
     "Enkel een school voor jonge ambachtslieden",
     "Enkel een hospitaal voor zieke soldaten"
@@ -642,9 +642,9 @@ window.BES_VAK = {
    "q": "Wat schreef Cesare Beccaria in Dei delitti e delle pene (1764) over de doodstraf?",
    "o": [
     "Dat ze onmisbaar is om ernstige misdrijven zoals moord te bestraffen",
-    "Dat ze niet rechtvaardig is, geen nut heeft als afschrikmiddel en vervangen kan worden",
+    "Dat ze niet rechtvaardig is en niet afschrikt",
     "Dat ze alleen voor adel en geestelijken mag gelden",
-    "Dat ze in het openbaar moet gebeuren om de bevolking af te schrikken"
+    "Dat ze in het openbaar moet gebeuren om af te schrikken"
    ],
    "a": 1,
    "u": "Beccaria vond de doodstraf niet rechtvaardig en zonder afschrikkend nut. Volgens hem kon ze beter vervangen worden door andere straffen."
@@ -702,7 +702,7 @@ window.BES_VAK = {
    "q": "Welke straffen werden volgens het Franse Strafwetboek van 1791 afgeschaft?",
    "o": [
     "Alle straffen, ook de geldboetes en de gevangenissen",
-    "Enkel de openbare processen en de juryrechtspraak",
+    "De openbare processen en de juryrechtspraak, behalve bij politieke misdrijven zoals verraad",
     "De lijf- en doodstraffen, behalve bij ernstige misdrijven zoals moord of verraad",
     "De proportionaliteit en het legaliteitsbeginsel"
    ],
@@ -764,7 +764,7 @@ window.BES_VAK = {
     "Een strijd om het vrouwenkiesrecht in de grote Europese steden",
     "Een wet die stakingen in alle Europese landen verbood",
     "Een nieuw strafrecht dat alleen gericht was op jeugdige daders",
-    "Groeiende armoede, ongelijkheid en sociale spanningen door industrialisering en een verslechterde landbouweconomie"
+    "Armoede en sociale spanningen door de industrialisering"
    ],
    "a": 3,
    "u": "De sociale kwestie betekent de groeiende armoede, ongelijkheid en sociale spanningen door industrialisering en de verslechterde landbouweconomie. De arbeidersbeweging organiseerde zich daarna met onlusten en stakingen."
@@ -775,7 +775,7 @@ window.BES_VAK = {
    "o": [
     "Ze werd voor het eerst gedefinieerd als maatschappelijk probleem dat een afzonderlijke aanpak vereist",
     "Ze werd voor het eerst vooral door de kerk aangepakt",
-    "Ze werd voor het eerst gelijkgesteld met een ziekte in de wet",
+    "Ze werd voor het eerst in de wet gelijkgesteld met een ziekte die een medische behandeling door een arts vereist",
     "Ze werd voor het eerst alleen in de grote steden bestreden"
    ],
    "a": 0,
@@ -845,7 +845,7 @@ window.BES_VAK = {
    "h": "h6",
    "q": "Wat hield vendetta in?",
    "o": [
-    "Een wettelijke procedure voor schadevergoeding tussen buren",
+    "Een wettelijke procedure voor schadevergoeding tussen families, waarbij een rechter het bedrag bepaalt",
     "Een mafia-organisatie die in de steden opereerde",
     "Bloedwraak tussen families, waarbij conflicten niet via de wet worden opgelost",
     "Een vorm van stroperij in de bossen"
@@ -859,8 +859,8 @@ window.BES_VAK = {
    "o": [
     "Ze stalen vee van grootgrondbezitters zonder reden",
     "Ze weigerden belasting te betalen aan de staat",
-    "Ze vormden bendes die in de steden overvallen pleegden",
-    "Ze verloren toegang tot bossen en gronden, en hout sprokkelen, jagen of vruchten plukken werd als diefstal beschouwd"
+    "Ze vormden bendes die in de steden en langs de wegen overvallen pleegden",
+    "Sprokkelen, jagen of vruchten plukken in het bos gold voortaan als diefstal"
    ],
    "a": 3,
    "u": "Veel arme boeren verloren hun toegang tot bossen en gronden door de privatisering van gemeenschappelijk land. Hout sprokkelen, stroperij en vruchten plukken werden verboden en als diefstal gezien."
@@ -931,7 +931,7 @@ window.BES_VAK = {
    "o": [
     "Een aangeboren vorm van verstandelijke achterstand",
     "Een vorm van krankzinnigheid waarbij iemand op één idee of drang gefixeerd is",
-    "Een algemene verstoring van het hele denkvermogen",
+    "Een algemene verstoring van het hele denkvermogen waarbij iemand geen enkel idee kan vasthouden",
     "Een lichte vorm van verstandelijke vermoeidheid"
    ],
    "a": 1,
@@ -941,9 +941,9 @@ window.BES_VAK = {
    "h": "h7",
    "q": "Wat hield het 'traitement moral' van Esquirol in?",
    "o": [
-    "Zware opsluiting zonder enige begeleiding",
+    "Zware opsluiting in een afgezonderde cel, zonder begeleiding of dagritme",
     "Deportatie naar kolonies voor herhaalde daders",
-    "Psychologische begeleiding, discipline, morele beïnvloeding en een gestructureerde omgeving",
+    "Psychologische begeleiding, discipline en een gestructureerde omgeving",
     "Het zwaarder straffen van alle misdadigers"
    ],
    "a": 2,
@@ -989,9 +989,9 @@ window.BES_VAK = {
    "h": "h7",
    "q": "Hoe verklaarde Morel het ontstaan van crimineel gedrag in zijn degeneratietheorie?",
    "o": [
-    "Door een te strenge opvoeding tijdens de kindertijd",
+    "Door een te strenge of liefdeloze opvoeding tijdens de kindertijd",
     "Door een plotse wetswijziging die misdaad strafbaar maakte",
-    "Door aangeboren afwijkingen die van generatie op generatie opstapelen en verergeren",
+    "Door aangeboren afwijkingen die per generatie verergeren",
     "Door een gebrek aan kennis over de frenologie"
    ],
    "a": 2,
@@ -1002,9 +1002,9 @@ window.BES_VAK = {
    "q": "Via welk proces ontwikkelen soorten zich volgens Darwin?",
    "o": [
     "Via erfelijke degeneratie die zich over generaties opstapelt",
-    "Via het toeval van de geboorte zonder enige invloed van de omgeving",
+    "Via het toeval van de geboorte, zonder enige invloed van de omgeving",
     "Via heropvoeding in gesloten instellingen",
-    "Via natuurlijke selectie, waarbij de best aangepaste individuen meer kans hebben om te overleven"
+    "Via natuurlijke selectie: de best aangepaste individuen overleven vaker"
    ],
    "a": 3,
    "u": "Darwin stelde dat soorten zich ontwikkelen via natuurlijke selectie. De sterkste en best aangepaste individuen hebben meer kans om te overleven en zich voort te planten."
@@ -1026,7 +1026,7 @@ window.BES_VAK = {
    "q": "Welke functie gaf Karl Marx aan het strafrecht?",
    "o": [
     "Een neutraal systeem van rechtvaardigheid voor alle klassen",
-    "Een machtsmiddel van de bezittende klasse om eigendom te beschermen en de ongelijkheid te behouden",
+    "Een machtsmiddel van de bezittende klasse om haar eigendom te beschermen",
     "Een middel om arme gezinnen te helpen herintegreren in de maatschappij",
     "Een wetenschap die vooral psychische stoornissen behandelt"
    ],
@@ -1049,10 +1049,10 @@ window.BES_VAK = {
    "h": "h7",
    "q": "Wat kenmerkt het 'penal welfarism' volgens David Garland?",
    "o": [
-    "Strafbeleid dat uitsluitend gericht is op langdurige opsluiting",
+    "Strafbeleid dat uitsluitend gericht is op langdurige opsluiting van daders",
     "Strafbeleid dat wordt overgelaten aan psychiaters alleen",
     "Strafbeleid dat gebaseerd is op deportatie van recidivisten",
-    "Strafbeleid dat hand in hand gaat met sociale hervormingen, opvoeding en economische verbetering"
+    "Strafbeleid dat samengaat met sociale hervormingen en opvoeding"
    ],
    "a": 3,
    "u": "Penal welfarism is de visie uit het begin van de twintigste eeuw dat strafbeleid samen moet gaan met sociale hervormingen, opvoeding en economische verbetering. Misdaad moet dan sociaal worden opgelost, niet enkel door opsluiting."
@@ -1097,10 +1097,10 @@ window.BES_VAK = {
    "h": "h8",
    "q": "Welke groep veroorzaakte vanaf 1916 in Centraal- en Oost-Europa vooral plunderingen en gewapende overvallen?",
    "o": [
-    "Smokkelaars aan de Nederlandse grens",
+    "Georganiseerde smokkelaars aan de Nederlandse grens",
     "Rijkswachters die aan het front zaten",
     "Verwaarloosde kinderen in de grote steden",
-    "Bendes van deserteurs en gedemobiliseerde soldaten zonder werk of perspectief"
+    "Bendes van deserteurs en gedemobiliseerde soldaten"
    ],
    "a": 3,
    "u": "Vanaf 1916 ontstonden in Centraal- en Oost-Europa bendes van deserteurs en gedemobiliseerde soldaten zonder werk. Zij veroorzaakten onveiligheid, geweld en criminaliteit, vooral plunderingen en gewapende overvallen."
@@ -1157,9 +1157,9 @@ window.BES_VAK = {
    "h": "h8",
    "q": "Wat deden de nazi's met de stereotiepen over probleemgroepen zoals asocialen en werkschuwen?",
    "o": [
-    "Ze zetten de stereotiepen om in beleid en sloten de groepen op in werk- en concentratiekampen",
+    "Ze maakten er beleid van en sloten de groepen op in kampen",
     "Ze negeerden de stereotiepen omdat ze wetenschappelijk onjuist waren",
-    "Ze lieten de groepen vrij en gaven hen werk in de industrie",
+    "Ze lieten de groepen vrij en gaven hen werk in de oorlogsindustrie",
     "Ze voerden de straffen van de Weimarrepubliek ongewijzigd door"
    ],
    "a": 0,
@@ -1253,8 +1253,8 @@ window.BES_VAK = {
    "h": "h9",
    "q": "Wat bedoelt Zygmunt Bauman met liquid modernity (vloeibare moderniteit)?",
    "o": [
-    "Een tijd waarin weinig vaste waarden zijn en identiteit, relaties en moraal in beweging zijn",
-    "Een tijd van strenge hiërarchie waarin alles gecontroleerd wordt",
+    "Een tijd waarin identiteit, relaties en moraal voortdurend bewegen",
+    "Een tijd van strenge hiërarchie waarin de staat alles controleert",
     "Een tijd van economische groei waarin de welvaart snel stijgt",
     "Een tijd waarin de kerk opnieuw het centrale houvast biedt"
    ],
@@ -1301,8 +1301,8 @@ window.BES_VAK = {
    "h": "h9",
    "q": "Wat betekent secutisering volgens Marc Schuilenburg?",
    "o": [
-    "Veiligheid is een gedeeld maatschappelijk project geworden, waaraan ook scholen, bedrijven en burgers bijdragen",
-    "De overheid neemt alle veiligheidstaken over van private bewakingsfirma's",
+    "Veiligheid is een gedeeld project van overheid, scholen, bedrijven en burgers",
+    "Veiligheid is weer volledig een taak van de overheid in plaats van private firma's",
     "Veiligheid wordt een taak die alleen nog door de politie wordt uitgevoerd",
     "De burger trekt zich terug uit alle veiligheidsinitiatieven van de staat"
    ],
@@ -1361,8 +1361,8 @@ window.BES_VAK = {
    "h": "h9",
    "q": "Waarom zegt men dat de geweldsdaling na 1993 niet landgebonden is?",
    "o": [
-    "Omdat alle landen dezelfde strafwetten hadden ingevoerd",
-    "Omdat de daling in verschillende landen tegelijk optreedt, ondanks verschillen in strafbeleid, politiek en economie",
+    "Omdat alle landen in die periode dezelfde strenge strafwetten invoerden",
+    "Omdat landen met een verschillend strafbeleid de daling tegelijk kennen",
     "Omdat de daling enkel in de Verenigde Staten zichtbaar was",
     "Omdat de daling samenviel met de val van de Sovjet-Unie"
    ],
@@ -1410,7 +1410,7 @@ window.BES_VAK = {
    "q": "Wat gebeurde er volgens de bron met de moordcijfers in West-Europa en de VS na de piek rond 1990-1993?",
    "o": [
     "Ze stegen verder door een proces van decivilisatie",
-    "Ze daalden opnieuw, wat lijkt op een herstel van de lange-termijndaling sinds de middeleeuwen",
+    "Ze daalden opnieuw, in lijn met de lange-termijndaling",
     "Ze bleven stabiel op het hoge niveau van de jaren 1990",
     "Ze daalden alleen in landen met een strenger strafbeleid"
    ],
@@ -1506,12 +1506,12 @@ window.BES_VAK = {
    "q": "Hoeveel interpretatieproblemen onderscheidt de bron in de verhouding tussen feit en interpretatie?",
    "o": [
     "Twee: bij de bron zelf en bij het verhaal van de historicus",
-    "Drie: bij de registratie door een waarnemer, bij het lezen van de bron door de historicus en bij het ordenen van het verhaal",
-    "Vier: bij de waarnemer, de bron, de historicus en het publiek",
+    "Drie: bij de waarnemer, bij het lezen van de bron en bij het ordenen van het verhaal",
+    "Vier: bij de waarnemer, bij de bron zelf, bij de historicus en bij het publiek dat het verhaal leest",
     "Eén: enkel bij het verhaal van de historicus"
    ],
    "a": 1,
-   "u": "De bron onderscheidt drie interpretatieproblemen, aangeduid met de pijlen 1, 2 en 3 in het schema. Het eerste zit bij de registratie door een waarnemer, het tweede bij het lezen van de bron door de historicus en het derde bij het ordenen van de feiten in een verhaal."
+   "u": "De bron onderscheidt drie interpretatieproblemen. Het eerste zit bij de registratie door een waarnemer, het tweede bij het lezen van de bron door de historicus en het derde bij het ordenen van de feiten in een verhaal."
   },
   {
    "h": "h10",
@@ -1544,7 +1544,7 @@ window.BES_VAK = {
     "Een schikking tussen dader en slachtoffer onder toezicht van lokale sleutelfiguren",
     "Een gerechtelijke veroordeling tot de doodstraf",
     "Een door de overheid opgelegde gevangenisstraf",
-    "Een proces waarin de Kerk de dader vrijsprak"
+    "Een proces voor de kerkelijke rechtbank waarin de dader werd vrijgesproken na een openbare boetedoening"
    ],
    "a": 0,
    "u": "In het verleden gebeurde dader-slachtoffer bemiddeling onder toezicht van sleutelfiguren uit de lokale gemeenschap. Die leidde tot een schikking of 'compositie', of tot een informele correctie van de dader."

@@ -145,7 +145,7 @@ window.BES_VAK = {
    "h": "h1",
    "q": "Wat betekent equifinaliteit?",
    "o": [
-    "Eenzelfde oorzaak kan tot verschillende uitkomsten leiden",
+    "Eenzelfde oorzaak kan tot verschillende stoornissen of uitkomsten leiden",
     "Gedrag wordt altijd door één enkele factor verklaard",
     "Een risicofactor is altijd ook een oorzakelijke factor",
     "Hetzelfde gedrag kan ontstaan uit verschillende oorzaken of ontwikkelingspaden"
@@ -340,7 +340,7 @@ window.BES_VAK = {
     "Biologische, psychologische en sociale factoren",
     "Uitlokkende, onderhoudende en beschermende factoren",
     "Kind-, gezins- en schoolfactoren",
-    "Historische risicofactoren, dynamische risicofactoren en beschermende factoren"
+    "Historische, dynamische en beschermende factoren"
    ],
    "a": 3,
    "u": "De Risicoscreener Jeugd werkt met historische risicofactoren (uit het verleden), dynamische risicofactoren (veranderbaar) en beschermende factoren."
@@ -351,8 +351,8 @@ window.BES_VAK = {
    "o": [
     "In een hoge mate van agressie en geweld tegenover anderen",
     "In een hoog IQ dat bewust wordt ingezet om te manipuleren",
-    "In een affectief deficit: het onvermogen om diepgaande emoties te ervaren",
-    "In een langdurige psychose met wanen en hallucinaties"
+    "In een affectief deficit: geen diepe emoties kunnen ervaren",
+    "In een langdurige psychose met wanen, hallucinaties en verward gedrag"
    ],
    "a": 2,
    "u": "Cleckley zag het affectieve deficit als kern. Liegen, impulsief en crimineel gedrag zag hij niet als de kern, maar als gevolgen van dat emotionele tekort."
@@ -628,7 +628,7 @@ window.BES_VAK = {
     "Psychopaten plegen volgens onderzoek nooit zelf delicten",
     "Een delict kan alleen door een hersenscan verklaard worden",
     "De familiegeschiedenis bepaalt of iemand een psychopaat is",
-    "Het is een cirkelredenering; psychopathie stel je vast met instrumenten zoals de PCL-R"
+    "Het is een cirkelredenering en dus geen verklaring"
    ],
    "a": 3,
    "u": "Zeggen dat iemand een delict pleegde omdat hij psychopaat is, en dat hij psychopaat is omdat hij een delict pleegde, verklaart niets. Psychopathie wordt vastgesteld met instrumenten zoals de PCL-R, niet louter op basis van gedrag."
@@ -639,7 +639,7 @@ window.BES_VAK = {
    "o": [
     "Dat behandeling psychopaten aantoonbaar gewelddadiger maakt",
     "Dat psychopaten onbehandelbaar zijn en niet behandeld mogen worden",
-    "Alleen dat behandelden vaker recidiveerden; een oorzakelijk verband is niet aangetoond",
+    "Dat behandelden vaker recidiveerden, maar niet waardoor dat kwam",
     "Dat behandeling alleen werkt bij de groep met psychopathie"
    ],
    "a": 2,
@@ -709,9 +709,9 @@ window.BES_VAK = {
    "h": "h3",
    "q": "Waarom is psychische mishandeling moeilijk te bewijzen?",
    "o": [
-    "Er zijn vaak geen zichtbare letsels, waardoor slachtoffers minder snel geloofd worden",
+    "Er zijn vaak geen zichtbare letsels die als bewijs dienen",
     "Ze komt veel minder vaak voor dan fysiek geweld",
-    "Ze wordt uitsluitend door mannelijke plegers gepleegd",
+    "Ze wordt bijna altijd door mannelijke plegers in het geheim gepleegd",
     "De wet stelt psychische mishandeling niet strafbaar"
    ],
    "a": 0,
@@ -733,9 +733,9 @@ window.BES_VAK = {
    "h": "h3",
    "q": "Wat is financiële uitbuiting?",
    "o": [
-    "Samen afspraken maken over hoe de huishoudkosten verdeeld worden",
+    "Samen afspraken maken over hoe de kosten van het huishouden verdeeld worden",
     "Een partner geregeld cadeaus geven zonder dat die erom vraagt",
-    "Iemands financiële autonomie controleren of beperken, zodat die afhankelijk wordt",
+    "Iemands financiële vrijheid beperken, zodat die afhankelijk wordt",
     "Eenmalig een grote aankoop doen zonder het eerst te overleggen"
    ],
    "a": 2,
@@ -746,7 +746,7 @@ window.BES_VAK = {
    "q": "Wat tonen studies over kinderen die getuige zijn van partnergeweld?",
    "o": [
     "Getuige zijn is altijd veel minder schadelijk dan zelf slachtoffer zijn",
-    "Alleen al getuige zijn kan op lange termijn even schadelijk zijn als zelf slachtoffer zijn",
+    "Getuige zijn kan op lange termijn even schadelijk zijn",
     "Kinderen merken niets als het geweld gebeurt terwijl ze slapen",
     "Er is alleen schade als het kind zelf fysiek geweld ziet"
    ],
@@ -817,10 +817,10 @@ window.BES_VAK = {
    "h": "h3",
    "q": "Wat bedoelt Johnson met gewelddadig verzet?",
    "o": [
-    "Een man gebruikt geweld om een conflict met zijn partner te winnen",
+    "Een man gebruikt geweld om een alledaags conflict met zijn partner te winnen",
     "Beide partners proberen elkaar met geweld te controleren",
     "Een partner pleegt geweld tegen de kinderen in het gezin",
-    "Een vrouw reageert gewelddadig op een man die eerder geweld gebruikte of ermee dreigde"
+    "Een vrouw reageert met geweld op een man die eerder geweld gebruikte"
    ],
    "a": 3,
    "u": "Bij gewelddadig verzet wordt vaak de vrouw gewelddadig tegenover een man die eerder zelf geweld gebruikte of ermee dreigde."

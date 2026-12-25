@@ -15,7 +15,7 @@
   <meta property="og:image:height" content="630">
   <meta property="og:url" content="https://beriesexamspace.com/hub.html">
   <meta name="twitter:card" content="summary_large_image">
-  <script src="assets/updates.js?v=95"></script>
+  <script src="assets/updates.js?v=96"></script>
   <script>
     // Welkomstscherm (Wat is nieuw) één keer per persoon per versie.
     // Op dit toestel al gezien: meteen door. Anders even wachten op het account (misschien al gezien op een ander toestel).
@@ -66,7 +66,7 @@
   <script src="assets/meten.js?v=2"></script>
   <script src="assets/app.js?v=97"></script>
   <script src="assets/intro.js?v=95"></script>
-  <script src="assets/vakken.js?v=100"></script>
+  <script src="assets/vakken.js?v=101"></script>
   <script src="assets/config.js?v=89" defer></script>
   <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.45.4/dist/umd/supabase.js" defer></script>
   <script src="assets/auth.js?v=101" defer></script>
@@ -123,6 +123,9 @@
     .jaar.is-laatst .label { visibility: visible; }
     .jaar-body { flex: 1; gap: 8px; padding: 24px; background: var(--card); }
     .jaar-link { display: flex; align-items: center; gap: 8px; margin-top: 12px; color: var(--accent); font-weight: 600; }
+    .kaart.jaar[aria-disabled="true"] { pointer-events: none; box-shadow: none; }
+    .jaar[aria-disabled="true"] .jaar-band { opacity: .45; }
+    .jaar[aria-disabled="true"] .jaar-link { color: var(--ink-soft); }
     .jaar-pijl { display: inline-block; transition: transform 150ms var(--ease); }
     a.kaart.jaar[data-jaar]:not([aria-disabled="true"]):active { transform: scale(.99); transition-duration: 150ms; }
 
@@ -682,6 +685,14 @@
         if (!sub) return;
         var n = vakken.filter(function (v) { return v.jaar === jaar; }).length;
         sub.textContent = n === 0 ? 'Nog geen vakken' : n === 1 ? '1 vak' : n + ' vakken';
+        // Een jaar zonder vakken is geen link: dan staat er Komt later, tot er een vak bij komt in vakken.js.
+        if (n === 0 && vakken.length) {
+          kaart.removeAttribute('href');
+          kaart.setAttribute('role', 'link');
+          kaart.setAttribute('aria-disabled', 'true');
+          var link = kaart.querySelector('.jaar-link');
+          if (link) link.textContent = 'Komt later';
+        }
       });
     })();
   </script>

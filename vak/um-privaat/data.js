@@ -564,6 +564,150 @@ window.BES_VAK = {
    ],
    "a": 2,
    "u": "Bij het inwisselen wordt een roerende zaak overgedragen (art. 3:84 lid 1 jo. 3:90 BW). Door de bezitsverschaffing krijgt de bezoeker het absolute eigendomsrecht."
+  },
+  {
+   "h": "h1",
+   "q": "A maakt per ongeluk 200 euro over naar de verkeerde persoon. Op welke bron van verbintenissen kan A een vordering tot terugbetaling baseren?",
+   "o": [
+    "Zaakwaarneming (art. 6:198 BW)",
+    "Overeenkomst (art. 6:213 BW)",
+    "Onverschuldigde betaling (art. 6:203 BW)",
+    "Onrechtmatige daad (art. 6:162 BW)"
+   ],
+   "a": 2,
+   "u": "A betaalde zonder dat daar een rechtsgrond voor was. Art. 6:203 BW geeft dan een vordering uit onverschuldigde betaling. Dat is een verbintenis uit de wet."
+  },
+  {
+   "h": "h1",
+   "q": "Wie zijn de twee partijen bij een verbintenis?",
+   "o": [
+    "De schuldeiser en de schuldenaar",
+    "De eigenaar en de houder",
+    "De eiser en de rechter",
+    "De declarant en de derde"
+   ],
+   "a": 0,
+   "u": "De schuldeiser heeft recht op een prestatie en de schuldenaar moet die leveren. Eigenaar en houder zijn begrippen uit het goederenrecht."
+  },
+  {
+   "h": "h2",
+   "q": "Hoe kwalificeert een testament?",
+   "o": [
+    "Als een meerzijdige rechtshandeling",
+    "Als een eenzijdige gerichte rechtshandeling",
+    "Als een feitelijke handeling",
+    "Als een eenzijdige ongerichte rechtshandeling"
+   ],
+   "a": 3,
+   "u": "Een testament is eenzijdig, want één persoon handelt. Het is ongericht, omdat het niet tot een bepaalde persoon gericht hoeft te worden. De opzegging van huur is wel gericht."
+  },
+  {
+   "h": "h2",
+   "q": "Waarom is zaaksvorming een feitelijke handeling en geen rechtshandeling?",
+   "o": [
+    "Omdat er twee partijen voor nodig zijn",
+    "Omdat het rechtsgevolg door de wet intreedt, los van de wil",
+    "Omdat het rechtsgevolg pas na inschrijving intreedt",
+    "Omdat er een schriftelijke verklaring voor nodig is"
+   ],
+   "a": 1,
+   "u": "Bij een feitelijke handeling verbindt de wet zelf een gevolg aan wat iemand doet. Of diegene dat gevolg wilde, maakt niet uit. Bij een rechtshandeling is de wil er juist op gericht."
+  },
+  {
+   "h": "h3",
+   "q": "Hoe komt een overeenkomst volgens art. 6:217 lid 1 BW tot stand?",
+   "o": [
+    "Door betaling en levering",
+    "Door een schriftelijk contract met handtekening",
+    "Door aanbod en aanvaarding",
+    "Door een verklaring van de rechter"
+   ],
+   "a": 2,
+   "u": "Aanbod en aanvaarding zijn genoeg. Betaling en levering horen bij de uitvoering van de overeenkomst, niet bij het ontstaan ervan."
+  },
+  {
+   "h": "h3",
+   "q": "A doet B een aanbod zonder termijn. B heeft nog niet gereageerd. Kan A het aanbod herroepen?",
+   "o": [
+    "Ja, zolang B het nog niet heeft aanvaard en geen aanvaarding heeft verzonden",
+    "Nee, een aanbod is altijd onherroepelijk",
+    "Ja, ook nog een week nadat B heeft aanvaard",
+    "Nee, tenzij B daar schriftelijk mee instemt"
+   ],
+   "a": 0,
+   "u": "Art. 6:219 BW laat herroeping toe als er geen termijn is en het aanbod niet op een andere manier onherroepelijk is. Het moet wel gebeuren voor de aanvaarding is verzonden."
+  },
+  {
+   "h": "h4",
+   "q": "Welke drie keuzes vallen onder contractsvrijheid?",
+   "o": [
+    "Wanneer, waar en hoe vaak je betaalt",
+    "Of, met wie en met welke inhoud je contracteert",
+    "Of je een contract nakomt, wijzigt of negeert",
+    "Welke rechter, welke wet en welke straf geldt"
+   ],
+   "a": 1,
+   "u": "Contractsvrijheid betekent dat je vrij bent om te beslissen of je contracteert, met wie en met welke inhoud. Het recht stelt daar wel grenzen aan."
+  },
+  {
+   "h": "h5",
+   "q": "Wat speelt art. 3:11 BW voor een rol bij het beroep op gerechtvaardigd vertrouwen?",
+   "o": [
+    "Het verplicht partijen om alles schriftelijk vast te leggen",
+    "Het maakt elke rechtshandeling zonder wil geldig",
+    "Het geeft de declarant altijd bedenktijd",
+    "Het brengt een onderzoeksplicht mee voor wie zich op vertrouwen beroept"
+   ],
+   "a": 3,
+   "u": "Wie zich op art. 3:35 BW beroept, moet te goeder trouw zijn. Bij twijfel moet die persoon soms eerst onderzoek doen, volgens art. 3:11 BW."
+  },
+  {
+   "h": "h6",
+   "q": "Waarom kan een hypotheekhouder zijn recht uitoefenen alsof er geen faillissement is?",
+   "o": [
+    "Vanwege het zaaksgevolg",
+    "Vanwege de contractsvrijheid",
+    "Vanwege het separatisme",
+    "Vanwege de vormvrijheid"
+   ],
+   "a": 2,
+   "u": "Separatisme betekent dat de houder van zo'n goederenrechtelijk recht buiten het faillissement om kan handelen. Zaaksgevolg betekent dat het recht op de zaak blijft rusten als die van eigenaar wisselt."
+  },
+  {
+   "h": "h6",
+   "q": "Wat betekent 'prior tempore, potior jure'?",
+   "o": [
+    "Het oudere recht gaat voor het jongere",
+    "Een contract moet altijd worden nagekomen",
+    "Een recht werkt alleen tussen partijen",
+    "Het hoogste bedrag wordt eerst betaald"
+   ],
+   "a": 0,
+   "u": "Dit is het prioriteitsbeginsel uit het goederenrecht: wie eerder een recht kreeg, gaat voor. In het verbintenissenrecht bestaat die voorrang niet."
+  },
+  {
+   "h": "h7",
+   "q": "Een festival sluit contracten met artiesten en cateraars. Welke soort overeenkomst is dat volgens de samenvatting?",
+   "o": [
+    "Huur (art. 7:201 BW)",
+    "Opdracht (art. 7:400 BW)",
+    "Schenking (art. 7:175 BW)",
+    "Bruikleen (art. 7A:1777 BW)"
+   ],
+   "a": 1,
+   "u": "Artiesten en cateraars verrichten diensten, dus gaat het om opdracht. Huur geldt voor het terrein en de podia."
+  },
+  {
+   "h": "h7",
+   "q": "Wat dreigt er zonder opstalrecht te gebeuren met een bouwwerk dat je duurzaam op gehuurde grond zet?",
+   "o": [
+    "Het wordt automatisch eigendom van de gemeente",
+    "Het blijft altijd eigendom van de huurder",
+    "Het gaat terug naar de verkoper van het materiaal",
+    "De eigenaar van de grond wordt door natrekking eigenaar"
+   ],
+   "a": 3,
+   "u": "Door natrekking (art. 5:20 BW) volgt het bouwwerk de grond. Een recht van opstal (art. 5:101 BW) doorbreekt dat."
   }
  ],
  "hacks": [

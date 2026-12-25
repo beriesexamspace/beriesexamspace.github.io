@@ -43,7 +43,7 @@ window.BES_VAK = {
   },
   {
    "id": "nieuw",
-   "naam": "Nieuw materiaal: Sociale psychologie I: sociale cognitie"
+   "naam": "Sociale invloed, hulpgedrag en agressie"
   }
  ],
  "vragen": [
@@ -1128,7 +1128,7 @@ window.BES_VAK = {
    "u": "Sociale sequentievaardigheden zijn trainbaar (bv. verhalen in de juiste volgorde leren herkennen bij mensen met autisme) en het cerebellum kan gestimuleerd worden via tDCS (zwakke gelijkstroom) of TMS (magnetische stimulatie)."
   },
   {
-   "h": "nieuw",
+   "h": "h1",
    "q": "Welk standpunt gaat ervan uit dat de externe omgeving subtiele maar krachtige effecten heeft op gedachten, gevoelens en gedrag?",
    "o": [
     "Situationisme",
@@ -1140,7 +1140,7 @@ window.BES_VAK = {
    "u": "Situationisme stelt dat de externe of gedragsmatige context krachtige effecten heeft, tegenover dispositionisme dat gedrag verklaart met interne factoren."
   },
   {
-   "h": "nieuw",
+   "h": "h3",
    "q": "Hoe noemt men kennis over de volgorde van gebeurtenissen en acties die in een bepaalde omgeving van een sociale rol verwacht worden?",
    "o": [
     "Script",
@@ -1272,7 +1272,7 @@ window.BES_VAK = {
    "u": "De matching hypothese stelt dat mensen partners kiezen met een gelijkaardig aantrekkelijkheidsniveau."
   },
   {
-   "h": "nieuw",
+   "h": "h6",
    "q": "Wat is cognitieve dissonantie volgens Festinger?",
    "o": [
     "Een motiverende toestand waarbij tegenstrijdige cognities of overtuigingen en gedrag met elkaar botsen",
@@ -1284,7 +1284,7 @@ window.BES_VAK = {
    "u": "Bij cognitieve dissonantie botsen gedrag en overtuiging, en past men vaak het denken aan het handelen aan."
   },
   {
-   "h": "nieuw",
+   "h": "h8",
    "q": "Wat is self-serving bias?",
    "o": [
     "Succes aan zichzelf toeschrijven en mislukking aan externe oorzaken wijten",
@@ -1308,7 +1308,7 @@ window.BES_VAK = {
    "u": "Sternbergs theorie onderscheidt passie, intimiteit en toewijding; volmaakte liefde heeft alle drie."
   },
   {
-   "h": "nieuw",
+   "h": "h4",
    "q": "Welke twee universele dimensies gebruiken mensen om anderen te beoordelen?",
    "o": [
     "Warmte en competentie",
@@ -1452,7 +1452,7 @@ window.BES_VAK = {
    "u": "Wanneer slechts één persoon het juiste antwoord gaf, daalde de conformiteitsdruk sterk. Grotere groepen verhogen de druk juist."
   },
   {
-   "h": "nieuw",
+   "h": "h8",
    "q": "Marieke noemt de automobilist die haar afsnijdt in de ochtendspits een 'opgefokte idioot'. Dit is een voorbeeld van:",
    "o": [
     "Cognitieve dissonantie",
@@ -1476,7 +1476,7 @@ window.BES_VAK = {
    "u": "Hoewel nabijheid meestal een sterke voorspeller van aantrekkingskracht is, ontstond hier de band door wederzijdse zelfonthulling in het intensieve contact."
   },
   {
-   "h": "nieuw",
+   "h": "h8",
    "q": "Je denkt na over waarom je beste vriend zich de laatste tijd koeltjes gedraagt en zoekt naar een oorzaak. Welk proces pas je dan toe?",
    "o": [
     "Self-serving bias",
@@ -1670,7 +1670,6 @@ window.BES_VAK = {
   "h6": 1,
   "h7": 1,
   "h8": 2,
-  "h9": 1,
-  "nieuw": 1
+  "h9": 1
  }
 };

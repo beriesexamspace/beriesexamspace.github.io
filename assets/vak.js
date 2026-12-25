@@ -376,6 +376,77 @@
       byId(`stap-${name}`).querySelector('.keuze-stap').textContent = `Stap ${index + 1}`;
     });
 
+    // Hoeveel vragen in een training: 10, 20 of alles. De keuze blijft op dit toestel bewaard.
+    const rondes = [10, 20];
+    let ronde = 0;
+    try { ronde = Number(window.localStorage.getItem('bes_ronde')) || 0; } catch {}
+    if (!rondes.includes(ronde)) ronde = 0;
+    const rondeStap = create('section', 'sectie oefen-stap');
+    rondeStap.id = 'stap-ronde';
+    rondeStap.setAttribute('aria-labelledby', 'ronde-kop');
+    const rondeKop = create('h2', 'sectie-kop', 'Hoeveel vragen wil je?');
+    rondeKop.id = 'ronde-kop';
+    const rondeKeuzes = create('div', 'niveau-keuzes');
+    rondeKeuzes.id = 'ronde-keuzes';
+    rondeKeuzes.setAttribute('role', 'radiogroup');
+    rondeKeuzes.setAttribute('aria-labelledby', 'ronde-kop');
+    const rondeKnoppen = [...rondes, 0].map(aantal => {
+      const knop = create('button', 'niveau-keuze', aantal ? String(aantal) : 'Alles');
+      knop.type = 'button';
+      knop.setAttribute('role', 'radio');
+      knop.dataset.ronde = String(aantal);
+      knop.addEventListener('click', () => kiesRonde(aantal));
+      rondeKeuzes.append(knop);
+      return knop;
+    });
+    const rondeHint = create('p', 'vak-hint');
+    rondeHint.id = 'ronde-hint';
+    rondeKeuzes.setAttribute('aria-describedby', 'ronde-hint');
+    rondeStap.append(create('p', 'keuze-stap', `Stap ${steps.length + 1}`), rondeKop, rondeKeuzes, rondeHint);
+    byId('stap-start').before(rondeStap);
+    function toonRonde() {
+      rondeKnoppen.forEach(knop => {
+        const actief = Number(knop.dataset.ronde) === ronde;
+        knop.setAttribute('aria-checked', String(actief));
+        knop.tabIndex = actief ? 0 : -1;
+      });
+    }
+    function setRonde(aantal) {
+      ronde = aantal;
+      toonRonde();
+      updateStart();
+    }
+    function kiesRonde(aantal) {
+      setRonde(aantal);
+      try { window.localStorage.setItem('bes_ronde', String(aantal)); } catch {}
+    }
+    toonRonde();
+    rondeKeuzes.addEventListener('keydown', event => {
+      const nu = rondeKnoppen.indexOf(document.activeElement);
+      if (nu < 0 || !['ArrowLeft', 'ArrowRight', 'ArrowUp', 'ArrowDown', 'Home', 'End'].includes(event.key)) return;
+      event.preventDefault();
+      const stap = ['ArrowLeft', 'ArrowUp'].includes(event.key) ? -1 : 1;
+      const index = event.key === 'Home' ? 0 : event.key === 'End' ? rondeKnoppen.length - 1 : (nu + stap + rondeKnoppen.length) % rondeKnoppen.length;
+      kiesRonde(Number(rondeKnoppen[index].dataset.ronde));
+      rondeKnoppen[index].focus({ preventScroll: true });
+    });
+
+    // Telefoon: Start staat vast onderaan in beeld tot de echte startkaart zichtbaar is.
+    const startBalk = create('div', 'start-balk');
+    const startBalkTekst = create('span', 'start-balk-tekst');
+    const startBalkKnop = create('button', 'knop', 'Start →');
+    startBalkKnop.type = 'button';
+    startBalkKnop.addEventListener('click', () => byId('start-oefening').click());
+    startBalk.append(startBalkTekst, startBalkKnop);
+    byId('stap-start').before(startBalk);
+    if ('IntersectionObserver' in window) {
+      new IntersectionObserver(([entry]) => {
+        const weg = entry.isIntersecting || entry.boundingClientRect.top < 0;
+        startBalk.classList.toggle('is-weg', weg);
+        startBalk.inert = weg;
+      }).observe(byId('stap-start'));
+    } else startBalk.hidden = true;
+
     function revealStep(name, scroll = true) {
       const step = byId(`stap-${name}`);
       if (step.hidden) {
@@ -495,9 +566,10 @@
       if (hardGeladen()) return Promise.resolve(true);
       if (hardBelofte) return hardBelofte;
       hardBelofte = Promise.resolve(client.rpc('hard_vragen_voor', { p_vak: data.id })).then(({ data: lijst, error }) => {
-        if (error || !Array.isArray(lijst) || lijst.some(data.vraagOngeldig)) return false;
+        if (error || !Array.isArray(lijst)) return false;
+        // Eén kapotte vraag mag niet heel Hard mode tegenhouden: die vraag valt weg, de rest werkt gewoon.
         const perHoofdstuk = new Map();
-        lijst.forEach(question => {
+        lijst.filter(question => !data.vraagOngeldig(question)).forEach(question => {
           if (!perHoofdstuk.has(question.h)) perHoofdstuk.set(question.h, []);
           perHoofdstuk.get(question.h).push(question);
         });
@@ -867,8 +939,10 @@
         if (byId('tijd-per-vraag')) byId('tijd-per-vraag').value = String(seconden);
         setTime('met');
       }
-      updateStart();
-      start(questions, mode, level, seconden);
+      setRonde(mode === 'training' && rondes.includes(vorige.aantal) ? vorige.aantal : 0);
+      const kort = mode === 'training' && ronde > 0 && questions.length > ronde;
+      if (kort) questions = shuffle(questions).slice(0, ronde);
+      start(questions, mode, level, seconden, kort);
     }
 
     function setLevel(value) {
@@ -919,7 +993,8 @@
       const text = create('span', 'voortgang-tekst');
       bottom.append(bar, text);
       const update = value => {
-        const complete = Boolean(value?.laatstTotaal && value.laatstGoed === value.laatstTotaal);
+        // Een of twee vragen goed (korte ronde) is nog geen afgerond hoofdstuk.
+        const complete = Boolean(value?.laatstTotaal >= 3 && value.laatstGoed === value.laatstTotaal);
         setProgress(bar, value?.laatstGoed || 0, value?.laatstTotaal || 0);
         text.textContent = !value ? 'Nog niet geoefend' : `${value.laatstGoed} van ${value.laatstTotaal} goed${complete ? ' · Afgerond ✓' : ''}`;
         return complete;
@@ -1099,7 +1174,11 @@
     function updateStart() {
       const emptySelection = mode !== 'simulatie' && !selected.size;
       const pool = questionsFor(level);
-      const amount = mode === 'simulatie' ? Math.min(20, pool.length) : pool.filter(question => selected.has(question.h)).length;
+      const beschikbareVragen = pool.filter(question => selected.has(question.h)).length;
+      const kort = mode === 'training' && ronde > 0 && beschikbareVragen > ronde;
+      const amount = mode === 'simulatie' ? Math.min(20, pool.length) : kort ? ronde : beschikbareVragen;
+      zetBlok(rondeStap, mode === 'training' && beschikbareVragen > rondes[0]);
+      rondeHint.textContent = kort ? `Je krijgt ${ronde} willekeurige vragen uit de ${beschikbareVragen} die je koos.` : `Je krijgt alle ${countText(beschikbareVragen)} die je koos.`;
       // Hard mode heeft weinig vragen per hoofdstuk: een training vraagt daar minstens 8 vragen (nu 4 hoofdstukken)
       const minimumHard = 8;
       const tooFewHard = level === 'hard' && mode === 'training' && selected.size > 0 && amount > 0 && amount < minimumHard && pool.length >= minimumHard;
@@ -1111,6 +1190,8 @@
         : tooFewHard ? `Kies voor Hard mode minstens ${minimumHard} vragen, dus meer hoofdstukken (nu ${countText(amount)}).` : '';
       if (hintTekst) hint.textContent = hintTekst;
       zetBlok(hint, Boolean(hintTekst), () => { hint.textContent = ''; });
+      startBalkKnop.disabled = byId('start-oefening').disabled;
+      startBalkTekst.textContent = emptySelection ? 'Kies een hoofdstuk' : tooFewHard ? 'Kies meer hoofdstukken' : countText(amount);
       // Bij veel hoofdstukken geen lange opsomming: alle, de namen bij hooguit drie, anders een aantal.
       const gekozen = data.hoofdstukken.filter(chapter => selected.has(chapter.id));
       const beschikbaar = data.hoofdstukken.filter(chapter => counts[chapter.id]).length;
@@ -1168,7 +1249,7 @@
       }
     }
 
-    function start(questions, runMode = mode, runLevel = level, runSeconds = timed ? secondsPerQuestion : 0) {
+    function start(questions, runMode = mode, runLevel = level, runSeconds = timed ? secondsPerQuestion : 0, kort = false) {
       if (!questions.length || !context.authReady || runLevel !== level || (runLevel === 'hard' && !context.owner)) return;
       // Hard mode: eerst de echte vragen uit Supabase; lukt dat niet, dan niet starten.
       if (questions.some(question => question.plaatshouder)) {
@@ -1181,7 +1262,7 @@
         laadHardVragen().then(() => {
           updateStart();
           const echte = questions.filter(question => !question.plaatshouder);
-          if (echte.length) { start(echte, runMode, runLevel, runSeconds); return; }
+          if (echte.length) { start(echte, runMode, runLevel, runSeconds, kort); return; }
           hint.textContent = 'Hard mode laden lukte niet. Probeer het zo opnieuw.';
           toonBlok(hint);
         });
@@ -1205,13 +1286,13 @@
         const beschikbaar = data.hoofdstukken.filter(chapter => questionsFor(runLevel).some(question => question.h === chapter.id)).length;
         window.localStorage.setItem(gaVerderSleutel(), JSON.stringify({
           vak: data.id, naam: data.naam, pad: window.location.pathname, modus: runMode, niveau: runLevel, sec: runSeconds,
-          hoofdstukken: ids, hoofdstukNaam: ids.length === 1 ? chapterNames[ids[0]] || '' : '', alle: ids.length >= beschikbaar,
+          hoofdstukken: ids, hoofdstukNaam: ids.length === 1 ? chapterNames[ids[0]] || '' : '', alle: ids.length >= beschikbaar, aantal: kort ? questions.length : 0,
           t: new Date().toISOString()
         }));
       } catch {}
       stopClock();
       session = {
-        mode: runMode, level: runLevel, owner: context, index: 0,
+        mode: runMode, level: runLevel, owner: context, index: 0, kort,
         secondsPerQuestion: runSeconds, startedAt: Date.now(), durationMs: questions.length * runSeconds * 1000,
         endedAt: null, warnings: new Set(),
         questions: shuffle(questions).map(question => {
@@ -1392,10 +1473,12 @@
       run.answered += 1;
       run.good += correct ? 1 : 0;
       const previous = context.chapters[chapter];
+      // Een korte ronde met een paar vragen overschrijft de score van een grotere ronde niet.
+      const houdVorige = session.kort && previous?.laatstTotaal > run.total;
       const record = {
         beantwoord: (previous?.beantwoord || 0) + 1,
         goed: (previous?.goed || 0) + (correct ? 1 : 0),
-        laatstGoed: run.good, laatstTotaal: run.total,
+        laatstGoed: houdVorige ? previous.laatstGoed : run.good, laatstTotaal: houdVorige ? previous.laatstTotaal : run.total,
         bijgewerkt: new Date(Math.max(Date.now(), timestamp(previous?.bijgewerkt) + 1)).toISOString()
       };
       context.chapters[chapter] = record;
@@ -1463,7 +1546,7 @@
         row.append(top, progressBar(amount, group.length));
         byId('score-hoofdstukken').append(row);
       });
-      lastRun = { mode: session.mode, level: session.level, secondsPerQuestion: session.secondsPerQuestion, questions: answers.map(entry => entry.question), wrong: answers.filter(entry => !correct(entry)).map(entry => entry.question) };
+      lastRun = { kort: session.kort, mode: session.mode, level: session.level, secondsPerQuestion: session.secondsPerQuestion, questions: answers.map(entry => entry.question), wrong: answers.filter(entry => !correct(entry)).map(entry => entry.question) };
       byId('fouten-opnieuw').hidden = !lastRun.wrong.length;
       const simulation = session.mode === 'simulatie';
       byId('simulatie-overzicht').hidden = !simulation;
@@ -2167,8 +2250,10 @@
     byId('kies-niets').addEventListener('click', () => { selected.clear(); renderChapters(); updateStart(); });
     byId('start-oefening').addEventListener('click', () => {
       const pool = questionsFor(level);
-      const questions = mode === 'simulatie' ? shuffle(pool).slice(0, 20) : pool.filter(question => selected.has(question.h));
-      start(questions);
+      const gekozen = pool.filter(question => selected.has(question.h));
+      const kort = mode === 'training' && ronde > 0 && gekozen.length > ronde;
+      const questions = mode === 'simulatie' ? shuffle(pool).slice(0, 20) : kort ? shuffle(gekozen).slice(0, ronde) : gekozen;
+      start(questions, mode, level, timed ? secondsPerQuestion : 0, kort);
     });
     byId('volgende-vraag').addEventListener('click', next);
     checkAnswer.addEventListener('click', confirmAnswer);
@@ -2184,11 +2269,11 @@
       byId('start-oefening').focus();
       scheduleSync();
     });
-    byId('fouten-opnieuw').addEventListener('click', () => { if (lastRun) start(lastRun.wrong, 'training', lastRun.level, lastRun.secondsPerQuestion); });
+    byId('fouten-opnieuw').addEventListener('click', () => { if (lastRun) start(lastRun.wrong, 'training', lastRun.level, lastRun.secondsPerQuestion, lastRun.kort); });
     byId('opnieuw').addEventListener('click', () => {
       if (!lastRun) return;
       const questions = lastRun.mode === 'simulatie' ? shuffle(questionsFor(lastRun.level)).slice(0, 20) : lastRun.questions;
-      start(questions, lastRun.mode, lastRun.level, lastRun.secondsPerQuestion);
+      start(questions, lastRun.mode, lastRun.level, lastRun.secondsPerQuestion, lastRun.kort);
     });
     window.addEventListener('focus', updateClock);
     document.addEventListener('visibilitychange', updateClock);

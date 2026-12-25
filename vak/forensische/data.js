@@ -640,9 +640,9 @@ window.BES_VAK = {
    "q": "Waarop is de forensische psycholoog volgens de Vlaamse definitie vooral gespecialiseerd?",
    "o": [
     "Het opstellen van wetten en reglementen",
-    "Het uitvoeren van politionele opsporing",
+    "Het uitvoeren van politionele opsporing en het verhoren van verdachten",
     "Het beheren van gevangenissen",
-    "Preventie van normoverschrijdend gedrag, forensische psychodiagnostiek en behandeling van plegers of slachtoffers"
+    "Preventie van normoverschrijdend gedrag, diagnostiek en behandeling"
    ],
    "a": 3,
    "u": "De forensische psycholoog is volgens het materiaal gespecialiseerd in preventie van crimineel of normoverschrijdend gedrag, forensische psychodiagnostiek en/of de behandeling van plegers of slachtoffers."
@@ -651,7 +651,7 @@ window.BES_VAK = {
    "h": "h5",
    "q": "Wanneer is iemand ontoerekeningsvatbaar?",
    "o": [
-    "Wanneer hij een antisociale persoonlijkheidsstoornis heeft",
+    "Wanneer hij een antisociale persoonlijkheidsstoornis heeft die door een psychiater is vastgesteld",
     "Wanneer hij psychopathische trekken vertoont",
     "Bij een ernstige geestesstoornis die het inzicht of de controle over het gedrag wegneemt",
     "Wanneer hij ooit eerder veroordeeld is"
@@ -664,9 +664,9 @@ window.BES_VAK = {
    "q": "Hoe verschillen juristen en psychologen vaak in hun uitgangspunt bij justitiële vragen?",
    "o": [
     "Juristen willen vooral helpen, psychologen vooral beschermen",
-    "Juristen beschermen vooral rechten, psychologen vertrekken vooral vanuit hulp en het voorkomen dat gedrag zich herhaalt",
+    "Juristen beschermen vooral rechten, psychologen vertrekken vooral vanuit hulp",
     "Beide beroepsgroepen hebben dezelfde attitude",
-    "Psychologen zijn vooral bezig met het bewijzen van schuld"
+    "Juristen vertrekken vooral vanuit hulp, psychologen willen vooral schuld bewijzen"
    ],
    "a": 1,
    "u": "Juristen richten zich vooral op het beschermen van rechten, terwijl psychologen eerder vertrekken vanuit hulpverlening en het voorkomen van herhaling van gedrag."
@@ -724,7 +724,7 @@ window.BES_VAK = {
    "q": "Wat gebeurt er met de prevalentie van psychopathie als men de cut-off score op de PCL-R verlaagt?",
    "o": [
     "Ze daalt",
-    "Ze blijft gelijk",
+    "Ze blijft gelijk, omdat de groep niet verandert",
     "Ze wordt nul",
     "Ze stijgt automatisch"
    ],
@@ -773,7 +773,7 @@ window.BES_VAK = {
    "o": [
     "Omdat interviews te kort duren",
     "Omdat de wet dat verbiedt",
-    "Omdat leugenachtig en manipulatief gedrag een kenmerk van psychopathie is en de beoordelaar kan misleid worden",
+    "Omdat liegen en manipuleren bij psychopathie horen",
     "Omdat interviews enkel met de verdediging mogen gebeuren"
    ],
    "a": 2,
@@ -820,8 +820,8 @@ window.BES_VAK = {
    "q": "Welke conclusie trokken Rice en collega's uit hun onderzoek naar een therapeutische gemeenschap voor ernstige psychopathische daders?",
    "o": [
     "Psychopaten zijn onbehandelbaar",
-    "Behandeling maakt psychopaten altijd gewelddadiger",
-    "De therapeutische gemeenschap was het verkeerde programma voor ernstige psychopathische daders",
+    "Behandeling maakt psychopaten altijd gewelddadiger, in elk programma",
+    "Dit programma was verkeerd voor ernstige psychopathische daders",
     "Psychopathie verdwijnt na elke behandeling"
    ],
    "a": 2,
@@ -832,8 +832,8 @@ window.BES_VAK = {
    "q": "Welke conclusie trekken meta-analyses over de behandelbaarheid van psychopathie?",
    "o": [
     "Psychopathie is bewezen onbehandelbaar",
-    "Er is geen bewijs dat psychopaten onbehandelbaar zijn en ook geen bewijs dat behandeling hen erger maakt",
-    "Behandeling verergert altijd de recidive",
+    "Er is geen bewijs dat ze onbehandelbaar zijn of erger worden",
+    "Behandeling verergert altijd de recidive, vooral na een lang verblijf",
     "Er bestaat geen onderzoek naar behandeling van psychopathie"
    ],
    "a": 1,
@@ -856,9 +856,9 @@ window.BES_VAK = {
    "q": "Waarom is een redenering problematisch die een hoog risico op nieuw geweld als vaststaand beschouwt?",
    "o": [
     "Omdat de PCL-R enkel bij jongeren gebruikt mag worden",
-    "Omdat deterministisch wordt aangenomen dat nieuw geweld vrijwel zeker is, ongeacht de context",
+    "Omdat ze nieuw geweld als bijna zeker ziet, los van de context",
     "Omdat de PCL-R nooit in een dossier mag staan",
-    "Omdat de PCL-R enkel door de rechter zelf mag afgenomen worden"
+    "Omdat de PCL-R enkel door de rechter zelf mag worden afgenomen"
    ],
    "a": 1,
    "u": "De redenering dat nieuw geweld vrijwel zeker is, ongeacht de omgeving of beperkingen, is deterministisch en laat weinig ruimte voor realistische of proportionele opties."
@@ -905,7 +905,7 @@ window.BES_VAK = {
    "o": [
     "Daders van psychisch geweld zijn meestal jonger dan vijftien jaar",
     "Slachtoffers vragen zelden om hulp",
-    "Het is moeilijk te bewijzen, de signalen zijn minder zichtbaar en de impact wordt onderschat",
+    "Het is moeilijk te bewijzen en de impact wordt onderschat",
     "Het komt enkel bij jonge koppels voor"
    ],
    "a": 2,
@@ -928,7 +928,7 @@ window.BES_VAK = {
    "q": "Waarom zoeken mannelijke slachtoffers van partnergeweld vaak geen hulp?",
    "o": [
     "Ze hebben geen gevoel van pijn",
-    "Hulpdiensten bestaan niet voor mannen",
+    "Hulpdiensten zijn volgens de wet alleen toegankelijk voor vrouwen en kinderen",
     "Ze denken dat niemand hen zal geloven of dat ze als dader gezien worden",
     "Ze hebben geen geld om naar de huisarts te gaan"
    ],
@@ -1013,7 +1013,7 @@ window.BES_VAK = {
    "o": [
     "Een stoornis waarbij de pleger geen geweld meer kan voelen",
     "Een vorm van fysieke verwaarlozing",
-    "Een spanning tussen wat iemand denkt en wat iemand doet, waardoor het slachtoffer overtuigingen aanpast om te blijven",
+    "Een spanning tussen wat iemand denkt en wat iemand doet",
     "Een fase waarin het slachtoffer excuses aanbiedt"
    ],
    "a": 2,
@@ -1060,7 +1060,7 @@ window.BES_VAK = {
    "q": "Wat houdt psychische overmacht volgens het materiaal in?",
    "o": [
     "Een onweerstaanbare drang door psychische druk, waarbij elk normaal mens de misdaad zou begaan",
-    "Het bewust plannen van een misdaad met een kalm hoofd",
+    "Het vooraf en met een kalm hoofd plannen van een misdaad, zonder enige vorm van druk van buitenaf of van binnenuit",
     "Een lichte geestesziekte zonder invloed op het gedrag",
     "Het niet begrijpen van de wet"
    ],
@@ -1095,8 +1095,8 @@ window.BES_VAK = {
    "h": "nieuw",
    "q": "Wat is het wapenfocus-effect volgens het materiaal?",
    "o": [
-    "Bij een wapen gaat alle aandacht naar het wapen, waardoor de getuige de dader minder goed onthoudt",
-    "Getuigen onthouden wapens beter dan gezichten",
+    "Alle aandacht gaat naar het wapen, waardoor de getuige de dader minder goed onthoudt",
+    "Alle aandacht gaat naar het gezicht van de dader, waardoor de getuige het wapen niet onthoudt",
     "Een wapen verbetert altijd de zekerheid van de getuige",
     "Het wapen wordt vergeten zodra de misdaad voorbij is"
    ],
@@ -1109,7 +1109,7 @@ window.BES_VAK = {
    "o": [
     "Men identificeert mensen van het eigen ras nauwkeuriger dan mensen van een ander ras",
     "Men identificeert alle rassen even goed",
-    "Men herkent alleen mensen van een ander ras",
+    "Men identificeert mensen van een ander ras nauwkeuriger dan mensen van het eigen ras",
     "Ras speelt geen enkele rol bij herkenning"
    ],
    "a": 0,
@@ -1121,7 +1121,7 @@ window.BES_VAK = {
    "o": [
     "Misleidende informatie na een gebeurtenis vervormt de herinnering van de getuige",
     "Getuigen onthouden altijd exact dezelfde herinnering",
-    "Zekerheid van een getuige garandeert altijd de juistheid",
+    "De zekerheid van een getuige garandeert altijd dat zijn herinnering aan de gebeurtenis juist is",
     "Ooggetuigen zien nooit de misdaad zelf"
    ],
    "a": 0,
@@ -1143,8 +1143,8 @@ window.BES_VAK = {
    "h": "nieuw",
    "q": "Wat toonde onderzoek met kleuters en suggestieve vragen over een fictieve gebeurtenis?",
    "o": [
-    "Suggestieve vragen leidden ertoe dat veel kleuters beweerden dat een fictieve persoon de schade had gemaakt",
-    "Kleuters onthouden altijd exact wat ze gehoord hebben",
+    "Veel kleuters beweerden na suggestieve vragen dat een fictieve persoon de schade had gemaakt",
+    "Bijna alle kleuters bleven ook na suggestieve vragen precies vertellen wat er echt gebeurd was",
     "Kleuters vergeten alles na een week",
     "Suggestieve vragen hebben geen effect op kinderen"
    ],
@@ -1155,10 +1155,10 @@ window.BES_VAK = {
    "h": "nieuw",
    "q": "Wat is de voir dire?",
    "o": [
-    "De eerste fase van juryselectie, waarin vooringenomenheid van kandidaat-juryleden wordt getest",
+    "De eerste fase van juryselectie, waarin men vooringenomenheid test",
     "De uitspraak van het vonnis door de jury",
     "Het beroep na een veroordeling",
-    "De schriftelijke instructie van de rechter"
+    "De schriftelijke instructie waarin de rechter de jury de wet uitlegt"
    ],
    "a": 0,
    "u": "Bij de voir dire, de eerste fase van juryselectie in de VS, wordt vooringenomenheid van juryleden getest."
@@ -1204,7 +1204,7 @@ window.BES_VAK = {
    "q": "Wat toonden Partridge en Eldridge aan?",
    "o": [
     "Dat identieke dossiers door verschillende rechters zeer uiteenlopende straffen kregen, van 3 tot 20 jaar",
-    "Dat rechters altijd dezelfde straf opleggen",
+    "Dat rechters voor identieke dossiers altijd ongeveer dezelfde straf opleggen, met hooguit 3 maanden verschil",
     "Dat rechters geen dossiers lezen",
     "Dat straffen nooit verschillen"
    ],
@@ -1227,9 +1227,9 @@ window.BES_VAK = {
    "h": "nieuw",
    "q": "Welke twee factoren kunnen het risico op een valse bekentenis volgens het materiaal vergroten?",
    "o": [
-    "De verdachte kan zich het incident niet duidelijk herinneren, en er wordt vals bewijsmateriaal gepresenteerd",
+    "Een onduidelijke herinnering aan het incident en vals bewijsmateriaal",
     "De verdachte is zeer zelfverzekerd en heeft een sterk alibi",
-    "De verdachte heeft een advocaat en is goed opgeleid",
+    "Een advocaat die bij het verhoor zit en een hoge opleiding van de verdachte",
     "De zaak is al lang geleden en er zijn veel getuigen"
    ],
    "a": 0,
@@ -1240,7 +1240,7 @@ window.BES_VAK = {
    "q": "Wat toonde het onderzoek van Kassin en Sukel over de invloed van een bekentenis op een jury?",
    "o": [
     "Een bekentenis beïnvloedt de jury sterk, ook wanneer juryleden weten dat de bekentenis afgedwongen was",
-    "Juryleden negeren bekentenissen altijd volledig",
+    "Juryleden negeren een bekentenis volledig zodra ze weten dat die door de politie afgedwongen was",
     "Een bekentenis heeft geen invloed op het oordeel van een jury",
     "Juryleden vinden bekentenissen altijd onbetrouwbaar"
    ],
@@ -1251,8 +1251,8 @@ window.BES_VAK = {
    "h": "nieuw",
    "q": "Wat meet de polygraaf eigenlijk?",
    "o": [
-    "Fysiologische arousal; het is eerder een arousaldetector dan een leugendetector",
-    "De waarheid van elke uitspraak",
+    "Fysiologische arousal, dus lichamelijke opwinding",
+    "De waarheid of onwaarheid van elke afzonderlijke uitspraak",
     "Hersengolven in de frontale kwab",
     "Het aantal neuronen in de amygdala"
    ],
@@ -1275,8 +1275,8 @@ window.BES_VAK = {
    "h": "nieuw",
    "q": "Waarom is hypnose omstreden als hulpmiddel bij getuigenverklaringen in de rechtbank?",
    "o": [
-    "Hypnose verbetert het geheugen aantoonbaar",
-    "Onder hypnose is de gevoeligheid voor suggestie verhoogd, wat kan leiden tot foutieve maar zelfverzekerd gerapporteerde herinneringen",
+    "Onder hypnose is het geheugen aantoonbaar beter, wat de verdediging benadeelt in een proces",
+    "Onder hypnose is men gevoeliger voor suggestie, wat foutieve herinneringen kan geven",
     "Hypnose werkt bij minder dan 5 procent van de bevolking",
     "Rechtbanken accepteren geen enkele vorm van getuigenverklaring"
    ],
@@ -1287,8 +1287,8 @@ window.BES_VAK = {
    "h": "h5",
    "q": "Wat is het belangrijkste verschil tussen ontoerekeningsvatbaarheid en onweerstaanbare dwang in het Belgisch recht?",
    "o": [
-    "Beide leiden tot internering in een psychiatrische instelling",
-    "Ontoerekeningsvatbaarheid betekent dat de persoon de betekenis van zijn daad niet kon overzien en kan leiden tot internering; onweerstaanbare dwang betekent dat een normaal mens in dezelfde omstandigheden ook zo zou handelen en leidt tot vrijstelling zonder internering",
+    "Bij onweerstaanbare dwang is internering mogelijk, bij ontoerekeningsvatbaarheid juist niet",
+    "Bij ontoerekeningsvatbaarheid is internering mogelijk, bij onweerstaanbare dwang niet",
     "Onweerstaanbare dwang is enkel van toepassing bij psychische stoornissen",
     "Er bestaat geen juridisch onderscheid tussen beide begrippen"
    ],
@@ -1299,8 +1299,8 @@ window.BES_VAK = {
    "h": "h5",
    "q": "Waarom presteren psychologen die geweld bij een verdachte proberen te voorspellen beter wanneer ze een gestructureerd interview en psychologische testen gebruiken, dan wanneer ze enkel op hun klinisch oordeel afgaan?",
    "o": [
-    "Gestructureerde methodes elimineren elke foutenmarge volledig",
-    "Puur klinisch oordeel presteert niet beter dan inschattingen door leken; systematische evaluatie van risico- en beschermingsfactoren verbetert de voorspelling, al blijft 100 procent zekerheid onmogelijk",
+    "Gestructureerde methodes halen elke foutenmarge weg, zodat men geweld met volledige zekerheid kan voorspellen",
+    "Ze wegen risico- en beschermingsfactoren systematisch af, al blijft er onzekerheid",
     "Psychologische testen zijn wettelijk verplicht en daarom altijd accurater",
     "Klinisch oordeel is per definitie onbetrouwbaar en wordt nooit gebruikt"
    ],
@@ -1311,8 +1311,8 @@ window.BES_VAK = {
    "h": "nieuw",
    "q": "Bij een politieopstelling (line-up) is het een procedurefout wanneer:",
    "o": [
-    "De getuige expliciet wordt verteld dat de dader mogelijk niet in de rij staat",
-    "De andere personen in de rij duidelijk niet overeenkomen met het signalement, bijvoorbeeld wanneer enkel de verdachte een litteken heeft terwijl de dader dat had",
+    "De getuige vooraf te horen krijgt dat de dader mogelijk helemaal niet in de rij staat",
+    "De andere personen duidelijk niet overeenkomen met het signalement van de dader",
     "Meerdere getuigen apart worden ondervraagd",
     "De line-up wordt gefilmd"
    ],
@@ -1552,7 +1552,7 @@ window.BES_VAK = {
    "q": "Welk soort feit is volgens artikel 9, paragraaf 1 van de Interneringswet vereist om een internering te kunnen bevelen?",
    "o": [
     "Om het even welk misdrijf, ook een louter vermogensdelict",
-    "Enkel een misdaad waarop een gevangenisstraf van minstens vijf jaar staat",
+    "Enkel een misdaad waarop volgens het strafwetboek een gevangenisstraf van minstens vijf jaar staat",
     "Een misdaad of wanbedrijf dat de fysieke of psychische integriteit van derden aantast of bedreigt",
     "Enkel feiten die gepleegd zijn tijdens een acute psychose"
    ],
@@ -1578,7 +1578,7 @@ window.BES_VAK = {
     "Dat de forensisch psychiater zelf de beslissing tot internering neemt",
     "Dat een internering na maximaal vijf jaar automatisch eindigt",
     "Dat een internering enkel kan in een forensisch psychiatrisch centrum",
-    "Dat een beslissing over internering niet kan zonder forensisch psychiatrisch deskundigenonderzoek of een actualisatie ervan"
+    "Dat een internering niet kan zonder deskundigenonderzoek"
    ],
    "a": 3,
    "u": "Zonder (geactualiseerd) forensisch psychiatrisch deskundigenonderzoek kan er geen beslissing over internering worden genomen. De psychiater brengt advies uit, maar de rechter neemt de eindbeslissing."
@@ -1636,7 +1636,7 @@ window.BES_VAK = {
    "q": "Wat houdt het tegensprekelijk debat bij een deskundigenonderzoek in?",
    "o": [
     "De deskundige en de rechter discussiëren samen over de diagnose",
-    "De advocaat van de onderzochte kan opmerkingen formuleren over het verslag voordat het definitief wordt gebruikt",
+    "De advocaat van de onderzochte kan opmerkingen formuleren over het verslag",
     "Twee psychiaters stellen elk een apart verslag op dat tegen elkaar wordt afgewogen",
     "Het slachtoffer krijgt het recht om de deskundige te ondervragen"
    ],
@@ -2175,7 +2175,7 @@ window.BES_VAK = {
    "h": "h1",
    "q": "Wat geldt sinds de hervorming van het Belgische seksuele strafrecht (2022) voor de seksuele meerderjarigheid?",
    "o": [
-    "Die ligt op 16 jaar, maar bij een machts- of afhankelijkheidsrelatie kunnen contacten strafbaar blijven tot 18 jaar",
+    "Die ligt op 16 jaar, maar bij een machtsrelatie kan contact strafbaar blijven tot 18 jaar",
     "Die ligt op 18 jaar, maar bij een kleine leeftijdsafstand mag het al vanaf 16 jaar",
     "Die ligt op 14 jaar, op voorwaarde dat beide partners minderjarig zijn",
     "Die ligt op 16 jaar, zonder uitzonderingen voor machts- of afhankelijkheidsrelaties"
@@ -2512,7 +2512,7 @@ window.BES_VAK = {
    "q": "Wat kenmerkt een dagtherapieprogramma?",
    "o": [
     "Patiënten volgen overdag een intensief programma en gaan 's avonds en in het weekend naar huis",
-    "Patiënten verblijven dag en nacht in de instelling met 24 uur toezicht",
+    "Patiënten verblijven dag en nacht in de instelling, met 24 uur toezicht en een intensief programma",
     "Hulpverleners bezoeken de patiënt wekelijks of maandelijks thuis",
     "Patiënten krijgen kortdurende begeleiding bij een eerstelijnspsycholoog"
    ],
@@ -2560,7 +2560,7 @@ window.BES_VAK = {
    "q": "Waarom vormt de moeilijke doorstroom een knelpunt in de Vlaamse psychiatrische zorg?",
    "o": [
     "Patiënten blijven langer opgenomen dan nodig omdat vervolgzorg ontbreekt, wat de wachtlijsten verlengt",
-    "Patiënten worden te snel ontslagen omdat ziekenhuizen bedden willen vrijmaken",
+    "Patiënten worden te vroeg ontslagen omdat ziekenhuizen bedden willen vrijmaken, wat de wachtlijsten juist verkort",
     "Patiënten mogen enkel hulp zoeken bij voorzieningen buiten hun eigen regio",
     "Patiënten moeten eerst langs een kruispunt voor ze ambulante zorg krijgen"
    ],
@@ -2572,7 +2572,7 @@ window.BES_VAK = {
    "q": "Hoe werken mobiele teams voor zorgmijders?",
    "o": [
     "Ze leggen een gedwongen opname op wanneer iemand hulp weigert",
-    "Ze bouwen via huisbezoeken geleidelijk een vertrouwensrelatie op om de persoon te motiveren voor behandeling",
+    "Ze bouwen via huisbezoeken geleidelijk een vertrouwensrelatie op",
     "Ze verwijzen de persoon onmiddellijk door naar een psychiatrisch verzorgingstehuis",
     "Ze bieden maximaal 6 weken dagelijkse crisisbegeleiding aan huis"
    ],
@@ -2807,6 +2807,78 @@ window.BES_VAK = {
     "Toerekeningsvatbaarheid: juridisch begrip dat aangeeft in welke mate iemand voor zijn daden verantwoordelijk kan worden gehouden.",
     "Gestructureerd klinisch oordeel: risicotaxatie die empirisch onderbouwde risicofactoren combineert met klinische weging per individu."
    ]
+  },
+  {
+   "h": "h7",
+   "kop": "Kernpunten",
+   "items": [
+    "Forensische psychologie: het brede werkveld op het snijpunt van psychologie en recht. Criminologische psychologie is daar een onderdeel van.",
+    "Forensisch psycholoog: gespecialiseerd in preventie van normoverschrijdend gedrag, forensische psychodiagnostiek en behandeling van plegers of slachtoffers.",
+    "Therapeutic jurisprudence: kijkt of het recht helpend of schadelijk werkt voor welzijn en herstel, zonder de rechtsprincipes los te laten.",
+    "Recht tegenover psychiatrie: het recht zoekt ja-of-nee-antwoorden, de psychiatrie werkt met nuances en onzekerheid.",
+    "Asymmetrische relatie: de patiënt komt vaak niet vrijwillig, maar op verplichting van justitie.",
+    "Gedwongen opname via het vredegerecht: kan alleen bij een psychiatrische aandoening die de wilsbekwaamheid aantast, gevaar voor zichzelf of anderen, en geen alternatief.",
+    "Beschermingsmaatregel sinds 1 januari 2025: kan met opname (residentieel) of zonder opname (ambulant).",
+    "Bewindvoering: gaat over goederen, over de persoon, of over allebei. Vaak wordt een advocaat gekozen om belangenconflicten te vermijden.",
+    "Gezamenlijk beroepsgeheim: informatie delen binnen hetzelfde behandelteam.",
+    "Gedeeld beroepsgeheim: verschillende zorgverleners wisselen alleen noodzakelijke informatie uit (need-to-know).",
+    "Meldrecht tegenover meldplicht: bij meldrecht mag je informatie delen, bij meldplicht moet het. Niet melden kan dan schuldig verzuim zijn.",
+    "Forensisch psychiater: officieel erkend sinds 2016, verankerd in de interneringswet."
+   ]
+  },
+  {
+   "h": "h10",
+   "kop": "Kernpunten",
+   "items": [
+    "Downers: alcohol, benzodiazepines en GHB zijn GABA-agonisten en dempen het centrale zenuwstelsel.",
+    "Lachgas en ketamine: glutamaat-antagonisten met een dempend en vervreemdend effect op de waarneming.",
+    "Opioïden (heroïne, oxycodon, fentanyl): kunnen de ademhaling onderdrukken, tot ademhalingsstilstand toe.",
+    "Uppers (cocaïne, amfetamines): werken vooral op het dopaminesysteem en verhogen het risico op psychotische symptomen.",
+    "Flakka: designerdrug met eigenschappen van uppers en downers. Tijdens ontwenning kan ernstige hyperagressiviteit optreden.",
+    "Gedragsverslaving: gokken of gamen activeert het beloningssysteem sterk, met controleverlies en craving zoals bij middelen.",
+    "Psychische afhankelijkheid: de sterke drang om te gebruiken, die vaak centraal staat bij verslaving.",
+    "Misbruik: problematisch gebruik met negatieve gevolgen, zonder dat er afhankelijkheid hoeft te zijn.",
+    "Alcoholontwenning: plots stoppen kan tot een delirium leiden. Benzodiazepines maken de ontwenning veiliger, maar zijn zelf verslavend.",
+    "Methadon: vervangmiddel bij heroïneverslaving, soms levenslang.",
+    "Verslaving en criminaliteit: het verband loopt in twee richtingen. De economische factor is dat het gebruik gefinancierd moet worden.",
+    "Behandeling: psychotherapie, vooral cognitieve gedragstherapie, is het zwaartepunt. Herval kan deel zijn van het herstel."
+   ]
+  },
+  {
+   "h": "h11",
+   "kop": "Kernpunten",
+   "items": [
+    "Profiel van vrouwelijke plegers: beginnen gemiddeld later, hebben vaak meerdere problemen tegelijk en hebben lagere recidivecijfers.",
+    "Geweld door vrouwen: vaker reactief, indirect en binnen sociale relaties zoals het gezin.",
+    "Brandstichting: indirect geweld, want er ontstaat schade zonder dat fysiek contact nodig is.",
+    "Genderbias in diagnoses: impulsief gedrag wordt bij vrouwen sneller borderline genoemd en bij mannen sneller antisociaal.",
+    "Autisme bij vrouwen: wordt vaak later herkend omdat meisjes hun kenmerken camoufleren.",
+    "PTSS: komt voor bij ongeveer 30% van de vrouwelijke forensische populatie, meer dan bij mannen.",
+    "Traumatherapie: wordt soms uitgesteld, omdat een gesloten setting en een lopend programma de behandeling te belastend maken.",
+    "PCL-R bij vrouwen: voorspelt geweld minder goed dan bij mannen.",
+    "Female Additional Manual (FAM): aanvulling op de HCR-20 met risicofactoren die voor vrouwen relevant zijn.",
+    "Beschermende factoren bij vrouwen: positieve sociale relaties, goede copingvaardigheden en intelligentie.",
+    "Statische tegenover relationele veiligheid: regels en controle, tegenover samen met de patiënt zoeken naar veiligheid.",
+    "Keuzevrijheid: pijler van relationele veiligheid. De patiënt houdt zoveel mogelijk autonomie, bijvoorbeeld over kleding."
+   ]
+  },
+  {
+   "h": "nieuw",
+   "kop": "Kernpunten",
+   "items": [
+    "Partnergeweld: een vorm van intrafamiliaal geweld binnen een huidige of vroegere relatie. Psychische mishandeling komt het meest voor.",
+    "Situationeel koppelgeweld (Johnson): conflicten escaleren, maar het geweld is niet voortdurend aanwezig. De meest voorkomende vorm in de algemene populatie.",
+    "Intiem terrorisme (Johnson): een partner wil controle via dreigen, manipuleren, chanteren en fysiek geweld.",
+    "Honeymoon fase: periode na een escalatie met excuses en cadeaus.",
+    "Stockholmsyndroom: het slachtoffer ontwikkelt sympathie of begrip voor de dader. De wetenschappelijke status is omstreden.",
+    "Misinformatie-effect (Loftus en Palmer): informatie na een gebeurtenis vervormt de herinnering eraan.",
+    "Wapenfocus-effect: de aandacht gaat naar het wapen, waardoor de getuige de dader minder goed onthoudt.",
+    "Cross-race-effect: gezichten van de eigen groep herkent men nauwkeuriger.",
+    "Geïnternaliseerde valse bekentenis: de verdachte gaat na druk zelf geloven dat hij het gedaan kan hebben.",
+    "Polygraaf: meet lichamelijke opwinding (arousal) en geen leugens.",
+    "Retributivisme tegenover utilitarisme: straffen om de daad uit het verleden, tegenover straffen om toekomstige criminaliteit te voorkomen.",
+    "Voir dire: eerste fase van de juryselectie in de VS, waarin men vooringenomenheid test."
+   ]
   }
  ],
  "hardPerHoofdstuk": {
@@ -2814,7 +2886,6 @@ window.BES_VAK = {
   "h2": 2,
   "h3": 1,
   "h4": 2,
-  "h5": 2,
-  "nieuw": 1
+  "h5": 2
  }
 };

@@ -95,7 +95,7 @@ window.BES_VAK = {
       "a": [
         6
       ],
-      "u": "Bij deze vraag hoort nog geen extra uitleg. Kijk het na in je cursus of vraag het in de WhatsApp-groep."
+      "u": "Marx beschouwt de klasseloze maatschappij als het eindpunt waar de geschiedenis naartoe loopt. De geschiedenis zelf rechtvaardigt zo de verandering en werkt dus als legitimerend verhaal."
     },
     {
       "h": "h1",
@@ -128,7 +128,7 @@ window.BES_VAK = {
         1,
         4
       ],
-      "u": "Bij deze vraag hoort nog geen extra uitleg. Kijk het na in je cursus of vraag het in de WhatsApp-groep."
+      "u": "Comte is de grondlegger van het positivisme: je bestudeert de samenleving met observatie en logica en zoekt naar regelmaten. Metafysische vragen over de oorsprong van de mens horen daar niet bij."
     },
     {
       "h": "h1",
@@ -144,7 +144,7 @@ window.BES_VAK = {
         0,
         2
       ],
-      "u": "Bij deze vraag hoort nog geen extra uitleg. Kijk het na in je cursus of vraag het in de WhatsApp-groep."
+      "u": "Contingent betekent: het had ook anders gekund, dus niet noodzakelijk en ook niet onmogelijk. Arbitrair zou betekenen dat er geen goede reden is voor de huidige vorm, en dat klopt niet."
     },
     {
       "h": "h1",
@@ -160,7 +160,7 @@ window.BES_VAK = {
         0,
         3
       ],
-      "u": "Bij deze vraag hoort nog geen extra uitleg. Kijk het na in je cursus of vraag het in de WhatsApp-groep."
+      "u": "Orde gaat in de sociologie over voorspelbaarheid: regels en verwachtingen die worden nageleefd. Het betekent niet dat de bestaande machtsverhoudingen of wetten bewaard moeten blijven."
     },
     {
       "h": "h1",
@@ -176,7 +176,7 @@ window.BES_VAK = {
         3,
         4
       ],
-      "u": "Bij deze vraag hoort nog geen extra uitleg. Kijk het na in je cursus of vraag het in de WhatsApp-groep.",
+      "u": "Samenlevingen beroepen zich op geschiedenis, natuur of samenhang om hun regels te verantwoorden. Conflict en materiële noodzaak horen niet bij die legitimerende verhalen en zijn hier dus de foute antwoorden.",
       "kies": "fout"
     },
     {
@@ -193,7 +193,7 @@ window.BES_VAK = {
         3,
         4
       ],
-      "u": "Bij deze vraag hoort nog geen extra uitleg. Kijk het na in je cursus of vraag het in de WhatsApp-groep."
+      "u": "Dat de regel per land verschilt, toont dat wetten door mensen gemaakte afspraken zijn en dus contingent. Arbitrair zijn ze niet, want elk land heeft redenen voor zijn regel."
     },
     {
       "h": "h2",
@@ -214,7 +214,7 @@ window.BES_VAK = {
         2,
         5
       ],
-      "u": "Bij deze vraag hoort nog geen extra uitleg. Kijk het na in je cursus of vraag het in de WhatsApp-groep."
+      "u": "Durkheim neemt religie ernstig als sociaal feit. Een instelling die overal voorkomt en lang blijft bestaan, kan volgens hem niet op een leugen of vergissing berusten en verdient een verklaring zoals elk ander verschijnsel."
     },
     {
       "h": "h2",
@@ -230,7 +230,7 @@ window.BES_VAK = {
         3,
         4
       ],
-      "u": "Bij deze vraag hoort nog geen extra uitleg. Kijk het na in je cursus of vraag het in de WhatsApp-groep."
+      "u": "Marx en Freud zoeken allebei een diepere werkelijkheid achter wat we zien: klassenbelangen bij Marx, het onbewuste bij Freud. Wie die laag leert kennen, kan zich ervan bevrijden. Dat is de kern van de kritische sociologie."
     },
     {
       "h": "h2",
@@ -246,7 +246,7 @@ window.BES_VAK = {
         2,
         4
       ],
-      "u": "Bij deze vraag hoort nog geen extra uitleg. Kijk het na in je cursus of vraag het in de WhatsApp-groep."
+      "u": "Respect voor het studieobject betekent dat je elk gedrag wilt verklaren en het niet afdoet als een vergissing. Het betekent niet dat alle gedrag even goed is of op wetenschappelijke gronden berust."
     },
     {
       "h": "h2",
@@ -262,7 +262,7 @@ window.BES_VAK = {
         1,
         3
       ],
-      "u": "Mogelijke boekfout: 'proportionaliteit' is geen klassiek Maussiaans principe (kern = reciprociteit). Nakijken met cursus."
+      "u": "Reciprociteit: wie iets krijgt, moet iets teruggeven. Proportionaliteit: wat je teruggeeft, moet in verhouding staan tot wat je kreeg."
     },
     {
       "h": "h2",
@@ -278,7 +278,7 @@ window.BES_VAK = {
         0,
         2
       ],
-      "u": "Bij deze vraag hoort nog geen extra uitleg. Kijk het na in je cursus of vraag het in de WhatsApp-groep.",
+      "u": "Je zoekt de twee foute uitspraken. De kritische sociologie bevraagt waarden en overtuigingen, maar hoeft ze niet te verwerpen. Bestaande belangen doorbreken is een doel van kritische kennis, niet van empirisch-analytische kennis.",
       "kies": "fout"
     },
     {
@@ -295,7 +295,7 @@ window.BES_VAK = {
         1,
         3
       ],
-      "u": "Bij deze vraag hoort nog geen extra uitleg. Kijk het na in je cursus of vraag het in de WhatsApp-groep."
+      "u": "Individualisering betekent dat mensen hun levensloop zelf vormgeven en dat klasse of geslacht minder voorspelt wat ze denken of mooi vinden. Het is dus iets anders dan egoïsme."
     },
     {
       "h": "h2",
@@ -311,7 +311,7 @@ window.BES_VAK = {
         2,
         4
       ],
-      "u": "Bij deze vraag hoort nog geen extra uitleg. Kijk het na in je cursus of vraag het in de WhatsApp-groep."
+      "u": "Empirische gezindheid is de bereidheid om je eigen opvattingen te toetsen aan waarnemingen, ook die van anderen. Uitspraken over het 'ware' wezen van de mens zonder toetsing passen daar niet bij."
     },
     {
       "h": "h3",
@@ -331,7 +331,7 @@ window.BES_VAK = {
       "a": [
         7
       ],
-      "u": "Bij deze vraag hoort nog geen extra uitleg. Kijk het na in je cursus of vraag het in de WhatsApp-groep."
+      "u": "De voorspelling van grote drukte zorgde er zelf voor dat mensen thuisbleven, waardoor ze niet uitkwam. Dat is een zelfvernietigende voorspelling. Bij een self-fulfilling prophecy maakt de voorspelling zichzelf juist waar."
     },
     {
       "h": "h3",
@@ -347,7 +347,7 @@ window.BES_VAK = {
         0,
         4
       ],
-      "u": "Bij deze vraag hoort nog geen extra uitleg. Kijk het na in je cursus of vraag het in de WhatsApp-groep."
+      "u": "Van een collectief goed profiteer je ook als je niet meedoet. Een rationeel individu in een grote groep wacht dus liever af, tenzij er een persoonlijke beloning of straf aan vasthangt."
     },
     {
       "h": "h3",
@@ -379,7 +379,7 @@ window.BES_VAK = {
         2,
         4
       ],
-      "u": "Tweede sleutel ('effecten die aan individuele bedoelingen ontsnappen') lijkt eerder Durkheim, nakijken met cursus."
+      "u": "De rational choice-theorie ziet het sociale als een onbedoeld gevolg van veel individuen die tegelijk rationeel handelen. Het sociale blijkt dan uit effecten die niemand zo bedoeld heeft. Durkheim legt juist de nadruk op regels, rollen en verwachtingen."
     },
     {
       "h": "h3",
@@ -395,7 +395,7 @@ window.BES_VAK = {
         2,
         3
       ],
-      "u": "Bij deze vraag hoort nog geen extra uitleg. Kijk het na in je cursus of vraag het in de WhatsApp-groep."
+      "u": "Volgens Olson liften rationele mensen liever mee op de inzet van anderen. Ze sluiten daarom niet uit zichzelf aan, maar pas onder druk of als er een persoonlijk voordeel is."
     },
     {
       "h": "h3",
@@ -411,7 +411,7 @@ window.BES_VAK = {
         3,
         4
       ],
-      "u": "Bij deze vraag hoort nog geen extra uitleg. Kijk het na in je cursus of vraag het in de WhatsApp-groep.",
+      "u": "Je zoekt de twee foute antwoorden. De Verlichting geloofde in één universele rede en dus niet in de gelijkheid van alle culturen. Ze ging er ook van uit dat mensen hun eigenbelang nastreven.",
       "kies": "fout"
     },
     {
@@ -428,7 +428,7 @@ window.BES_VAK = {
         1,
         3
       ],
-      "u": "Bij deze vraag hoort nog geen extra uitleg. Kijk het na in je cursus of vraag het in de WhatsApp-groep."
+      "u": "Een pervers effect is een onbedoeld effect dat ook ongewenst is. Daarom is elk pervers effect onbedoeld, maar niet omgekeerd. Een zelfbevestigende voorspelling is ook een onbedoeld effect."
     },
     {
       "h": "h4",
@@ -448,7 +448,7 @@ window.BES_VAK = {
       "a": [
         2
       ],
-      "u": "Bij deze vraag hoort nog geen extra uitleg. Kijk het na in je cursus of vraag het in de WhatsApp-groep."
+      "u": "Medicalisering is het proces waarbij gedrag of problemen steeds vaker als medisch probleem worden gezien en behandeld. De andere termen beschrijven hooguit een oorzaak of gevolg daarvan."
     },
     {
       "h": "h4",
@@ -464,7 +464,7 @@ window.BES_VAK = {
         2,
         3
       ],
-      "u": "Bij deze vraag hoort nog geen extra uitleg. Kijk het na in je cursus of vraag het in de WhatsApp-groep."
+      "u": "De ene visie ziet het sociale als het resultaat van veel individuele handelingen samen, met hun onbedoelde gevolgen. De andere ziet het sociale als iets eigens dat verschilt van het natuurlijke."
     },
     {
       "h": "h4",
@@ -480,7 +480,7 @@ window.BES_VAK = {
         0,
         4
       ],
-      "u": "Bij deze vraag hoort nog geen extra uitleg. Kijk het na in je cursus of vraag het in de WhatsApp-groep."
+      "u": "Voor Durkheim is de samenleving meer dan de som van de individuen. Ook wat het betekent om een individu te zijn, verschilt per samenleving. Je kunt dus niet vertrekken van een individu dat er los van de samenleving al is."
     },
     {
       "h": "h4",
@@ -496,7 +496,7 @@ window.BES_VAK = {
         0,
         4
       ],
-      "u": "Bij deze vraag hoort nog geen extra uitleg. Kijk het na in je cursus of vraag het in de WhatsApp-groep."
+      "u": "Critici zeggen dat het een veronderstelling is dat mensen altijd uit eigenbelang handelen. Ook legt de theorie niet uit waar voorkeuren vandaan komen, want ze neemt die gewoon als gegeven."
     },
     {
       "h": "h4",
@@ -512,7 +512,7 @@ window.BES_VAK = {
         0,
         4
       ],
-      "u": "Bij deze vraag hoort nog geen extra uitleg. Kijk het na in je cursus of vraag het in de WhatsApp-groep."
+      "u": "De ziekterol bestaat uit verwachtingen die al klaarliggen voordat iemand ziek wordt. Dat toont dat rollen dieper gaan dan persoonlijke belangen en dat het sociale meer is dan een onbedoeld gevolg."
     },
     {
       "h": "h4",
@@ -528,7 +528,7 @@ window.BES_VAK = {
         3,
         4
       ],
-      "u": "Bij deze vraag hoort nog geen extra uitleg. Kijk het na in je cursus of vraag het in de WhatsApp-groep."
+      "u": "Ziekte is een lichamelijke toestand, de ziekterol is een geheel van verwachtingen. De ziekterol breidt zich uit om sociale redenen en is niet te herleiden tot medische kennis of tot de natuur."
     },
     {
       "h": "h4",
@@ -544,7 +544,7 @@ window.BES_VAK = {
         2,
         4
       ],
-      "u": "Bij deze vraag hoort nog geen extra uitleg. Kijk het na in je cursus of vraag het in de WhatsApp-groep."
+      "u": "Volgens Parsons valt voor de zieke de verwachting weg om normaal te functioneren en krijgt die geen straf. Daar staat een plicht tegenover: de zieke moet beter willen worden."
     },
     {
       "h": "h5",
@@ -563,7 +563,7 @@ window.BES_VAK = {
       "a": [
         0
       ],
-      "u": "Bij deze vraag hoort nog geen extra uitleg. Kijk het na in je cursus of vraag het in de WhatsApp-groep."
+      "u": "Een geïnternaliseerde regel heb je zo goed aangeleerd dat je hem vanzelf volgt, als een tweede natuur. Het gaat dus om de persoon en niet om de groep of de organisatie."
     },
     {
       "h": "h5",
@@ -624,7 +624,7 @@ window.BES_VAK = {
         1,
         2
       ],
-      "u": "Bij deze vraag hoort nog geen extra uitleg. Kijk het na in je cursus of vraag het in de WhatsApp-groep."
+      "u": "Een sociale rol is het geheel van verwachtingen tegenover iemand in een situatie die steeds terugkomt. Daardoor kun je redelijk voorspellen wat anderen zullen doen."
     },
     {
       "h": "h5",
@@ -656,7 +656,7 @@ window.BES_VAK = {
         0,
         4
       ],
-      "u": "Bij deze vraag hoort nog geen extra uitleg. Kijk het na in je cursus of vraag het in de WhatsApp-groep."
+      "u": "Functionalisten doen soms alsof iets vanzelf ontstaat omdat het nuttig is voor de samenleving. Ze gebruiken samenhang ook vaak als rechtvaardiging en verdedigen zo de bestaande orde."
     },
     {
       "h": "h6",
@@ -676,7 +676,7 @@ window.BES_VAK = {
       "a": [
         2
       ],
-      "u": "Bij deze vraag hoort nog geen extra uitleg. Kijk het na in je cursus of vraag het in de WhatsApp-groep."
+      "u": "Hermeneutiek plaatst gedrag in het licht van de betekenis die mensen er zelf aan geven. Alleen meten is niet genoeg, je moet de interpretaties en verwachtingen van de betrokkenen begrijpen."
     },
     {
       "h": "h6",
@@ -692,7 +692,7 @@ window.BES_VAK = {
         3,
         4
       ],
-      "u": "Bij deze vraag hoort nog geen extra uitleg. Kijk het na in je cursus of vraag het in de WhatsApp-groep."
+      "u": "Weber veronderstelt dat mensen in dezelfde situatie ongeveer hetzelfde reageren, zodat je je in hen kunt verplaatsen. Dilthey wijst erop dat je eerst de culturele verschillen moet begrijpen."
     },
     {
       "h": "h6",
@@ -708,7 +708,7 @@ window.BES_VAK = {
         2,
         3
       ],
-      "u": "Bij deze vraag hoort nog geen extra uitleg. Kijk het na in je cursus of vraag het in de WhatsApp-groep."
+      "u": "Situationele aspecten zijn wat de actor in de situatie aantreft: middelen die hij kan inzetten en condities die hij niet kan veranderen. Doelen en normen zijn intentioneel, symbolen en de definitie van de situatie zijn communicatief."
     },
     {
       "h": "h6",
@@ -724,7 +724,7 @@ window.BES_VAK = {
         0,
         2
       ],
-      "u": "Tweede sleutel (Utilitarisme: intentionele aspecten in alle culturen dezelfde), nakijken met cursus."
+      "u": "Symbolen en hun betekenissen horen bij het communicatieve deel van de handeling. Het utilitarisme gaat ervan uit dat mensen overal dezelfde soort doelen hebben, zodat cultuur daar geen wezenlijk verschil maakt."
     },
     {
       "h": "h6",
@@ -740,7 +740,7 @@ window.BES_VAK = {
         0,
         2
       ],
-      "u": "Bij deze vraag hoort nog geen extra uitleg. Kijk het na in je cursus of vraag het in de WhatsApp-groep.",
+      "u": "Je zoekt de twee foute uitspraken. Het utilitarisme vindt doelen wel belangrijk, want het gaat uit van natuurlijk gegeven doelen. Eerlijkheid, rechtvaardigheid en waarheid horen niet bij die natuurlijke doelen.",
       "kies": "fout"
     },
     {
@@ -757,7 +757,7 @@ window.BES_VAK = {
         1,
         3
       ],
-      "u": "Bij deze vraag hoort nog geen extra uitleg. Kijk het na in je cursus of vraag het in de WhatsApp-groep."
+      "u": "Bij Verstehen verplaats je je in de ander. Of je interpretatie klopt, is moeilijk te toetsen. En het lukt beter bij mensen die op je lijken dan bij een verre cultuur of een andere tijd."
     },
     {
       "h": "h6",
@@ -773,7 +773,7 @@ window.BES_VAK = {
         0,
         2
       ],
-      "u": "Bij deze vraag hoort nog geen extra uitleg. Kijk het na in je cursus of vraag het in de WhatsApp-groep."
+      "u": "Bij een cognitieve verwachting pas je je verwachting aan als ze niet uitkomt: je leert. Bij een normatieve verwachting houd je eraan vast en volgt er een sanctie. Daarom zegt Luhmann dat normen niet leren."
     },
     {
       "h": "h7",
@@ -793,7 +793,7 @@ window.BES_VAK = {
       "a": [
         7
       ],
-      "u": "Bij deze vraag hoort nog geen extra uitleg. Kijk het na in je cursus of vraag het in de WhatsApp-groep."
+      "u": "Praktische kennis gebruik je zonder erbij na te denken en je kunt ze moeilijk onder woorden brengen. Discursieve kennis kun je juist wel uitleggen."
     },
     {
       "h": "h7",
@@ -825,7 +825,7 @@ window.BES_VAK = {
         0,
         3
       ],
-      "u": "Bij deze vraag hoort nog geen extra uitleg. Kijk het na in je cursus of vraag het in de WhatsApp-groep."
+      "u": "In een gesprek van mens tot mens krijg je ook non-verbale informatie. Als de communicatie hapert, merk je dat meteen en kun je sneller bijsturen."
     },
     {
       "h": "h7",
@@ -854,7 +854,7 @@ window.BES_VAK = {
         0,
         4
       ],
-      "u": "Bij deze vraag hoort nog geen extra uitleg. Kijk het na in je cursus of vraag het in de WhatsApp-groep."
+      "u": "De blauwdruk-theorie ziet regels als een plan dat de meeste mensen kennen en volgen. Daardoor is de samenleving voorspelbaar, en een onderzoeker kan die regels ontdekken door te observeren."
     },
     {
       "h": "h7",
@@ -870,7 +870,7 @@ window.BES_VAK = {
         0,
         2
       ],
-      "u": "Bij deze vraag hoort nog geen extra uitleg. Kijk het na in je cursus of vraag het in de WhatsApp-groep."
+      "u": "Ethnomethodologen zoeken in alledaagse gesprekken en handelingen naar de basisregels van het samenleven. Ze ontdekten ook hoe humor, tact en afwachten het vertrouwen redden als iemand van de regels afwijkt."
     },
     {
       "h": "h7",
@@ -886,7 +886,7 @@ window.BES_VAK = {
         1,
         2
       ],
-      "u": "Bij deze vraag hoort nog geen extra uitleg. Kijk het na in je cursus of vraag het in de WhatsApp-groep."
+      "u": "Tact, humor en uitleg vangen een overtreding op zonder dat iemand als afwijkend wordt bestempeld. Zo blijven de gevolgen klein en blijven de verwachtingen overeind."
     },
     {
       "h": "h8",
@@ -906,7 +906,7 @@ window.BES_VAK = {
       "a": [
         3
       ],
-      "u": "Bij deze vraag hoort nog geen extra uitleg. Kijk het na in je cursus of vraag het in de WhatsApp-groep."
+      "u": "Bij waardengetrouwheid speel je in op de overtuigingen van de ander: wie ertegenin gaat, is ontrouw aan zijn eigen waarden. Straffen, belonen en beïnvloeden werken langs een andere weg."
     },
     {
       "h": "h8",
@@ -922,7 +922,7 @@ window.BES_VAK = {
         0,
         2
       ],
-      "u": "Bij deze vraag hoort nog geen extra uitleg. Kijk het na in je cursus of vraag het in de WhatsApp-groep."
+      "u": "Sociale controle is alles wat mensen doen om het gedrag van anderen te sturen en afwijking te voorkomen. Dat is dus breder dan straffen en omvat ook kleine alledaagse reacties."
     },
     {
       "h": "h8",
@@ -954,7 +954,7 @@ window.BES_VAK = {
         2,
         3
       ],
-      "u": "Bij deze vraag hoort nog geen extra uitleg. Kijk het na in je cursus of vraag het in de WhatsApp-groep."
+      "u": "Foucault beschrijft hoe de zichtbare straf van buitenaf plaatsmaakt voor controle van binnenuit. Mensen nemen de normen over en sturen zichzelf, waardoor hun waardengetrouwheid het werk doet."
     },
     {
       "h": "h8",
@@ -966,7 +966,7 @@ window.BES_VAK = {
         "Het rekenen op een overeenstemming van overtuigingen en waarden."
       ],
       "a": 2,
-      "u": "Bij deze vraag hoort nog geen extra uitleg. Kijk het na in je cursus of vraag het in de WhatsApp-groep."
+      "u": "Beïnvloeden steunt op vertrouwen: de ander volgt je raad omdat die aanneemt dat je het goed met hem of haar voorhebt. Een beroep op macht, beloning of gedeelde waarden is een andere sanctioneringswijze."
     },
     {
       "h": "h8",
@@ -982,7 +982,7 @@ window.BES_VAK = {
         3,
         4
       ],
-      "u": "Bij deze vraag hoort nog geen extra uitleg. Kijk het na in je cursus of vraag het in de WhatsApp-groep.",
+      "u": "Je zoekt de twee foute antwoorden. Een discours is bij Foucault een manier van spreken die bepaalt hoe we de werkelijkheid zien. Het is geen strijdlustige toespraak en ook geen nagespeelde dialoog.",
       "kies": "fout"
     },
     {
@@ -999,7 +999,7 @@ window.BES_VAK = {
         1,
         2
       ],
-      "u": "Bij deze vraag hoort nog geen extra uitleg. Kijk het na in je cursus of vraag het in de WhatsApp-groep."
+      "u": "Bij waardengetrouwheid spreek je iemand aan op wat die zelf gelooft: een goede christen of een goede socialist doet dit. Er is dan geen materiële beloning of straf nodig."
     },
     {
       "h": "h9",
@@ -1019,7 +1019,7 @@ window.BES_VAK = {
       "a": [
         4
       ],
-      "u": "Bij deze vraag hoort nog geen extra uitleg. Kijk het na in je cursus of vraag het in de WhatsApp-groep."
+      "u": "Commodificatie betekent dat iets een koopwaar wordt: activiteiten die vroeger geen prijs hadden, worden voor geld verhandeld. Kapitalisme is het systeem waarbinnen dat gebeurt."
     },
     {
       "h": "h9",
@@ -1035,7 +1035,7 @@ window.BES_VAK = {
         0,
         4
       ],
-      "u": "Bij deze vraag hoort nog geen extra uitleg. Kijk het na in je cursus of vraag het in de WhatsApp-groep."
+      "u": "Reguliere macht werkt zolang mensen geloven dat er echt een straf kan volgen. Verdwijnt het vertrouwen in symbolen zoals geld of gezag, dan vallen mensen terug op kleine netwerken waarin ze elkaar kennen."
     },
     {
       "h": "h9",
@@ -1051,7 +1051,7 @@ window.BES_VAK = {
         0,
         4
       ],
-      "u": "Bij deze vraag hoort nog geen extra uitleg. Kijk het na in je cursus of vraag het in de WhatsApp-groep.",
+      "u": "Je zoekt de twee foute antwoorden. Versymbolisering maakt sancties breder bruikbaar en overdraagbaar, met een vaste betekenis. Ze worden daardoor niet vaag of vlak en krijgen ook geen algemene betekenis.",
       "kies": "fout"
     },
     {
@@ -1068,7 +1068,7 @@ window.BES_VAK = {
         0,
         2
       ],
-      "u": "Bij deze vraag hoort nog geen extra uitleg. Kijk het na in je cursus of vraag het in de WhatsApp-groep."
+      "u": "Parsons ziet twee processen. Sancties worden steeds meer door symbolen vervangen, zoals geld, en daardoor kunnen ze op een veel grotere schaal werken."
     },
     {
       "h": "h9",
@@ -1084,11 +1084,11 @@ window.BES_VAK = {
         2,
         4
       ],
-      "u": "Bij deze vraag hoort nog geen extra uitleg. Kijk het na in je cursus of vraag het in de WhatsApp-groep."
+      "u": "Geld is zelf een belofte: je neemt het aan omdat je erop vertrouwt dat een ander het ook aanneemt. Valt dat vertrouwen in de ruilwaarde weg, dan is geld niets waard."
     },
     {
       "h": "h9",
-      "q": "…(in verband met) straffen wordt reguliere macht als…",
+      "q": "Wanneer wordt straffen reguliere macht?",
       "o": [
         "de straffen eerder symbolisch zijn (bv. een geldboete) dan fysiek.",
         "de straf niet langer afhankelijk is van personen die fysiek de straf kunnen uitvoeren, maar van personen die vanuit hun bevoegdheid een reeks handelingen kunnen stellen die uiteindelijk tot een straf leiden.",
@@ -1100,7 +1100,7 @@ window.BES_VAK = {
         1,
         3
       ],
-      "u": "Bij deze vraag hoort nog geen extra uitleg. Kijk het na in je cursus of vraag het in de WhatsApp-groep."
+      "u": "Bij reguliere macht hoeft de machthebber de straf niet zelf fysiek uit te voeren. Zijn bevoegdheid volstaat, en symbolen zoals een uniform of een ambt tonen dat er een straf kan volgen."
     },
     {
       "h": "h9",
@@ -1116,7 +1116,7 @@ window.BES_VAK = {
         0,
         4
       ],
-      "u": "Bij deze vraag hoort nog geen extra uitleg. Kijk het na in je cursus of vraag het in de WhatsApp-groep."
+      "u": "Een symbool werkt pas als iedereen het herkent. Het uniform is in onze samenleving een algemeen aanvaard teken van orde en van reguliere macht, ook zonder dat de agent iets doet."
     },
     {
       "h": "h10",
@@ -1136,7 +1136,7 @@ window.BES_VAK = {
       "a": [
         1
       ],
-      "u": "Bij deze vraag hoort nog geen extra uitleg. Kijk het na in je cursus of vraag het in de WhatsApp-groep."
+      "u": "De anomietheorie van Merton zegt dat mensen onder druk komen als de samenleving succes verwacht maar niet iedereen de wettelijke middelen geeft. Sommigen zoeken dan een onwettige weg."
     },
     {
       "h": "h10",
@@ -1169,7 +1169,7 @@ window.BES_VAK = {
         0,
         2
       ],
-      "u": "Tweede sleutel verificatie-discutabel, nakijken met cursus.",
+      "u": "Je zoekt de twee foute antwoorden. De sociologie zoekt de oorzaak niet in genen en ook niet in een criminele persoonlijkheid. Of iets misdadig is, hangt af van hoe een samenleving het gedrag beoordeelt.",
       "kies": "fout"
     },
     {
@@ -1186,7 +1186,7 @@ window.BES_VAK = {
         0,
         3
       ],
-      "u": "De twee aangeduide opties lijken tegenstrijdig, controleer in de cursus."
+      "u": "De statistiek telt alleen wat geregistreerd wordt. Daalt het gedrag, dan kan het cijfer toch stijgen als burgers vaker aangifte doen of als de politie anders gaat werken. Beide juiste antwoorden zeggen dit: zonder zo'n verandering stijgt het cijfer niet."
     },
     {
       "h": "h10",
@@ -1202,7 +1202,7 @@ window.BES_VAK = {
         0,
         4
       ],
-      "u": "Bij deze vraag hoort nog geen extra uitleg. Kijk het na in je cursus of vraag het in de WhatsApp-groep."
+      "u": "Functionalisten kijken naar gedeelde normen, status binnen een groep en hoe normen mee veranderen met de samenleving. Discriminatie en ongelijke berechting zijn typische thema's van conflictsociologen."
     },
     {
       "h": "h10",
@@ -1218,7 +1218,7 @@ window.BES_VAK = {
         2,
         4
       ],
-      "u": "Bij deze vraag hoort nog geen extra uitleg. Kijk het na in je cursus of vraag het in de WhatsApp-groep."
+      "u": "Rational choice ziet misdaad als een afweging van kosten en baten. Pakkans, straffen en armoede veranderen die afweging. Het verenigingsleven of gangsterfilms werken via binding en voorbeelden, en dat past er niet bij."
     },
     {
       "h": "h10",
@@ -1234,7 +1234,7 @@ window.BES_VAK = {
         1,
         2
       ],
-      "u": "Bij deze vraag hoort nog geen extra uitleg. Kijk het na in je cursus of vraag het in de WhatsApp-groep."
+      "u": "Een ziekte kreeg hier een moreel oordeel: wie ziek werd, had gezondigd. Het voorbeeld toont dat ziekte, zonde en misdaad in elkaar overlopen en dat medische kennis dat niet vanzelf verandert."
     },
     {
       "h": "h11",
@@ -1254,7 +1254,7 @@ window.BES_VAK = {
       "a": [
         8
       ],
-      "u": "Bij deze vraag hoort nog geen extra uitleg. Kijk het na in je cursus of vraag het in de WhatsApp-groep."
+      "u": "Statuscompensatie betekent dat je aanzien zoekt op een ander terrein als het op het eerste niet lukt. Leerlingen met zwakke resultaten krijgen zo status in een groep met tegengestelde normen."
     },
     {
       "h": "h11",
@@ -1270,7 +1270,7 @@ window.BES_VAK = {
         2,
         4
       ],
-      "u": "Bij deze vraag hoort nog geen extra uitleg. Kijk het na in je cursus of vraag het in de WhatsApp-groep."
+      "u": "Volgens Bourdieu bepaalt niet alleen geld wat je mooi vindt. Je leert je smaak, vaardigheden en contacten in het milieu waarin je opgroeit, en die maken je smaak voorspelbaar."
     },
     {
       "h": "h11",
@@ -1303,7 +1303,7 @@ window.BES_VAK = {
         0,
         1
       ],
-      "u": "Bij deze vraag hoort nog geen extra uitleg. Kijk het na in je cursus of vraag het in de WhatsApp-groep."
+      "u": "In een egalitaire maatschappij is ongelijkheid niet meer vanzelfsprekend door God of de natuur. Je positie wordt gezien als iets waar je zelf verantwoordelijk voor bent. Dat betekent niet dat ongelijkheid verdwenen is."
     },
     {
       "h": "h11",
@@ -1319,7 +1319,7 @@ window.BES_VAK = {
         0,
         4
       ],
-      "u": "Bij deze vraag hoort nog geen extra uitleg. Kijk het na in je cursus of vraag het in de WhatsApp-groep."
+      "u": "Conspicuous consumption is opzichtig geld en tijd verspillen om status te tonen. Veblen beschreef daarmee de rijke Amerikaanse elite aan het einde van de 19e eeuw."
     },
     {
       "h": "h11",
@@ -1335,7 +1335,7 @@ window.BES_VAK = {
         1,
         2
       ],
-      "u": "Bij deze vraag hoort nog geen extra uitleg. Kijk het na in je cursus of vraag het in de WhatsApp-groep."
+      "u": "Veblen toont dat smaak een teken is van je positie: de elite wil zich met haar smaak onderscheiden van lagere klassen. Dat hoeft niet altijd via opzichtig geld uitgeven."
     },
     {
       "h": "h11",
@@ -1351,7 +1351,7 @@ window.BES_VAK = {
         0,
         1
       ],
-      "u": "Bij deze vraag hoort nog geen extra uitleg. Kijk het na in je cursus of vraag het in de WhatsApp-groep."
+      "u": "Etikettering werkt in twee richtingen. De omgeving ziet gedrag sneller als afwijkend door de slechte reputatie, en de persoon gaat na een tijd zelf in dat beeld geloven."
     },
     {
       "h": "h12",
@@ -1371,7 +1371,7 @@ window.BES_VAK = {
       "a": [
         6
       ],
-      "u": "Bij deze vraag hoort nog geen extra uitleg. Kijk het na in je cursus of vraag het in de WhatsApp-groep."
+      "u": "Economische macht is de mogelijkheid om te belonen met schaarse goederen of diensten. Politieke macht steunt op straf, culturele macht op overtuigingen."
     },
     {
       "h": "h12",
@@ -1387,7 +1387,7 @@ window.BES_VAK = {
         0,
         2
       ],
-      "u": "Bij deze vraag hoort nog geen extra uitleg. Kijk het na in je cursus of vraag het in de WhatsApp-groep."
+      "u": "In Vlaanderen en Nederland weegt het eigen diploma steeds zwaarder in de loopbaan. Ook de culturele gewoontes thuis spelen mee, terwijl de directe invloed van het beroep van de vader afnam."
     },
     {
       "h": "h12",
@@ -1403,11 +1403,11 @@ window.BES_VAK = {
         2,
         3
       ],
-      "u": "Bij deze vraag hoort nog geen extra uitleg. Kijk het na in je cursus of vraag het in de WhatsApp-groep."
+      "u": "Herrnstein en Murray stellen dat een open onderwijssysteem mensen met een hoog IQ naar boven brengt. Omdat mensen vaak met een gelijke trouwen, blijft die groep volgens hen bij elkaar."
     },
     {
       "h": "h12",
-      "q": "Welke drie principes van stratificatie onderscheidt Max Weber? Duid de twee FOUTE antwoorden. (correct = klasse, stand, partij)",
+      "q": "Welke drie principes van stratificatie onderscheidt Max Weber? Duid de twee FOUTE antwoorden.",
       "o": [
         "Klasse",
         "Stand",
@@ -1419,7 +1419,7 @@ window.BES_VAK = {
         3,
         4
       ],
-      "u": "Bij deze vraag hoort nog geen extra uitleg. Kijk het na in je cursus of vraag het in de WhatsApp-groep.",
+      "u": "Je zoekt de twee foute antwoorden. Weber onderscheidt klasse (economisch), stand (aanzien) en partij (politieke macht). Kaste en beroepsgroep horen niet bij zijn drie principes.",
       "kies": "fout"
     },
     {
@@ -1436,7 +1436,7 @@ window.BES_VAK = {
         0,
         2
       ],
-      "u": "Bij deze vraag hoort nog geen extra uitleg. Kijk het na in je cursus of vraag het in de WhatsApp-groep."
+      "u": "In een meritocratie hangt je plaats af van talent en inzet, en niet van je afkomst. Onderwijskansen volgen dus uit intelligentie en stijgen doe je door te presteren."
     },
     {
       "h": "h12",
@@ -1452,7 +1452,7 @@ window.BES_VAK = {
         0,
         1
       ],
-      "u": "Bij deze vraag hoort nog geen extra uitleg. Kijk het na in je cursus of vraag het in de WhatsApp-groep."
+      "u": "Een klasse op zichzelf deelt dezelfde economische omstandigheden. Pas als de leden zich daarvan bewust worden en zich verenigen, is het een klasse voor zichzelf. Dat laatste gebeurt niet vanzelf."
     },
     {
       "h": "h12",
@@ -1468,7 +1468,7 @@ window.BES_VAK = {
         0,
         1
       ],
-      "u": "Bij deze vraag hoort nog geen extra uitleg. Kijk het na in je cursus of vraag het in de WhatsApp-groep."
+      "u": "Cultureel kapitaal, zoals een diploma, bepaalt steeds meer je kansen. Wie laaggeschoold is, loopt meer risico op uitsluiting en krijgt daar vaak ook nog zelf de schuld van."
     },
     {
       "h": "h13",
@@ -1488,7 +1488,7 @@ window.BES_VAK = {
       "a": [
         4
       ],
-      "u": "Bij deze vraag hoort nog geen extra uitleg. Kijk het na in je cursus of vraag het in de WhatsApp-groep."
+      "u": "Bij gesegmenteerd pluralisme leven groepen met een eigen levensbeschouwing naast elkaar, elk met eigen scholen, media en verenigingen. Dat is wat we in België en Nederland verzuiling noemen."
     },
     {
       "h": "h13",
@@ -1504,7 +1504,7 @@ window.BES_VAK = {
         3,
         4
       ],
-      "u": "Bij deze vraag hoort nog geen extra uitleg. Kijk het na in je cursus of vraag het in de WhatsApp-groep."
+      "u": "Marshall laat zien hoe burgerlijke, politieke en sociale rechten elke burger een minimum aan macht geven. De kritiek is dat hij te weinig zegt over de plichten die daarbij horen."
     },
     {
       "h": "h13",
@@ -1520,7 +1520,7 @@ window.BES_VAK = {
         0,
         1
       ],
-      "u": "Bij deze vraag hoort nog geen extra uitleg. Kijk het na in je cursus of vraag het in de WhatsApp-groep."
+      "u": "Ongeoorloofd is dat de ene soort macht in de andere wordt omgezet: stemmen kopen met voordelen (cliëntelisme) of een ambt gebruiken om rijk te worden (corruptie). Staken, sponsoren en promotie zijn toegelaten."
     },
     {
       "h": "h13",
@@ -1536,7 +1536,7 @@ window.BES_VAK = {
         0,
         4
       ],
-      "u": "Bij deze vraag hoort nog geen extra uitleg. Kijk het na in je cursus of vraag het in de WhatsApp-groep."
+      "u": "Pluralisten zeggen dat de elite geen gesloten blok is: haar leden hebben verschillende belangen. Omdat er meerdere soorten macht zijn, kunnen die elkaar ook tegenhouden."
     },
     {
       "h": "h13",
@@ -1552,7 +1552,7 @@ window.BES_VAK = {
         1,
         2
       ],
-      "u": "Bij deze vraag hoort nog geen extra uitleg. Kijk het na in je cursus of vraag het in de WhatsApp-groep."
+      "u": "Esping-Andersen noemt drie types. Het sociaaldemocratische en het conservatief-corporatistische type zijn sterk uitgebouwd. Het liberale type biedt maar een beperkt vangnet."
     },
     {
       "h": "h13",
@@ -1568,7 +1568,7 @@ window.BES_VAK = {
         0,
         3
       ],
-      "u": "Bij deze vraag hoort nog geen extra uitleg. Kijk het na in je cursus of vraag het in de WhatsApp-groep."
+      "u": "De Tocqueville wil dat burgers actief meedoen en geen klant zijn van de staat. Zonder verenigingen en politieke participatie kan een democratie volgens hem afglijden naar een almachtige staat."
     },
     {
       "h": "h13",
@@ -1584,7 +1584,7 @@ window.BES_VAK = {
         0,
         4
       ],
-      "u": "Bij deze vraag hoort nog geen extra uitleg. Kijk het na in je cursus of vraag het in de WhatsApp-groep."
+      "u": "Lipset en Rokkan leiden de breuklijnen af uit twee omwentelingen: de vorming van de moderne staat en de industriële revolutie. Daaruit kwamen onder meer kerk tegenover staat en arbeid tegenover kapitaal voort."
     },
     {
       "h": "h14",
@@ -1604,7 +1604,7 @@ window.BES_VAK = {
       "a": [
         4
       ],
-      "u": "Bij deze vraag hoort nog geen extra uitleg. Kijk het na in je cursus of vraag het in de WhatsApp-groep."
+      "u": "Rationalisering van het wereldbeeld betekent dat mensen erop vertrouwen dat ze de werkelijkheid kunnen kennen met waarneming en rede. Bureaucratie, techniek en handel zijn andere delen van de modernisering."
     },
     {
       "h": "h14",
@@ -1620,7 +1620,7 @@ window.BES_VAK = {
         0,
         4
       ],
-      "u": "Bij deze vraag hoort nog geen extra uitleg. Kijk het na in je cursus of vraag het in de WhatsApp-groep."
+      "u": "Volgens Malthus groeit de bevolking sneller dan het voedsel, zodat armoede en honger onvermijdelijk zijn. Geboortebeperking wijst hij af als slecht voor de moraal, en alleen de betere kringen zouden ze toepassen."
     },
     {
       "h": "h14",
@@ -1636,7 +1636,7 @@ window.BES_VAK = {
         0,
         1
       ],
-      "u": "Bij deze vraag hoort nog geen extra uitleg. Kijk het na in je cursus of vraag het in de WhatsApp-groep."
+      "u": "Materialisten leiden waarden af uit de omstandigheden waarin mensen leven. Weber probeert beide te verzoenen: ideeën, zoals de protestantse ethiek, en materiële factoren spelen allebei een rol."
     },
     {
       "h": "h14",
@@ -1652,7 +1652,7 @@ window.BES_VAK = {
         3,
         4
       ],
-      "u": "Bij deze vraag hoort nog geen extra uitleg. Kijk het na in je cursus of vraag het in de WhatsApp-groep."
+      "u": "De geest van het kapitalisme maakte geld verdienen moreel aanvaardbaar. Hij vroeg ook om sober te leven, waardoor er geld overbleef om te sparen en te investeren."
     },
     {
       "h": "h14",
@@ -1668,7 +1668,7 @@ window.BES_VAK = {
         0,
         4
       ],
-      "u": "Bij deze vraag hoort nog geen extra uitleg. Kijk het na in je cursus of vraag het in de WhatsApp-groep."
+      "u": "Werken was voor protestanten een religieuze plicht. Succes in je beroep gold als teken dat je uitverkoren was. Samen zorgde dat voor hard werken en investeren."
     },
     {
       "h": "h14",
@@ -1684,7 +1684,7 @@ window.BES_VAK = {
         3,
         4
       ],
-      "u": "Bij deze vraag hoort nog geen extra uitleg. Kijk het na in je cursus of vraag het in de WhatsApp-groep.",
+      "u": "Je zoekt de twee foute antwoorden. De geest van het kapitalisme komt volgens Weber juist voort uit de protestantse ethiek, niet omgekeerd. Hij is ook maar één factor en volstaat dus niet op zichzelf.",
       "kies": "fout"
     },
     {
@@ -1701,7 +1701,7 @@ window.BES_VAK = {
         3,
         4
       ],
-      "u": "Bij deze vraag hoort nog geen extra uitleg. Kijk het na in je cursus of vraag het in de WhatsApp-groep."
+      "u": "Volgens de predestinatieleer staat vast wie gered wordt, en gelovigen zochten daar tekenen van in hun leven. Samen met ascese in de wereld leidde dat tot hard werken en sober leven."
     },
     {
       "h": "h15",
@@ -1721,7 +1721,7 @@ window.BES_VAK = {
       "a": [
         0
       ],
-      "u": "Bij deze vraag hoort nog geen extra uitleg. Kijk het na in je cursus of vraag het in de WhatsApp-groep."
+      "u": "Moore vat het samen als: geen burgerij, geen democratie. Een burgerij die economisch en politiek sterk staat, kan de macht van koning en grootgrondbezitters beperken."
     },
     {
       "h": "h15",
@@ -1770,7 +1770,7 @@ window.BES_VAK = {
         0,
         4
       ],
-      "u": "Bij deze vraag hoort nog geen extra uitleg. Kijk het na in je cursus of vraag het in de WhatsApp-groep."
+      "u": "Vergelijkend onderzoek toont dat er niet één weg naar moderniteit is. Het moment waarop een land begint, bepaalt mee welk patroon het volgt. Landen gaan dus niet vanzelf op elkaar lijken."
     },
     {
       "h": "h15",
@@ -1786,7 +1786,7 @@ window.BES_VAK = {
         2,
         3
       ],
-      "u": "Moore-theorie: het tweede antwoord is theoretisch betwistbaar, nakijken met cursus."
+      "u": "De kans op een communistisch regime is groter als de burgerij zwak is en grootgrondbezitters weinig macht hebben. Hebben grootgrondbezitters wel veel macht bij een zwakke burgerij, dan past dat eerder bij een rechtse dictatuur."
     },
     {
       "h": "h15",
@@ -1802,7 +1802,7 @@ window.BES_VAK = {
         0,
         4
       ],
-      "u": "Bij deze vraag hoort nog geen extra uitleg. Kijk het na in je cursus of vraag het in de WhatsApp-groep."
+      "u": "Puriteinen en verlichtingsdenkers vertrouwden allebei op het eigen oordeel van het individu. Ze geloofden ook dat mensen de natuur en de samenleving kunnen veranderen."
     },
     {
       "h": "h15",
@@ -1818,7 +1818,7 @@ window.BES_VAK = {
         0,
         1
       ],
-      "u": "Bij deze vraag hoort nog geen extra uitleg. Kijk het na in je cursus of vraag het in de WhatsApp-groep."
+      "u": "De neoliberale theorie verwacht groei van vrij verkeer van goederen en kapitaal en van meer internationale concurrentie. Exportsubsidies en bescherming van de eigen markt moeten daarom weg."
     },
     {
       "h": "h16",
@@ -1838,7 +1838,7 @@ window.BES_VAK = {
       "a": [
         8
       ],
-      "u": "Bij deze vraag hoort nog geen extra uitleg. Kijk het na in je cursus of vraag het in de WhatsApp-groep.",
+      "u": "Je zoekt het foute antwoord. Duidelijk afgebakende doelen horen bij een formele organisatie. In een primair kader, zoals een gezin of vriendengroep, zijn de doelen juist breed en wisselend.",
       "kies": "fout"
     },
     {
@@ -1855,7 +1855,7 @@ window.BES_VAK = {
         3,
         4
       ],
-      "u": "Bij deze vraag hoort nog geen extra uitleg. Kijk het na in je cursus of vraag het in de WhatsApp-groep."
+      "u": "Een interactiekader stopt waar de onderlinge verwachtingen stoppen. Het gezin verloor taken aan onder meer school en werk, waardoor de persoonlijke band centraal kwam te staan."
     },
     {
       "h": "h16",
@@ -1871,7 +1871,7 @@ window.BES_VAK = {
         0,
         3
       ],
-      "u": "Bij deze vraag hoort nog geen extra uitleg. Kijk het na in je cursus of vraag het in de WhatsApp-groep.",
+      "u": "Je zoekt de twee foute uitspraken. In primaire groepen zijn de relaties juist persoonlijk. In interdependenties zijn mensen van elkaar afhankelijk zonder dat ze zich sterk verbonden voelen.",
       "kies": "fout"
     },
     {
@@ -1888,7 +1888,7 @@ window.BES_VAK = {
         2,
         3
       ],
-      "u": "Bij deze vraag hoort nog geen extra uitleg. Kijk het na in je cursus of vraag het in de WhatsApp-groep."
+      "u": "Een primair kader leeft van contact en persoonlijke relaties. Valt een van die twee weg, dan is het niet meer primair. Verhuizen of een verandering in de gevoelens hoeft dat nog niet te doen."
     },
     {
       "h": "h16",
@@ -1904,7 +1904,7 @@ window.BES_VAK = {
         0,
         3
       ],
-      "u": "Bij deze vraag hoort nog geen extra uitleg. Kijk het na in je cursus of vraag het in de WhatsApp-groep."
+      "u": "Door de scheiding van gezin en werk leven kinderen in een eigen wereld, ver van die van de arbeid. Het kind kreeg vooral emotionele waarde, waardoor we gevoeliger zijn voor mishandeling."
     },
     {
       "h": "h16",
@@ -1920,7 +1920,7 @@ window.BES_VAK = {
         2,
         3
       ],
-      "u": "Bij deze vraag hoort nog geen extra uitleg. Kijk het na in je cursus of vraag het in de WhatsApp-groep.",
+      "u": "Je zoekt de twee foute antwoorden. Een nieuw gezin vormen verloopt vaak niet gemakkelijk of zonder conflict. En ongehuwd samenwonen komt juist steeds vaker voor.",
       "kies": "fout"
     },
     {
@@ -1937,7 +1937,7 @@ window.BES_VAK = {
         0,
         3
       ],
-      "u": "Bij deze vraag hoort nog geen extra uitleg. Kijk het na in je cursus of vraag het in de WhatsApp-groep.",
+      "u": "Je zoekt de twee foute uitspraken. Bij differentiatie neemt het aantal functies van een kader juist af, omdat andere kaders ze overnemen. En het gaat over taken van instellingen, niet over verschillen tussen partners.",
       "kies": "fout"
     },
     {

@@ -43,7 +43,7 @@ window.BES_VAK = {
   },
   {
    "id": "nieuw",
-   "naam": "Nieuw materiaal: Klinische psychiatrie"
+   "naam": "Behandeling en therapie"
   }
  ],
  "vragen": [
@@ -1152,7 +1152,7 @@ window.BES_VAK = {
    "u": "Bij het ouder worden verliezen pathologische persoonlijkheidstrekken over het algemeen aan scherpte, onder andere door neurobiologische veranderingen en toegenomen maturiteit van de persoonlijkheid, al verschilt het natuurlijk beloop per stoornis."
   },
   {
-   "h": "nieuw",
+   "h": "h1",
    "q": "Hoeveel van de acht pseudopatiënten in Rosenhans experiment kregen de diagnose schizofrenie?",
    "o": [
     "Twee",
@@ -1164,7 +1164,7 @@ window.BES_VAK = {
    "u": "Op een na kregen alle pseudopatiënten de diagnose schizofrenie, dus zeven van de acht."
   },
   {
-   "h": "nieuw",
+   "h": "h1",
    "q": "Welke drie klassieke symptomen wijzen op een ernstige psychische stoornis?",
    "o": [
     "Hallucinaties, wanen en ernstige affectieve verstoringen",
@@ -1176,7 +1176,7 @@ window.BES_VAK = {
    "u": "Hallucinaties, wanen en ernstige affectieve verstoringen gelden als klassieke symptomen van ernstige psychopathologie."
   },
   {
-   "h": "nieuw",
+   "h": "h1",
    "q": "Iemand die tijdens een begrafenis begint te lachen, valt onder welk indicatorencriterium van abnormaliteit?",
    "o": [
     "Irrationaliteit",
@@ -1188,7 +1188,7 @@ window.BES_VAK = {
    "u": "Irrationaliteit betekent dat het gedrag niet te begrijpen is voor anderen, zoals lachen tijdens een begrafenis."
   },
   {
-   "h": "nieuw",
+   "h": "h1",
    "q": "Welk classificatiesysteem is het meest gebruikte, met ongeveer 300 stoornissen?",
    "o": [
     "DSM-5 van de American Psychiatric Association",
@@ -1200,7 +1200,7 @@ window.BES_VAK = {
    "u": "De DSM-5 van de APA is het meest aanvaarde classificatiesysteem en omvat ongeveer 300 stoornissen."
   },
   {
-   "h": "nieuw",
+   "h": "h5",
    "q": "Wat is een ernstig depressieve stoornis, in tegenstelling tot bipolaire stoornis?",
    "o": [
     "Een depressie zonder afwisseling met manie, dus unipolair",
@@ -1212,7 +1212,7 @@ window.BES_VAK = {
    "u": "De ernstig depressieve stoornis is unipolair: er is geen afwisseling met manie."
   },
   {
-   "h": "nieuw",
+   "h": "h5",
    "q": "Wat kenmerkt de bipolaire stoornis?",
    "o": [
     "Stemmingsschommelingen van manie naar depressie",
@@ -1224,7 +1224,7 @@ window.BES_VAK = {
    "u": "Bipolaire stoornis gaat samen met schommelingen van manische naar depressieve episodes."
   },
   {
-   "h": "nieuw",
+   "h": "h4",
    "q": "Welke combinatie van criteria is nodig voor een diagnose van schizofrenie?",
    "o": [
     "Twee of meer kenmerken waarvan minstens een van wanen, hallucinaties of gedesorganiseerd spreken",
@@ -1236,7 +1236,7 @@ window.BES_VAK = {
    "u": "Voor de diagnose zijn twee of meer kenmerken nodig, en een daarvan moet wanen, hallucinaties of gedesorganiseerd spreken zijn."
   },
   {
-   "h": "nieuw",
+   "h": "h1",
    "q": "Welk model stelt dat genetische risico's pas tot een stoornis leiden als er een stressfactor uit de omgeving bijkomt?",
    "o": [
     "De diathese-stresshypothese",
@@ -1248,7 +1248,7 @@ window.BES_VAK = {
    "u": "In de diathese-stresshypothese vormen genetische factoren een risico, maar is een omgevingsstressor nodig om de stoornis in gang te zetten."
   },
   {
-   "h": "nieuw",
+   "h": "h1",
    "q": "Wat is een belangrijk gevolg van een diagnostisch label?",
    "o": [
     "Het individu wordt als categorie behandeld, waardoor de persoon achter het label uit het oog verloren kan worden",
@@ -1260,7 +1260,7 @@ window.BES_VAK = {
    "u": "Diagnostische labels kunnen leiden tot een categorie-benadering waarbij de persoon achter het label uit het oog verloren wordt en de sociale context wordt genegeerd."
   },
   {
-   "h": "nieuw",
+   "h": "h1",
    "q": "Wat beschouwt het medische model een psychische stoornis als?",
    "o": [
     "Een ziekte met objectieve oorzaken die een specifieke behandeling vereisen",
@@ -1356,7 +1356,7 @@ window.BES_VAK = {
    "u": "Op korte termijn zijn ze even effectief, op lange termijn is cognitieve gedragstherapie beter, en een combinatie is het meest effectief."
   },
   {
-   "h": "nieuw",
+   "h": "h1",
    "q": "Wat toonde Rosenhans experiment 'On being sane in insane places' vooral aan?",
    "o": [
     "Psychiatrische diagnoses zijn altijd correct",
@@ -1368,7 +1368,7 @@ window.BES_VAK = {
    "u": "Eenmaal de diagnose schizofrenie gesteld was, werd zelfs onschuldig gedrag zoals notities maken als symptomatisch gezien. Alle pseudopatiënten werden wel opgenomen en niet ontmaskerd."
   },
   {
-   "h": "nieuw",
+   "h": "h4",
    "q": "Volgens de diathese-stresshypothese ontstaat schizofrenie door:",
    "o": [
     "Enkel genetische factoren",
@@ -1380,7 +1380,7 @@ window.BES_VAK = {
    "u": "De diathese-stresshypothese is een interactiemodel: een genetisch risico leidt pas tot een stoornis wanneer voldoende omgevingsstress aanwezig is."
   },
   {
-   "h": "nieuw",
+   "h": "h4",
    "q": "Wat is het verschil tussen een waan en een hallucinatie?",
    "o": [
     "Een waan is een verkeerde perceptie, een hallucinatie een verkeerde overtuiging",
@@ -1428,7 +1428,7 @@ window.BES_VAK = {
    "u": "Medicatie geeft vaak snellere symptoomverlichting, terwijl CGT een duurzamere verandering in denkpatronen bewerkstelligt; de combinatie benut beide."
   },
   {
-   "h": "nieuw",
+   "h": "h1",
    "q": "Wat is het verschil tussen het nature-nurture debat en de diathese-stresshypothese?",
    "o": [
     "Het zijn volledig identieke concepten",
@@ -1440,7 +1440,7 @@ window.BES_VAK = {
    "u": "Diathese-stress is een toegepast, interactioneel model binnen het bredere nature-nurture debat. Het stelt dat het niet of-of is, maar een samenspel van beide."
   },
   {
-   "h": "nieuw",
+   "h": "h1",
    "q": "Het verschil tussen de biologische en de cognitieve benadering van psychische stoornissen is het best samengevat als:",
    "o": [
     "De biologische benadering focust op hersenstructuren, neurotransmitters en genetica; de cognitieve benadering op verstoorde denkpatronen en overtuigingen die het gedrag beïnvloeden",
@@ -1690,7 +1690,6 @@ window.BES_VAK = {
   "h6": 1,
   "h7": 1,
   "h8": 2,
-  "h9": 1,
-  "nieuw": 1
+  "h9": 1
  }
 };

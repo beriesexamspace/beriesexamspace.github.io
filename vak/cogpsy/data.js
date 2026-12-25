@@ -40,10 +40,6 @@ window.BES_VAK = {
   {
    "id": "h9",
    "naam": "Taal"
-  },
-  {
-   "id": "nieuw",
-   "naam": "Nieuw materiaal: Cognitieve psychologie"
   }
  ],
  "vragen": [
@@ -1080,7 +1076,7 @@ window.BES_VAK = {
    "u": "Bij filtering vallen kandidaten die niet stroken met de volgende spraakinput (bottom-up) of met de context (top-down) geleidelijk uit het cohort weg, tot er één woord overblijft: het punt van herkenning."
   },
   {
-   "h": "nieuw",
+   "h": "h6",
    "q": "Welke metafoor past het best bij de cognitief-psychologische opvatting van het menselijk geheugen?",
    "o": [
     "Een interpreterend systeem, zoals een kunstenaar",
@@ -1092,7 +1088,7 @@ window.BES_VAK = {
    "u": "Cognitief psychologen zien het geheugen als een interpreterend, reconstructief systeem en niet als een video die alles exact vastlegt."
   },
   {
-   "h": "nieuw",
+   "h": "h6",
    "q": "Welke drie essentiële processen van het geheugen worden in de cognitieve psychologie onderscheiden?",
    "o": [
     "Coderen, opslaan en terughalen",
@@ -1104,7 +1100,7 @@ window.BES_VAK = {
    "u": "Het geheugen codeert informatie, slaat die op en haalt ze weer terug. Zien, horen en ruiken zijn zintuiglijke waarnemingen, geen geheugenprocessen."
   },
   {
-   "h": "nieuw",
+   "h": "h5",
    "q": "Hoe noemt men het proces waarbij informatie in het werkgeheugen betekenis krijgt, zodat ze gemakkelijker wordt opgeslagen?",
    "o": [
     "Elaboratie",
@@ -1116,7 +1112,7 @@ window.BES_VAK = {
    "u": "Elaboratie is een vorm van coderen waarbij aan informatie betekenis wordt toegevoegd, zodat ze beter wordt opgeslagen en teruggehaald."
   },
   {
-   "h": "nieuw",
+   "h": "h6",
    "q": "Wat is het 'puntje van de tong'-fenomeen?",
    "o": [
     "Informatie niet kunnen terughalen door te weinig aanwijzingen, terwijl ze wel in het geheugen zit",
@@ -1128,7 +1124,7 @@ window.BES_VAK = {
    "u": "Bij het puntje van de tong-fenomeen is informatie aanwezig maar kan ze net niet worden teruggehaald; een extra aanwijzing kan helpen."
   },
   {
-   "h": "nieuw",
+   "h": "h5",
    "q": "Hoeveel chunks kan het werkgeheugen ongeveer vasthouden?",
    "o": [
     "Vijf tot negen",
@@ -1140,7 +1136,7 @@ window.BES_VAK = {
    "u": "Het werkgeheugen houdt ongeveer 5 tot 9 chunks vast, gedurende ongeveer 20 seconden zonder herhaling."
   },
   {
-   "h": "nieuw",
+   "h": "h5",
    "q": "Hoe noemt men het proces waarbij losse stukjes informatie worden georganiseerd tot betekenisvolle eenheden?",
    "o": [
     "Chunking",
@@ -1152,7 +1148,7 @@ window.BES_VAK = {
    "u": "Bij chunking worden stukjes informatie samengevoegd tot betekenisvolle eenheden, zoals drie cijfers die samen een bekend getal vormen."
   },
   {
-   "h": "nieuw",
+   "h": "h6",
    "q": "Volgens de theorie van verwerkingsniveaus van Craik en Lockhart: wat wordt beter onthouden?",
    "o": [
     "Informatie die diep en betekenisvol wordt gekoppeld aan bestaande kennis",
@@ -1164,7 +1160,7 @@ window.BES_VAK = {
    "u": "Hoe meer betekenis informatie krijgt en hoe dieper ze verwerkt wordt, hoe beter ze wordt herinnerd."
   },
   {
-   "h": "nieuw",
+   "h": "h5",
    "q": "Welk onderdeel van het werkgeheugenmodel van Baddeley slaat tijdelijk geluiden op?",
    "o": [
     "De fonologische lus",
@@ -1176,7 +1172,7 @@ window.BES_VAK = {
    "u": "De fonologische lus slaat tijdelijk geluiden op; het visuospatiaal schetsboek slaat visuele informatie op."
   },
   {
-   "h": "nieuw",
+   "h": "h6",
    "q": "Het weten hoe je moet fietsen of autorijden hoort bij welk type geheugen?",
    "o": [
     "Procedureel geheugen",
@@ -1188,7 +1184,7 @@ window.BES_VAK = {
    "u": "Het procedureel geheugen slaat herinneringen op over hoe dingen gedaan moeten worden, zoals autorijden."
   },
   {
-   "h": "nieuw",
+   "h": "h6",
    "q": "Een herinnering aan een specifiek verjaardagsfeestje, met tijd en plaats, hoort bij welk type geheugen?",
    "o": [
     "Episodisch geheugen",
@@ -1200,7 +1196,7 @@ window.BES_VAK = {
    "u": "Het episodisch geheugen bevat herinneringen aan persoonlijke gebeurtenissen met tijd en plaats; het semantisch geheugen bevat algemene kennis."
   },
   {
-   "h": "nieuw",
+   "h": "h6",
    "q": "Welke hersenstructuur was bij patiënt H.M. beschadigd, waardoor hij geen nieuwe episodische herinneringen meer kon vormen?",
    "o": [
     "De hippocampus",
@@ -1212,7 +1208,7 @@ window.BES_VAK = {
    "u": "Door schade aan de hippocampus kon H.M. geen nieuwe episodische geheugensporen meer aanmaken."
   },
   {
-   "h": "nieuw",
+   "h": "h6",
    "q": "Hoe noemt men het onvermogen om na een hersenbeschadiging nieuwe herinneringen te vormen?",
    "o": [
     "Anterograde amnesie",
@@ -1224,7 +1220,7 @@ window.BES_VAK = {
    "u": "Anterograde amnesie is het onvermogen om herinneringen te vormen van nieuwe informatie, zoals bij H.M."
   },
   {
-   "h": "nieuw",
+   "h": "h6",
    "q": "Wat is priming?",
    "o": [
     "Het ophalen van impliciete herinneringen door cues aan te bieden die het geheugen stimuleren zonder dat men het verband bewust opmerkt",
@@ -1236,7 +1232,7 @@ window.BES_VAK = {
    "u": "Bij priming stimuleert een cue het geheugen zonder dat de persoon zich bewust is van het verband."
   },
   {
-   "h": "nieuw",
+   "h": "h6",
    "q": "Welke onderzoeker toonde met de besparingsmethode aan dat vergeten geen volledige verdwijning van herinneringen is?",
    "o": [
     "Ebbinghaus",
@@ -1248,7 +1244,7 @@ window.BES_VAK = {
    "u": "Ebbinghaus gebruikte de besparingsmethode: lijsten die vergeten lijken, worden sneller opnieuw geleerd, wat wijst op een spoor."
   },
   {
-   "h": "nieuw",
+   "h": "h6",
    "q": "Wat is proactieve interferentie?",
    "o": [
     "Oude informatie in het geheugen verhindert het onthouden van nieuwe informatie",
@@ -1260,7 +1256,7 @@ window.BES_VAK = {
    "u": "Bij proactieve interferentie belemmert oude informatie het onthouden van nieuwe; bij retroactieve interferentie is het omgekeerd."
   },
   {
-   "h": "nieuw",
+   "h": "h6",
    "q": "Welke 'zonde van het geheugen' beschrijft vergeten door te weinig aandacht, bijvoorbeeld het niet opmerken van iets?",
    "o": [
     "Verstrooidheid",
@@ -1272,7 +1268,7 @@ window.BES_VAK = {
    "u": "Verstrooidheid is vergeten als gevolg van gaten in de aandacht."
   },
   {
-   "h": "nieuw",
+   "h": "h6",
    "q": "Welke geheugenfout ontstaat door misinformatie na een gebeurtenis, zoals in het onderzoek van Loftus en Palmer?",
    "o": [
     "Suggestibiliteit door verkeerde informatie",
@@ -1284,7 +1280,7 @@ window.BES_VAK = {
    "u": "Het misinformatie-effect van Loftus en Palmer toont aan dat latere informatie de herinnering van een getuige kan vervormen."
   },
   {
-   "h": "nieuw",
+   "h": "h6",
    "q": "Welke mnemonische strategie koppelt informatie aan bekende plaatsen?",
    "o": [
     "De methode der loci of plaatsmethode",
@@ -1296,7 +1292,7 @@ window.BES_VAK = {
    "u": "De methode der loci koppelt nieuwe informatie aan plaatsen die al in het langetermijngeheugen zitten."
   },
   {
-   "h": "nieuw",
+   "h": "h6",
    "q": "Hoe noemt men het proces waarbij kortetermijnherinneringen over een bepaalde periode worden omgezet in langetermijnherinneringen?",
    "o": [
     "Consolidatie",
@@ -1308,7 +1304,7 @@ window.BES_VAK = {
    "u": "Consolidatie is het proces waarbij kortetermijnherinneringen over een periode veranderen in langetermijnherinneringen."
   },
   {
-   "h": "nieuw",
+   "h": "h5",
    "q": "Je hoort een telefoonnummer en kunt het 25 seconden onthouden zonder het te herhalen, daarna ben je het kwijt. In welk geheugensysteem bevond deze informatie zich?",
    "o": [
     "Sensorisch geheugen",
@@ -1320,7 +1316,7 @@ window.BES_VAK = {
    "u": "Het werkgeheugen houdt informatie ongeveer 20 seconden vast zonder herhaling. Sensorisch geheugen houdt informatie slechts een fractie van een seconde vast."
   },
   {
-   "h": "nieuw",
+   "h": "h6",
    "q": "Een patiënt kan na hersenschade nog perfect fietsen en typen, maar kan geen nieuwe feiten of gebeurtenissen bewust onthouden. Welk onderscheid in het langetermijngeheugen verklaart dit het best?",
    "o": [
     "Episodisch versus semantisch geheugen",
@@ -1332,7 +1328,7 @@ window.BES_VAK = {
    "u": "Procedurele vaardigheden zoals fietsen en typen zijn impliciet en blijven vaak intact bij amnesiepatiënten, terwijl het expliciete geheugen voor nieuwe feiten en gebeurtenissen aangetast is."
   },
   {
-   "h": "nieuw",
+   "h": "h6",
    "q": "Je probeert je een naam te herinneren en weet dat je hem kent, maar hij wil niet komen. De volgende dag schiet hij je plotseling te binnen. Welke 'zonde van het geheugen' past hier het best?",
    "o": [
     "Vluchtigheid",
@@ -1344,7 +1340,7 @@ window.BES_VAK = {
    "u": "Bij blokkade is de informatie wel opgeslagen, maar tijdelijk niet terug te halen. Dit is het tip-of-the-tongue-fenomeen. Bij vluchtigheid is de informatie echt verloren na verloop van tijd."
   },
   {
-   "h": "nieuw",
+   "h": "h6",
    "q": "In het experiment van Loftus en Palmer zagen proefpersonen een video van een auto-ongeluk. Wie de vraag stelde met het woord 'botsen' in plaats van 'raken', schatte de snelheid systematisch hoger. Wat illustreert dit?",
    "o": [
     "Proactieve interferentie",
@@ -1356,7 +1352,7 @@ window.BES_VAK = {
    "u": "De suggestieve woordkeuze vervormde de herinnering zelf. Het geheugen werkt reconstructief en niet als een videocamera, wat relevant is voor ooggetuigenverklaringen."
   },
   {
-   "h": "nieuw",
+   "h": "h6",
    "q": "Wat is het verschil tussen proactieve en retroactieve interferentie?",
    "o": [
     "Proactief: oude informatie hindert het leren van nieuwe informatie. Retroactief: nieuwe informatie hindert het ophalen van oude informatie",
@@ -1368,7 +1364,7 @@ window.BES_VAK = {
    "u": "Bij proactieve interferentie stoort oude informatie het nieuwe leren, bij retroactieve interferentie stoort nieuwe informatie het ophalen van oude informatie."
   },
   {
-   "h": "nieuw",
+   "h": "h5",
    "q": "Volgens het werkgeheugenmodel van Baddeley, welk onderdeel verwerkt visuele en ruimtelijke informatie?",
    "o": [
     "De fonologische lus",
@@ -1380,7 +1376,7 @@ window.BES_VAK = {
    "u": "Het visuospatiaal schetsboek verwerkt visuele en ruimtelijke informatie. De fonologische lus verwerkt verbale informatie, de centrale bestuurder coördineert de subsystemen."
   },
   {
-   "h": "nieuw",
+   "h": "h8",
    "q": "Welk begrip is een mentale representatie van een categorie van items of ideeën, gebaseerd op ervaring?",
    "o": [
     "Prototype",
@@ -1392,7 +1388,7 @@ window.BES_VAK = {
    "u": "Een concept organiseert groepen objecten of ideeën op basis van gedeelde kenmerken. Een prototype is het meest representatieve voorbeeld binnen een concept, een script is een verwachte reeks handelingen."
   },
   {
-   "h": "nieuw",
+   "h": "h6",
    "q": "Een student onthoudt een reeks items door de beginletters samen te voegen tot één onthoudbaar woord. Welke geheugentechniek gebruikt hij?",
    "o": [
     "Methode van loci",
@@ -1404,7 +1400,7 @@ window.BES_VAK = {
    "u": "Kapstokwoorden zijn mnemotechnieken waarbij beginletters samengevoegd worden. De methode van loci werkt met visualisatie op vertrouwde locaties."
   },
   {
-   "h": "nieuw",
+   "h": "h6",
    "q": "Bij een meerkeuzevraag herken je het juiste antwoord wanneer het je wordt aangeboden. Welk geheugenproces gebruik je dan?",
    "o": [
     "Het impliciete geheugen",
@@ -1416,7 +1412,7 @@ window.BES_VAK = {
    "u": "Herkenning betekent dat je het juiste antwoord identificeert wanneer het wordt aangeboden. Ophalen vereist dat je de informatie zelf reproduceert, zoals bij open vragen. Herkenning is gemakkelijker."
   },
   {
-   "h": "nieuw",
+   "h": "h6",
    "q": "Je hebt jarenlang Italiaans geleerd en volgt nu een cursus Spaans. Daarna kun je je Italiaanse woorden moeilijker ophalen. Dit is een voorbeeld van:",
    "o": [
     "Proactieve interferentie",
@@ -1667,7 +1663,6 @@ window.BES_VAK = {
   "h6": 1,
   "h7": 2,
   "h8": 1,
-  "h9": 1,
-  "nieuw": 1
+  "h9": 1
  }
 };
