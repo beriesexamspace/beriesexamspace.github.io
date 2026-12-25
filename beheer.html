@@ -61,7 +61,10 @@
     .beheer-plan { padding: 2px 8px; border-radius: var(--pill); background: var(--surface); color: var(--ink-soft); font-size: .75rem; font-weight: 600; }
     .beheer-plan[data-plan="plus"] { background: var(--teal-zacht); color: var(--teal-tekst); }
     .beheer-feedback li { display: block; }
-    .beheer-feedback p { margin: 4px 0 0; color: var(--ink); font-size: .9375rem; line-height: 1.5; overflow-wrap: anywhere; }
+    .beheer-feedback li { transition: opacity .2s ease; }
+    .beheer-feedback .beheer-inst-zet { margin-top: 12px; }
+    .beheer-feedback-lijst + .beheer-inst-zet { margin-top: 12px; }
+    .beheer-feedback p { white-space: pre-line; margin: 4px 0 0; color: var(--ink); font-size: .9375rem; line-height: 1.5; overflow-wrap: anywhere; }
     .beheer-boeken-kaart { margin-top: 12px; }
     /* Korte uitleg boven een lijst die bewust ingekort is (de SQL geeft maar een paar rijen terug). */
     .beheer-lijst-uitleg { margin: 12px 0 0; color: var(--ink-soft); font-size: .8125rem; }
@@ -446,8 +449,13 @@
         <section class="beheer-sectie" aria-labelledby="feedback-kop">
           <h2 class="sectie-kop" id="feedback-kop">Feedback</h2>
           <div class="beheer-cijfers" id="beheer-feedback-cijfers"></div>
-          <p class="beheer-lijst-uitleg">De 5 nieuwste</p>
-          <div class="kaart" style="margin-top: 12px"><ul class="beheer-rijen beheer-feedback" id="beheer-feedback"></ul></div>
+          <p class="beheer-lijst-uitleg" id="beheer-feedback-uitleg">De 5 nieuwste</p>
+          <div class="kaart beheer-feedback-lijst" style="margin-top: 12px"><ul class="beheer-rijen beheer-feedback" id="beheer-feedback"></ul></div>
+          <button class="beheer-inst-zet" id="beheer-feedback-toon" type="button" aria-expanded="false" aria-controls="beheer-feedback-weg" hidden></button>
+          <div id="beheer-feedback-weg" hidden>
+            <div class="kaart" style="margin-top: 12px"><ul class="beheer-rijen beheer-feedback" id="beheer-feedback-klaar" aria-label="Weggezette feedback"></ul></div>
+          </div>
+          <p class="beheer-boek-status" id="beheer-feedback-status" role="status"></p>
         </section>
 
         <section class="beheer-sectie" id="beheer-boeken" aria-labelledby="boeken-kop">
@@ -1821,13 +1829,12 @@
           [o.feedback.week, 'deze week'],
           [o.feedback.totaal, 'in totaal']
         ]);
-        const soorten = { fout: 'Fout in een vraag', idee: 'Idee', anders: 'Iets anders' };
-        rijen('beheer-feedback', (o.feedback.nieuwste || []).map((rij) => {
-          const li = el('li');
-          const kop = el('small', '', (soorten[rij.soort] || rij.soort) + (rij.vak ? ' · ' + (vakNaam.get(rij.vak) || rij.vak) : '') + ' · ' + lang.format(new Date(rij.gemaakt)));
-          li.append(kop, el('p', '', instToon(rij.tekst)));
-          return li;
-        }), 'Nog geen feedback.');
+        toonFeedback((o.feedback.nieuwste || []), null);
+        // Alle meldingen met wegzetten (aparte SQL feedback-wegzetten). Zonder die SQL blijft de lijst van 5 hierboven staan.
+        auth.client.rpc('beheer_feedback').then(({ data, error }) => {
+          if (versie !== laadVersie || error || !Array.isArray(data)) return;
+          toonFeedback(data, versie);
+        }, () => {});
 
         toonBoeken(o);
 
@@ -1848,6 +1855,67 @@
         // Pas nu de beheerder bevestigd is; laadt los van de rest, met een eigen melding als het mislukt.
         laadInsturingen(versie).catch(() => {});
         return true;
+      };
+
+      // Feedback: open meldingen, en weggezette die bewaard blijven. Met versie = null is wegzetten er nog niet.
+      const feedbackSoorten = { fout: 'Fout in een vraag', idee: 'Idee', anders: 'Iets anders' };
+      const feedbackTekst = (tekst) => String(tekst || '').split(/\r?\n/).map(instToon).filter(Boolean).join('\n');
+      const toonFeedback = (lijst, versie) => {
+        const kan = versie !== null;
+        const knop = $('beheer-feedback-toon');
+        const weg = $('beheer-feedback-weg');
+        const melding = $('beheer-feedback-status');
+        let bezig = false;
+        const teken = () => {
+          const open = lijst.filter((rij) => !rij.afgehandeld_op);
+          const klaar = lijst.filter((rij) => rij.afgehandeld_op);
+          rijen('beheer-feedback', open.map(maak), kan && lijst.length ? 'Alles is afgehandeld.' : 'Nog geen feedback.');
+          rijen('beheer-feedback-klaar', klaar.map(maak), 'Nog niets weggezet.');
+          if (!kan) return;
+          $('beheer-feedback-uitleg').textContent = open.length === 1 ? '1 open melding' : open.length + ' open meldingen';
+          knop.hidden = !klaar.length;
+          if (!klaar.length) { weg.hidden = true; knop.setAttribute('aria-expanded', 'false'); }
+          knop.textContent = (knop.getAttribute('aria-expanded') === 'true' ? 'Verberg' : 'Toon') + ' weggezet (' + klaar.length + ')';
+        };
+        const maak = (rij) => {
+          const li = el('li');
+          li.append(el('small', '', (feedbackSoorten[rij.soort] || rij.soort) + (rij.vak ? ' · ' + (vakNaam.get(rij.vak) || rij.vak) : '') + ' · ' + lang.format(new Date(rij.gemaakt))), el('p', '', feedbackTekst(rij.tekst)));
+          if (!kan) return li;
+          const zet = el('button', 'beheer-inst-zet', rij.afgehandeld_op ? 'Zet terug' : 'Klaar, zet weg');
+          zet.type = 'button';
+          zet.addEventListener('click', async () => {
+            if (bezig || versie !== laadVersie) return;
+            const wordtKlaar = !rij.afgehandeld_op;
+            bezig = true;
+            zet.setAttribute('aria-busy', 'true');
+            melding.textContent = '';
+            let gelukt = false;
+            try {
+              const { data, error } = await auth.client.rpc('beheer_feedback_zet', { p_id: rij.id, p_klaar: wordtKlaar });
+              gelukt = !error && data === true;
+            } catch {}
+            bezig = false;
+            if (versie !== laadVersie) return;
+            if (!gelukt) {
+              zet.removeAttribute('aria-busy');
+              melding.textContent = (wordtKlaar ? 'Wegzetten' : 'Terugzetten') + ' is niet gelukt. Er is niets veranderd; probeer het opnieuw.';
+              return;
+            }
+            rij.afgehandeld_op = wordtKlaar ? new Date().toISOString() : null;
+            melding.textContent = wordtKlaar ? 'Weggezet. De melding blijft bewaard.' : 'Teruggezet bij de open meldingen.';
+            const verder = () => { teken(); const doel = $('beheer-feedback').querySelector('button') || knop; if (!doel.hidden) doel.focus({ preventScroll: true }); };
+            verbergBlok(li, verder);
+          });
+          li.append(zet);
+          return li;
+        };
+        if (kan) knop.onclick = () => {
+          const open = knop.getAttribute('aria-expanded') !== 'true';
+          knop.setAttribute('aria-expanded', String(open));
+          if (open) toonBlok(weg); else verbergBlok(weg);
+          teken();
+        };
+        teken();
       };
 
       const laadOverzicht = () => {
