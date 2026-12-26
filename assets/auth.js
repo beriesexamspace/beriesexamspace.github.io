@@ -153,6 +153,18 @@
     return beheerderBelofte;
   };
 
+  // Voor de live teller op de Admin-pagina: ben je ingelogd en is de pagina in beeld, dan laat je browser dat elke minuut weten.
+  // In een vak telt het als leren zolang je er iets doet. Alleen het tijdstip, geen pagina's (zie supabase/online-teller.sql).
+  let laatsteActie = Date.now(), tellerKan = true;
+  ['pointerdown', 'keydown', 'scroll'].forEach(soort => window.addEventListener(soort, () => { laatsteActie = Date.now(); }, { passive: true, capture: true }));
+  const ikBenEr = async () => {
+    if (!client || !currentUser || !tellerKan || document.hidden) return;
+    const leert = Boolean(window.BES_VAK) && Date.now() - laatsteActie < 120000;
+    try { const { error } = await client.rpc('ik_ben_er', { p_leert: leert }); if (error?.code === 'PGRST202') tellerKan = false; } catch {}
+  };
+  window.setInterval(ikBenEr, 60000);
+  document.addEventListener('visibilitychange', () => { if (!document.hidden) ikBenEr(); });
+
   function maakProfielMenu(index) {
     const menu = document.createElement('div');
     menu.className = 'profiel-menu';
@@ -251,7 +263,7 @@
         return;
       }
       controls.append(maakProfielMenu(index));
-      // Beheer als laatste link in de navigatiebalk, alleen voor de beheerder.
+      // Admin als laatste link in de navigatiebalk, alleen voor de beheerder.
       const eigenaar = currentUser.id;
       isBeheerder().then(ja => {
         const links = navigation.querySelector('.navigation-links');
@@ -259,9 +271,9 @@
         const item = document.createElement('li');
         item.setAttribute('data-beheer-nav', '');
         const link = document.createElement('a');
-        link.href = pagePrefix + 'beheer.html';
-        link.textContent = 'Beheer';
-        if ((window.location.pathname.split('/').pop() || 'index.html') === 'beheer.html') link.setAttribute('aria-current', 'page');
+        link.href = pagePrefix + 'admin.html';
+        link.textContent = 'Admin';
+        if (['admin.html', 'beheer.html'].includes(window.location.pathname.split('/').pop())) link.setAttribute('aria-current', 'page');
         item.append(link);
         links.append(item);
       });
@@ -344,7 +356,9 @@
   }
 
   function setUser(user, clearGuestName = false) {
+    const eerder = currentUser?.id;
     currentUser = user || null;
+    if (currentUser && currentUser.id !== eerder) ikBenEr();
     if (currentUser) completeNameFromProvider(currentUser);
     if (currentUser) saveMapChoice(currentUser);
     if (currentUser) {
