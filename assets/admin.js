@@ -122,7 +122,7 @@
       bouw(kaart, c) {
         if (!c.dagen) { hulp.leeg(kaart, 'De dagcijfers konden niet laden. Vernieuw de pagina.'); return; }
         const d = c.dagen.slice(-14).map(x => ({ d: new Date(x.dag + 'T00:00'), n: x.oefenaars || 0 }));
-        grafiek(kaart, d, 'Studenten', `Vandaag leerden er ${d.at(-1)?.n || 0}. In 7 dagen waren het ${c.o.accounts.actief_week} verschillende studenten.`);
+        grafiek(kaart, d, 'Studenten', `${d.at(-1)?.d.toDateString() === new Date().toDateString() ? 'Vandaag' : 'Gisteren'} leerden er ${d.at(-1)?.n || 0}. In 7 dagen waren het ${c.o.accounts.actief_week} verschillende studenten.`);
       }
     },
     nieuw: {
@@ -184,8 +184,8 @@
     };
   };
 
-  const haalLive = async client => {
-    if (document.hidden) return;
+  const haalLive = async (client, eerste = false) => {
+    if (document.hidden && !eerste) return;
     try {
       const { data, error } = await client.rpc('beheer_online');
       if (error || !data) { if (live.online === null) live.kan = false; return; }
@@ -214,7 +214,7 @@
       const [o, dagen, richtingen, feedback, insturen] = await Promise.all([
         client.rpc('beheer_overzicht'), client.rpc('studie_dagcijfers', { p_dagen: 14 }), client.rpc('beheer_richtingen'), client.rpc('beheer_feedback'),
         client.from('insturingen').select('id', { count: 'exact', head: true }).is('gearchiveerd_op', null).is('samengevoegd_naar', null),
-        haalLive(client)
+        haalLive(client, true)
       ]);
       if (o.error) { meld('Laden is niet gelukt. Vernieuw de pagina.'); return null; }
       if (!o.data) { meld('Deze pagina is alleen voor de beheerder.'); return null; }
