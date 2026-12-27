@@ -4,6 +4,7 @@
 window.BES_VERSIE = 1;
 
 window.BES_UPDATES = [
+  { versie: 1, soort: 'nieuw', datum: '27 december 2026', tekst: '**Widgets** op je startpagina: kies zelf welke blokken je wilt zien, versleep ze en maak ze groter of kleiner.' },
   { versie: 1, soort: 'nieuw', datum: '25 december 2026', tekst: '**Kies hoeveel vragen je wilt**: oefen 10, 20 of alle vragen van je hoofdstukken. Op je telefoon blijft de startknop in beeld.' },
   { versie: 1, soort: 'verbeterd', datum: '25 december 2026', tekst: '**Vragen nagekeken**: in meerdere vakken zijn de antwoordmogelijkheden herschreven, zodat het langste antwoord niet meer vanzelf het juiste is. Sociologie I heeft overal echte uitleg gekregen.' },
   { versie: 1, soort: 'nieuw', datum: '23 december 2026', tekst: '**Meer vragen** bij Statistiek III, Arbeids- en organisatiepsychologie, Forensische Psychiatrie en Biologische psychologie II.' },

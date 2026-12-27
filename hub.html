@@ -2,7 +2,7 @@
 <html lang="nl">
 <head>
   <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="viewport" content="width=device-width, initial-scale=.88">
   <script src="assets/deur.js?v=90"></script>
   <link rel="apple-touch-icon" href="/assets/icoon-180.png">
   <link rel="manifest" href="/manifest.webmanifest">
@@ -15,7 +15,7 @@
   <meta property="og:image:height" content="630">
   <meta property="og:url" content="https://beriesexamspace.com/hub.html">
   <meta name="twitter:card" content="summary_large_image">
-  <script src="assets/updates.js?v=96"></script>
+  <script src="assets/updates.js?v=97"></script>
   <script>
     // Welkomstscherm (Wat is nieuw) één keer per persoon per versie.
     // Op dit toestel al gezien: meteen door. Anders even wachten op het account (misschien al gezien op een ander toestel).
@@ -63,13 +63,14 @@
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="assets/style.css?v=98">
   <link rel="stylesheet" href="assets/intro.css?v=96">
+  <link rel="stylesheet" href="assets/hub.css?v=1">
   <script src="assets/meten.js?v=2"></script>
   <script src="assets/app.js?v=97"></script>
   <script src="assets/intro.js?v=95"></script>
   <script src="assets/vakken.js?v=101"></script>
   <script src="assets/config.js?v=89" defer></script>
   <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.45.4/dist/umd/supabase.js" defer></script>
-  <script src="assets/auth.js?v=102" defer></script>
+  <script src="assets/auth.js?v=103" defer></script>
   <script src="assets/plan.js?v=90" defer></script>
   <script src="assets/comit.js?v=90" defer></script>
   <script src="assets/activiteit.js?v=90" defer></script>
@@ -232,7 +233,7 @@
     }
   </style>
 </head>
-<body>
+<body class="pagina-breed">
   <a class="skip-link" href="#inhoud">Ga naar inhoud</a>
   <header class="site-header">
     <nav class="navigation" aria-label="Hoofdnavigatie">
@@ -255,7 +256,7 @@
   </header>
 
   <main id="inhoud" class="pagina" aria-labelledby="begroeting">
-    <div class="wrap">
+    <div class="wrap hub-paneel" id="hub-start">
       <header class="pagina-kop">
         <h1 id="begroeting">Welkom.</h1>
         <p id="hub-vraag">In welk jaar zit je?</p>
@@ -398,9 +399,17 @@
         </div>
       </section>
 
+      <section class="sectie" aria-labelledby="widgets-kop">
+        <div class="widgets-kop">
+          <h2 class="sectie-kop" id="widgets-kop">Widgets</h2>
+          <span class="label gedimd" id="widgets-voorbeeld" hidden>Voorbeeldcijfers</span>
+        </div>
+        <div class="widgets-rooster" id="widgets"></div>
+      </section>
+
       <section class="sectie" aria-labelledby="tools-kop">
         <h2 class="sectie-kop" id="tools-kop">Tools</h2>
-        <div class="rooster-2">
+        <div class="tools-rooster">
           <a class="kaart kaart-pijl" href="reken.html">
             <span class="kaart-tekst">
               <span class="kaart-titel">Reken je punten</span>
@@ -696,5 +705,14 @@
       });
     })();
   </script>
+  <script>
+    // Een iPhone zoomt in zodra je een tekstveld aantikt en zoomt niet meer terug. Zelf zoomen met twee vingers blijft werken.
+    (() => {
+      if (!/iPhone|iPad|iPod/.test(navigator.userAgent) && !(navigator.platform === 'MacIntel' && navigator.maxTouchPoints > 1)) return;
+      document.querySelector('meta[name="viewport"]').content += ', maximum-scale=.88';
+    })();
+  </script>
+  <script src="assets/widgets.js?v=1"></script>
+  <script src="assets/layout.js?v=1"></script>
 </body>
 </html>
