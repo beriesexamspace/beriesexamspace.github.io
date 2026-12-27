@@ -426,6 +426,7 @@
       return pagePrefix + waarde;
     },
     get versieGezien() { return Number(currentUser?.user_metadata?.versie_gezien) || 0; },
+    get widgetsGezien() { return currentUser?.user_metadata?.widgets_gezien === true; },
     get duelNieuwsGezien() { return currentUser?.user_metadata?.duel_nieuws_gezien === true; },
     avatarVullen: fillAvatar,
     naamGegevens: nameDetails,
@@ -623,6 +624,7 @@
         metadata.over = over.studie || over.jaar || over.tekst ? { ...over, bijgewerkt: new Date().toISOString() } : null;
       }
       if (Object.hasOwn(patch, 'versieGezien')) metadata.versie_gezien = Math.max(0, Math.floor(Number(patch.versieGezien) || 0));
+      if (Object.hasOwn(patch, 'widgetsGezien')) metadata.widgets_gezien = patch.widgetsGezien === true;
       if (Object.hasOwn(patch, 'duelNieuwsGezien')) metadata.duel_nieuws_gezien = patch.duelNieuwsGezien === true;
       if (Object.hasOwn(patch, 'thema')) {
         if (!['licht', 'donker'].includes(patch.thema)) throw failure('unknown');
