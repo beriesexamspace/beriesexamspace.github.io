@@ -16,12 +16,19 @@
 .boeken-status { margin: 18px 0; color: var(--muted); line-height: 1.5; }
 .boeken-rooster { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 20px; }
 .boek-kaart { display: flex; flex-direction: column; gap: 16px; padding: 18px; overflow-wrap: anywhere; }
-.boek-fotos { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 6px; }
-.boek-fotos img { display: block; width: 100%; height: 92px; object-fit: contain; border-radius: 10px; background: var(--surface); opacity: 0; transition: opacity 200ms var(--ease); }
+.boek-fotos { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 8px; }
+.boek-fotos img { display: block; width: 100%; height: 120px; object-fit: contain; border-radius: 10px; background: var(--surface); opacity: 0; transition: opacity 200ms var(--ease); }
 .boek-fotos img.is-geladen { opacity: 1; }
-.boek-fotos img:first-child { grid-column: 1 / -1; height: 190px; }
-.boek-fotos img:first-child:nth-last-child(2), .boek-fotos img:last-child:nth-child(2) { grid-column: auto; height: 190px; }
-.boek-geen-foto { display: grid; place-items: center; min-height: 190px; border-radius: 10px; background: var(--surface); color: var(--muted); font-size: .875rem; }
+.boek-foto-knop { position: relative; display: block; min-width: 0; margin: 0; padding: 0; overflow: hidden; border: 0; border-radius: 10px; background: var(--surface); cursor: zoom-in; transition: transform 200ms var(--ease); }
+.boek-foto-knop:active { transform: scale(.98); }
+.boek-foto-knop:focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; }
+.boek-foto-knop img { transition: opacity 200ms var(--ease), transform 300ms var(--ease); }
+:where(html.has-hover) .boek-foto-knop:hover img { transform: scale(1.03); }
+.boek-fotos .boek-foto-knop:is(:first-child, :nth-child(2):last-child) { grid-column: 1 / -1; }
+.boek-fotos .boek-foto-knop:first-child img { height: 260px; }
+/* Vergrootglas: laat ook op een telefoon zien dat je de foto kunt openen. */
+.boek-fotos .boek-foto-knop:first-child::after { content: ""; position: absolute; right: 10px; bottom: 10px; width: 34px; height: 34px; border-radius: 50%; background: rgba(0,0,0,.55) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='white' stroke-width='2' stroke-linecap='round'%3E%3Ccircle cx='10.5' cy='10.5' r='6'/%3E%3Cpath d='M15 15l5 5M10.5 8v5M8 10.5h5'/%3E%3C/svg%3E") center / 18px no-repeat; pointer-events: none; }
+.boek-geen-foto { display: grid; place-items: center; min-height: 260px; border-radius: 10px; background: var(--surface); color: var(--muted); font-size: .875rem; }
 .boek-info { display: grid; gap: 8px; }
 .boek-info h3 { margin: 0; font-size: 1.125rem; line-height: 1.4; }
 .boek-info p { margin: 0; line-height: 1.5; }
@@ -139,9 +146,10 @@
 .foto-naam { color: var(--muted); font-size: .9375rem; }
 .foto-echt { position: absolute; width: 1px; height: 1px; opacity: 0; overflow: hidden; }
 .boeken-veld:has(.foto-echt:focus-visible) .foto-knop { outline: 2px solid var(--accent); outline-offset: 3px; }
-.foto-voorbeelden { display: flex; gap: 8px; }
+.foto-voorbeelden { display: grid; grid-template-columns: repeat(3, minmax(0, 160px)); gap: 10px; margin-top: 12px; }
 .foto-voorbeelden:empty { display: none; }
-.foto-voorbeelden img { width: 64px; height: 64px; margin-top: 12px; border: 1px solid var(--line); border-radius: 12px; object-fit: cover; animation: foto-in .2s cubic-bezier(.2,.8,.2,1); }
+.foto-voorbeelden .boek-foto-knop { aspect-ratio: 3 / 4; border-radius: 12px; }
+.foto-voorbeelden img { display: block; width: 100%; height: 100%; object-fit: cover; animation: foto-in .2s cubic-bezier(.2,.8,.2,1); }
 @keyframes foto-in { from { opacity: 0; transform: translateY(4px); } }
 .boeken-veld { position: relative; }
 
@@ -186,3 +194,30 @@
 .boek-contact-optie input::after { width: 10px; height: 10px; }
 .boeken-toestemming:active, .boek-contact-optie:active { transform: scale(.99); }
 .boeken-toestemming { transition: border-color .2s ease, background-color .2s ease, transform .15s ease; }
+
+/* Foto groot bekijken (foto-groot.js). */
+.foto-groot { position: fixed; inset: 0; width: 100vw; height: 100vh; height: 100dvh; max-width: none; max-height: none; margin: 0; padding: 0; overflow: hidden; border: 0; background: transparent; color: #fff; font-family: var(--font); touch-action: none; user-select: none; -webkit-user-select: none; }
+.foto-groot[open] { display: grid; place-items: center; animation: none; }
+.foto-groot::backdrop, .foto-groot[open]::backdrop { background: transparent; animation: none; }
+.fg-vlak { position: absolute; inset: 0; background: rgba(10,12,14,.92); opacity: 0; transition: opacity 260ms var(--ease); }
+.fg-beeld { grid-area: 1 / 1; position: relative; display: block; max-width: none; max-height: none; border-radius: 6px; cursor: zoom-in; will-change: transform; -webkit-user-drag: none; -webkit-touch-callout: none; }
+.fg-beeld.is-zacht { transition: transform 260ms var(--ease); }
+.is-ingezoomd .fg-beeld { cursor: grab; }
+.is-ingezoomd .fg-beeld:active { cursor: grabbing; }
+.fg-knop { position: absolute; display: grid; place-items: center; width: 48px; height: 48px; padding: 0; border: 0; border-radius: 50%; background: rgba(60,64,68,.75); color: #fff; cursor: pointer; opacity: 0; transition: opacity 200ms var(--ease), transform 150ms var(--ease), background-color 150ms var(--ease); }
+.fg-knop[hidden] { display: none; }
+.fg-knop svg { width: 22px; height: 22px; fill: none; stroke: currentColor; stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; }
+.fg-knop:active { transform: scale(.94); }
+.fg-knop:focus-visible { outline: 2px solid #fff; outline-offset: 3px; }
+:where(html.has-hover) .fg-knop:not(:disabled):hover { background: rgba(90,95,100,.9); }
+.fg-sluit { top: max(16px, env(safe-area-inset-top)); right: 16px; }
+.fg-vorige { left: 20px; top: calc(50% - 24px); }
+.fg-volgende { right: 20px; top: calc(50% - 24px); }
+.fg-teller { position: absolute; bottom: max(20px, env(safe-area-inset-bottom)); left: 0; right: 0; margin: 0; text-align: center; font-size: .9375rem; font-variant-numeric: tabular-nums; opacity: 0; transition: opacity 200ms var(--ease); pointer-events: none; }
+.foto-groot.is-open :is(.fg-vlak, .fg-knop, .fg-teller) { opacity: 1; }
+.foto-groot.is-open .fg-knop:disabled { opacity: .3; cursor: default; }
+@media (max-width: 699px) {
+  .fg-vorige, .fg-volgende { top: auto; bottom: max(12px, env(safe-area-inset-bottom)); }
+  .fg-teller { bottom: max(26px, calc(env(safe-area-inset-bottom) + 14px)); }
+}
+@media (prefers-reduced-motion: reduce) { .foto-groot * { transition: none !important; } }
