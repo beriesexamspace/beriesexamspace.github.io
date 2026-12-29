@@ -156,6 +156,10 @@
       return;
     }
     const gallery = element('div', 'boek-fotos');
+    const openFoto = knop => {
+      const knoppen = [...gallery.children];
+      window.BES.fotoGroot?.(knoppen.map(node => ({ src: node.firstChild.src, alt: node.firstChild.alt, bron: node.firstChild })), knoppen.indexOf(knop));
+    };
     sources.forEach((source, index) => {
       const image = element('img');
       image.alt = 'Foto ' + (index + 1) + ' van ' + row.titel;
@@ -165,11 +169,15 @@
       image.addEventListener('load', () => image.classList.add('is-geladen'), { once: true });
       image.src = source;
       if (image.complete && image.naturalWidth) image.classList.add('is-geladen');
+      const knop = button('', 'boek-foto-knop');
+      knop.setAttribute('aria-label', 'Foto ' + (index + 1) + ' van ' + row.titel + ' groter bekijken');
+      knop.addEventListener('click', () => openFoto(knop));
+      knop.append(image);
       image.addEventListener('error', () => {
-        image.remove();
+        knop.remove();
         if (!gallery.children.length) gallery.replaceWith(element('div', 'boek-geen-foto', 'Foto niet beschikbaar'));
       }, { once: true });
-      gallery.append(image);
+      gallery.append(knop);
     });
     card.append(gallery);
   };
@@ -631,16 +639,22 @@
       const width = source.width || source.naturalWidth;
       const height = source.height || source.naturalHeight;
       if (!width || !height) throw new Error('photo_invalid');
-      const scale = Math.min(1, 1200 / Math.max(width, height));
-      const canvas = document.createElement('canvas');
-      canvas.width = Math.max(1, Math.round(width * scale));
-      canvas.height = Math.max(1, Math.round(height * scale));
-      const drawing = canvas.getContext('2d');
-      if (!drawing) throw new Error('photo_invalid');
-      drawing.fillStyle = getComputedStyle(document.documentElement).getPropertyValue('--white').trim();
-      drawing.fillRect(0, 0, canvas.width, canvas.height);
-      drawing.drawImage(source, 0, 0, canvas.width, canvas.height);
-      const blob = await new Promise(resolve => canvas.toBlob(resolve, 'image/jpeg', .8));
+      // Zo scherp mogelijk, maar rond 700 kB per foto zodat de lijst snel blijft laden.
+      let blob = null;
+      for (const [maat, kwaliteit] of [[1800, .85], [1800, .75], [1500, .78], [1200, .8]]) {
+        const scale = Math.min(1, maat / Math.max(width, height));
+        const canvas = document.createElement('canvas');
+        canvas.width = Math.max(1, Math.round(width * scale));
+        canvas.height = Math.max(1, Math.round(height * scale));
+        const drawing = canvas.getContext('2d');
+        if (!drawing) throw new Error('photo_invalid');
+        drawing.imageSmoothingQuality = 'high';
+        drawing.fillStyle = getComputedStyle(document.documentElement).getPropertyValue('--white').trim();
+        drawing.fillRect(0, 0, canvas.width, canvas.height);
+        drawing.drawImage(source, 0, 0, canvas.width, canvas.height);
+        blob = await new Promise(resolve => canvas.toBlob(resolve, 'image/jpeg', kwaliteit));
+        if (blob && blob.size <= 716800) break;
+      }
       if (!blob || blob.type !== 'image/jpeg') throw new Error('photo_invalid');
       if (blob.size > 1048576) throw new Error('photo_large');
       return blob;
@@ -662,13 +676,17 @@
     const files = [...photos.files];
     if (fotoNaam) fotoNaam.textContent = !files.length ? 'Nog geen foto gekozen' : files.length === 1 ? '1 foto gekozen' : files.length + ' foto’s gekozen';
     if (!fotoVoorbeeld) return;
-    fotoVoorbeeld.replaceChildren(...files.slice(0, 3).filter(file => allowedImages.has(file.type)).map(file => {
+    fotoVoorbeeld.replaceChildren(...files.slice(0, 3).filter(file => allowedImages.has(file.type)).map((file, index) => {
       const img = element('img');
+      const knop = button('', 'boek-foto-knop');
+      knop.setAttribute('aria-label', 'Gekozen foto ' + (index + 1) + ' groter bekijken');
+      knop.addEventListener('click', () => window.BES.fotoGroot?.([...fotoVoorbeeld.children].map(node => ({ src: node.firstChild.src, alt: 'Gekozen foto', bron: node.firstChild })), index));
       const url = URL.createObjectURL(file);
       fotoUrls.push(url);
       img.src = url;
       img.alt = '';
-      return img;
+      knop.append(img);
+      return knop;
     }));
   };
   photos.addEventListener('change', toonFotos);

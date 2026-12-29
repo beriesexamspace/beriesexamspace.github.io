@@ -30,13 +30,14 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="../../assets/style.css?v=98">
-  <link rel="stylesheet" href="../../assets/boeken.css?v=101">
+  <link rel="stylesheet" href="../../assets/boeken.css?v=102">
   <script src="../../assets/app.js?v=97" defer></script>
   <script src="../../assets/config.js?v=89" defer></script>
   <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.45.4/dist/umd/supabase.js" defer></script>
   <script src="../../assets/auth.js?v=102" defer></script>
   <script src="../../assets/vakken.js?v=101" defer></script>
-  <script src="../../assets/boeken.js?v=98" defer></script>
+  <script src="../../assets/foto-groot.js?v=1" defer></script>
+  <script src="../../assets/boeken.js?v=99" defer></script>
   <script src="../../assets/keuzelijst.js?v=1" defer></script>
   <style>
     .psy-wrap { width: min(480px, calc(100% - 40px)); margin: 0 auto; padding: clamp(40px, 9vh, 96px) 0 64px; }
@@ -155,7 +156,7 @@
                   <label class="knop-secundair foto-knop" for="boek-fotos"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 8h3l2-3h6l2 3h3v11H4z"/><circle cx="12" cy="13" r="3.5"/></svg>Kies foto's</label>
                   <span class="foto-naam" id="boek-fotos-naam">Nog geen foto gekozen</span>
                 </div>
-                <div class="foto-voorbeelden" id="boek-fotos-voorbeeld" aria-hidden="true"></div>
+                <div class="foto-voorbeelden" id="boek-fotos-voorbeeld"></div>
                 <input class="foto-echt" aria-labelledby="boek-fotos-label" id="boek-fotos" name="fotos" type="file" accept="image/jpeg,image/png,image/webp,image/avif,image/heic,image/heif" multiple aria-describedby="boek-fotos-hint">
                 <p class="auth-help" id="boek-fotos-hint">We verkleinen je foto's voor je ze plaatst.</p>
               </div>
