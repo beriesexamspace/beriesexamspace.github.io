@@ -7,8 +7,8 @@
   <link rel="manifest" href="/manifest.webmanifest">
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="Berie's Exam Space">
-  <meta property="og:title" content="Samen met je opleiding | Berie's Exam Space">
-  <meta property="og:description" content="Studenten vragen hun opleiding om mee te kijken, zodat iedereen de juiste leerstof oefent.">
+  <meta property="og:title" content="Een vraag aan je opleiding | Berie's Exam Space">
+  <meta property="og:description" content="Studenten vragen hun opleiding welke hoofdstukken dit jaar bij de leerstof horen.">
   <meta property="og:image" content="https://beriesexamspace.com/assets/deel.png">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
@@ -25,7 +25,7 @@
     })();
   </script>
   <meta name="robots" content="noindex">
-  <title>Samen met je opleiding | Berie's Exam Space</title>
+  <title>Een vraag aan je opleiding | Berie's Exam Space</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
@@ -43,7 +43,7 @@
     .sb-proef { display: inline-flex; align-items: center; gap: 8px; margin: 0 0 20px; padding: 6px 14px; border-radius: var(--radius-pill); background: var(--surface); color: var(--ink-soft); font-size: .8125rem; line-height: 1.5; }
     .sb-proef::before { content: ""; width: 6px; height: 6px; border-radius: 50%; background: var(--teal); }
 
-    .sb-cijfers { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 16px; margin: 0; }
+    .sb-cijfers { display: grid; grid-auto-flow: column; grid-auto-columns: minmax(0, 1fr); gap: 16px; margin: 0; }
     .sb-cijfer { display: flex; flex-direction: column; align-items: center; gap: 8px; padding: 24px 12px; text-align: center; }
     .sb-cijfer dt { order: 1; color: var(--ink-soft); font-size: .8125rem; line-height: 1.5; }
     .sb-cijfer dd { margin: 0; color: var(--ink); font-size: clamp(1.5rem, 3vw, 2rem); font-weight: 600; line-height: 1.2; font-variant-numeric: tabular-nums; }
@@ -51,13 +51,11 @@
 
     .sb-brief { padding: clamp(24px, 5vw, 56px); font-size: 1rem; line-height: 1.75; }
     .sb-brief p { max-width: 64ch; margin: 0; }
-    .sb-brief p + p, .sb-brief p + ol, .sb-brief ol + p { margin-top: 18px; }
+    .sb-brief p + p { margin-top: 18px; }
     .sb-brief-aan { color: var(--ink-soft); font-size: .875rem; }
     .sb-brief h3 { margin: 6px 0 20px; font-size: clamp(1.375rem, 3vw, 1.75rem); font-weight: 600; line-height: 1.25; letter-spacing: -.015em; }
-    .sb-vragen { display: grid; gap: 12px; max-width: 64ch; margin: 0; padding: 0; list-style: none; counter-reset: vraag; }
-    .sb-vragen li { display: grid; grid-template-columns: 28px minmax(0, 1fr); column-gap: 14px; align-items: start; padding: 14px 16px; border-radius: 14px; background: var(--surface); counter-increment: vraag; line-height: 1.55; }
-    .sb-vragen li::before { content: counter(vraag); display: grid; place-items: center; width: 28px; height: 28px; border-radius: 50%; background: var(--teal-zacht); color: var(--ink); font-size: .8125rem; font-weight: 600; }
-    .sb-vragen strong { font-weight: 600; }
+    .sb-vraag { padding: 20px 24px; border-radius: 16px; background: var(--teal-zacht); color: var(--ink); font-size: 1.125rem; font-weight: 600; line-height: 1.5; }
+    .sb-onder-naam a { color: inherit; text-decoration: underline; text-underline-offset: 3px; }
     .sb-groet { margin-top: 28px !important; }
     .sb-onder { display: flex; flex-wrap: wrap; align-items: flex-end; justify-content: space-between; gap: 20px 32px; margin-top: 28px; padding-top: 24px; border-top: 1px solid var(--line); }
     .sb-onder-naam { font-weight: 600; line-height: 1.4; }
@@ -76,6 +74,7 @@
     .sb-veld { display: grid; gap: 10px; min-width: 0; border: 0; margin: 0; padding: 0; }
     .sb-veld > label, .sb-label { padding: 0; font-size: .9375rem; font-weight: 600; line-height: 1.4; }
     .sb-optie { color: var(--ink-soft); font-weight: 400; }
+    .sb-uitleg a { color: inherit; text-decoration: underline; text-underline-offset: 3px; }
     .sb-uitleg { margin: 0; color: var(--ink-soft); font-size: .8125rem; line-height: 1.5; }
     .sb-twee { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 28px 20px; }
 
@@ -126,7 +125,7 @@
       .sb-cijfers { gap: 10px; }
       .sb-cijfer { padding: 18px 6px; }
       .sb-twee { grid-template-columns: minmax(0, 1fr); }
-      .sb-vragen li { padding: 12px; }
+      .sb-vraag { padding: 16px 18px; font-size: 1.0625rem; }
       .sb-jouw { justify-items: start; }
       .sb-jouw-naam { text-align: left; }
       .sb-pad canvas { height: 160px; }
@@ -166,13 +165,13 @@
       <section aria-labelledby="sb-titel">
         <p class="sb-proef">Voorbeeld. Handtekeningen worden nog niet bewaard.</p>
         <header class="pagina-kop">
-          <h1 id="sb-titel">Samen met je opleiding</h1>
-          <p>We vragen de opleiding om mee te kijken, zodat je altijd de juiste leerstof oefent. Lees de brief en zet je naam eronder als je het ermee eens bent.</p>
+          <h1 id="sb-titel">Een vraag aan je opleiding</h1>
+          <p>Welke hoofdstukken horen dit jaar bij de leerstof? Dat willen we graag zeker weten. Lees de brief en zet je naam eronder als je het ermee eens bent. Dat duurt een halve minuut.</p>
         </header>
         <dl class="sb-cijfers" aria-label="De site in cijfers">
-          <div class="kaart sb-cijfer"><dt>studenten met een account</dt><dd data-tel="280" data-na="+">280+</dd></div>
-          <div class="kaart sb-cijfer"><dt>oefenvragen met uitleg</dt><dd data-tel="6500" data-na="+">6.500+</dd></div>
-          <div class="kaart sb-cijfer is-teller"><dt>handtekeningen</dt><dd id="sb-aantal" aria-live="polite">0</dd></div>
+          <div class="kaart sb-cijfer"><dt>vakken van Psychologie</dt><dd data-tel="34">34</dd></div>
+          <div class="kaart sb-cijfer"><dt>oefenvragen voor die vakken</dt><dd data-tel="5000" data-na="+">5.000+</dd></div>
+          <div class="kaart sb-cijfer is-teller" id="sb-aantal-kaart" hidden><dt>handtekeningen</dt><dd id="sb-aantal" aria-live="polite">0</dd></div>
         </dl>
       </section>
 
@@ -180,22 +179,18 @@
         <h2 class="sectie-kop" id="sb-brief-titel">De brief</h2>
         <article class="kaart sb-brief">
           <p class="sb-brief-aan">Aan de opleiding Psychologie van de VUB</p>
-          <h3>Mogen we samen zorgen dat studenten de juiste stof oefenen?</h3>
+          <h3>Welke hoofdstukken horen dit jaar bij de leerstof?</h3>
           <p>Beste opleiding,</p>
-          <p>Wij zijn studenten die oefenen met Berie's Exam Space. Dat is een website met oefenvragen per vak en per hoofdstuk, met uitleg bij elk antwoord. Eén persoon bouwt eraan, naast zijn werk.</p>
-          <p>We gebruiken de site naast de lessen en de cursus. Hij vervangt niets. Hij helpt ons om te testen of we de stof echt begrijpen.</p>
-          <p>Eén ding kan beter. De leerstof verandert soms van jaar tot jaar, en dat weet de maker niet altijd. Dan oefenen wij stof die niet meer telt, of missen we stof die wel telt. Dat lossen we graag samen met u op.</p>
-          <p>Daarom vragen we drie kleine dingen:</p>
-          <ol class="sb-vragen">
-            <li><span><strong>Een lijstje per vak.</strong> Welke hoofdstukken horen dit jaar bij de leerstof?</span></li>
-            <li><span><strong>Een seintje bij veranderingen.</strong> Valt er een hoofdstuk weg of komt er een bij, dan passen we de vragen aan.</span></li>
-            <li><span><strong>Eén aanspreekpunt.</strong> Iemand aan wie we af en toe een korte vraag mogen stellen.</span></li>
-          </ol>
-          <p>Dat vraagt geen geld, alleen een klein beetje tijd. U krijgt er studenten voor terug die de juiste stof oefenen. En u praat mee: staat er iets op de site dat niet klopt, of dat u er liever niet op ziet, dan passen we dat aan.</p>
-          <p>We hopen dat u hierover met ons in gesprek wilt gaan.</p>
+          <p>Wij zijn studenten Psychologie. Naast de lessen en de cursus oefenen we met Berie's Exam Space, een website met oefenvragen per hoofdstuk en uitleg bij elk antwoord. Zo testen we of we de stof echt begrijpen.</p>
+          <p>De leerstof verandert soms, en dat is op de site niet altijd meteen te zien. Dit jaar meldde een student dat een hoofdstuk van Algemene psychologie niet meer bij de leerstof hoorde. Het is weggehaald, maar zoiets weten we liever vóór we ermee oefenen.</p>
+          <p>Daarom hebben we één vraag:</p>
+          <p class="sb-vraag">Wilt u één keer per jaar, per vak, kijken of onze lijst met hoofdstukken nog klopt?</p>
+          <p>Wij sturen de lijst. Een kort antwoord met wat eraf of erbij moet is genoeg.</p>
+          <p>Nog iets wat u moet weten: Berie, de maker van de site, is geen student aan de VUB en heeft er geen band mee. Uw antwoord is dus geen goedkeuring van de site. Studeren blijft altijd open. Later komen er misschien betaalde extra's bij.</p>
+          <p>Alvast bedankt voor uw tijd.</p>
           <p class="sb-groet">Met vriendelijke groet,</p>
           <div class="sb-onder">
-            <p class="sb-onder-naam">Berie<span>maker van Berie's Exam Space, samen met de studenten die hieronder tekenen</span></p>
+            <p class="sb-onder-naam">De studenten die hieronder tekenen<span>Vragen over de site? <a href="mailto:berie007yldrm@gmail.com">berie007yldrm@gmail.com</a></span></p>
             <div class="sb-jouw" id="sb-jouw" hidden>
               <svg id="sb-jouw-svg" viewBox="0 0 400 160" role="img" aria-label="Jouw handtekening"></svg>
               <span class="sb-jouw-naam" id="sb-jouw-naam"></span>
@@ -209,11 +204,9 @@
         <div class="kaart sb-form-kaart" id="sb-kaart">
           <form class="sb-form" id="sb-form" novalidate>
             <div class="sb-veld">
-              <span class="sb-label" id="sb-vinken-label">Wat klopt voor jou?</span>
+              <span class="sb-label" id="sb-vinken-label">Klopt dit voor jou?</span>
               <div class="sb-vinken" role="group" aria-labelledby="sb-vinken-label">
-                <button class="sb-vink" type="button" role="checkbox" aria-checked="false" data-vink="gebruik"><span class="sb-vink-vak" aria-hidden="true"><svg viewBox="0 0 16 16"><path pathLength="1" d="m3 8.5 3.2 3.2L13 4.8"/></svg></span><span>Ik oefen met Berie's Exam Space</span></button>
-                <button class="sb-vink" type="button" role="checkbox" aria-checked="false" data-vink="handig"><span class="sb-vink-vak" aria-hidden="true"><svg viewBox="0 0 16 16"><path pathLength="1" d="m3 8.5 3.2 3.2L13 4.8"/></svg></span><span>Ik vind het een handige website</span></button>
-                <button class="sb-vink" type="button" role="checkbox" aria-checked="false" data-vink="meewerken"><span class="sb-vink-vak" aria-hidden="true"><svg viewBox="0 0 16 16"><path pathLength="1" d="m3 8.5 3.2 3.2L13 4.8"/></svg></span><span>Ik wil dat mijn opleiding meekijkt</span></button>
+                <button class="sb-vink" type="button" role="checkbox" aria-checked="false" data-vink="akkoord"><span class="sb-vink-vak" aria-hidden="true"><svg viewBox="0 0 16 16"><path pathLength="1" d="m3 8.5 3.2 3.2L13 4.8"/></svg></span><span>Ik studeer Psychologie aan de VUB en sta achter deze brief</span></button>
               </div>
             </div>
 
@@ -240,14 +233,14 @@
             </div>
 
             <div class="sb-veld">
-              <span class="sb-label" id="sb-pad-label">Je handtekening</span>
+              <span class="sb-label" id="sb-pad-label">Je handtekening <span class="sb-optie">(mag je overslaan)</span></span>
               <div class="sb-pad" id="sb-pad">
                 <canvas id="sb-canvas" role="img" aria-labelledby="sb-pad-label"></canvas>
                 <span class="sb-pad-lijn" aria-hidden="true"></span>
                 <p class="sb-pad-tip" aria-hidden="true">Teken hier met je vinger of je muis</p>
                 <button class="sb-wis" id="sb-wis" type="button">Opnieuw</button>
               </div>
-              <p class="sb-uitleg">Je naam, je jaar, je reden en je handtekening gaan mee in de brief naar je opleiding. Nergens anders heen.</p>
+              <p class="sb-uitleg">Wat je hier invult gaat mee met de brief, dus je docenten kunnen het lezen. We gebruiken het nergens anders voor en wissen het uiterlijk op 1 juli 2027. Wil je er eerder af? Mail <a href="mailto:berie007yldrm@gmail.com">berie007yldrm@gmail.com</a>.</p>
             </div>
 
             <div class="sb-verstuur">
@@ -261,7 +254,7 @@
               <svg class="vinkje" width="32" height="32" viewBox="0 0 32 32" aria-hidden="true"><circle cx="16" cy="16" r="15"/><path d="m9.5 16.5 4.5 4.5 8.5-9"/></svg>
               <h3>Bedankt, je staat eronder.</h3>
             </div>
-            <p>Je handtekening staat nu onder de brief. Hoe meer studenten tekenen, hoe sterker de vraag aan de opleiding. Stuur de pagina gerust door naar je medestudenten.</p>
+            <p>Je naam staat nu onder de brief. Ken je iemand uit je jaar die ook wil tekenen? Stuur de link gerust door.</p>
             <div class="sb-bedankt-acties">
               <button class="knop" id="sb-deel" type="button">Kopieer de link →</button>
               <a class="knop-secundair" href="#sb-brief-titel" id="sb-naar-brief">Bekijk de brief</a>
@@ -294,7 +287,10 @@
 
       // In dit voorbeeld telt alleen je eigen handtekening, op dit toestel.
       let aantal = Number(lees('bes_steunbrief_proef')) || 0;
+      // De teller komt pas in beeld vanaf 25, want een lage teller houdt mensen tegen.
+      const TELLER_VANAF = 25;
       byId('sb-aantal').textContent = nl(aantal);
+      byId('sb-aantal-kaart').hidden = aantal < TELLER_VANAF;
 
       // Vinkjes.
       const vinken = [...document.querySelectorAll('.sb-vink')];
@@ -399,6 +395,7 @@
       };
       const zetOnderBrief = naam => {
         const svg = byId('sb-jouw-svg');
+        svg.toggleAttribute('hidden', !genoegInkt());
         const ns = 'http://www.w3.org/2000/svg';
         svg.replaceChildren(...lijnen.map(punten => {
           const p = punten.map(([x, y]) => [+(x * 400).toFixed(1), +(y * 160).toFixed(1)]);
@@ -420,12 +417,12 @@
         event.preventDefault();
         const naam = byId('sb-naam').value.trim().replace(/\s+/g, ' ');
         const jaar = jaren.find(knop => knop.getAttribute('aria-checked') === 'true');
-        if (!vinken.some(knop => knop.getAttribute('aria-checked') === 'true')) { toonFout('Vink minstens één zin aan die voor jou klopt.'); vinken[0].focus(); return; }
+        if (!vinken.some(knop => knop.getAttribute('aria-checked') === 'true')) { toonFout('Vink eerst aan dat je achter de brief staat.'); vinken[0].focus(); return; }
         if (naam.length < 2) { byId('sb-naam').setAttribute('aria-invalid', 'true'); toonFout('Vul je naam in.'); byId('sb-naam').focus(); return; }
         if (!jaar) { toonFout('Kies je jaar.'); jaren[0].focus(); return; }
-        if (!genoegInkt()) { pad.dataset.fout = 'true'; toonFout('Zet nog je handtekening in het vak.'); return; }
         wisFout();
         aantal += 1; schrijf('bes_steunbrief_proef', String(aantal));
+        byId('sb-aantal-kaart').hidden = aantal < TELLER_VANAF;
         telOp(byId('sb-aantal'), aantal, '', 600);
         zetOnderBrief(naam + ', ' + jaar.dataset.jaar);
         wissel(form, bedankt);
