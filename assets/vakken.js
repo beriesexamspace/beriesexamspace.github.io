@@ -25,7 +25,7 @@
     { id: 'sociologie', jaar: '1ba', naam: 'Sociologie I', tekst: '153 vragen, met uitleg.', v2: true },
     { id: 'omt1', jaar: '1ba', naam: 'Onderzoeksmethoden en -technieken I: psychometrie', tekst: '87 oefenvragen over 13 hoofdstukken, met uitleg.', v2: true },
     { id: 'socpsy', jaar: '1ba', naam: 'Sociale psychologie I: sociale cognitie', tekst: '122 oefenvragen over 10 hoofdstukken, met uitleg.', v2: true },
-    { id: 'algpsy', jaar: '1ba', naam: 'Algemene psychologie', tekst: '193 oefenvragen over 11 hoofdstukken, met uitleg.', v2: true },
+    { id: 'algpsy', jaar: '1ba', naam: 'Algemene psychologie', tekst: '180 oefenvragen over 10 hoofdstukken, met uitleg.', v2: true },
     { id: 'biopsy1', jaar: '1ba', naam: 'Biologische psychologie I: inleiding', tekst: '188 vragen, waarvan 60 op examenniveau, ingestuurd door een student.', v2: true },
 
     // 2de bachelor

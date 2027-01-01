@@ -44,10 +44,6 @@ window.BES_VAK = {
   {
    "id": "h10",
    "naam": "Psychopathologie"
-  },
-  {
-   "id": "nieuw",
-   "naam": "Hersenen en zenuwstelsel"
   }
  ],
  "vragen": [
@@ -1543,18 +1539,6 @@ window.BES_VAK = {
   },
   {
    "h": "h3",
-   "q": "Welke theorie stelt dat een emotie ontstaat uit een cognitieve inschatting van lichamelijke arousal en een externe stimulus?",
-   "o": [
-    "De tweefactorentheorie van Schachter",
-    "De theorie van James-Lange",
-    "De theorie van Cannon-Bard",
-    "De emotietheorie van Plutchik"
-   ],
-   "a": 0,
-   "u": "Schachter stelde dat emotie ontstaat uit de interpretatie van lichamelijke arousal in een bepaalde situatie."
-  },
-  {
-   "h": "h3",
    "q": "Wat zegt de omgekeerde U-functie?",
    "sleutel": "dfce5202",
    "o": [
@@ -1858,18 +1842,6 @@ window.BES_VAK = {
   },
   {
    "h": "h3",
-   "q": "Erica ziet haar ex-vriend en merkt dat haar hart sneller begint te kloppen. Kun je op basis van de tweefactortheorie van Schachter en Singer zeggen of ze blij of bang is?",
-   "o": [
-    "Ze is bang, want haar sympathische zenuwstelsel is actief",
-    "Ze is blij, want hartkloppingen wijzen altijd op positieve emoties",
-    "Dat hangt af van hoe zij de situatie cognitief interpreteert",
-    "Het is onmogelijk te zeggen, want ze vertoont geen elementaire emotie"
-   ],
-   "a": 2,
-   "u": "De tweefactortheorie stelt dat een emotie bestaat uit fysiologische arousal en een cognitieve interpretatie. Dezelfde arousal kan als angst of als opwinding gelabeld worden, afhankelijk van de context."
-  },
-  {
-   "h": "h3",
    "q": "Welk motivatiebegrip past het best bij zalmen die tegen de stroom in zwemmen om kuit te schieten?",
    "o": [
     "Drijfveer (drive)",
@@ -2013,126 +1985,6 @@ window.BES_VAK = {
    "u": "Een operationele definitie beschrijft een begrip aan de hand van meetbare, waarneembare indicatoren. Het aantal vermijdingsgedragingen kan geobserveerd en geteld worden, terwijl gevoelens en verlangens alleen subjectief zijn."
   },
   {
-   "h": "nieuw",
-   "q": "Hoe noem je een deel van het chromosoom dat codeert voor een bepaalde erfelijke eigenschap?",
-   "o": [
-    "Autosoom",
-    "DNA",
-    "Gen",
-    "Genotype"
-   ],
-   "a": 2,
-   "u": "Een gen is een stukje van een chromosoom waarin de code voor een erfelijke eigenschap is opgeslagen. Een gen bestaat uit DNA."
-  },
-  {
-   "h": "nieuw",
-   "q": "Welke functie heeft myeline?",
-   "o": [
-    "Het produceren van neurotransmitters",
-    "Het versnellen van de neurale impuls",
-    "Het monitoren van de neurale activiteit",
-    "Het ontvangen van signalen van andere neuronen"
-   ],
-   "a": 1,
-   "u": "De myelineschede isoleert het axon en verhoogt de geleidingssnelheid van impulsen langs het axon."
-  },
-  {
-   "h": "nieuw",
-   "q": "Langs welke weg reist een zenuwimpuls?",
-   "o": [
-    "Eindknopjes, axon, soma, dendrieten",
-    "Dendrieten, axon, soma, eindknopjes",
-    "Dendrieten, soma, axon, eindknopjes",
-    "Axon, soma, dendrieten, eindknopjes"
-   ],
-   "a": 2,
-   "u": "Het neuron ontvangt impulsen via de dendrieten en het soma. Vanuit het soma gaat de impuls via het axon naar de eindknopjes."
-  },
-  {
-   "h": "nieuw",
-   "q": "Welk deel van de hersenstam regelt de ademhaling en de hartslag?",
-   "o": [
-    "Medulla",
-    "Formatio reticularis",
-    "Pons",
-    "Amygdala"
-   ],
-   "a": 0,
-   "u": "De medulla in de hersenstam regelt onder meer de ademhaling en de hartslag."
-  },
-  {
-   "h": "nieuw",
-   "q": "Het hebben van dorst wordt in de hersenen geregeld door de ___.",
-   "o": [
-    "Cerebellum",
-    "Thalamus",
-    "Hypothalamus",
-    "Amygdala"
-   ],
-   "a": 2,
-   "u": "De hypothalamus regelt basisbehoeften zoals dorst."
-  },
-  {
-   "h": "nieuw",
-   "q": "Welk onderdeel van de hersenen stelt je in staat om te tapdansen of over te koorddansen?",
-   "o": [
-    "Cerebellum",
-    "Hippocampus",
-    "Hypothalamus",
-    "Amygdala"
-   ],
-   "a": 0,
-   "u": "Het cerebellum is verantwoordelijk voor gecoordineerde bewegingen."
-  },
-  {
-   "h": "nieuw",
-   "q": "Onderzoekers denken dat schizofrenie het gevolg is van een verstoring in de huishouding van de neurotransmitter ___.",
-   "o": [
-    "Acetylcholine",
-    "Serotonine",
-    "Dopamine",
-    "Endorfine"
-   ],
-   "a": 2,
-   "u": "Volgens de dopamine-hypothese hangt schizofrenie samen met een verstoorde werking van dopamine in de hersenen."
-  },
-  {
-   "h": "nieuw",
-   "q": "Het ___ onderdeel van het autonome zenuwstelsel verhoogt je hartslag snel als je schrikt.",
-   "o": [
-    "Sympathische",
-    "Somatosensorische",
-    "Limbische",
-    "Parasympathische"
-   ],
-   "a": 0,
-   "u": "Het sympathische deel van het autonome zenuwstelsel bereidt het lichaam voor op actie en versnelt de hartslag."
-  },
-  {
-   "h": "nieuw",
-   "q": "Een meisje erft van haar vader een ___ chromosoom en van haar moeder een ___ chromosoom.",
-   "o": [
-    "X, Y",
-    "Y, X",
-    "X, X",
-    "Y, Y"
-   ],
-   "a": 2,
-   "u": "Een meisje heeft twee X-chromosomen: een van haar vader en een van haar moeder."
-  },
-  {
-   "h": "nieuw",
-   "q": "Welke functie heeft de frontaalkwab?",
-   "o": [
-    "Herinneringen, emoties en motivatie",
-    "Denken en waarnemen",
-    "Beweging, denken en persoonlijkheid",
-    "Langdurige herinneringen"
-   ],
-   "a": 2,
-   "u": "De frontaalkwab is betrokken bij beweging, denken en persoonlijkheid. Beschadiging ervan kan de persoonlijkheid veranderen."
-  },
-  {
    "h": "h5",
    "q": "Welke van de onderstaande constateringen is een goed voorbeeld van de Wet van Weber?",
    "o": [
@@ -2215,18 +2067,6 @@ window.BES_VAK = {
    ],
    "a": 3,
    "u": "De wet van continuering stelt dat we lijnen en patronen als doorlopend waarnemen, ook wanneer ze worden onderbroken. De koppeling met het overlezen van eigen spelfouten is niet algemeen erkend en is daarom uit de vraag gehaald."
-  },
-  {
-   "h": "nieuw",
-   "q": "Welke hersenstructuur wordt ook wel het koppelstation van de hersenen genoemd en ligt recht boven de hersenstam?",
-   "o": [
-    "Amygdala",
-    "Thalamus",
-    "Hypothalamus",
-    "Hippocampus"
-   ],
-   "a": 1,
-   "u": "De thalamus is het centrale koppelstation: bijna alle boodschappen die de hersenen bereiken of verlaten, gaan hier doorheen."
   },
   {
    "h": "h2",
