@@ -105,7 +105,8 @@ window.BES_VAK = {
   },
   {
    "h": "h1",
-   "q": "Wat is volgens de tekst het verschil tussen sensatie en perceptie?",
+   "q": "Wat is het verschil tussen sensatie en perceptie?",
+   "sleutel": "66ab815d",
    "o": [
     "Sensatie is het objectief detecteren en omzetten van stimuli naar neurale activiteit; perceptie is de subjectieve interpretatie ervan door het centraal zenuwstelsel",
     "Sensatie is de subjectieve beleving van een prikkel, terwijl perceptie de objectieve meting is die de receptoren aan het centraal zenuwstelsel doorgeven",

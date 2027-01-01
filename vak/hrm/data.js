@@ -285,7 +285,8 @@ window.BES_VAK = {
   },
   {
    "h": "h3",
-   "q": "Welk effect had Covid-19 volgens de tekst op de rol van HR?",
+   "q": "Welk effect had Covid-19 op de rol van HR?",
+   "sleutel": "781b29d1",
    "o": [
     "Het maakte HR grotendeels overbodig omdat telewerk en automatisering het personeelsbeleid overnamen",
     "Het zette druk op HR als strategische partner en bracht het terug naar HR als administratie-expert",
@@ -297,7 +298,8 @@ window.BES_VAK = {
   },
   {
    "h": "h3",
-   "q": "Waarom is performance appraisal moeilijker bij telewerk volgens de tekst?",
+   "q": "Waarom is performance appraisal moeilijker bij telewerk?",
+   "sleutel": "ffb8481f",
    "o": [
     "Omdat metrics en output volledig verdwijnen bij thuiswerk",
     "Omdat het moeilijk is goede feedback te geven zonder de werknemer te zien en werknemers niet vergeleken kunnen worden",
@@ -345,7 +347,8 @@ window.BES_VAK = {
   },
   {
    "h": "h3",
-   "q": "Wat kritiseert de tekst aan tests en modellen zoals Myers-Briggs, het Eneagram en de piramide van Maslow?",
+   "q": "Welke kritiek krijgen tests en modellen zoals Myers-Briggs, het Eneagram en de piramide van Maslow?",
+   "sleutel": "f50104f6",
    "o": [
     "Dat ze te weinig extreme profielen opleveren voor selectie",
     "Dat ze enkel bruikbaar zijn om mensen aan te nemen of te promoten",
@@ -465,7 +468,8 @@ window.BES_VAK = {
   },
   {
    "h": "h4",
-   "q": "Volgens de tekst is gedrag de som van individuele karakteristieken en contextuele karakteristieken. Wat betekent dit voor de rol van context?",
+   "q": "Gedrag is de som van individuele karakteristieken en contextuele karakteristieken. Wat betekent dit voor de rol van context?",
+   "sleutel": "fcd22fa1",
    "o": [
     "Gedrag hangt uitsluitend af van compensatie",
     "Context is voor een groot deel verantwoordelijk voor hoe een persoon zich gedraagt",
@@ -1197,7 +1201,8 @@ window.BES_VAK = {
   },
   {
    "h": "h9",
-   "q": "Wat is het verschil tussen gainsharing en profit sharing zoals in de tekst beschreven?",
+   "q": "Wat is het verschil tussen gainsharing en profit sharing?",
+   "sleutel": "5b3e37b8",
    "o": [
     "Bij gainsharing deel je besparingen, ook als er geen winst is, terwijl profit sharing aan winst gekoppeld is",
     "Profit sharing keert enkel uit wanneer een afdeling kosten bespaart, terwijl gainsharing gekoppeld is aan de winst van het hele bedrijf",

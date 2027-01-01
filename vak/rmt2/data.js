@@ -265,7 +265,8 @@ window.BES_VAK = {
   },
   {
    "h": "h3",
-   "q": "Wat is volgens de tekst de verhouding tussen betrouwbaarheid en validiteit?",
+   "q": "Wat is de verhouding tussen betrouwbaarheid en validiteit?",
+   "sleutel": "f0596706",
    "o": [
     "Validiteit is een noodzakelijke voorwaarde voor betrouwbaarheid",
     "Betrouwbaarheid en validiteit betekenen precies hetzelfde",
@@ -301,7 +302,8 @@ window.BES_VAK = {
   },
   {
    "h": "h3",
-   "q": "Voor welke situatie is interbeoordelaarsbetrouwbaarheid volgens de tekst vooral bedoeld?",
+   "q": "Voor welke situatie is interbeoordelaarsbetrouwbaarheid vooral bedoeld?",
+   "sleutel": "edec5d5f",
    "o": [
     "Bij tests met heel veel items op een Likertschaal",
     "Bij observatie of kwalitatief onderzoek",
@@ -313,7 +315,8 @@ window.BES_VAK = {
   },
   {
    "h": "h3",
-   "q": "Twee observatoren beoordelen gedrag dat wordt genoteerd als een categorische (nominale) variabele. Welke maat gebruik je dan volgens de tekst in plaats van de gewone correlatie r?",
+   "q": "Twee observatoren beoordelen gedrag dat wordt genoteerd als een categorische (nominale) variabele. Welke maat gebruik je dan in plaats van de gewone correlatie r?",
+   "sleutel": "7b133575",
    "o": [
     "Cronbach's Alfa",
     "Omega",
@@ -337,7 +340,8 @@ window.BES_VAK = {
   },
   {
    "h": "h3",
-   "q": "Waarom is Omega volgens de tekst vaak beter dan Cronbach's Alfa voor interne consistentie?",
+   "q": "Waarom is Omega vaak beter dan Cronbach's Alfa voor interne consistentie?",
+   "sleutel": "10f05971",
    "o": [
     "Omdat Omega geschikt is voor nominale variabelen",
     "Omdat Alfa ervan uitgaat dat alle items even zwaar wegen, terwijl sommige items in werkelijkheid harder doorwegen",
@@ -349,7 +353,8 @@ window.BES_VAK = {
   },
   {
    "h": "h3",
-   "q": "Welke cut-offwaarde wordt volgens de tekst typisch gehanteerd bij Cronbach's Alfa?",
+   "q": "Welke cut-offwaarde wordt typisch gehanteerd bij Cronbach's Alfa?",
+   "sleutel": "2cd29bf8",
    "o": [
     "0,50",
     "0,70",
@@ -373,7 +378,8 @@ window.BES_VAK = {
   },
   {
    "h": "h3",
-   "q": "Wat doe je volgens de tekst bij face validity (indruksvaliditeit)?",
+   "q": "Wat doe je bij face validity (indruksvaliditeit)?",
+   "sleutel": "d5d90087",
    "o": [
     "Je laat experts nagaan of de items samen het volledige domein van het construct afdekken",
     "Je vergelijkt twee groepen met en zonder diagnose",
@@ -385,7 +391,8 @@ window.BES_VAK = {
   },
   {
    "h": "h3",
-   "q": "Face validity en content validity worden in de tekst omschreven als manieren om constructvaliditeit te beoordelen. Welk kenmerk delen ze vooral?",
+   "q": "Face validity en content validity zijn manieren om constructvaliditeit te beoordelen. Welk kenmerk delen ze vooral?",
+   "sleutel": "4f33ef8e",
    "o": [
     "Ze zijn beide subjectief",
     "Ze zijn beide puur statistisch",
@@ -469,7 +476,8 @@ window.BES_VAK = {
   },
   {
    "h": "h4",
-   "q": "Wat is volgens de tekst het belangrijkste voor de externe validiteit van een studie?",
+   "q": "Wat is het belangrijkste voor de externe validiteit van een studie?",
+   "sleutel": "137012da",
    "o": [
     "Een zo groot mogelijke steekproef nemen",
     "De manier waarop je aan je sample komt",
@@ -565,7 +573,8 @@ window.BES_VAK = {
   },
   {
    "h": "h4",
-   "q": "Wanneer is een biased sample volgens de tekst vooral problematisch?",
+   "q": "Wanneer is een biased sample vooral problematisch?",
+   "sleutel": "9026e45c",
    "o": [
     "Altijd, een biased sample maakt elke conclusie ongeldig",
     "Wanneer je frequentieclaims maakt, omdat externe validiteit dan cruciaal is",
@@ -697,7 +706,8 @@ window.BES_VAK = {
   },
   {
    "h": "h6",
-   "q": "Je vergelijkt een therapiegroep met een controlegroep. Wanneer wijst dit volgens de tekst op maturatie plus een echt therapie-effect?",
+   "q": "Je vergelijkt een therapiegroep met een controlegroep. Wanneer wijst dit op maturatie plus een echt therapie-effect?",
+   "sleutel": "82f89c81",
    "o": [
     "Enkel de therapiegroep verandert, de controlegroep beweegt totaal niet",
     "Beide groepen veranderen, maar de therapiegroep verandert significant sterker",
@@ -721,7 +731,8 @@ window.BES_VAK = {
   },
   {
    "h": "h6",
-   "q": "Deelnemers doen wel de pretest maar niet de posttest, en dat verloopt niet willekeurig. Om welke dreiging gaat het en wat adviseert de tekst?",
+   "q": "Deelnemers doen wel de pretest maar niet de posttest, en dat verloopt niet willekeurig. Om welke dreiging gaat het en wat kun je doen?",
+   "sleutel": "10cf4ce4",
    "o": [
     "History threat: meet de externe gebeurtenis apart",
     "Uitval: verwijder de data van wie de posttest niet aflegde",
@@ -745,7 +756,8 @@ window.BES_VAK = {
   },
   {
    "h": "h6",
-   "q": "Waarvoor gebruik je volgens de tekst het Solomon four-group design?",
+   "q": "Waarvoor gebruik je het Solomon four-group design?",
+   "sleutel": "334af329",
    "o": [
     "Om na te gaan of er testeffecten zijn, door groepen met en zonder pretest te vergelijken",
     "Om regression to the mean te vermijden door extreme scores te schrappen",
@@ -769,7 +781,8 @@ window.BES_VAK = {
   },
   {
    "h": "h6",
-   "q": "Instrumentation betekent dat het meetinstrument verandert tussen pre- en posttest. Welke oplossing hoort daar volgens de tekst NIET bij?",
+   "q": "Instrumentation betekent dat het meetinstrument verandert tussen pre- en posttest. Welke oplossing hoort daar NIET bij?",
+   "sleutel": "e9ae37ed",
    "o": [
     "Counterbalancing van de testvolgorde",
     "Een studie die aantoont dat de twee testmethoden equivalent zijn",
@@ -805,7 +818,8 @@ window.BES_VAK = {
   },
   {
    "h": "h7",
-   "q": "Wat is kenmerkend voor een interactie-effect volgens de tekst?",
+   "q": "Wat is kenmerkend voor een interactie-effect?",
+   "sleutel": "8ac22976",
    "o": [
     "Het effect van slechts één IV apart bekeken",
     "Het gemiddelde effect van beide IV's samen, dus de opgetelde hoofdeffecten van elke variabele",

@@ -1197,7 +1197,8 @@ window.BES_VAK = {
   },
   {
    "h": "h8",
-   "q": "Wat kenmerkt de periodiek explosieve stoornis volgens het materiaal?",
+   "q": "Wat kenmerkt de periodiek explosieve stoornis?",
+   "sleutel": "1328c450",
    "o": [
     "Gepland gedrag met een duidelijk doel",
     "Diefstal en leugens als vaste patronen",

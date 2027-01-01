@@ -363,7 +363,8 @@ window.BES_VAK = {
   },
   {
    "h": "h3",
-   "q": "Waarom is historisch-criminologisch onderzoek volgens de bron nooit volledig objectief?",
+   "q": "Waarom is historisch-criminologisch onderzoek nooit volledig objectief?",
+   "sleutel": "0f4168f1",
    "o": [
     "Omdat onderzoekers altijd met dezelfde bronnen werken en elkaar overschrijven",
     "Omdat de wet dat verbiedt",
@@ -387,7 +388,8 @@ window.BES_VAK = {
   },
   {
    "h": "h3",
-   "q": "Waartussen wordt herstelrecht volgens de bron gepresenteerd als een derde weg?",
+   "q": "Tussen welke twee benaderingen is herstelrecht een derde weg?",
+   "sleutel": "c298d1bc",
    "o": [
     "Tussen retributie (vergelding) en rehabilitatie (heropvoeding)",
     "Tussen de politie en de rechter",
@@ -411,7 +413,8 @@ window.BES_VAK = {
   },
   {
    "h": "h3",
-   "q": "Waarom werkt informele conflictoplossing volgens de bron minder krachtig in de moderne samenleving?",
+   "q": "Waarom werkt informele conflictoplossing minder krachtig in de moderne samenleving?",
+   "sleutel": "aeff5952",
    "o": [
     "Omdat er geen rechters meer bestaan",
     "Omdat mensen nu geen conflicten meer hebben",
@@ -423,7 +426,8 @@ window.BES_VAK = {
   },
   {
    "h": "h3",
-   "q": "Waarom worden veel misdrijven volgens de bron niet gemeld?",
+   "q": "Waarom worden veel misdrijven niet gemeld?",
+   "sleutel": "72bb4d37",
    "o": [
     "Omdat de wet aangifte verbiedt",
     "Omdat er geen politie meer beschikbaar is",
@@ -603,7 +607,8 @@ window.BES_VAK = {
   },
   {
    "h": "h4",
-   "q": "Welke drie kernideeën van Dirck Coornhert worden in de bron genoemd?",
+   "q": "Wat zijn de drie kernideeën van Dirck Coornhert?",
+   "sleutel": "2cbd6f1f",
    "o": [
     "Utilitarisme, lijfstraffen en verbanning",
     "Dwangarbeid, doodstraf en koloniale verbanning",
@@ -1407,7 +1412,8 @@ window.BES_VAK = {
   },
   {
    "h": "h10",
-   "q": "Wat gebeurde er volgens de bron met de moordcijfers in West-Europa en de VS na de piek rond 1990-1993?",
+   "q": "Wat gebeurde er met de moordcijfers in West-Europa en de VS na de piek rond 1990-1993?",
+   "sleutel": "380b61e8",
    "o": [
     "Ze stegen verder door een proces van decivilisatie",
     "Ze daalden opnieuw, in lijn met de lange-termijndaling",
@@ -1443,7 +1449,8 @@ window.BES_VAK = {
   },
   {
    "h": "h10",
-   "q": "Wat wordt in de tekst bedoeld met publieke strafrechtsbedeling?",
+   "q": "Wat wordt bedoeld met publieke strafrechtsbedeling?",
+   "sleutel": "b382dba4",
    "o": [
     "rechtspraak en bestraffing in handen van een publieke overheid die een door haar opgesteld strafrecht hanteert",
     "rechtspraak en bestraffing die volledig in handen van families en de lokale gemeenschap blijven",
@@ -1455,7 +1462,8 @@ window.BES_VAK = {
   },
   {
    "h": "h10",
-   "q": "Welk punt van continuïteit noemt de tekst in het denken over bestraffing tussen 1750 en 1940?",
+   "q": "Welk punt van continuïteit is er in het denken over bestraffing tussen 1750 en 1940?",
+   "sleutel": "089c1b53",
    "o": [
     "de overgang van lijfstraffen naar de doodstraf",
     "het eeuwige debat tussen voor- en tegenstanders van hulp of straf",
@@ -1467,7 +1475,8 @@ window.BES_VAK = {
   },
   {
    "h": "h10",
-   "q": "Welke verandering in de soorten straffen noemt de tekst tussen 1750 en 1940?",
+   "q": "Hoe veranderden de soorten straffen tussen 1750 en 1940?",
+   "sleutel": "1a4287ff",
    "o": [
     "van vrijheidsberoving naar de wreedaardige lichaamsstraf",
     "van arbeidsstraffen en taakstraffen naar de doodstraf",
@@ -1503,7 +1512,8 @@ window.BES_VAK = {
   },
   {
    "h": "h10",
-   "q": "Hoeveel interpretatieproblemen onderscheidt de bron in de verhouding tussen feit en interpretatie?",
+   "q": "Hoeveel interpretatieproblemen zijn er in de verhouding tussen feit en interpretatie?",
+   "sleutel": "46aa27c2",
    "o": [
     "Twee: bij de bron zelf en bij het verhaal van de historicus",
     "Drie: bij de waarnemer, bij het lezen van de bron en bij het ordenen van het verhaal",
@@ -1515,7 +1525,8 @@ window.BES_VAK = {
   },
   {
    "h": "h10",
-   "q": "Welke periode markeert volgens de bron het begin van de opkomst van een publiek strafrecht in Europa?",
+   "q": "Welke periode markeert het begin van de opkomst van een publiek strafrecht in Europa?",
+   "sleutel": "5c523012",
    "o": [
     "De Verlichting in de achttiende eeuw",
     "De negentiende eeuw met de opkomst van de criminele statistiek",
@@ -1527,7 +1538,8 @@ window.BES_VAK = {
   },
   {
    "h": "h10",
-   "q": "Hoe verliep conflictbeslechting voordat het publieke strafrecht ontstond, volgens de bron?",
+   "q": "Hoe verliep conflictbeslechting voordat het publieke strafrecht ontstond?",
+   "sleutel": "07ed30c3",
    "o": [
     "Door een centrale overheid die officiële strafwetten afkondigde",
     "Door een kerkelijke rechter die een inquisitoir proces leidde",
@@ -1539,7 +1551,8 @@ window.BES_VAK = {
   },
   {
    "h": "h10",
-   "q": "Wat werd in de bron bedoeld met de 'compositie' in het herstelrecht uit het verleden?",
+   "q": "Wat werd bedoeld met de 'compositie' in het herstelrecht uit het verleden?",
+   "sleutel": "569ecb4c",
    "o": [
     "Een schikking tussen dader en slachtoffer onder toezicht van lokale sleutelfiguren",
     "Een gerechtelijke veroordeling tot de doodstraf",

@@ -637,7 +637,8 @@ window.BES_VAK = {
   },
   {
    "h": "h5",
-   "q": "Wat is volgens de tekst het verschil tussen gedragsmatige en gerapporteerde zelfsabotage?",
+   "q": "Wat is het verschil tussen gedragsmatige en gerapporteerde zelfsabotage?",
+   "sleutel": "acdeea02",
    "o": [
     "Gedragsmatige zelfsabotage zijn alleen excuses; gerapporteerde is echt belemmerend gedrag",
     "Gedragsmatige zelfsabotage is echt belemmerend gedrag; gerapporteerde zijn enkel excuses of verklaringen",
@@ -1117,7 +1118,8 @@ window.BES_VAK = {
   },
   {
    "h": "h9",
-   "q": "Hoe kan het sociale brein gestimuleerd worden volgens de tekst?",
+   "q": "Hoe kan het sociale brein gestimuleerd worden?",
+   "sleutel": "3dfa7a1e",
    "o": [
     "Via training (volgorde herkennen in verhalen) en cerebellaire stimulatie zoals tDCS of TMS",
     "Enkel via medicatie",

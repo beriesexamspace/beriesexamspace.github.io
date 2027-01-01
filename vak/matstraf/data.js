@@ -1299,7 +1299,8 @@ window.BES_VAK = {
   },
   {
    "h": "h9",
-   "q": "Welke stelling over amnestie klopt volgens de bron?",
+   "q": "Welke stelling over amnestie klopt?",
+   "sleutel": "bfabb482",
    "o": [
     "Amnestie heeft enkel betrekking op de strafwaardigheid en raakt de uitgesproken beveiligingsmaatregelen niet.",
     "Amnestie doet ook de uitgesproken beveiligingsmaatregelen vervallen.",

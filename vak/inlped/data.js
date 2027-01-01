@@ -41,7 +41,8 @@ window.BES_VAK = {
  "vragen": [
   {
    "h": "h1",
-   "q": "Wat betekent het woord 'educatie' volgens de etymologie in de bron?",
+   "q": "Wat betekent het woord 'educatie' volgens de etymologie?",
+   "sleutel": "ed5ed080",
    "o": [
     "Onderwijzen of instrueren, van het Latijnse educatio dat kennisoverdracht in scholen aanduidt",
     "Grootbrengen of opvoeden, van het Latijnse educare/educere (naar buiten leiden)",
@@ -65,7 +66,8 @@ window.BES_VAK = {
   },
   {
    "h": "h1",
-   "q": "Waarop richt de pedagogiek haar activiteiten volgens de bron?",
+   "q": "Waarop richt de pedagogiek haar activiteiten?",
+   "sleutel": "7e197aa6",
    "o": [
     "Op concrete opvoedings- en onderwijsprocessen",
     "Uitsluitend op de opleiding van volwassenen",
@@ -77,7 +79,8 @@ window.BES_VAK = {
   },
   {
    "h": "h1",
-   "q": "Waarom noemt de bron de (ped)agogiek een 'integratieve wetenschap'?",
+   "q": "Waarom is de (ped)agogiek een 'integratieve wetenschap'?",
+   "sleutel": "1a344fa1",
    "o": [
     "Omdat ze uitsluitend haar eigen methodes gebruikt",
     "Omdat ze alle andere disciplines volledig vervangt",
@@ -89,7 +92,8 @@ window.BES_VAK = {
   },
   {
    "h": "h1",
-   "q": "Een onderzoeker wil weten hoe cognitieve ontwikkeling bij kinderen en jongeren verloopt. Uit welke discipline haalt de pedagogiek dit inzicht volgens de bron?",
+   "q": "Een onderzoeker wil weten hoe cognitieve ontwikkeling bij kinderen en jongeren verloopt. Uit welke discipline haalt de pedagogiek dit inzicht?",
+   "sleutel": "eb202602",
    "o": [
     "De sociologie",
     "De cognitieve neurowetenschap",
@@ -101,7 +105,8 @@ window.BES_VAK = {
   },
   {
    "h": "h1",
-   "q": "Wat wordt in de bron bedoeld met diachrone pluraliteit?",
+   "q": "Wat wordt bedoeld met diachrone pluraliteit?",
+   "sleutel": "2b86a4f4",
    "o": [
     "Theorieën die op hetzelfde moment naast elkaar bestaan",
     "Theorieën die elkaar opeenvolgend in de tijd vervangen",
@@ -113,7 +118,8 @@ window.BES_VAK = {
   },
   {
    "h": "h1",
-   "q": "Welke drie niveaus omvat volgens de bron alles wat met educatiewetenschappen te maken kan hebben?",
+   "q": "Welke drie niveaus omvat alles wat met educatiewetenschappen te maken kan hebben?",
+   "sleutel": "5622a217",
    "o": [
     "Formeel, informeel en non-formeel niveau",
     "Het microniveau van het gezin, het mesoniveau van de school en het macroniveau van het beleid",
@@ -125,7 +131,8 @@ window.BES_VAK = {
   },
   {
    "h": "h1",
-   "q": "Welke uitspraak over verklaringen op pedagogisch niveau klopt volgens de bron?",
+   "q": "Welke uitspraak over verklaringen op pedagogisch niveau klopt?",
+   "sleutel": "b3a1ea3d",
    "o": [
     "Voor elk verschijnsel bestaat er precies een sluitende verklaring",
     "Er is nooit, voor geen enkel verschijnsel, slechts een verklaring",
@@ -173,7 +180,8 @@ window.BES_VAK = {
   },
   {
    "h": "h1",
-   "q": "Hoe omschrijft de bron onderwijs?",
+   "q": "Hoe omschrijf je onderwijs het best?",
+   "sleutel": "a8e156ac",
    "o": [
     "Een spontane vorm van cultuuroverdracht zonder professionals",
     "Het incidenteel begeleiden van volwassenen op straat",
@@ -245,7 +253,8 @@ window.BES_VAK = {
   },
   {
    "h": "h2",
-   "q": "Welke factor blijkt volgens de tekst de beste voorspeller voor later schoolsucces?",
+   "q": "Welke factor is de beste voorspeller voor later schoolsucces?",
+   "sleutel": "f78c8ae2",
    "o": [
     "Het beroepsinkomen van het gezin, vooral van de vader",
     "De woonomgeving van het gezin",
@@ -305,7 +314,8 @@ window.BES_VAK = {
   },
   {
    "h": "h2",
-   "q": "Hoe wordt het negatieve effect van etniciteit op schoolresultaten in de tekst verklaard?",
+   "q": "Hoe verklaar je het negatieve effect van etniciteit op schoolresultaten?",
+   "sleutel": "1909630a",
    "o": [
     "Door biologische verschillen tussen etnische groepen",
     "Grotendeels door de sociale achtergrond, die sterk samenhangt met etniciteit",
@@ -353,7 +363,8 @@ window.BES_VAK = {
   },
   {
    "h": "h3",
-   "q": "Wat wordt in de tekst verstaan onder de pedagogische functie van onderwijs?",
+   "q": "Wat verstaat men onder de pedagogische functie van onderwijs?",
+   "sleutel": "b898cbb1",
    "o": [
     "Uitsluitend het aanleren van taal en rekenen op een efficiente manier",
     "De combinatie van aandacht voor waardenontwikkeling, vaardigheden voor waardecommunicatie en participatie in de schoolcultuur",
@@ -365,7 +376,8 @@ window.BES_VAK = {
   },
   {
    "h": "h3",
-   "q": "Waarom is het volgens de tekst moeilijk om een waarde als 'lief zijn met elkaar' te toetsen?",
+   "q": "Waarom is het moeilijk om een waarde als 'lief zijn met elkaar' te toetsen?",
+   "sleutel": "0649d7be",
    "o": [
     "Omdat leerlingen deze waarde nog niet begrijpen op jonge leeftijd",
     "Omdat de overheid dit soort waarden niet in de eindtermen opneemt",
@@ -389,7 +401,8 @@ window.BES_VAK = {
   },
   {
    "h": "h3",
-   "q": "In welke periode lag volgens de tekst de nadruk sterk op technisch-instrumenteel denken, met weinig plaats voor waarden en meer aandacht voor taal en rekenen?",
+   "q": "In welke periode lag de nadruk sterk op technisch-instrumenteel denken, met weinig plaats voor waarden en meer aandacht voor taal en rekenen?",
+   "sleutel": "5373dd84",
    "o": [
     "De jaren '60",
     "De jaren '80",
@@ -401,7 +414,8 @@ window.BES_VAK = {
   },
   {
    "h": "h3",
-   "q": "Een leerkracht wil dat leerlingen leren 'hun eigen positie te bepalen in plaats van hun plaats te kennen'. Bij welke periode past deze benadering het best volgens de tekst?",
+   "q": "Een leerkracht wil dat leerlingen leren 'hun eigen positie te bepalen in plaats van hun plaats te kennen'. Bij welke periode past deze benadering het best?",
+   "sleutel": "53310b0d",
    "o": [
     "De jaren '50, aanpassing aan heersende waarden",
     "De jaren '90, zelfstandigheid om een eigen waardenorientatie te ontwikkelen",
@@ -413,7 +427,8 @@ window.BES_VAK = {
   },
   {
    "h": "h3",
-   "q": "Wat zijn eindtermen volgens de tekst?",
+   "q": "Wat zijn eindtermen?",
+   "sleutel": "479178fa",
    "o": [
     "Adviezen van scholen over welke waarden zij belangrijk vinden",
     "Minimumdoelstellingen die de overheid verwacht van de meerderheid van 12- en 18-jarigen",
@@ -449,7 +464,8 @@ window.BES_VAK = {
   },
   {
    "h": "h3",
-   "q": "Waarom wordt waarderelativisme in de tekst als gevaarlijk bestempeld?",
+   "q": "Waarom is waarderelativisme gevaarlijk?",
+   "sleutel": "e7c6078c",
    "o": [
     "Omdat het tolerantie boven alles stelt",
     "Omdat het te veel nadruk legt op grondrechten uit de grondwet",
@@ -461,7 +477,8 @@ window.BES_VAK = {
   },
   {
    "h": "h3",
-   "q": "Procee pleit voor pluralisme als een ideeenstelsel van de interactieve verscheidenheid. Wat is hiervan het kernidee volgens de tekst?",
+   "q": "Procee pleit voor pluralisme als een ideeenstelsel van de interactieve verscheidenheid. Wat is hiervan het kernidee?",
+   "sleutel": "4a2d47fc",
    "o": [
     "Dat elke waarde even geldig is en niet mag worden bevraagd",
     "Dat uit interacties tussen uiteenlopende standpunten en morele opvattingen een nieuw perspectief kan ontstaan",
@@ -473,7 +490,8 @@ window.BES_VAK = {
   },
   {
    "h": "h3",
-   "q": "Welke van de volgende zaken wordt in de tekst genoemd als een knelpunt van de pedagogische functie?",
+   "q": "Wat is een knelpunt van de pedagogische functie?",
+   "sleutel": "ae01f4bb",
    "o": [
     "Een te sterke nadruk op waardecommunicatie in de lerarenopleiding",
     "Onvoldoende vaardigheden van leraren om met kritische situaties in de klas om te gaan",
@@ -497,7 +515,8 @@ window.BES_VAK = {
   },
   {
    "h": "h4",
-   "q": "Wat is volgens de tekst het kernprobleem bij de huidige hervormingspogingen van het onderwijs?",
+   "q": "Wat is het kernprobleem bij de huidige hervormingspogingen van het onderwijs?",
+   "sleutel": "d2161982",
    "o": [
     "Men probeert de toekomst aan te pakken door te blijven doen wat men vroeger deed",
     "Men investeert te weinig geld in nieuwe schoolgebouwen",
@@ -569,7 +588,8 @@ window.BES_VAK = {
   },
   {
    "h": "h4",
-   "q": "Volgens de tekst worden kinderen 'per batch' opgeleid. Welke aanname zit hierachter?",
+   "q": "Kinderen worden 'per batch' opgeleid. Welke aanname zit hierachter?",
+   "sleutel": "30dfee54",
    "o": [
     "Dat kinderen het best leren in zeer grote groepen",
     "Dat leeftijd het belangrijkste is dat kinderen gemeenschappelijk hebben",
@@ -581,7 +601,8 @@ window.BES_VAK = {
   },
   {
    "h": "h4",
-   "q": "Hoe verhoudt 'divergent thinking' (uiteenlopend denken) zich tot creativiteit volgens de tekst?",
+   "q": "Hoe verhoudt 'divergent thinking' (uiteenlopend denken) zich tot creativiteit?",
+   "sleutel": "d4160a91",
    "o": [
     "Creativiteit is een noodzakelijke voorwaarde voor uiteenlopend denken, niet omgekeerd",
     "Het is een essentieel vermogen voor creativiteit, maar niet hetzelfde",
@@ -641,7 +662,8 @@ window.BES_VAK = {
   },
   {
    "h": "h5",
-   "q": "Waarom worden eindtermen in de tekst genoemd?",
+   "q": "Hoe kun je eindtermen het best zien?",
+   "sleutel": "b5316a4d",
    "o": [
     "Als voorbeeld van een cognitivistisch principe",
     "Als kritiek op geprogrammeerde instructie",
@@ -653,7 +675,8 @@ window.BES_VAK = {
   },
   {
    "h": "h5",
-   "q": "Een leerkracht schrijft een leerdoel volgens de aanpak van Mager (1962). Wat hoort daar volgens de bron zeker bij?",
+   "q": "Een leerkracht schrijft een leerdoel volgens de aanpak van Mager (1962). Wat hoort daar zeker bij?",
+   "sleutel": "e565a2df",
    "o": [
     "Het leerdoel formuleren als de activiteit die de leerkracht zal uitvoeren",
     "De condities aangeven waaronder het gedrag getoond moet worden",
@@ -701,7 +724,8 @@ window.BES_VAK = {
   },
   {
    "h": "h5",
-   "q": "Volgens het model van Bloom is de aanleg (aptitude) normaal verdeeld. Welke redenering noemt de bron een misstap van het klassieke onderwijs?",
+   "q": "Volgens het model van Bloom is de aanleg (aptitude) normaal verdeeld. Welke redenering is een misstap van het klassieke onderwijs?",
+   "sleutel": "2ff49f07",
    "o": [
     "Dat verschillen in aanleg zich automatisch vertalen in verschillen in leerresultaat",
     "Dat iedere lerende evenveel tijd nodig heeft",
@@ -725,7 +749,8 @@ window.BES_VAK = {
   },
   {
    "h": "h5",
-   "q": "Wat wordt in de bron als de sleutel tot de effectiviteit van mastery learning genoemd?",
+   "q": "Wat is de sleutel tot de effectiviteit van mastery learning?",
+   "sleutel": "3def4824",
    "o": [
     "Het groeperen van lerenden volgens hun aanleg zodat elke groep apart les krijgt",
     "Het feedback- en correctiemechanisme (individualized corrective instruction)",
@@ -749,7 +774,8 @@ window.BES_VAK = {
   },
   {
    "h": "h5",
-   "q": "Skinner ontwikkelde leermachines na observaties in scholen. Wat stoorde hem daar volgens de bron?",
+   "q": "Skinner ontwikkelde leermachines na observaties in scholen. Wat stoorde hem daar?",
+   "sleutel": "8bf14fb4",
    "o": [
     "Dat de leerstof te sterk werd opgedeeld in kleine eenheden",
     "Dat de terugkoppeling ontbrak of veel te lang werd uitgesteld",
@@ -773,7 +799,8 @@ window.BES_VAK = {
   },
   {
    "h": "h5",
-   "q": "Een leerling in een Personalized System of Instruction (Keller Plan) doet een test. Wat gebeurt er volgens de bron?",
+   "q": "Een leerling in een Personalized System of Instruction (Keller Plan) doet een test. Wat gebeurt er?",
+   "sleutel": "134bf415",
    "o": [
     "De leerling wacht tot het einde van het semester op een puntenlijst",
     "De leerkracht geeft klassikaal een gemiddelde terugkoppeling",
@@ -785,7 +812,8 @@ window.BES_VAK = {
   },
   {
    "h": "h5",
-   "q": "Wat is volgens de bron de belangrijkste kritiek op het behaviorisme, die mede leidde tot het ontstaan van het cognitivisme?",
+   "q": "Wat is de belangrijkste kritiek op het behaviorisme, die mede leidde tot het ontstaan van het cognitivisme?",
+   "sleutel": "95aa5b5a",
    "o": [
     "Dat de leerkracht een te grote rol krijgt",
     "Dat niet alles observeerbaar is, zoals attitudes",
@@ -833,7 +861,8 @@ window.BES_VAK = {
   },
   {
    "h": "h6",
-   "q": "Wat wordt in de tekst bedoeld met metacognitie?",
+   "q": "Wat wordt bedoeld met metacognitie?",
+   "sleutel": "12356d59",
    "o": [
     "Het automatisch opslaan van kennis in het langetermijngeheugen",
     "Het bewust overzicht houden over en sturen van je eigen cognitieve processen",
@@ -845,7 +874,8 @@ window.BES_VAK = {
   },
   {
    "h": "h6",
-   "q": "Vanaf welke leeftijd starten kinderen volgens de tekst doorgaans met het ontwikkelen van metacognitieve vaardigheden?",
+   "q": "Vanaf welke leeftijd starten kinderen doorgaans met het ontwikkelen van metacognitieve vaardigheden?",
+   "sleutel": "e9d62d8d",
    "o": [
     "Vanaf de geboorte",
     "Tussen 5 en 7 jaar",
@@ -857,7 +887,8 @@ window.BES_VAK = {
   },
   {
    "h": "h6",
-   "q": "Welk verband legt de tekst tussen levenslang leren en metacognitie?",
+   "q": "Welk verband is er tussen levenslang leren en metacognitie?",
+   "sleutel": "a02a4742",
    "o": [
     "Mensen met een lage metacognitie nemen vaker deel aan bijkomende opleidingen",
     "Metacognitie speelt geen rol bij deelname aan latere opleidingen",
@@ -881,7 +912,8 @@ window.BES_VAK = {
   },
   {
    "h": "h6",
-   "q": "Wat is volgens de tekst de functie van een concept map (bv. een mindmap)?",
+   "q": "Wat is de functie van een concept map (bv. een mindmap)?",
+   "sleutel": "bafa0b21",
    "o": [
     "Kennis grafisch voorstellen zoals ons geheugen links legt",
     "Kennis rangschikken volgens moeilijkheidsgraad",
@@ -941,7 +973,8 @@ window.BES_VAK = {
   },
   {
    "h": "h6",
-   "q": "Wat is een van de kritieken die in de tekst op het cognitivisme wordt geformuleerd?",
+   "q": "Wat is een van de kritieken op het cognitivisme?",
+   "sleutel": "1d5c93dd",
    "o": [
     "Het schrijft de leerkracht geen enkele rol meer toe en laat de lerenden volledig aan hun lot over",
     "Het verwaarloost het spontane, natuurlijke leren op basis van weinig voorgestructureerde ervaringen",

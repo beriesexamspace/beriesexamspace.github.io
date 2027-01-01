@@ -89,7 +89,8 @@ window.BES_VAK = {
   },
   {
    "h": "h1",
-   "q": "Op welke wijze is diagnostiek volgens de tekst wetenschappelijker?",
+   "q": "Op welke wijze is diagnostiek wetenschappelijker?",
+   "sleutel": "49edc48a",
    "o": [
     "Naarmate men sneller aan het eerste idee vasthoudt, omdat een vlotte eerste indruk het proces efficiënter maakt",
     "Naarmate men meer gegevens verzamelt, ook als die niet noodzakelijk relevant zijn",
@@ -101,7 +102,8 @@ window.BES_VAK = {
   },
   {
    "h": "h1",
-   "q": "Welke rollen vervult de diagnosticus volgens de tekst, waardoor hij een praktijkwetenschapper wordt genoemd?",
+   "q": "Welke rollen vervult de diagnosticus, waardoor hij een praktijkwetenschapper wordt genoemd?",
+   "sleutel": "a306b4dc",
    "o": [
     "Onafhankelijk observator die afstand houdt van de cliënt, elke dialoog vermijdt en zijn oordeel enkel op cijfermatige gegevens baseert",
     "Vertegenwoordiger van de instelling, boekhouder en administrator",
@@ -125,7 +127,8 @@ window.BES_VAK = {
   },
   {
    "h": "h1",
-   "q": "Wat gebeurt er volgens de tekst met beslissingen naarmate de problematiek van de cliënt ernstiger wordt?",
+   "q": "Wat gebeurt er met beslissingen naarmate de problematiek van de cliënt ernstiger wordt?",
+   "sleutel": "5e550eac",
    "o": [
     "De hulpvraag van de cliënt verdwijnt uit het beslissingsproces en de verwijzer bepaalt dan alleen het verdere traject",
     "De beslissingen worden rationeler en de invloed van persoonlijke normen neemt af",
@@ -653,7 +656,8 @@ window.BES_VAK = {
   },
   {
    "h": "h5",
-   "q": "Waarom is cliënttevredenheid volgens de tekst een betwiste effectparameter?",
+   "q": "Waarom is cliënttevredenheid een betwiste effectparameter?",
+   "sleutel": "fe7848e6",
    "o": [
     "Omdat de correlatie tussen tevredenheid en effect groot is (r > .70) en dus overbodig",
     "Omdat de relatie tussen tevredenheid en effect klein is (r < .30) en tevredenheid sterker samenhangt met cliëntkenmerken dan met effectiviteit",

@@ -257,7 +257,7 @@
         if (vakData.has(id)) return vakData.get(id);
         const belofte = rij = rij.then(() => new Promise((klaar) => {
           const script = document.createElement('script');
-          script.src = 'vak/' + encodeURIComponent(id) + '/data.js?v=93';
+          script.src = 'vak/' + encodeURIComponent(id) + '/data.js?v=94';
           script.onload = () => { const data = window.BES_VAK && window.BES_VAK.id === id ? window.BES_VAK : null; window.BES_VAK = undefined; script.remove(); klaar(data); };
           script.onerror = () => { script.remove(); klaar(null); };
           document.head.append(script);

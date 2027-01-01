@@ -73,7 +73,8 @@ window.BES_VAK = {
   },
   {
    "h": "h1",
-   "q": "Een stiefkind loopt volgens het onderzoek in de tekst een hoger risico. Wat sluit hierop aan?",
+   "q": "Een stiefkind loopt volgens onderzoek een hoger risico. Wat sluit hierop aan?",
+   "sleutel": "06107c6a",
    "o": [
     "Stiefouders investeren juist meer omdat ze zich extra willen bewijzen",
     "Stiefouders geven minder zorg en er komt meer misbruik voor",
@@ -97,7 +98,8 @@ window.BES_VAK = {
   },
   {
    "h": "h1",
-   "q": "Onder welke voorwaarde werkt reciproque altruïsme volgens de tekst?",
+   "q": "Onder welke voorwaarde werkt reciproque altruïsme?",
+   "sleutel": "fe52220a",
    "o": [
     "Alleen wanneer de betrokkenen genetisch nauw verwant zijn",
     "Alleen wanneer je de ander kunt onthouden en profiteurs gestraft kunnen worden",
@@ -121,7 +123,8 @@ window.BES_VAK = {
   },
   {
    "h": "h1",
-   "q": "Wat is volgens de tekst het verband tussen sociaal netwerk en brein?",
+   "q": "Wat is het verband tussen sociaal netwerk en brein?",
+   "sleutel": "9e1aa420",
    "o": [
     "Hoe groter het sociaal netwerk, hoe kleiner de frontale hersengebieden",
     "Hoe groter de groep, hoe groter het brein dat instaat voor sociaal mentaliseren",
@@ -133,7 +136,8 @@ window.BES_VAK = {
   },
   {
    "h": "h1",
-   "q": "Waarom zijn vrouwen volgens de tekst over ouderlijke investering selectiever in hun partnerkeuze dan mannen?",
+   "q": "Waarom zijn vrouwen volgens de theorie van ouderlijke investering selectiever in hun partnerkeuze dan mannen?",
+   "sleutel": "a06d9145",
    "o": [
     "Omdat hun verlies groter is als de partner vertrekt en zij alleen met het kind achterblijven",
     "Omdat zij biologisch veel minder in een nakomeling investeren dan mannen en dus weinig te verliezen hebben",
@@ -145,7 +149,8 @@ window.BES_VAK = {
   },
   {
    "h": "h1",
-   "q": "Volgens de tekst zijn mannen en vrouwen jaloers op verschillende soorten overspel. Hoe zit dat?",
+   "q": "Mannen en vrouwen zijn jaloers op verschillende soorten overspel. Hoe zit dat?",
+   "sleutel": "945f2c90",
    "o": [
     "Beide seksen zijn vooral jaloers op seksueel overspel",
     "Mannen zijn jaloers op emotioneel overspel, vrouwen op seksueel overspel",
@@ -157,7 +162,8 @@ window.BES_VAK = {
   },
   {
    "h": "h2",
-   "q": "Waar staan spiegelsystemen volgens de tekst in de eerste plaats voor?",
+   "q": "Waar staan spiegelsystemen in de eerste plaats voor?",
+   "sleutel": "a4b11188",
    "o": [
     "Het lezen en begrijpen van het lichaam en non-verbale acties",
     "Het abstraheren van persoonlijkheidstrekken uit gedrag",
@@ -169,7 +175,8 @@ window.BES_VAK = {
   },
   {
    "h": "h2",
-   "q": "Iemand ziet een hand die naar een kopje reikt. Welk hersengebied herkent volgens de tekst vooral het doel van die beweging?",
+   "q": "Iemand ziet een hand die naar een kopje reikt. Welk hersengebied herkent vooral het doel van die beweging?",
+   "sleutel": "c4c0c29b",
    "o": [
     "De Fusiform Face Area (FFA)",
     "De premotorische cortex (PMC)",
@@ -181,7 +188,8 @@ window.BES_VAK = {
   },
   {
    "h": "h2",
-   "q": "Wat noemt de tekst als nadeel van anderen begrijpen via het spiegelsysteem?",
+   "q": "Wat is een nadeel van anderen begrijpen via het spiegelsysteem?",
+   "sleutel": "3c39582c",
    "o": [
     "Het kost meer energie dan mentaliseren",
     "Het werkt alleen bij bekende personen",
@@ -205,7 +213,8 @@ window.BES_VAK = {
   },
   {
    "h": "h2",
-   "q": "Waarom zorgt het mentaliserend systeem volgens de tekst voor veel variabiliteit tussen mensen?",
+   "q": "Waarom zorgt het mentaliserend systeem voor veel variabiliteit tussen mensen?",
+   "sleutel": "66b8a5b0",
    "o": [
     "Omdat het als laatste evolueerde en dus ook bij een individu als laatste ontwikkelt",
     "Omdat het bij iedereen op een andere plek in het brein ligt",
@@ -265,7 +274,8 @@ window.BES_VAK = {
   },
   {
    "h": "h2",
-   "q": "Wat is volgens de tekst kenmerkend voor psychopaten wat betreft empathie en de TPJ?",
+   "q": "Wat is kenmerkend voor psychopaten wat betreft empathie en de TPJ?",
+   "sleutel": "ced79709",
    "o": [
     "Een groter TPJ-volume en volledige afwezigheid van cognitieve empathie",
     "Een verminderd TPJ-volume met wel cognitieve maar geen emotionele empathie",
@@ -277,7 +287,8 @@ window.BES_VAK = {
   },
   {
    "h": "h3",
-   "q": "Wat kenmerkt volgens de tekst een gemengde motieven situatie (mixed-motive situation)?",
+   "q": "Wat kenmerkt een gemengde motieven situatie (mixed-motive situation)?",
+   "sleutel": "c7bdfeb1",
    "o": [
     "De belangen van beide partijen komen volledig overeen, zonder enig conflict",
     "De belangen van de een komen deels overeen met die van de ander, maar botsen ook deels",
@@ -289,7 +300,8 @@ window.BES_VAK = {
   },
   {
    "h": "h3",
-   "q": "Iemand die vooral de beste uitkomst voor de hele groep nastreeft, hanteert volgens de tekst welke sociale preferentie?",
+   "q": "Iemand die vooral de beste uitkomst voor de hele groep nastreeft, hanteert welke sociale preferentie?",
+   "sleutel": "a2552659",
    "o": [
     "Coöperatief",
     "Competitief",
@@ -313,7 +325,8 @@ window.BES_VAK = {
   },
   {
    "h": "h3",
-   "q": "Wat is volgens de tekst kenmerkend voor een sociale hindernis (social fence), oftewel het dilemma van publieke goederen?",
+   "q": "Wat is kenmerkend voor een sociale hindernis (social fence), oftewel het dilemma van publieke goederen?",
+   "sleutel": "b12e9c90",
    "o": [
     "De winst van de een is per definitie het verlies van de ander",
     "Het is voordelig op korte termijn maar loopt uit op verlies op lange termijn",
@@ -361,7 +374,8 @@ window.BES_VAK = {
   },
   {
    "h": "h3",
-   "q": "Bij een verdeling waarbij iedereen een beloning krijgt naar rato van de geleverde inspanning of prestatie, spreken we volgens de tekst over welke norm van distributieve rechtvaardigheid?",
+   "q": "Bij een verdeling waarbij iedereen een beloning krijgt naar rato van de geleverde inspanning of prestatie, spreken we over welke norm van distributieve rechtvaardigheid?",
+   "sleutel": "064f5161",
    "o": [
     "Gelijkheid",
     "Noodzaak",
@@ -373,7 +387,8 @@ window.BES_VAK = {
   },
   {
    "h": "h3",
-   "q": "Wat is volgens de tekst het onderscheid tussen procedurele en distributieve rechtvaardigheid?",
+   "q": "Wat is het onderscheid tussen procedurele en distributieve rechtvaardigheid?",
+   "sleutel": "853b8d13",
    "o": [
     "Procedurele rechtvaardigheid gaat over de eerlijkheid van het beslissingsproces, distributieve over de eerlijke verdeling van de beloningen zelf",
     "Procedurele rechtvaardigheid gaat over de beloningen zelf, distributieve over het proces",
@@ -385,7 +400,8 @@ window.BES_VAK = {
   },
   {
    "h": "h4",
-   "q": "Wat is volgens de tekst het beste onderscheid tussen agressie en geweld?",
+   "q": "Wat is het beste onderscheid tussen agressie en geweld?",
+   "sleutel": "e9feb2e8",
    "o": [
     "Geweld is elke vorm van schade toebrengen, terwijl agressie enkel de verbale variant daarvan is zonder fysieke kracht",
     "Agressie gebeurt per ongeluk, terwijl geweld altijd gepland is",
@@ -397,7 +413,8 @@ window.BES_VAK = {
   },
   {
    "h": "h4",
-   "q": "Een onderzoeker wil in een lab agressie meten zonder mensen echt pijn te doen. Welke aanpak past bij de methodes uit de tekst?",
+   "q": "Een onderzoeker wil in een lab agressie meten zonder mensen echt pijn te doen. Welke aanpak past daarbij?",
+   "sleutel": "6a843911",
    "o": [
     "Deelnemers nepstroomstoten, luid geluid of koud water laten toedienen",
     "Deelnemers hun eigen vroegere schoolrapporten laten beoordelen",
@@ -409,7 +426,8 @@ window.BES_VAK = {
   },
   {
    "h": "h4",
-   "q": "Wat stelt de frustratie-agressie hypothese van Miller volgens de tekst?",
+   "q": "Wat stelt de frustratie-agressie hypothese van Miller?",
+   "sleutel": "5e91b379",
    "o": [
     "Frustratie heeft op zichzelf geen invloed op agressie, want enkel aangeleerde modellen bepalen agressief gedrag",
     "Frustratie kan mogelijk tot agressie leiden, en angst voor straf kan die agressie verminderen",
@@ -469,7 +487,8 @@ window.BES_VAK = {
   },
   {
    "h": "h4",
-   "q": "Wat is de kern van de sociale leertheorie zoals in de tekst beschreven, geillustreerd met het Bobo doll experiment?",
+   "q": "Wat is de kern van de sociale leertheorie, geillustreerd met het Bobo doll experiment?",
+   "sleutel": "79468a9c",
    "o": [
     "Agressie zit vast in de genen en wordt via tweelingstudies aangetoond",
     "We leren agressie indirect door een model te imiteren en door beloning van agressief gedrag",
@@ -481,7 +500,8 @@ window.BES_VAK = {
   },
   {
    "h": "h4",
-   "q": "Hoe verhoudt het stoommachinemodel uit de ethologie zich volgens de tekst tot empirische evidentie?",
+   "q": "Hoe verhoudt het stoommachinemodel uit de ethologie zich tot empirische evidentie?",
+   "sleutel": "e1dedeac",
    "o": [
     "Het heeft geen empirische evidentie, maar wordt nog wel in het discours gebruikt",
     "Het is stevig empirisch onderbouwd door tweelingstudies",
@@ -493,7 +513,8 @@ window.BES_VAK = {
   },
   {
    "h": "h4",
-   "q": "Wat is de vijandige attributie bias (hostile attribution bias) volgens de tekst?",
+   "q": "Wat is de vijandige attributie bias (hostile attribution bias)?",
+   "sleutel": "3b20f20b",
    "o": [
     "De neiging om agressie altijd naar een zwakker slachtoffer te verplaatsen",
     "Het onvermogen om testosteron en cortisol van elkaar te onderscheiden",
@@ -505,7 +526,8 @@ window.BES_VAK = {
   },
   {
    "h": "h4",
-   "q": "Welke situationele factor bekrachtigt agressie volgens de tekst enkel bij mensen met weinig empathie?",
+   "q": "Welke situationele factor bekrachtigt agressie enkel bij mensen met weinig empathie?",
+   "sleutel": "96f59d02",
    "o": [
     "Hoge temperatuur",
     "Alcohol",
@@ -553,7 +575,8 @@ window.BES_VAK = {
   },
   {
    "h": "h5",
-   "q": "Waarmee hangt de kans op ingrijpen samen volgens het bijstanderseffect zoals in de tekst beschreven?",
+   "q": "Waarmee hangt de kans op ingrijpen samen volgens het bijstanderseffect?",
+   "sleutel": "c281d803",
    "o": [
     "Met de ernst van de verwonding van het slachtoffer",
     "Met het aantal aanwezige bijstanders",
@@ -613,7 +636,8 @@ window.BES_VAK = {
   },
   {
    "h": "h5",
-   "q": "Volgens het onderzoek naar gedeelde identiteit helpen we mensen met gemeenschappelijke kenmerken eerder. Wat is daarvoor de verklaring in de tekst?",
+   "q": "Volgens het onderzoek naar gedeelde identiteit helpen we mensen met gemeenschappelijke kenmerken eerder. Wat is daarvoor de verklaring?",
+   "sleutel": "29fa12f8",
    "o": [
     "Omdat het minder tijd en moeite kost om hen te helpen",
     "Omdat we hun lijden beter kunnen inbeelden, wat meer empathie oproept",
@@ -721,7 +745,8 @@ window.BES_VAK = {
   },
   {
    "h": "h6",
-   "q": "In het brugexperiment van Dutton en Aron kregen mannen die over een wankele, enge brug liepen sterkere gevoelens voor de vrouw achter de brug. Hoe verklaart de tekst dit?",
+   "q": "In het brugexperiment van Dutton en Aron kregen mannen die over een wankele, enge brug liepen sterkere gevoelens voor de vrouw achter de brug. Hoe verklaar je dit?",
+   "sleutel": "1d21ff6d",
    "o": [
     "De vrouw op de wankele brug was duidelijk aantrekkelijker dan die op de vaste brug",
     "De mannen schreven hun hoge arousal ten onrechte toe aan aantrekking",
@@ -793,7 +818,8 @@ window.BES_VAK = {
   },
   {
    "h": "h6",
-   "q": "Het sociaal penetratie model wordt in de tekst met een ajuin vergeleken. Wat wil die vergelijking duidelijk maken?",
+   "q": "Het sociaal penetratie model wordt met een ajuin vergeleken. Wat wil die vergelijking duidelijk maken?",
+   "sleutel": "37f49325",
    "o": [
     "Dat relaties altijd tranen en conflict opleveren",
     "Dat relaties laag per laag dieper gaan, van de oppervlakte naar iemands kern",

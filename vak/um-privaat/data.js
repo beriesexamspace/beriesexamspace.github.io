@@ -687,7 +687,8 @@ window.BES_VAK = {
   },
   {
    "h": "h7",
-   "q": "Een festival sluit contracten met artiesten en cateraars. Welke soort overeenkomst is dat volgens de samenvatting?",
+   "q": "Een festival sluit contracten met artiesten en cateraars. Welke soort overeenkomst is dat?",
+   "sleutel": "193eecd0",
    "o": [
     "Huur (art. 7:201 BW)",
     "Opdracht (art. 7:400 BW)",

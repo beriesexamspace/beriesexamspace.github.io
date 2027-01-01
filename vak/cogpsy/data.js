@@ -45,7 +45,8 @@ window.BES_VAK = {
  "vragen": [
   {
    "h": "h1",
-   "q": "Hoe omschrijft de tekst de cognitieve psychologie?",
+   "q": "Hoe omschrijf je de cognitieve psychologie het best?",
+   "sleutel": "b151cced",
    "o": [
     "De klinische behandeling van psychische stoornissen door foutieve gedachten in gesprek bij te sturen",
     "De filosofische studie van vrije wil en bewustzijn zonder experimenten",
@@ -57,7 +58,8 @@ window.BES_VAK = {
   },
   {
    "h": "h1",
-   "q": "Welke van deze wetenschappen noemt de tekst als inspiratiebron voor de cognitieve psychologie?",
+   "q": "Welke van deze wetenschappen was een inspiratiebron voor de cognitieve psychologie?",
+   "sleutel": "b31cbe6a",
    "o": [
     "Economie",
     "Rechtsgeleerdheid",
@@ -93,7 +95,8 @@ window.BES_VAK = {
   },
   {
    "h": "h1",
-   "q": "Welke maten noemt de tekst als de meest gebruikte afhankelijke variabelen?",
+   "q": "Welke maten zijn de meest gebruikte afhankelijke variabelen in de cognitieve psychologie?",
+   "sleutel": "d465917d",
    "o": [
     "Reactietijden en nauwkeurigheid",
     "Oogbewegingen en breinactivatie",
@@ -105,7 +108,8 @@ window.BES_VAK = {
   },
   {
    "h": "h1",
-   "q": "Wat houdt de onderzoekscyclus volgens de tekst in?",
+   "q": "Wat houdt de onderzoekscyclus in?",
+   "sleutel": "b90de5e1",
    "o": [
     "Dat theorieën en data los van elkaar staan en elk hun eigen onderzoeksvraag beantwoorden",
     "Dat data enkel via theorieën verklaard worden en theorieën enkel via data ontstaan",
@@ -153,7 +157,8 @@ window.BES_VAK = {
   },
   {
    "h": "h2",
-   "q": "Wat is volgens de tekst de belangrijkste conclusie uit het werk van Donders?",
+   "q": "Wat is de belangrijkste conclusie uit het werk van Donders?",
+   "sleutel": "80cad835",
    "o": [
     "Reactietijd zegt eigenlijk niets over mentale processen",
     "Alle mensen hebben precies dezelfde reactietijd",
@@ -273,7 +278,8 @@ window.BES_VAK = {
   },
   {
    "h": "h3",
-   "q": "Hoe wordt de absolute drempel (detectiedrempel) volgens de tekst gedefinieerd?",
+   "q": "Hoe wordt de absolute drempel (detectiedrempel) gedefinieerd?",
+   "sleutel": "a441d7e3",
    "o": [
     "De sterkste prikkel die iemand nog net kan verdragen voordat de waarneming pijnlijk begint te worden",
     "Het punt waarop een prikkel altijd wordt gedetecteerd zodra hij is overschreden",
@@ -501,7 +507,8 @@ window.BES_VAK = {
   },
   {
    "h": "h5",
-   "q": "Iemand zegt: 'Wat ik vanochtend heb ontbeten, zit nog in mijn kortetermijngeheugen.' Waarom klopt dat volgens de tekst niet?",
+   "q": "Iemand zegt: 'Wat ik vanochtend heb ontbeten, zit nog in mijn kortetermijngeheugen.' Waarom klopt dat niet?",
+   "sleutel": "536df0c0",
    "o": [
     "Informatie blijft gemiddeld maar zo'n halve minuut in het KTG, dus iets van uren geleden hoort al bij het LTG",
     "Het ontbijt zit alleen in het sensorisch register, niet in het KTG of LTG",
@@ -513,7 +520,8 @@ window.BES_VAK = {
   },
   {
    "h": "h5",
-   "q": "Bij Murdocks vrije herinnering onthouden mensen de laatste woorden van de lijst opvallend goed. Hoe verklaart de tekst dit recency-effect?",
+   "q": "Bij Murdocks vrije herinnering onthouden mensen de laatste woorden van de lijst opvallend goed. Hoe verklaar je dit recency-effect?",
+   "sleutel": "333f7345",
    "o": [
     "Die woorden zijn al door herhaling in het LTG opgeslagen",
     "Die woorden lijken akoestisch minder op elkaar dan de rest",
@@ -525,7 +533,8 @@ window.BES_VAK = {
   },
   {
    "h": "h5",
-   "q": "Glanzer en Cunitz stelden de herinnering enkele minuten uit (delayed recall). Wat verwacht de tekst als gevolg?",
+   "q": "Glanzer en Cunitz stelden de herinnering enkele minuten uit (delayed recall). Wat is het gevolg?",
+   "sleutel": "5dcf84d6",
    "o": [
     "Zowel het primacy- als het recency-effect verdwijnen volledig",
     "Het primacy-effect verdwijnt, het recency-effect blijft overeind",
@@ -537,7 +546,8 @@ window.BES_VAK = {
   },
   {
    "h": "h5",
-   "q": "Waarom vormt patiënt H.M. volgens de tekst bewijs voor twee aparte geheugensystemen?",
+   "q": "Waarom vormt patiënt H.M. bewijs voor twee aparte geheugensystemen?",
+   "sleutel": "65b06229",
    "o": [
     "Zijn KTG en LTG waren allebei volledig weg na de operatie",
     "Zijn KTG bleef intact terwijl zijn LTG was aangetast (anterograde amnesie)",
@@ -597,7 +607,8 @@ window.BES_VAK = {
   },
   {
    "h": "h5",
-   "q": "Sternbergs memory-search-taak liet zien dat de reactietijd lineair stijgt met de grootte van de geheugenset, en even sterk voor positieve als negatieve probes. Welke conclusie trekt de tekst hieruit?",
+   "q": "Sternbergs memory-search-taak liet zien dat de reactietijd lineair stijgt met de grootte van de geheugenset, en even sterk voor positieve als negatieve probes. Welke conclusie volgt hieruit?",
+   "sleutel": "58b372f1",
    "o": [
     "Het zoeken is parallel: alles is meteen beschikbaar",
     "Het zoeken is serieel en self-terminating: men stopt zodra het item gevonden is",
@@ -729,7 +740,8 @@ window.BES_VAK = {
   },
   {
    "h": "h6",
-   "q": "In de studie van Brewer en Treyens rapporteerden proefpersonen dat er boeken en een telefoon in het kantoor stonden, terwijl die er niet waren. Hoe verklaart de tekst dit?",
+   "q": "In de studie van Brewer en Treyens rapporteerden proefpersonen dat er boeken en een telefoon in het kantoor stonden, terwijl die er niet waren. Hoe verklaar je dit?",
+   "sleutel": "701fc4c0",
    "o": [
     "Door de korte aanbiedingstijd registreerde hun sensorisch geheugen de voorwerpen verkeerd en werden ze foutief opgeslagen",
     "De voorwerpen stonden er wel degelijk maar buiten beeld",
@@ -777,7 +789,8 @@ window.BES_VAK = {
   },
   {
    "h": "h7",
-   "q": "Bij dierproeven neemt men aan dat een proces in een muizenbrein ook opgaat voor een mensenbrein. Welke vorm van inductief redeneren is dit volgens de tekst?",
+   "q": "Bij dierproeven neemt men aan dat een proces in een muizenbrein ook opgaat voor een mensenbrein. Welke vorm van inductief redeneren is dit?",
+   "sleutel": "86aafc91",
    "o": [
     "Covariatie",
     "Causale inferentie",
@@ -813,7 +826,8 @@ window.BES_VAK = {
   },
   {
    "h": "h7",
-   "q": "Wat houdt de fundamentele attributiefout volgens de tekst in?",
+   "q": "Wat houdt de fundamentele attributiefout in?",
+   "sleutel": "bc91f1d5",
    "o": [
     "Je schrijft je eigen succes toe aan jezelf en je falen aan de omstandigheden",
     "Je overschat achteraf hoe voorspelbaar een uitkomst was en denkt dat je het altijd al had zien aankomen",
@@ -837,7 +851,8 @@ window.BES_VAK = {
   },
   {
    "h": "h7",
-   "q": "Hoe worden heuristieken in de tekst omschreven?",
+   "q": "Hoe omschrijf je heuristieken het best?",
+   "sleutel": "5e050022",
    "o": [
     "Formele algoritmes die altijd de juiste oplossing garanderen",
     "Regels van formele logica die inhoud-onafhankelijk worden toegepast",

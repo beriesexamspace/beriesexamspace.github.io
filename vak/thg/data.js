@@ -33,7 +33,8 @@ window.BES_VAK = {
  "vragen": [
   {
    "h": "h1",
-   "q": "Waarom ontstaat de psychologie volgens de tekst pas laat als zelfstandige wetenschap?",
+   "q": "Waarom ontstaat de psychologie pas laat als zelfstandige wetenschap?",
+   "sleutel": "5dab8118",
    "o": [
     "Ze maakt zich als een van de laatste vakken los van de filosofie",
     "Universiteiten erkenden haar pas na de biologie officieel",
@@ -57,7 +58,8 @@ window.BES_VAK = {
   },
   {
    "h": "h1",
-   "q": "Hoe vat de tekst het inductieprobleem van Hume samen als kritiek op het positivisme?",
+   "q": "Wat is het inductieprobleem van Hume, als kritiek op het positivisme?",
+   "sleutel": "3cfacabe",
    "o": [
     "Men verwart deductie met een echte causale verklaring",
     "Feiten laten zich nooit los van een theorie waarnemen",
@@ -105,7 +107,8 @@ window.BES_VAK = {
   },
   {
    "h": "h1",
-   "q": "Hoe omschrijft de tekst het onderscheid tussen een nomotetische en een ideografische benadering?",
+   "q": "Wat is het onderscheid tussen een nomotetische en een ideografische benadering?",
+   "sleutel": "787b9bb1",
    "o": [
     "Nomotetisch verklaart via functie, ideografisch via causaliteit",
     "Nomotetisch hoort bij realisme, ideografisch bij instrumentalisme",
@@ -117,7 +120,8 @@ window.BES_VAK = {
   },
   {
    "h": "h1",
-   "q": "Een therapeut past enkel algemeen bewezen technieken toe zonder de cliënt echt te begrijpen. Welk risico noemt de tekst hierbij?",
+   "q": "Een therapeut past enkel algemeen bewezen technieken toe zonder de cliënt echt te begrijpen. Wat is hierbij het risico?",
+   "sleutel": "2106661e",
    "o": [
     "De verklaring wordt circulair en mist causaliteit",
     "De patiënt krijgt de trucjes door en voelt zich niet begrepen",
@@ -129,7 +133,8 @@ window.BES_VAK = {
   },
   {
    "h": "h1",
-   "q": "Wat kenmerkt volgens de tekst een functionalistische of teleologische verklaring?",
+   "q": "Wat kenmerkt een functionalistische of teleologische verklaring?",
+   "sleutel": "b1f518e7",
    "o": [
     "Ze herleidt de werkelijkheid volledig tot materie",
     "Ze zoekt uit waarom iets in de natuur gebeurt",
@@ -141,7 +146,8 @@ window.BES_VAK = {
   },
   {
    "h": "h1",
-   "q": "Hoe beschouwde Niels Bohr volgens de tekst zijn eigen theorieën, in lijn met het instrumentalisme?",
+   "q": "Hoe beschouwde Niels Bohr zijn eigen theorieën, in lijn met het instrumentalisme?",
+   "sleutel": "73650dce",
    "o": [
     "Als de werkelijkheid zelf van het bestaan",
     "Als een sociaal geconstitueerde levensvorm",
@@ -165,7 +171,8 @@ window.BES_VAK = {
   },
   {
    "h": "h1",
-   "q": "Wat bedoelt de tekst met het onderscheid tussen een primaire en een secundaire kwaliteit?",
+   "q": "Wat is het onderscheid tussen een primaire en een secundaire kwaliteit?",
+   "sleutel": "9d07ec07",
    "o": [
     "Primair is subjectief en verschilt per persoon, secundair is objectief",
     "Primair betreft groepen, secundair betreft individuen",
@@ -177,7 +184,8 @@ window.BES_VAK = {
   },
   {
    "h": "h1",
-   "q": "Wat is volgens de tekst het verschil tussen een naturalistische en een normatieve benadering van de wetenschap?",
+   "q": "Wat is het verschil tussen een naturalistische en een normatieve benadering van de wetenschap?",
+   "sleutel": "010c5d30",
    "o": [
     "De naturalistische stelt een norm, de normatieve beschrijft de geschiedenis",
     "De naturalistische beschrijft hoe wetenschap verloopt, de normatieve hoe ze zou moeten verlopen",
@@ -396,7 +404,8 @@ window.BES_VAK = {
   },
   {
    "h": "h2",
-   "q": "Hoe staat Nietzsche volgens de tekst tegenover het zelfbewustzijn?",
+   "q": "Hoe staat Nietzsche tegenover het zelfbewustzijn?",
+   "sleutel": "3696f8da",
    "o": [
     "Uitgesproken pessimistisch",
     "Voorzichtig optimistisch",
@@ -408,7 +417,8 @@ window.BES_VAK = {
   },
   {
    "h": "h2",
-   "q": "Iemand zegt: 'We denken allemaal dat we belangrijk zijn, maar op lange termijn zijn we allemaal dood en slechts een lichtflits.' Bij welk idee uit de tekst past dit het best?",
+   "q": "Iemand zegt: 'We denken allemaal dat we belangrijk zijn, maar op lange termijn zijn we allemaal dood en slechts een lichtflits.' Bij welk idee past dit het best?",
+   "sleutel": "c79ee9cd",
    "o": [
     "Het universele gelijkheidsideaal van Kant",
     "De cognitieve rationaliteit",
@@ -420,7 +430,8 @@ window.BES_VAK = {
   },
   {
    "h": "h2",
-   "q": "Wat is volgens de tekst het onderscheid tussen cognitieve en instrumentele rationaliteit?",
+   "q": "Wat is het onderscheid tussen cognitieve en instrumentele rationaliteit?",
+   "sleutel": "9473cf2f",
    "o": [
     "Cognitief is weten om te weten, instrumenteel is weten om toe te passen",
     "Cognitief is waardenvrij, instrumenteel is cultuurgebonden",
@@ -432,7 +443,8 @@ window.BES_VAK = {
   },
   {
    "h": "h2",
-   "q": "Welke kenmerken horen volgens de tabel bij de Lebenswelt (zingeving) en niet bij de wetenschap?",
+   "q": "Welke kenmerken horen bij de Lebenswelt (zingeving) en niet bij de wetenschap?",
+   "sleutel": "93c75219",
    "o": [
     "Empirische kwaliteiten en kennisvragen",
     "Kritische ingesteldheid en afstandelijkheid",
@@ -440,11 +452,12 @@ window.BES_VAK = {
     "Betekenisvragen en diep vertrouwen"
    ],
    "a": 3,
-   "u": "In de tabel horen bestaansvragen (bestaat dyslexie?) bij de wetenschap, net als kennis, kritische ingesteldheid en afstandelijkheid. Bij de Lebenswelt stel je geen bestaansvragen maar betekenisvragen (wat is zinvol?), met nabijheid en diep vertrouwen."
+   "u": "Bestaansvragen (bestaat dyslexie?) horen bij de wetenschap, net als kennis, kritische ingesteldheid en afstandelijkheid. Bij de Lebenswelt stel je geen bestaansvragen maar betekenisvragen (wat is zinvol?), met nabijheid en diep vertrouwen."
   },
   {
    "h": "h2",
-   "q": "Welke uitspraak geeft correct weer wat Scruton volgens de tekst over de wetenschap zegt?",
+   "q": "Welke uitspraak geeft correct weer wat Scruton over de wetenschap zegt?",
+   "sleutel": "c3dbd3f3",
    "o": [
     "Wetenschap kan de afstand tussen subject en object volledig overbruggen",
     "Wetenschap is te reductionistisch, want de realiteit is meer dan feiten",
@@ -699,7 +712,8 @@ window.BES_VAK = {
   },
   {
    "h": "h3",
-   "q": "Welke rol speelt taal volgens Wittgenstein in deze tekst?",
+   "q": "Welke rol speelt taal volgens Wittgenstein?",
+   "sleutel": "9b5133f5",
    "o": [
     "Taal is overbodig zodra de data zuiver gemeten zijn",
     "Taal bewijst dat er een onafhankelijke werkelijkheid buiten de geest bestaat",
@@ -723,7 +737,8 @@ window.BES_VAK = {
   },
   {
    "h": "h3",
-   "q": "Wat stelt het sociaal constructionisme volgens de tekst?",
+   "q": "Wat stelt het sociaal constructionisme?",
+   "sleutel": "18f46778",
    "o": [
     "Dat er waardevrije beschrijvingen bestaan die losstaan van de samenleving",
     "Dat wetenschappelijke termen de werkelijkheid reeel en exact weergeven",
@@ -1137,7 +1152,8 @@ window.BES_VAK = {
   },
   {
    "h": "h5",
-   "q": "Wat is volgens de tekst de kern van het 'modern dualisme' waar Searle achter staat?",
+   "q": "Wat is de kern van het 'modern dualisme' waar Searle achter staat?",
+   "sleutel": "6385923f",
    "o": [
     "Bewustzijn blijft een raadsel en innerlijke toestanden zijn iets privé",
     "Bewustzijn valt volledig samen met en herleidbaar tot fysieke hersenprocessen",
@@ -1161,7 +1177,8 @@ window.BES_VAK = {
   },
   {
    "h": "h5",
-   "q": "Iemand met blind zicht zegt niets te zien, maar antwoordt bij navraag toch meestal juist. Wat toont dit fenomeen volgens de tekst aan?",
+   "q": "Iemand met blind zicht zegt niets te zien, maar antwoordt bij navraag toch meestal juist. Wat toont dit fenomeen aan?",
+   "sleutel": "ee7414c5",
    "o": [
     "Dat de menselijke hersenen gelaagder zijn dan je op het eerste zicht denkt",
     "Dat het bewustzijn volledig losstaat van de hersenen",
@@ -1197,7 +1214,8 @@ window.BES_VAK = {
   },
   {
    "h": "h5",
-   "q": "Welke opvatting past volgens de tekst bij de opkomst van computers en AI als nieuw perspectief op bewustzijn?",
+   "q": "Welke opvatting past bij de opkomst van computers en AI als nieuw perspectief op bewustzijn?",
+   "sleutel": "2ce9d883",
    "o": [
     "Enkel top-down processen maken zelfsturing mogelijk",
     "De Turing-machine, een universele machine, werkt net zoals een mens",
@@ -1221,7 +1239,8 @@ window.BES_VAK = {
   },
   {
    "h": "h5",
-   "q": "Wat houdt het 'Faust-Frankenstein syndroom' volgens de tekst in?",
+   "q": "Wat houdt het 'Faust-Frankenstein syndroom' in?",
+   "sleutel": "a1428463",
    "o": [
     "Het gevaar je moraliteit en menselijkheid te verliezen door zonder oog voor ethiek een wetenschappelijke, alwetende utopie na te jagen",
     "Het onvermogen van AI om menselijke organismen te overstijgen",
@@ -1233,7 +1252,8 @@ window.BES_VAK = {
   },
   {
    "h": "h5",
-   "q": "Een informaticus stelt dat een computer nooit een dier of mens in zijn geheel zal evenaren. Welke positie uit de tekst sluit hier het best bij aan?",
+   "q": "Een informaticus stelt dat een computer nooit een dier of mens in zijn geheel zal evenaren. Welke positie sluit hier het best bij aan?",
+   "sleutel": "0f6995f8",
    "o": [
     "Copeland: AI kan de evolutionair ontwikkelde organismen niet overstijgen",
     "Pinker: de hoeveelheid impliciete kennis van een mens is oneindig",
@@ -1536,7 +1556,8 @@ window.BES_VAK = {
   },
   {
    "h": "nieuw",
-   "q": "Wat betekent het Duitse woord 'gestalt' volgens het materiaal?",
+   "q": "Wat betekent het Duitse woord 'gestalt'?",
+   "sleutel": "24a56f35",
    "o": [
     "Geheel of configuratie",
     "Bewustzijn",
@@ -1572,7 +1593,8 @@ window.BES_VAK = {
   },
   {
    "h": "nieuw",
-   "q": "Wat is een operationele definitie volgens het materiaal?",
+   "q": "Wat is een operationele definitie?",
+   "sleutel": "f3807e2b",
    "o": [
     "Een exacte omschrijving van hoe je iets meet of uitvoert",
     "Een bewering die de uitkomst van een studie vooraf voorspelt",
@@ -1596,7 +1618,8 @@ window.BES_VAK = {
   },
   {
    "h": "nieuw",
-   "q": "Welke waarden kan de correlatiecoëfficiënt r volgens het materiaal aannemen?",
+   "q": "Welke waarden kan de correlatiecoëfficiënt r aannemen?",
+   "sleutel": "c2166eb0",
    "o": [
     "Van 0 tot 100",
     "Van -1 tot +1",
@@ -1620,7 +1643,8 @@ window.BES_VAK = {
   },
   {
    "h": "nieuw",
-   "q": "Wat kenmerkt een dubbel-blind onderzoek volgens het materiaal?",
+   "q": "Wat kenmerkt een dubbel-blind onderzoek?",
+   "sleutel": "d81c3bb3",
    "o": [
     "Alleen de proefpersonen weten niet welke behandeling zij zelf krijgen toegediend",
     "Onderzoekers en proefpersonen weten niet wie welke behandeling krijgt",
@@ -1632,7 +1656,8 @@ window.BES_VAK = {
   },
   {
    "h": "nieuw",
-   "q": "Wat is een gevalstudie volgens het materiaal?",
+   "q": "Wat is een gevalstudie?",
+   "sleutel": "001f0ec8",
    "o": [
     "Onderzoek van een enkel object of persoon, of een zeer gering aantal",
     "Een opiniepeiling bij een representatieve steekproef",
@@ -2281,7 +2306,7 @@ window.BES_VAK = {
     "Vergankelijkheid van het bestaan: het idee (bij Keynes) dat we onszelf belangrijk achten, maar op lange termijn allemaal sterven en slechts een lichtflits zijn.",
     "Cognitieve rationaliteit: weten om te weten, kennis omwille van de kennis zelf.",
     "Instrumentele rationaliteit: weten om toe te passen, kennis gericht op nut en gebruik.",
-    "Lebenswelt: de leefwereld van zingeving, met nabijheid, betrokkenheid, bestaansvragen en diep vertrouwen.",
+    "Lebenswelt: de leefwereld van zingeving, met nabijheid, betrokkenheid, betekenisvragen en diep vertrouwen.",
     "Wetenschap als kennisdomein: gericht op kennisvragen, empirische kwaliteiten, afstand en kritische ingesteldheid.",
     "Explanatory gap: de geestelijke kloof tussen object en subject die volgens Proust blijft bestaan.",
     "Embodiment: de verankering van ons bewustzijn aan deze wereld, die volgens Schopenhauer ons onvermijdelijke lot is.",
