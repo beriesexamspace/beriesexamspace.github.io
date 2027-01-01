@@ -466,7 +466,7 @@
               <strong class="ins-zone-titel" id="zone-titel">Kies bestanden</strong>
               <span class="ins-zone-hint ins-hint-tik">Tik hier of neem een foto</span>
               <span class="ins-zone-hint ins-hint-sleep">Klik om te kiezen of sleep ze hierheen</span>
-              <span class="ins-zone-tips" id="bestanden-tips"><span class="ins-tip-welkom">Je eigen samenvattingen, notities of cursussen.</span> <span>PDF, Word, PowerPoint, foto's of tekst.</span> <span>Tot 50 MB per bestand, maximaal 10.</span></span>
+              <span class="ins-zone-tips" id="bestanden-tips"><span class="ins-tip-welkom">Je eigen samenvattingen, notities of cursussen.</span> <span>PDF, Word, PowerPoint, foto's of tekst.</span> <span>Tot 50 MB per bestand, maximaal 30.</span></span>
               <input type="file" id="insturen-bestanden" multiple accept=".pdf,.docx,.pptx,.jpg,.jpeg,.png,.txt,image/jpeg,image/png" aria-labelledby="zone-titel" aria-describedby="bestanden-tips bestanden-fout">
             </label>
             <div class="ins-fouten" id="bestanden-fout" role="alert" hidden></div>
@@ -545,7 +545,7 @@
   <script src="../assets/catalogus.js?v=93"></script>
   <script>
     (() => {
-      const MAX_BESTANDEN = 10;
+      const MAX_BESTANDEN = 30;
       const MAX_GROOTTE = 50 * 1024 * 1024;
       const TYPES = {
         pdf: 'application/pdf',
