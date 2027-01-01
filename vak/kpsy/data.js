@@ -49,7 +49,8 @@ window.BES_VAK = {
  "vragen": [
   {
    "h": "h1",
-   "q": "Wat is volgens de tekst het kernonderscheid tussen classificatie en diagnostiek?",
+   "q": "Wat is het kernonderscheid tussen classificatie en diagnostiek?",
+   "sleutel": "49267190",
    "o": [
     "Classificatie beschrijft WAT er aan de hand is bij groepen, terwijl diagnostiek verklaart HOE het bij een individu zo gekomen is",
     "Classificatie legt de oorzaken van de klachten vast, terwijl diagnostiek zich beperkt tot het opsommen van symptomen volgens vaste criteria",
@@ -85,7 +86,8 @@ window.BES_VAK = {
   },
   {
    "h": "h1",
-   "q": "Wat is volgens de tekst het grootste kritiekpunt op de DSM-5?",
+   "q": "Wat is het grootste kritiekpunt op de DSM-5?",
+   "sleutel": "35a74bc4",
    "o": [
     "De betrouwbaarheid",
     "De interbeoordelaarsovereenstemming",
@@ -97,7 +99,8 @@ window.BES_VAK = {
   },
   {
    "h": "h1",
-   "q": "Als wat wordt het bio-psycho-sociaal model in de tekst gehanteerd?",
+   "q": "Hoe wordt het bio-psycho-sociaal model gehanteerd?",
+   "sleutel": "b0234c62",
    "o": [
     "Als medisch ziektemodel waarbij enkel biologische oorzaken de stoornis bepalen",
     "Als stresskwetsbaarheidsmodel op basis van draagkracht en draaglast",
@@ -145,7 +148,8 @@ window.BES_VAK = {
   },
   {
    "h": "h1",
-   "q": "Wat is het verschil tussen incidentie en prevalentie zoals beschreven in de tekst?",
+   "q": "Wat is het verschil tussen incidentie en prevalentie?",
+   "sleutel": "4d402d90",
    "o": [
     "Incidentie telt alle oude en nieuwe gevallen, prevalentie enkel de nieuwe",
     "Incidentie telt enkel nieuwe gevallen in een periode, prevalentie telt oude en nieuwe gevallen",
@@ -169,7 +173,8 @@ window.BES_VAK = {
   },
   {
    "h": "h1",
-   "q": "Wat stelt de tekst over causaliteit in de psychiatrie?",
+   "q": "Welke uitspraak over causaliteit in de psychiatrie klopt?",
+   "sleutel": "4dad49d7",
    "o": [
     "In de psychiatrie is er bijna nooit sprake van causaliteit, wel van risico- of protectieve factoren (correlatie)",
     "Correlatie en causaliteit zijn in de psychiatrie identiek",
@@ -181,7 +186,8 @@ window.BES_VAK = {
   },
   {
    "h": "h1",
-   "q": "Bij een eeneiige (MZ) tweeling met schizofrenie is de concordantie 'slechts' ongeveer 48%. Wat leidt de tekst hieruit af?",
+   "q": "Bij een eeneiige (MZ) tweeling met schizofrenie is de concordantie 'slechts' ongeveer 48%. Wat leid je hieruit af?",
+   "sleutel": "870e3373",
    "o": [
     "Het genetisch aandeel is verwaarloosbaar, aangezien de concordantie onder de helft blijft",
     "Unieke, niet-gedeelde omgevingsfactoren maken een groot verschil voor de expressie",
@@ -193,7 +199,8 @@ window.BES_VAK = {
   },
   {
    "h": "h1",
-   "q": "Welke stelling over de trias psychica (psychische hoofdfuncties) klopt volgens de tekst?",
+   "q": "Welke stelling over de trias psychica (psychische hoofdfuncties) klopt?",
+   "sleutel": "25723573",
    "o": [
     "Ze bestaat uit bewustzijn, waarneming en geheugen",
     "Ze bestaat uit denken, voelen en willen",
@@ -205,7 +212,8 @@ window.BES_VAK = {
   },
   {
    "h": "h1",
-   "q": "Wat is volgens de tekst het verschil tussen een obsessie en een waan?",
+   "q": "Wat is het verschil tussen een obsessie en een waan?",
+   "sleutel": "0313d1be",
    "o": [
     "Een obsessie is ego-syntoon en past bij de persoon, terwijl een waan door de patient zelf als vreemd en onjuist wordt ervaren",
     "Bij een obsessie is er geen enkele twijfel, bij een waan wel",
@@ -253,7 +261,8 @@ window.BES_VAK = {
   },
   {
    "h": "h2",
-   "q": "Welke functie heeft de MMSE volgens de bron?",
+   "q": "Welke functie heeft de MMSE?",
+   "sleutel": "31188797",
    "o": [
     "Het is een diagnostisch instrument dat op zich de diagnose dementie stelt",
     "Het is een screeningsinstrument dat het neurocognitief functioneren snel in kaart brengt",
@@ -277,7 +286,8 @@ window.BES_VAK = {
   },
   {
    "h": "h2",
-   "q": "Wat wordt in de bron bedoeld met apraxie?",
+   "q": "Wat wordt bedoeld met apraxie?",
+   "sleutel": "f2ae8e36",
    "o": [
     "Het niet meer kunnen herkennen van voorwerpen via de zintuigen",
     "Het onvermogen om geschreven taal te begrijpen of te produceren ondanks een normaal gezichtsvermogen",
@@ -289,7 +299,8 @@ window.BES_VAK = {
   },
   {
    "h": "h2",
-   "q": "Waarom is het onderscheid tussen depressie en dementie klinisch lastig, en wat is volgens de bron differentiërend voor dementie?",
+   "q": "Waarom is het onderscheid tussen depressie en dementie klinisch lastig, en wat is differentiërend voor dementie?",
+   "sleutel": "e41cd961",
    "o": [
     "Er is weinig overlap, en enkel de leeftijd is differentiërend",
     "Er is grote overlap, en de corticale functiestoornissen zijn differentiërend voor dementie",
@@ -361,7 +372,8 @@ window.BES_VAK = {
   },
   {
    "h": "h3",
-   "q": "Onder welke groep psychoactieve stoffen vallen cocaine, amfetamine, nicotine en cafeine volgens de indeling in de bron?",
+   "q": "Onder welke groep psychoactieve stoffen vallen cocaine, amfetamine, nicotine en cafeine?",
+   "sleutel": "26213c25",
    "o": [
     "Psycholeptica (dempende werking)",
     "Psychodysleptica (verstoring van de waarneming)",
@@ -373,7 +385,8 @@ window.BES_VAK = {
   },
   {
    "h": "h3",
-   "q": "Wat wordt in de bron bedoeld met alcoholhallucinose, in tegenstelling tot een gewone hallucinatie?",
+   "q": "Wat wordt bedoeld met alcoholhallucinose, in tegenstelling tot een gewone hallucinatie?",
+   "sleutel": "6701af6e",
    "o": [
     "Een kortdurende black-out waarbij het geheugen tijdelijk uitvalt",
     "Een zeer levendige, meestal visuele hallucinatie die veel angst en agitatie opwekt",
@@ -385,7 +398,8 @@ window.BES_VAK = {
   },
   {
    "h": "h3",
-   "q": "Een huisarts gebruikt de CAGE-vragenlijst. Wat betekent een enkel bevestigend antwoord volgens de bron?",
+   "q": "Een huisarts gebruikt de CAGE-vragenlijst. Wat betekent een enkel bevestigend antwoord?",
+   "sleutel": "bd358d8a",
    "o": [
     "De patient voldoet meteen aan de diagnose middelenafhankelijkheid",
     "Er is een verhoogd risico dat verder moet worden geexploreerd",
@@ -397,7 +411,8 @@ window.BES_VAK = {
   },
   {
    "h": "h3",
-   "q": "Hoe wordt verslavingspathologie binnen het medisch-biologische model vandaag opgevat volgens de bron?",
+   "q": "Hoe wordt verslavingspathologie binnen het medisch-biologische model vandaag opgevat?",
+   "sleutel": "0b50874c",
    "o": [
     "Als een teken van zwakke wilskracht bij de persoon",
     "Als een louter sociaal aangeleerd gedrag zonder lichamelijke basis",
@@ -409,7 +424,8 @@ window.BES_VAK = {
   },
   {
    "h": "h3",
-   "q": "Wat zegt de bron over de prognose na behandeling van zeven jaar alcoholafhankelijkheid?",
+   "q": "Wat is de prognose na behandeling van zeven jaar alcoholafhankelijkheid?",
+   "sleutel": "43d0695f",
    "o": [
     "Ongeveer de helft wordt volledig abstinent en de rest blijft doordrinken",
     "Vrijwel iedereen wordt na de behandeling blijvend abstinent, waardoor terugval binnen tien jaar uitzonderlijk is",
@@ -421,7 +437,8 @@ window.BES_VAK = {
   },
   {
    "h": "h3",
-   "q": "Waarom benadrukt de bron dat motivering vooraf moet gaan aan gedragsverandering bij de behandeling?",
+   "q": "Waarom moet motivering voorafgaan aan gedragsverandering bij de behandeling?",
+   "sleutel": "cc75e05a",
    "o": [
     "Omdat de patient pas na een geslaagde detoxificatie wettelijk als wilsbekwaam wordt beschouwd",
     "Omdat je de patient eerst wil meekrijgen, aangezien ziektebesef vaak nog ontbreekt",
@@ -481,7 +498,8 @@ window.BES_VAK = {
   },
   {
    "h": "h4",
-   "q": "Hoe werken klassieke neuroleptica (eerstegeneratie antipsychotica) volgens de bron?",
+   "q": "Hoe werken klassieke neuroleptica (eerstegeneratie antipsychotica)?",
+   "sleutel": "8762bd9b",
    "o": [
     "Ze verhogen de dopamineaanmaak in de frontale kwab",
     "Ze blokkeren de heropname van serotonine",
@@ -529,7 +547,8 @@ window.BES_VAK = {
   },
   {
    "h": "h4",
-   "q": "Welke vier fasen onderscheidt de bron in het beloop van schizofrenie, in de juiste volgorde?",
+   "q": "Welke vier fasen kent het beloop van schizofrenie, in de juiste volgorde?",
+   "sleutel": "816ac27c",
    "o": [
     "Prodromale, premorbide, acute en restfase",
     "Acute, premorbide, prodromale en restfase",
@@ -673,7 +692,8 @@ window.BES_VAK = {
   },
   {
    "h": "h6",
-   "q": "Wat onderscheidt pathologische angst (angststoornis) van normale angst volgens de tekst?",
+   "q": "Wat onderscheidt pathologische angst (angststoornis) van normale angst?",
+   "sleutel": "870fa494",
    "o": [
     "Pathologische angst treedt alleen op bij een reeel gevaar en verdwijnt snel",
     "Pathologische angst is buiten proporties intens of langdurig, of komt zonder angstopwekkende prikkel voor",
@@ -709,7 +729,8 @@ window.BES_VAK = {
   },
   {
    "h": "h6",
-   "q": "Welke uitspraak past het best bij de specifieke fobie zoals in de tekst beschreven?",
+   "q": "Welke uitspraak past het best bij de specifieke fobie?",
+   "sleutel": "3d6b3a21",
    "o": [
     "Het gaat om buitensporige bezorgdheid over meerdere gebeurtenissen gedurende zes maanden",
     "Het is een aanhoudende irrationele angst voor een afgelijnd object of situatie, waarbij de persoon erkent dat de angst ongegrond is",
@@ -733,7 +754,8 @@ window.BES_VAK = {
   },
   {
    "h": "h6",
-   "q": "Hoeveel symptomen moeten volgens de tekst plotseling ontstaan en binnen ongeveer 10 minuten een maximum bereiken om van een paniekaanval te spreken?",
+   "q": "Hoeveel symptomen moeten plotseling ontstaan en binnen ongeveer 10 minuten een maximum bereiken om van een paniekaanval te spreken?",
+   "sleutel": "8e2aad3e",
    "o": [
     "Ten minste twee symptomen",
     "Ten minste drie symptomen",
@@ -745,7 +767,8 @@ window.BES_VAK = {
   },
   {
    "h": "h6",
-   "q": "Wat wordt in de tekst bedoeld met anticipatieangst bij een paniekstoornis?",
+   "q": "Wat wordt bedoeld met anticipatieangst bij een paniekstoornis?",
+   "sleutel": "abeef6aa",
    "o": [
     "Een aanhoudende angst voor een afgelijnd object of dier die meteen opkomt bij confrontatie",
     "Zich voortdurend zorgen maken over het krijgen van nieuwe paniekaanvallen",
@@ -769,7 +792,8 @@ window.BES_VAK = {
   },
   {
    "h": "h6",
-   "q": "Wat is het kernverschil tussen een obsessie en een compulsie bij OCS volgens de tekst?",
+   "q": "Wat is het kernverschil tussen een obsessie en een compulsie bij OCS?",
+   "sleutel": "de376666",
    "o": [
     "Een obsessie is de angstreducerende handeling en een compulsie de spanninggevende gedachte",
     "Een obsessie is een angst- en spanninggevende dwanggedachte, een compulsie de daaropvolgende angst- en spanningsreducerende dwanghandeling",
@@ -793,7 +817,8 @@ window.BES_VAK = {
   },
   {
    "h": "h6",
-   "q": "Waaruit bestaat de gegeneraliseerde angststoornis (GAS) volgens de tekst vooral?",
+   "q": "Waaruit bestaat de gegeneraliseerde angststoornis (GAS) vooral?",
+   "sleutel": "71133762",
    "o": [
     "Uit recidiverende onverwachte paniekaanvallen met veel lichamelijke symptomen",
     "Uit buitensporige angst en bezorgdheid (piekeren) over meerdere gebeurtenissen, gedurende zes maanden vaker wel dan niet",
@@ -805,7 +830,8 @@ window.BES_VAK = {
   },
   {
    "h": "h6",
-   "q": "Welke behandelmethode wordt in de tekst specifiek gekoppeld aan PTSS naast cognitieve gedragstherapie?",
+   "q": "Welke behandelmethode hoort specifiek bij PTSS, naast cognitieve gedragstherapie?",
+   "sleutel": "7043e77b",
    "o": [
     "Slaaprestrictie volgens een vast schema",
     "EMDR met ritmische oogbewegingen",
@@ -817,7 +843,8 @@ window.BES_VAK = {
   },
   {
    "h": "h6",
-   "q": "Wat is volgens de tekst het belangrijkste onderscheid tussen de acute stressstoornis en PTSS?",
+   "q": "Wat is het belangrijkste onderscheid tussen de acute stressstoornis en PTSS?",
+   "sleutel": "f1e1d525",
    "o": [
     "Bij de acute stressstoornis duren de symptomen korter dan een maand en staan dissociatieve symptomen op de voorgrond",
     "Bij de acute stressstoornis is er geen sprake van een traumatische gebeurtenis",
@@ -829,7 +856,8 @@ window.BES_VAK = {
   },
   {
    "h": "h6",
-   "q": "Welke omschrijving hoort bij anorexia nervosa volgens de tekst?",
+   "q": "Welke omschrijving hoort bij anorexia nervosa?",
+   "sleutel": "96fade63",
    "o": [
     "Herhaalde vreetbuien met controleverlies, gevolgd door compenserend gedrag",
     "Weigering om een minimaal normaal gewicht te handhaven, met intense angst om dik te worden en een verstoorde lichaamsbeleving",
@@ -853,7 +881,8 @@ window.BES_VAK = {
   },
   {
    "h": "h6",
-   "q": "Welk psychologisch thema uit het cognitieve model van eetstoornissen wordt in de tekst genoemd?",
+   "q": "Welk psychologisch thema hoort bij het cognitieve model van eetstoornissen?",
+   "sleutel": "c2b5626e",
    "o": [
     "Perfectionisme, negatief zelfbeeld en zwart-wit-denken",
     "Klassieke conditionering van vermijdingsgedrag",
@@ -877,7 +906,8 @@ window.BES_VAK = {
   },
   {
    "h": "h7",
-   "q": "Een klinisch psycholoog wil weten of een gedragspatroon bij een kind als psychiatrische stoornis telt. Welk criterium hoort daar volgens de bron NIET bij?",
+   "q": "Een klinisch psycholoog wil weten of een gedragspatroon bij een kind als psychiatrische stoornis telt. Welk criterium hoort daar NIET bij?",
+   "sleutel": "14c30aea",
    "o": [
     "De klinische kenmerken doen zich voor in verschillende situaties en levensdomeinen",
     "Het gedrag is niet passend bij de leeftijd op basis van de normale ontwikkeling",
@@ -889,7 +919,8 @@ window.BES_VAK = {
   },
   {
    "h": "h7",
-   "q": "Hoe wordt de symptomentriade van ADHD in de bron omschreven?",
+   "q": "Hoe omschrijf je de symptomentriade van ADHD?",
+   "sleutel": "d4821e75",
    "o": [
     "Aandachtstekort, hyperactiviteit en impulsiviteit",
     "Angst, somberheid en prikkelbaarheid",
@@ -901,7 +932,8 @@ window.BES_VAK = {
   },
   {
    "h": "h7",
-   "q": "Wat betekent het 'age of onset'-criterium voor ADHD volgens de recente DSM-omschrijving in de bron?",
+   "q": "Wat betekent het 'age of onset'-criterium voor ADHD volgens de recente DSM-omschrijving?",
+   "sleutel": "a6672d7e",
    "o": [
     "Alle symptomen moeten pas na het twaalfde levensjaar ontstaan",
     "Enkele symptomen moeten al voor het twaalfde levensjaar aanwezig zijn geweest",
@@ -913,7 +945,8 @@ window.BES_VAK = {
   },
   {
    "h": "h7",
-   "q": "Bij ADHD op lagere schoolleeftijd is een zuiver beeld zeldzaam. Wat zegt de bron hierover?",
+   "q": "Bij ADHD op lagere schoolleeftijd is een zuiver beeld zeldzaam. Hoe zit het met comorbiditeit?",
+   "sleutel": "1676efc5",
    "o": [
     "Ongeveer de helft van de gevallen kent geen enkele comorbiditeit",
     "Comorbiditeit komt bij ongeveer een kwart van de kinderen voor en heeft geen invloed op de behandelkeuze",
@@ -925,7 +958,8 @@ window.BES_VAK = {
   },
   {
    "h": "h7",
-   "q": "Welk kenmerk hoort volgens de bron bij het cluster 'beperkte, repetitieve gedragspatronen' van een autismespectrumstoornis?",
+   "q": "Welk kenmerk hoort bij het cluster 'beperkte, repetitieve gedragspatronen' van een autismespectrumstoornis?",
+   "sleutel": "448f7507",
    "o": [
     "Tekorten in het non-verbale communicatieve gedrag tijdens sociale interactie",
     "Verminderd delen van interesses en affect met anderen",
@@ -937,7 +971,8 @@ window.BES_VAK = {
   },
   {
    "h": "h7",
-   "q": "Welke psychopathogenetische verklaring wordt in de bron gekoppeld aan het vastlopen van informatieverwerking op detailniveau bij ASS?",
+   "q": "Welke psychopathogenetische verklaring hoort bij het vastlopen van informatieverwerking op detailniveau bij ASS?",
+   "sleutel": "16a27eaa",
    "o": [
     "Zwakke centrale coherentie",
     "Theory of mind",
@@ -949,7 +984,8 @@ window.BES_VAK = {
   },
   {
    "h": "h7",
-   "q": "Wat is het verschil in criteria tussen een oppositioneel-opstandige stoornis (ODD) en een normoverschrijdende gedragsstoornis (CD) volgens de bron?",
+   "q": "Wat is het verschil in criteria tussen een oppositioneel-opstandige stoornis (ODD) en een normoverschrijdende gedragsstoornis (CD)?",
+   "sleutel": "0442547d",
    "o": [
     "ODD heeft enkel emotionele criteria, CD enkel gedragscriteria",
     "ODD heeft criteria op zowel gedrags- als emotioneel niveau, terwijl CD enkel criteria op gedragsniveau kent",
@@ -1009,7 +1045,8 @@ window.BES_VAK = {
   },
   {
    "h": "h8",
-   "q": "Wat wordt in de bron bedoeld met kataplexie?",
+   "q": "Wat wordt bedoeld met kataplexie?",
+   "sleutel": "cd0c9136",
    "o": [
     "Een aanhoudende onwillekeurige spasme van de spieren rond de vagina",
     "Een korte episode van plots bilateraal verlies van spierspanning, meestal bij intense emotie",
@@ -1021,7 +1058,8 @@ window.BES_VAK = {
   },
   {
    "h": "h8",
-   "q": "Wat is de meest voorkomende vorm van een slaapgebonden ademhalingsstoornis en welke behandeling hoort daar volgens de bron typisch bij?",
+   "q": "Wat is de meest voorkomende vorm van een slaapgebonden ademhalingsstoornis en welke behandeling hoort daar typisch bij?",
+   "sleutel": "b839e1e9",
    "o": [
     "Restless Legs Syndrome, behandeld met L-DOPA",
     "Vertraagdeslaapfase-syndroom, behandeld met fototherapie",
@@ -1033,7 +1071,8 @@ window.BES_VAK = {
   },
   {
    "h": "h8",
-   "q": "Hoe onderscheidt pavor nocturnus zich volgens de bron van een gewone nachtmerrie?",
+   "q": "Hoe onderscheidt pavor nocturnus zich van een gewone nachtmerrie?",
+   "sleutel": "0213c6c7",
    "o": [
     "Bij pavor nocturnus is er een gedetailleerde droomherinnering en men is meteen helder wakker",
     "Bij pavor nocturnus is er amnesie voor de episode en de persoon is verward en gedesoriënteerd",
@@ -1057,7 +1096,8 @@ window.BES_VAK = {
   },
   {
    "h": "h8",
-   "q": "Bij een seksuele disfunctie waarbij eerst met psychotherapie wordt gestart: welke biologische aanpak past volgens de bron bij vroegtijdige zaadlozing?",
+   "q": "Bij een seksuele disfunctie waarbij eerst met psychotherapie wordt gestart: welke biologische aanpak past bij vroegtijdige zaadlozing?",
+   "sleutel": "4e6e6c64",
    "o": [
     "Een erectiepil",
     "SSRI's of clomipramine",
@@ -1069,7 +1109,8 @@ window.BES_VAK = {
   },
   {
    "h": "h8",
-   "q": "Wat is het belangrijkste onderscheid tussen dyspareunie en vaginisme volgens de bron?",
+   "q": "Wat is het belangrijkste onderscheid tussen dyspareunie en vaginisme?",
+   "sleutel": "d3c2bc8b",
    "o": [
     "Dyspareunie is een orgasmestoornis, vaginisme een verlangenstoornis",
     "Bij dyspareunie ligt de nadruk op de fysische component (genitale pijn), bij vaginisme op de psychische component met onwillekeurige spierspasme",
@@ -1093,7 +1134,8 @@ window.BES_VAK = {
   },
   {
    "h": "h9",
-   "q": "Op welke vier terreinen wordt de afwijking bij een persoonlijkheidsstoornis volgens de bron zichtbaar?",
+   "q": "Op welke vier terreinen wordt de afwijking bij een persoonlijkheidsstoornis zichtbaar?",
+   "sleutel": "d39e1031",
    "o": [
     "Zelfbeeld, intelligentie, morele ontwikkeling en beroepsfunctioneren",
     "Eetlust, gewicht, energie en concentratie",
@@ -1117,7 +1159,8 @@ window.BES_VAK = {
   },
   {
    "h": "h9",
-   "q": "Wat is volgens de bron een kenmerkend verschil tussen cliënten met een cluster C-stoornis en cliënten met andere clusters?",
+   "q": "Wat is een kenmerkend verschil tussen cliënten met een cluster C-stoornis en cliënten met andere clusters?",
+   "sleutel": "56fe8186",
    "o": [
     "Ze vallen sterk op door flamboyant en dramatisch gedrag",
     "Ze wijzen conflicten en problemen consequent aan anderen toe",
@@ -1129,7 +1172,8 @@ window.BES_VAK = {
   },
   {
    "h": "h9",
-   "q": "Welke behandelvorm wordt in de bron specifiek gekoppeld aan impulsief-destructief gedrag, met als doel constructieve vaardigheden en een zinvol bestaan?",
+   "q": "Welke behandelvorm is specifiek bedoeld voor impulsief-destructief gedrag, met als doel constructieve vaardigheden en een zinvol bestaan?",
+   "sleutel": "d2cabee6",
    "o": [
     "Schema-focused therapie",
     "Dialectische gedragstherapie",
@@ -1141,7 +1185,8 @@ window.BES_VAK = {
   },
   {
    "h": "h9",
-   "q": "Wat gebeurt er volgens de bron over het algemeen met pathologische persoonlijkheidstrekken naarmate iemand ouder wordt?",
+   "q": "Wat gebeurt er over het algemeen met pathologische persoonlijkheidstrekken naarmate iemand ouder wordt?",
+   "sleutel": "3ba481f9",
    "o": [
     "Ze nemen bij elke persoonlijkheidsstoornis steeds verder in scherpte toe",
     "Ze verliezen doorgaans aan scherpte, onder meer door neurobiologische veranderingen en maturiteit",

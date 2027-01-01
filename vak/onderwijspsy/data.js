@@ -581,7 +581,8 @@ window.BES_VAK = {
   },
   {
    "h": "h4",
-   "q": "Wat is volgens de tekst het onderscheid tussen stage-based en item-based leestheorieën?",
+   "q": "Wat is het onderscheid tussen stage-based en item-based leestheorieën?",
+   "sleutel": "876b325b",
    "o": [
     "Stage-based theorieën gelden enkel voor dyslectici, item-based theorieën enkel voor goede lezers",
     "Stage-based theorieën stellen dat lezen in opeenvolgende fasen verloopt, item-based theorieën dat het lezen afhangt van hoe goed een woord al gekend is",
@@ -677,7 +678,8 @@ window.BES_VAK = {
   },
   {
    "h": "h5",
-   "q": "Waarom wordt de diagnose hoogbegaafdheid volgens de bron nauwelijks gegeven wanneer er een leerstoornis in het spel is?",
+   "q": "Waarom wordt de diagnose hoogbegaafdheid nauwelijks gegeven wanneer er een leerstoornis in het spel is?",
+   "sleutel": "63bc9b85",
    "o": [
     "Omdat een leerstoornis en HB elkaar maskeren, waardoor het kind vaak geen adequate begeleiding krijgt",
     "Omdat een leerstoornis het IQ structureel verhoogt en zo de HB overschaduwt",
@@ -689,7 +691,8 @@ window.BES_VAK = {
   },
   {
    "h": "h5",
-   "q": "Waarom hebben vragenlijsten volgens de bron een beperkt onderscheidend vermogen wanneer men HB van ADHD wil onderscheiden?",
+   "q": "Waarom hebben vragenlijsten een beperkt onderscheidend vermogen wanneer men HB van ADHD wil onderscheiden?",
+   "sleutel": "7b8e7235",
    "o": [
     "Omdat ADHD en hoogbegaafdheid elkaar uitsluiten, waardoor een vragenlijst bij deze kinderen nooit beide beelden aanduidt",
     "Omdat ADHD altijd samengaat met een lager IQ dan HB",
@@ -737,7 +740,8 @@ window.BES_VAK = {
   },
   {
    "h": "h6",
-   "q": "Wat houdt de deficitvisie in waarop het zittenblijven volgens de tekst berust?",
+   "q": "Wat houdt de deficitvisie in waarop het zittenblijven berust?",
+   "sleutel": "e8bbd8e2",
    "o": [
     "Een homogeen onderwijsperspectief waarbij de leerling wordt beoordeeld ten opzichte van de norm in plaats van op individuele leerwinst",
     "Een aanpak waarbij elke leerling een eigen leerlijn en tempo krijgt, zodat de klasgroep geen gemeenschappelijk referentiepunt meer vormt",
@@ -761,7 +765,8 @@ window.BES_VAK = {
   },
   {
    "h": "h6",
-   "q": "Wat is 'grammar of schooling' zoals de tekst dit begrip in de Vlaamse context beschrijft?",
+   "q": "Wat is 'grammar of schooling' in de Vlaamse context?",
+   "sleutel": "0d862f0d",
    "o": [
     "De wettelijke regel die vastlegt hoeveel keer een leerling mag blijven zitten en vanaf welke leeftijd de school dat niet meer mag opleggen",
     "Een lesmethode die de nadruk legt op taal- en grammaticaonderwijs in het basisonderwijs",
@@ -785,7 +790,8 @@ window.BES_VAK = {
   },
   {
    "h": "h6",
-   "q": "Waarom wordt Zweden in de tekst als gidsland genoemd?",
+   "q": "Waarom geldt Zweden als gidsland?",
+   "sleutel": "c9659e00",
    "o": [
     "Omdat het strikt vasthoudt aan het jaarklassensysteem met veel zittenblijvers",
     "Omdat het een totaal andere maatschappelijke context heeft dan België, waardoor de lage cijfers voor zittenblijven daar niets zeggen over ons systeem",
@@ -797,7 +803,8 @@ window.BES_VAK = {
   },
   {
    "h": "h6",
-   "q": "Waarom is echt experimenteel onderzoek naar de effecten van zittenblijven volgens de tekst onmogelijk?",
+   "q": "Waarom is echt experimenteel onderzoek naar de effecten van zittenblijven onmogelijk?",
+   "sleutel": "5c373906",
    "o": [
     "Omdat scholen weigeren mee te werken aan longitudinaal onderzoek",
     "Omdat de meetinstrumenten voor beide groepen identieke resultaten opleveren",
@@ -845,7 +852,8 @@ window.BES_VAK = {
   },
   {
    "h": "h6",
-   "q": "Wat is het nadeel van de positiviteitsassumptie bij matching, volgens de tekst?",
+   "q": "Wat is het nadeel van de positiviteitsassumptie bij matching?",
+   "sleutel": "2814c8ef",
    "o": [
     "Ze verdubbelt de tijd die nodig is voor het longitudinaal onderzoek",
     "Ze sluit demografische gegevens uit als covariaat, waardoor de matching enkel op testscores kan gebeuren",
@@ -881,7 +889,8 @@ window.BES_VAK = {
   },
   {
    "h": "h6",
-   "q": "Wat verklaart volgens de tekst waarom zittenblijvers zich op korte termijn beter kunnen voelen (big fish little pond effect)?",
+   "q": "Wat verklaart waarom zittenblijvers zich op korte termijn beter kunnen voelen (big fish little pond effect)?",
+   "sleutel": "af9f2c3e",
    "o": [
     "Ze vergelijken zich sociaal met de zwakkere leerlingen in hun nieuwe klas en voelen zich daardoor beter",
     "Ze worden door hun nieuwe leerkracht bewust milder beoordeeld omdat die rekening houdt met hun voorgeschiedenis",
@@ -1205,7 +1214,8 @@ window.BES_VAK = {
   },
   {
    "h": "h10",
-   "q": "Wat houdt wiskundeangst in en hoe vaak komt het voor volgens de tekst?",
+   "q": "Wat houdt wiskundeangst in en hoe vaak komt het voor?",
+   "sleutel": "ca1fb1c6",
    "o": [
     "Angst voor examens in het algemeen, bij minder dan 5% van de jongeren",
     "Angst die optreedt bij het manipuleren van getallen of cijfers in een schoolse context, bij ongeveer 60% van de jongeren",
@@ -1217,7 +1227,8 @@ window.BES_VAK = {
   },
   {
    "h": "h10",
-   "q": "Welke stelling over dyscalculie en IQ klopt volgens de tekst?",
+   "q": "Welke stelling over dyscalculie en IQ klopt?",
+   "sleutel": "100a80e9",
    "o": [
     "Het IQ voorspelt exact de ernst van de dyscalculie",
     "Er is geen link met IQ, hoewel dat vaak wel zo gedacht wordt",

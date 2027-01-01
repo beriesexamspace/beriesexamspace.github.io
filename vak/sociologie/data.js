@@ -111,7 +111,7 @@ window.BES_VAK = {
         1,
         2
       ],
-      "u": "Je zoekt hier de twee FOUTE uitspraken. B is fout: Habermas is juist een kind van de Verlichting en gelooft in open, redelijke communicatie. C is fout: niet Luhmann maar Habermas juicht de wetenschap toe. Luhmann zegt dat we moeten leren leven met het arbitraire, omdat een consensus onmogelijk is.",
+      "u": "Je zoekt hier de twee FOUTE uitspraken. Habermas zet zich niet af tegen de Verlichting: hij is er juist een kind van en gelooft in open, redelijke communicatie. Luhmann is geen overtuigde Verlichtingsdenker: het is Habermas die de wetenschap toejuicht. Luhmann zegt dat we moeten leren leven met het arbitraire, omdat een consensus onmogelijk is.",
       "kies": "fout"
     },
     {
@@ -592,7 +592,7 @@ window.BES_VAK = {
         1,
         2
       ],
-      "u": "Goffman ziet mensen als acteurs die los staan van hun rollen (roldistantie). Mead ziet het zelf juist ontstaan doordat je de rollen van anderen leert spelen. Daarom vindt Mead Goffman te individualistisch: voor Mead besta je dankzij je rollen. B klopt omdat beiden vertrekken vanuit de actor en zijn rollen."
+      "u": "Bij Goffman staat de persoon los van zijn rol: hij speelt die als een acteur. Bij Mead word je pas iemand doordat je de rollen van anderen leert spelen. 'Individuen bestaan dankzij hun rollen' hoort dus bij Mead, net als zelfbewustzijn krijgen doordat je verschillende rollen leert kennen. Wat ze delen: ze vertrekken allebei vanuit de persoon en de rollen die hij speelt."
     },
     {
       "h": "h5",

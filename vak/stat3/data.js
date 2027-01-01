@@ -469,7 +469,8 @@ window.BES_VAK = {
   },
   {
    "h": "h4",
-   "q": "Welke voorwaarde qua steekproefomvang wordt in de bron vermeld bij het toepassen van de Kolmogorov-Smirnov test?",
+   "q": "Welke voorwaarde qua steekproefomvang geldt bij het toepassen van de Kolmogorov-Smirnov test?",
+   "sleutel": "de631c09",
    "o": [
     "De steekproef moet minstens 35 waarnemingen bevatten",
     "Elke verwachte celfrequentie moet groter of gelijk aan 5 zijn",
@@ -841,7 +842,8 @@ window.BES_VAK = {
   },
   {
    "h": "h1",
-   "q": "Je wil de standaardfout van het steekproefgemiddelde, sigma gedeeld door de wortel van n, halveren. Wat moet er volgens de bron met de steekproefgrootte gebeuren?",
+   "q": "Je wil de standaardfout van het steekproefgemiddelde, sigma gedeeld door de wortel van n, halveren. Wat moet er met de steekproefgrootte gebeuren?",
+   "sleutel": "4fb7eeb7",
    "o": [
     "De steekproef moet verdubbeld worden",
     "De steekproef moet gehalveerd worden",
@@ -985,7 +987,8 @@ window.BES_VAK = {
   },
   {
    "h": "h3",
-   "q": "Welke uitspraak over de Wilcoxon-Mann-Whitney test klopt volgens de bron?",
+   "q": "Welke uitspraak over de Wilcoxon-Mann-Whitney test klopt?",
+   "sleutel": "a9da5f0a",
    "o": [
     "Hij vereist intervaldata en normaal verdeelde populaties",
     "Hij haalt ongeveer 95% van het onderscheidingsvermogen van de t-toets bij data die geschikt zijn voor een t-toets",
@@ -1453,7 +1456,8 @@ window.BES_VAK = {
   },
   {
    "h": "h3",
-   "q": "Wat zegt de bron over het onderscheid tussen gepaarde en ongepaarde steekproeven bij de two sample proportietest?",
+   "q": "Welke uitspraak over gepaarde en ongepaarde steekproeven bij de two sample proportietest klopt?",
+   "sleutel": "e1eecc4c",
    "o": [
     "Er wordt geen onderscheid gemaakt tussen gepaarde en ongepaarde steekproeven",
     "Bij gepaarde steekproeven moet je altijd de ongepoolde formule gebruiken",
@@ -1513,7 +1517,8 @@ window.BES_VAK = {
   },
   {
    "h": "h4",
-   "q": "Welk nadeel van de Kolmogorov-Smirnov test wordt in de bron genoemd?",
+   "q": "Wat is een nadeel van de Kolmogorov-Smirnov test?",
+   "sleutel": "561c8664",
    "o": [
     "De test mag alleen gebruikt worden bij nominale variabelen",
     "De test vereist dat de populatie normaal verdeeld is",

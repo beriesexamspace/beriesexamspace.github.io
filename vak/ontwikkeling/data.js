@@ -41,7 +41,8 @@ window.BES_VAK = {
  "vragen": [
   {
    "h": "h1",
-   "q": "Wat is de meest correcte definitie van ontwikkelingspsychologie volgens de samenvatting?",
+   "q": "Wat is de meest correcte definitie van ontwikkelingspsychologie?",
+   "sleutel": "6c940c29",
    "o": [
     "De wetenschappelijke studie van enkel kinderlijke groei tot aan de adolescentie",
     "De wetenschappelijke studie van veranderingsprocessen en stabiliteit bij individuen, van conceptie tot dood, in wisselwerking met de omgeving",
@@ -77,7 +78,8 @@ window.BES_VAK = {
   },
   {
    "h": "h1",
-   "q": "Een kind van 4 jaar bevindt zich volgens de levensfases uit de samenvatting in welke fase?",
+   "q": "In welke levensfase bevindt een kind van 4 jaar zich?",
+   "sleutel": "9750a545",
    "o": [
     "Babytijd",
     "Peutertijd",
@@ -89,7 +91,8 @@ window.BES_VAK = {
   },
   {
    "h": "h1",
-   "q": "Welke leeftijdsgrens hoort bij de fase 'emerging adulthood' zoals beschreven in de samenvatting?",
+   "q": "Welke leeftijdsgrens hoort bij de fase 'emerging adulthood'?",
+   "sleutel": "da392951",
    "o": [
     "12-18 jaar",
     "18-25 jaar",
@@ -137,7 +140,8 @@ window.BES_VAK = {
   },
   {
    "h": "h1",
-   "q": "Wat is volgens de samenvatting de juiste conclusie over de rol van nature en nurture in de ontwikkeling?",
+   "q": "Wat is de juiste conclusie over de rol van nature en nurture in de ontwikkeling?",
+   "sleutel": "d996f0b0",
    "o": [
     "Enkel nature (genetica) bepaalt de levensloop",
     "Enkel nurture (omgeving) bepaalt de levensloop",
@@ -197,7 +201,8 @@ window.BES_VAK = {
   },
   {
    "h": "h2",
-   "q": "Welke onderzoeker wordt in de samenvatting verbonden met de klassieke conditionering?",
+   "q": "Welke onderzoeker hoort bij de klassieke conditionering?",
+   "sleutel": "75a64f4d",
    "o": [
     "Pavlov",
     "Skinner",
@@ -281,7 +286,8 @@ window.BES_VAK = {
   },
   {
    "h": "h2",
-   "q": "Vygotsky (sociocultureel) en Lorenz (evolutionair) leggen elk een andere klemtoon. Welke combinatie is correct volgens de samenvatting?",
+   "q": "Vygotsky (sociocultureel) en Lorenz (evolutionair) leggen elk een andere klemtoon. Welke combinatie is correct?",
+   "sleutel": "b57c86b9",
    "o": [
     "Vygotsky: inprenting en sensitieve periodes; Lorenz: zone van naaste ontwikkeling",
     "Vygotsky: ontwikkeling via interactie met meer kundige leden; Lorenz: gedrag als genetische erfenis met inprenting",
@@ -293,7 +299,8 @@ window.BES_VAK = {
   },
   {
    "h": "h3",
-   "q": "Wat houdt epigenetica volgens de samenvatting precies in?",
+   "q": "Wat houdt epigenetica precies in?",
+   "sleutel": "b21bc11c",
    "o": [
     "De omgeving verandert de genetische code zelf permanent",
     "De omgeving beïnvloedt de genexpressie zonder de code zelf te veranderen",
@@ -329,7 +336,8 @@ window.BES_VAK = {
   },
   {
    "h": "h3",
-   "q": "Een pasgeborene krijgt een APGAR-score van 3. Wat is volgens de samenvatting de aangewezen reactie?",
+   "q": "Een pasgeborene krijgt een APGAR-score van 3. Wat is de aangewezen reactie?",
+   "sleutel": "ca4e44f5",
    "o": [
     "Reanimatie",
     "Normale verzorging, geen ingreep nodig",
@@ -353,7 +361,8 @@ window.BES_VAK = {
   },
   {
    "h": "h3",
-   "q": "Welke onderzoeksmethode wordt in de samenvatting NIET genoemd als methode binnen de gedragsgenetica?",
+   "q": "Welke onderzoeksmethode hoort NIET bij de gedragsgenetica?",
+   "sleutel": "66e6666a",
    "o": [
     "Familieonderzoek bij naaste bloedverwanten",
     "Tweelingenonderzoek",
@@ -365,7 +374,8 @@ window.BES_VAK = {
   },
   {
    "h": "h3",
-   "q": "Waarom benadrukt de samenvatting dat de timing belangrijk is bij teratogenen?",
+   "q": "Waarom is de timing belangrijk bij teratogenen?",
+   "sleutel": "2e895ca9",
    "o": [
     "Omdat teratogenen pas na de geboorte schade aanrichten",
     "Omdat het moment van blootstelling tijdens de zwangerschap de schade beïnvloedt",
@@ -377,7 +387,8 @@ window.BES_VAK = {
   },
   {
    "h": "h3",
-   "q": "Een baby weegt bij de geboorte 2200 gram. Hoe wordt dit volgens de samenvatting geclassificeerd?",
+   "q": "Een baby weegt bij de geboorte 2200 gram. Hoe wordt dit geclassificeerd?",
+   "sleutel": "06bfd8c6",
    "o": [
     "Extreem prematuur",
     "Postmatuur",
@@ -389,7 +400,8 @@ window.BES_VAK = {
   },
   {
    "h": "h3",
-   "q": "Wat geeft de samenvatting aan over postpartum depressie?",
+   "q": "Welke uitspraak over postpartum depressie klopt?",
+   "sleutel": "ddfdc664",
    "o": [
     "Ze komt bij ongeveer 10% voor en heeft een hormonale component",
     "Ze treft uitsluitend moeders met een laag geboortegewicht-baby",
@@ -461,7 +473,8 @@ window.BES_VAK = {
   },
   {
    "h": "h4",
-   "q": "Welk zintuig is bij de geboorte het best ontwikkeld volgens de samenvatting?",
+   "q": "Welk zintuig is bij de geboorte het best ontwikkeld?",
+   "sleutel": "6aa9f7d1",
    "o": [
     "Het zicht",
     "De tast",
@@ -485,7 +498,8 @@ window.BES_VAK = {
   },
   {
    "h": "h4",
-   "q": "Onderzoek (Baillargeon, violation-of-expectation) toont kritiek op Piaget. Wat is volgens de samenvatting de kern van die kritiek?",
+   "q": "Onderzoek (Baillargeon, violation-of-expectation) toont kritiek op Piaget. Wat is de kern van die kritiek?",
+   "sleutel": "0acc84ef",
    "o": [
     "Objectpermanentie ontstaat pas in de kleutertijd",
     "Vaardigheden worden eerder verworven dan Piaget dacht",
@@ -497,7 +511,8 @@ window.BES_VAK = {
   },
   {
    "h": "h4",
-   "q": "Wat is volgens de samenvatting opvallend aan het brabbelen in de taalontwikkeling?",
+   "q": "Wat is opvallend aan het brabbelen in de taalontwikkeling?",
+   "sleutel": "2e129fc7",
    "o": [
     "Het komt pas op gang na de eerste woorden van een kind",
     "Het is universeel en komt ook voor bij dove kinderen",
@@ -581,7 +596,8 @@ window.BES_VAK = {
   },
   {
    "h": "h5",
-   "q": "Een kleuter praat hardop tegen zichzelf terwijl hij een puzzel maakt ('eerst de hoekjes...'). Hoe wordt dit volgens de samenvatting genoemd, en waartoe ontwikkelt het zich?",
+   "q": "Een kleuter praat hardop tegen zichzelf terwijl hij een puzzel maakt ('eerst de hoekjes...'). Hoe wordt dit genoemd, en waartoe ontwikkelt het zich?",
+   "sleutel": "9f004ab1",
    "o": [
     "Innerlijke spraak, ontwikkelt naar hardop denken bij moeilijke taken",
     "Privé-spraak (self-scaffolding), ontwikkelt naar interne dialoog",
@@ -593,7 +609,8 @@ window.BES_VAK = {
   },
   {
    "h": "h5",
-   "q": "Hoe wordt het cognitief-sociale aspect van man/vrouw-zijn, gevat in een genderschema, in de samenvatting genoemd (in tegenstelling tot het louter biologische)?",
+   "q": "Hoe heet het cognitief-sociale aspect van man/vrouw-zijn, gevat in een genderschema (in tegenstelling tot het louter biologische)?",
+   "sleutel": "dfff731b",
    "o": [
     "Geslacht",
     "Gender",
@@ -629,7 +646,8 @@ window.BES_VAK = {
   },
   {
    "h": "h5",
-   "q": "Welke opvoedingsstijl wordt in de samenvatting als de beste aangeduid, gekenmerkt door een combinatie van veel warmte én controle?",
+   "q": "Welke opvoedingsstijl geldt als de beste, met een combinatie van veel warmte én controle?",
+   "sleutel": "4d6f3335",
    "o": [
     "Autoritair",
     "Permissief",
@@ -677,7 +695,8 @@ window.BES_VAK = {
   },
   {
    "h": "h6",
-   "q": "Wat houdt het Flynn-effect in volgens de samenvatting?",
+   "q": "Wat houdt het Flynn-effect in?",
+   "sleutel": "23b76307",
    "o": [
     "De daling van intelligentie bij veroudering",
     "De toename van de gemiddelde IQ-scores over de generaties heen",
@@ -713,7 +732,8 @@ window.BES_VAK = {
   },
   {
    "h": "h6",
-   "q": "Welk model vormt volgens de samenvatting de basis van de WISC-V intelligentietest?",
+   "q": "Welk model vormt de basis van de WISC-V intelligentietest?",
+   "sleutel": "7a3095ef",
    "o": [
     "Het CHC-model",
     "Het model van Gardner",
@@ -725,7 +745,8 @@ window.BES_VAK = {
   },
   {
    "h": "h6",
-   "q": "Vanaf welke IQ-score spreekt men volgens de samenvatting van hoogbegaafdheid?",
+   "q": "Vanaf welke IQ-score spreekt men van hoogbegaafdheid?",
+   "sleutel": "f8f5993d",
    "o": [
     "IQ > 100",
     "IQ > 115",
@@ -737,7 +758,8 @@ window.BES_VAK = {
   },
   {
    "h": "h6",
-   "q": "Welke van de volgende stoornissen wordt in de samenvatting genoemd als een leerstoornis?",
+   "q": "Welke van de volgende stoornissen is een leerstoornis?",
+   "sleutel": "ded45916",
    "o": [
     "ASS (autismespectrumstoornis)",
     "ADHD",
@@ -773,7 +795,8 @@ window.BES_VAK = {
   },
   {
    "h": "h6",
-   "q": "Volgens de samenvatting evolueert vriendschap in de kindertijd via welke ontwikkeling?",
+   "q": "Hoe evolueert vriendschap in de kindertijd?",
+   "sleutel": "0df35896",
    "o": [
     "Gedrag → vertrouwen → psychologische nabijheid",
     "Vertrouwen → gedrag → afstand",
@@ -809,7 +832,8 @@ window.BES_VAK = {
   },
   {
    "h": "h7",
-   "q": "Welke cognitieve fase van Piaget kenmerkt de adolescentie en wordt volgens de samenvatting maar door 40-60% volledig bereikt?",
+   "q": "Welke cognitieve fase van Piaget kenmerkt de adolescentie en wordt maar door 40-60% volledig bereikt?",
+   "sleutel": "96068ebf",
    "o": [
     "Concreet-operationeel denken",
     "Pre-operationeel denken",
@@ -905,7 +929,8 @@ window.BES_VAK = {
   },
   {
    "h": "h7",
-   "q": "Hoe vat de samenvatting de kern van emerging adulthood (18-25 j) volgens Arnett samen?",
+   "q": "Wat is de kern van emerging adulthood (18-25 j) volgens Arnett?",
+   "sleutel": "5ad8bead",
    "o": [
     "'Volwassen volgens wet, nog niet volgens gevoel'",
     "Een wijdverspreide midlife crisis",
@@ -917,7 +942,8 @@ window.BES_VAK = {
   },
   {
    "h": "h7",
-   "q": "Welke twee biologische rijpingsverschijnselen markeren volgens de samenvatting het begin van de puberteit, en bij wie verloopt vroeg rijpen vooral negatief?",
+   "q": "Welke twee biologische rijpingsverschijnselen markeren het begin van de puberteit, en bij wie verloopt vroeg rijpen vooral negatief?",
+   "sleutel": "e1b07e26",
    "o": [
     "Menarche (~11 j) en spermarche (~12 j); vooral vroeg rijpe meisjes negatief",
     "Menopauze en spermarche; vooral vroeg rijpe jongens negatief",
@@ -941,7 +967,8 @@ window.BES_VAK = {
   },
   {
    "h": "h8",
-   "q": "Een 45-jarige werknemer kan dankzij jarenlange ervaring complexe problemen op haar werk vlot oplossen, terwijl ze nieuwe, abstracte taken trager onder de knie krijgt dan vroeger. Welk verloop van intelligentie illustreert dit volgens de samenvatting?",
+   "q": "Een 45-jarige werknemer kan dankzij jarenlange ervaring complexe problemen op haar werk vlot oplossen, terwijl ze nieuwe, abstracte taken trager onder de knie krijgt dan vroeger. Welk verloop van intelligentie illustreert dit?",
+   "sleutel": "5bfcb4b5",
    "o": [
     "Gekristalliseerde intelligentie daalt, fluïde intelligentie stijgt",
     "Gekristalliseerde intelligentie stijgt, fluïde intelligentie daalt",
@@ -977,7 +1004,8 @@ window.BES_VAK = {
   },
   {
    "h": "h8",
-   "q": "In welk jaar werd euthanasie in België legaal volgens de samenvatting?",
+   "q": "In welk jaar werd euthanasie in België legaal?",
+   "sleutel": "23fc2664",
    "o": [
     "1992",
     "2002",
@@ -1001,7 +1029,8 @@ window.BES_VAK = {
   },
   {
    "h": "h8",
-   "q": "Volgens de samenvatting is euthanasie in België niet alleen mogelijk bij fysiek lijden, maar ook bij:",
+   "q": "Euthanasie is in België niet alleen mogelijk bij fysiek lijden, maar ook bij:",
+   "sleutel": "23176ca3",
    "o": [
     "Psychisch lijden",
     "Financieel lijden",
@@ -1025,7 +1054,8 @@ window.BES_VAK = {
   },
   {
    "h": "h8",
-   "q": "Een lichamelijke verandering die typisch tijdens de midden volwassenheid optreedt en in de samenvatting genoemd wordt, is:",
+   "q": "Welke lichamelijke verandering treedt typisch op tijdens de midden volwassenheid?",
+   "sleutel": "05cb6de5",
    "o": [
     "Menarche",
     "Menopauze",

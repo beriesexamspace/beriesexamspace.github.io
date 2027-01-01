@@ -253,7 +253,8 @@ window.BES_VAK = {
   },
   {
    "h": "h2",
-   "q": "Hoe moet je de interviewleidraad volgens de bron het best opvatten?",
+   "q": "Hoe moet je de interviewleidraad het best opvatten?",
+   "sleutel": "33ae8386",
    "o": [
     "Als een aanpasbare lijst met topics, niet als scenario",
     "Als een document dat na de pilot niet meer wijzigt",
@@ -589,7 +590,8 @@ window.BES_VAK = {
   },
   {
    "h": "h5",
-   "q": "Waarom stelt de tekst dat volledige overeenstemming tussen opname en transcript utopisch is?",
+   "q": "Waarom is volledige overeenstemming tussen opname en transcript utopisch?",
+   "sleutel": "bcb62185",
    "o": [
     "Omdat een transcriptie geconstrueerd en selectief is en verschillende transcribenten dezelfde opname verschillend uittypen",
     "Omdat respondenten tijdens het interview vaak dingen zeggen die ze later terugtrekken",
@@ -601,7 +603,8 @@ window.BES_VAK = {
   },
   {
    "h": "h5",
-   "q": "Wat wordt in de tekst bedoeld met member checking als uitdaging bij transcriberen?",
+   "q": "Wat wordt bedoeld met member checking als uitdaging bij transcriberen?",
+   "sleutel": "4adec851",
    "o": [
     "Het opsplitsen van een focusgroeptranscript per persoon in kolommen",
     "Het vergelijken van transcripten van twee verschillende transcribenten",
@@ -613,7 +616,8 @@ window.BES_VAK = {
   },
   {
    "h": "h5",
-   "q": "Waarom is thematische analyse volgens de tekst de meest toegankelijke vorm van kwalitatieve data-analyse, en wat is meteen de belangrijkste kritiek erop?",
+   "q": "Waarom is thematische analyse de meest toegankelijke vorm van kwalitatieve data-analyse, en wat is meteen de belangrijkste kritiek erop?",
+   "sleutel": "938d0a16",
    "o": [
     "Ze vereist geavanceerde software, maar die is duur en moeilijk aan te leren",
     "Ze steunt volledig op de Jefferson-methode, wat haar bruikbaar maakt voor beginners, maar het uittypen van alle detailtekens kost bijzonder veel tijd",
@@ -649,7 +653,8 @@ window.BES_VAK = {
   },
   {
    "h": "h5",
-   "q": "Volgens de tekst deelt thematische analyse kenmerken met grounded theory en content analyse. Hoe worden die twee kort getypeerd?",
+   "q": "Thematische analyse deelt kenmerken met grounded theory en content analyse. Hoe worden die twee kort getypeerd?",
+   "sleutel": "59ca6d23",
    "o": [
     "Grounded theory labelt, content analyse beschrijft",
     "Grounded theory beschrijft, content analyse labelt",

@@ -33,7 +33,8 @@ window.BES_VAK = {
  "vragen": [
   {
    "h": "h1",
-   "q": "Wat wordt in de tekst omschreven als het doel of de finaliteit van de wetenschap?",
+   "q": "Wat is het doel of de finaliteit van de wetenschap?",
+   "sleutel": "3229713b",
    "o": [
     "Enkel wiskundige formules zo elegant mogelijk opstellen",
     "Vat krijgen en houden op de omringende werkelijkheid via theorieen die daarbij helpen",
@@ -45,7 +46,8 @@ window.BES_VAK = {
   },
   {
    "h": "h1",
-   "q": "Naast verklaren noemt de tekst nog een tweede kernfunctie van wetenschap die ons helpt te overleven. Welke?",
+   "q": "Naast verklaren heeft wetenschap nog een tweede kernfunctie, die ons helpt te overleven. Welke?",
+   "sleutel": "479c82bb",
    "o": [
     "Een esthetische functie",
     "Een voorspellende functie",
@@ -57,7 +59,8 @@ window.BES_VAK = {
   },
   {
    "h": "h1",
-   "q": "Waaraan herken je volgens de tekst een deductieve redenering?",
+   "q": "Waaraan herken je een deductieve redenering?",
+   "sleutel": "bc324d3a",
    "o": [
     "Als de premissen waar zijn, hoeft de conclusie nog niet waar te zijn",
     "Als de premissen waar zijn, moet ook de conclusie waar zijn",
@@ -69,7 +72,8 @@ window.BES_VAK = {
   },
   {
    "h": "h1",
-   "q": "Wat is kenmerkend voor een inductieve redenering volgens de tekst?",
+   "q": "Wat is kenmerkend voor een inductieve redenering?",
+   "sleutel": "8bf98f4d",
    "o": [
     "Wanneer je genoeg gevallen hebt waargenomen, wordt de conclusie volledig zeker en onbetwistbaar",
     "Je kunt van correcte premissen vertrekken en toch tot een foute conclusie komen",
@@ -117,7 +121,8 @@ window.BES_VAK = {
   },
   {
    "h": "h1",
-   "q": "Wat is volgens de tekst het traditionele antwoord op de onzekerheid over kennis die extern wordt aangeleverd, zoals historische feiten?",
+   "q": "Wat is het traditionele antwoord op de onzekerheid over kennis die extern wordt aangeleverd, zoals historische feiten?",
+   "sleutel": "a0e1877c",
    "o": [
     "Bronnenkritiek",
     "De experimentele methode",
@@ -141,7 +146,8 @@ window.BES_VAK = {
   },
   {
    "h": "h1",
-   "q": "Welk bijkomend probleem noemt de tekst specifiek bij dispositionele uitspraken, naast het probleem van de testcondities?",
+   "q": "Welk bijkomend probleem is er specifiek bij dispositionele uitspraken, naast het probleem van de testcondities?",
+   "sleutel": "babfdffe",
    "o": [
     "Dat het onderzochte object soms geschaad of zelfs vernietigd moet worden",
     "Dat de vereiste testcondities in een labo nooit exact herhaald kunnen worden",
@@ -153,7 +159,8 @@ window.BES_VAK = {
   },
   {
    "h": "h1",
-   "q": "Welke stelling past bij het logisch positivisme van Rudolf Carnap volgens de tekst?",
+   "q": "Welke stelling past bij het logisch positivisme van Rudolf Carnap?",
+   "sleutel": "f22c9b9b",
    "o": [
     "Metafysica vormt het stevigste fundament van de wetenschap",
     "We kunnen enkel zinvol spreken over wat tot het domein van de zintuiglijkheid behoort; de rest is betekenisloos",
@@ -165,7 +172,8 @@ window.BES_VAK = {
   },
   {
    "h": "h1",
-   "q": "Wat houdt Quines betekenisholisme in volgens de tekst?",
+   "q": "Wat houdt Quines betekenisholisme in?",
+   "sleutel": "7c10be77",
    "o": [
     "Elke wetenschappelijke uitspraak correspondeert met precies een individueel object",
     "De betekenis van een uitspraak is uitgesmeerd over de hele theorie waar ze deel van uitmaakt",
@@ -177,7 +185,8 @@ window.BES_VAK = {
   },
   {
    "h": "h2",
-   "q": "Wat kenmerkt uitspraken van het derde type (confirmeerbare uitspraken) volgens de tekst?",
+   "q": "Wat kenmerkt uitspraken van het derde type (confirmeerbare uitspraken)?",
+   "sleutel": "85cb13dc",
    "o": [
     "Ze zijn zelf niet verifieerbaar, maar er zijn wel verifieerbare uitspraken uit af te leiden",
     "Ze zijn zelf niet verifieerbaar, maar worden aanvaard zodra geen enkele waarneming hen tegenspreekt",
@@ -249,7 +258,8 @@ window.BES_VAK = {
   },
   {
    "h": "h2",
-   "q": "Welke oplossing voor de raven-paradox wordt in de tekst genoemd, en waarom faalt de blauwe stoel eraan?",
+   "q": "Wat is een mogelijke oplossing voor de raven-paradox, en waarom faalt de blauwe stoel eraan?",
+   "sleutel": "a642574e",
    "o": [
     "Eisen dat bewijs laat kiezen tussen twee elkaar uitsluitende uitspraken; de blauwe stoel confirmeert zowel \"alle raven zijn zwart\" als \"alle raven zijn wit\"",
     "Enkel raven als bewijs toelaten; de blauwe stoel is geen raaf",
@@ -369,7 +379,8 @@ window.BES_VAK = {
   },
   {
    "h": "h3",
-   "q": "Welk soort hypothesen wil de falsificatieleer volgens de tekst uitlokken?",
+   "q": "Welk soort hypothesen wil de falsificatieleer uitlokken?",
+   "sleutel": "d44a4452",
    "o": [
     "Voorzichtige hypothesen die alles verklaren",
     "Hypothesen die niet weerlegbaar zijn",
@@ -393,7 +404,8 @@ window.BES_VAK = {
   },
   {
    "h": "h3",
-   "q": "Volgens het tweede probleem (achtergrond) is het onduidelijk wat een mislukt experiment precies weerlegt. Met welk idee verbindt de tekst dit?",
+   "q": "Door het achtergrondprobleem is het onduidelijk wat een mislukt experiment precies weerlegt. Bij welk idee sluit dit aan?",
+   "sleutel": "8f2fba37",
    "o": [
     "Kuhns idee van paradigmawisselingen",
     "Feyerabends anarchistische kentheorie",
@@ -405,7 +417,8 @@ window.BES_VAK = {
   },
   {
    "h": "h4",
-   "q": "Wat was volgens de tekst de kern van Kuhns kritiek op de heersende wetenschapsfilosofie (de normatieve benaderingen)?",
+   "q": "Wat was de kern van Kuhns kritiek op de heersende wetenschapsfilosofie (de normatieve benaderingen)?",
+   "sleutel": "8902417b",
    "o": [
     "Dat wetenschappers de rationele methodologische regels in de praktijk niet of nauwelijks volgden, waardoor die regels geen goed historisch beeld gaven",
     "Dat wetenschappers te weinig experimenten deden om hun theorieen te toetsen",
@@ -489,7 +502,8 @@ window.BES_VAK = {
   },
   {
    "h": "h4",
-   "q": "Welke historische omslag geldt in de tekst als het prototype van een wetenschappelijke revolutie?",
+   "q": "Welke historische omslag geldt als het prototype van een wetenschappelijke revolutie?",
+   "sleutel": "28cc24da",
    "o": [
     "De overgang van de klassieke naar de kwantummechanica",
     "De vervanging van het geocentrische model (Aristoteles-Ptolemaeus) door het heliocentrische model (Copernicus-Galilei)",
@@ -501,7 +515,8 @@ window.BES_VAK = {
   },
   {
    "h": "h4",
-   "q": "Wat betekent incommensurabiliteit bij Kuhn, en wat betekent het NIET volgens de tekst?",
+   "q": "Wat betekent incommensurabiliteit bij Kuhn, en wat betekent het NIET?",
+   "sleutel": "7759d6a8",
    "o": [
     "Het betekent dat opeenvolgende paradigma's perfect met elkaar vergeleken kunnen worden aan de hand van vaste normen",
     "Het betekent dat twee paradigma's elkaar zo sterk uitsluiten dat aanhangers van het oude kader geen enkel woord van het nieuwe kader nog kunnen begrijpen",
@@ -597,7 +612,8 @@ window.BES_VAK = {
   },
   {
    "h": "h5",
-   "q": "Wat betekent Feyerabends slogan 'anything goes' volgens de tekst precies?",
+   "q": "Wat betekent Feyerabends slogan 'anything goes' precies?",
+   "sleutel": "166e45db",
    "o": [
     "Alle theorieën zijn even waardevol en even waar",
     "Alles is vatbaar voor kritisch onderzoek",
@@ -1065,7 +1081,8 @@ window.BES_VAK = {
   },
   {
    "h": "nieuw",
-   "q": "Wat is een utopie volgens het materiaal?",
+   "q": "Wat is een utopie?",
+   "sleutel": "9f6a6c93",
    "o": [
     "Een wetenschappelijk bewezen maatschappij",
     "Een middeleeuwse stad die door de kerk bestuurd wordt",

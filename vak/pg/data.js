@@ -81,7 +81,8 @@ window.BES_VAK = {
   },
   {
    "h": "h1",
-   "q": "Wat is volgens de tekst het verschil tussen waarden en normen?",
+   "q": "Wat is het verschil tussen waarden en normen?",
+   "sleutel": "bad2b1cd",
    "o": [
     "Waarden gelden enkel in de hulpverlening, normen enkel in het dagelijks leven.",
     "Waarden zijn gedragsregels die iedereen deelt, normen zijn persoonlijke voorkeuren.",
@@ -597,7 +598,8 @@ window.BES_VAK = {
   },
   {
    "h": "h5",
-   "q": "Waarvan hangt volgens de tekst het vermogen af om zich met een ontvankelijke houding op het eigen lichamelijk gevoeld proces te richten en daarvoor de juiste uitdrukkingen te vinden?",
+   "q": "Waarvan hangt het vermogen af om zich met een ontvankelijke houding op het eigen lichamelijk gevoeld proces te richten en daarvoor de juiste uitdrukkingen te vinden?",
+   "sleutel": "72d9f712",
    "o": [
     "Van de aangeboren intelligentie van de persoon",
     "Van het aantal therapiesessies dat iemand heeft gevolgd",
@@ -609,7 +611,8 @@ window.BES_VAK = {
   },
   {
    "h": "h5",
-   "q": "Welke drie onderdelen omvat volgens de tekst het ontwikkelingsproces van een gezonde innerlijke relatie?",
+   "q": "Welke drie onderdelen omvat het ontwikkelingsproces van een gezonde innerlijke relatie?",
+   "sleutel": "36a872dd",
    "o": [
     "Identificeren, dis-identificeren en internaliseren",
     "Ruimte maken voor de klacht, het probleem in concepten benoemen en samen met de therapeut een oplossing vastleggen",
@@ -621,7 +624,8 @@ window.BES_VAK = {
   },
   {
    "h": "h5",
-   "q": "Wat gebeurt er volgens de tekst wanneer iemand als kind slecht of niet gemoederd is?",
+   "q": "Wat gebeurt er wanneer iemand als kind slecht of niet gemoederd is?",
+   "sleutel": "f9738d6f",
    "o": [
     "Het kind ontwikkelt geen vertrouwen in het lichamelijk gewaarworden en zoekt houvast in de buitenwereld",
     "Het kind ontwikkelt een strak innerlijk regelsysteem waardoor het zichzelf voortdurend begrenst en weinig ruimte voelt",
@@ -633,7 +637,8 @@ window.BES_VAK = {
   },
   {
    "h": "h5",
-   "q": "Waarom benadrukt de tekst dat het wijzen op lichamelijke signalen NIET mag gebeuren in een stijl van ontmaskeren of betrappen?",
+   "q": "Waarom mag het wijzen op lichamelijke signalen NIET gebeuren in een stijl van ontmaskeren of betrappen?",
+   "sleutel": "6e264f1f",
    "o": [
     "Omdat de client dan te snel tot symboliseren zou overgaan",
     "Omdat de therapeut anders de rol van wijze vader opneemt en de client zijn eigen richtinggevoel uit handen geeft",
@@ -645,7 +650,8 @@ window.BES_VAK = {
   },
   {
    "h": "h5",
-   "q": "Wat is volgens de tekst een gevolg van slechte bevadering, waarbij het kind te weinig structuur en begrenzing krijgt?",
+   "q": "Wat is een gevolg van slechte bevadering, waarbij het kind te weinig structuur en begrenzing krijgt?",
+   "sleutel": "537aee91",
    "o": [
     "Het kind ontwikkelt te veel innerlijk houvast",
     "Het kind gaat externe autoriteiten sterk overwaarderen",
@@ -657,7 +663,8 @@ window.BES_VAK = {
   },
   {
    "h": "h5",
-   "q": "Een therapeut gaat eindeloos in op de gevoelens en noden van de client zonder hem te stimuleren tot het conceptualiseren van zijn ervaringsproces. Wat illustreert dit volgens de tekst?",
+   "q": "Een therapeut gaat eindeloos in op de gevoelens en noden van de client zonder hem te stimuleren tot het conceptualiseren van zijn ervaringsproces. Wat illustreert dit?",
+   "sleutel": "27c4833c",
    "o": [
     "Een goede bevadering die de autonomie bevordert",
     "Slechte bevadering, omdat de therapeut geen grenzen stelt",
@@ -669,7 +676,8 @@ window.BES_VAK = {
   },
   {
    "h": "h5",
-   "q": "Hoe bevordert de therapeut volgens de tekst het richtinggevoel en de autonomie van de client?",
+   "q": "Hoe bevordert de therapeut het richtinggevoel en de autonomie van de client?",
+   "sleutel": "e90f8359",
    "o": [
     "Door duidelijke adviezen en meningen te geven over de juiste richting",
     "Door ruimte te laten zodat de client zijn eigen richting vindt, zonder interferentie vanuit eigen noden",
@@ -717,7 +725,8 @@ window.BES_VAK = {
   },
   {
    "h": "h5",
-   "q": "Een client raakt overspoeld door een ervaring die te intens wordt en waarin hij verzinkt. Welke werkwijze stelt de tekst voor om weer de juiste afstand te vinden?",
+   "q": "Een client raakt overspoeld door een ervaring die te intens wordt en waarin hij verzinkt. Met welke werkwijze vind je weer de juiste afstand?",
+   "sleutel": "8baed4c0",
    "o": [
     "De client aansporen om de ervaring zo diep mogelijk te doorleven zonder onderbreking",
     "De client vragen om de gevoelens stap voor stap weg te redeneren tot ze verdwijnen, zodat hij de situatie opnieuw zakelijk bekijkt",
@@ -729,7 +738,8 @@ window.BES_VAK = {
   },
   {
    "h": "h5",
-   "q": "Wat zijn interfererende karakters volgens de tekst en waarom vragen ze om aandacht?",
+   "q": "Wat zijn interfererende karakters en waarom vragen ze om aandacht?",
+   "sleutel": "cc7d0a3b",
    "o": [
     "Reactiewijzen die ooit helpend waren maar nu te pas en te onpas opduiken en de client vasthouden in oude gedragspatronen",
     "Grondhoudingen van de therapeut, zoals empathie en onvoorwaardelijk respect, die de client helpen zijn oude patronen los te laten",
@@ -741,7 +751,8 @@ window.BES_VAK = {
   },
   {
    "h": "h5",
-   "q": "Welke stap hoort volgens de tekst bij de afronding van een focusingsessie?",
+   "q": "Welke stap hoort bij de afronding van een focusingsessie?",
+   "sleutel": "3de32d4b",
    "o": [
     "Een betekenisvolle uitdrukking markeren en appreciatie uitspreken, ook als het maar een klein stapje was",
     "De client confronteren met de momenten waarop hij tijdens de sessie afhaakte, zodat hij het de volgende keer beter aanpakt",

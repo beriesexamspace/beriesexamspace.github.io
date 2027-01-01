@@ -596,8 +596,9 @@
     }
 
     // Korte vaste sleutel per vraag: hash van de vraagtekst, met h: voor Hard mode en n: voor Normaal.
+    // Is een vraagtekst later verbeterd, dan houdt question.sleutel de hash van de oude tekst vast, zodat foutenlijsten blijven kloppen.
     function vraagSleutel(question) {
-      return (String(question.id).startsWith('hard:') ? 'h:' : 'n:') + tekstHash(question.q);
+      return (String(question.id).startsWith('hard:') ? 'h:' : 'n:') + (question.sleutel || tekstHash(question.q));
     }
 
     const foutVragen = () => questionsFor(level).filter(question => openFouten.has(vraagSleutel(question)));

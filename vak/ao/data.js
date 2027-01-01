@@ -97,7 +97,8 @@ window.BES_VAK = {
   },
   {
    "h": "h1",
-   "q": "Waarmee vergelijkt de tekst het Hawthorne-effect?",
+   "q": "Waarmee kun je het Hawthorne-effect het best vergelijken?",
+   "sleutel": "54a6d880",
    "o": [
     "Met een blijvende, permanente gedragsverandering",
     "Met een ergonomische aanpassing van de werkplek",
@@ -181,7 +182,8 @@ window.BES_VAK = {
   },
   {
    "h": "h2",
-   "q": "Wanneer treedt er volgens de tekst cognitieve dissonantie op?",
+   "q": "Wanneer treedt er cognitieve dissonantie op?",
+   "sleutel": "c52b3be4",
    "o": [
     "Wanneer je gedrag volledig overeenstemt met je attitude",
     "Bij een gebrek aan overeenstemming tussen attitudecomponenten, tussen gedrag en attitude, of tussen attitude en de realiteit",
@@ -265,7 +267,8 @@ window.BES_VAK = {
   },
   {
    "h": "h2",
-   "q": "Waarom betekent sterke groepscohesie volgens de tekst niet automatisch hoge groepsproductiviteit?",
+   "q": "Waarom betekent sterke groepscohesie niet automatisch hoge groepsproductiviteit?",
+   "sleutel": "eabc1fc3",
    "o": [
     "Omdat cohesie steeds tot social loafing leidt en elk groepslid zijn eigen inspanning dan laat zakken",
     "Omdat productiviteit ook afhangt van de overeenkomst tussen groepsnormen en organisatienorm",
@@ -397,7 +400,8 @@ window.BES_VAK = {
   },
   {
    "h": "h3",
-   "q": "Wat wordt in de tekst verstaan onder self-efficacy?",
+   "q": "Wat verstaat men onder self-efficacy?",
+   "sleutel": "dfae95e4",
    "o": [
     "De verwachting die iemand van zichzelf en zijn capaciteiten heeft om een bepaald positief resultaat te bereiken",
     "De mate waarin iemand ervaart dat beloningen door de omgeving worden bepaald en niet door zijn eigen inzet",
@@ -433,7 +437,8 @@ window.BES_VAK = {
   },
   {
    "h": "h3",
-   "q": "De ZDT noemt drie basisbehoeften die vervuld moeten zijn voor optimaal functioneren. Wat gebeurt er volgens de tekst als geen enkele van deze behoeften vervuld wordt?",
+   "q": "De ZDT noemt drie basisbehoeften die vervuld moeten zijn voor optimaal functioneren. Wat gebeurt er als geen enkele van deze behoeften vervuld wordt?",
+   "sleutel": "82616f0f",
    "o": [
     "Er ontstaat volledig autonome motivatie",
     "Er is sprake van een lage zelfdeterminatie",

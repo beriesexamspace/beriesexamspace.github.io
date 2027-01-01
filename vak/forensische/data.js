@@ -709,7 +709,8 @@ window.BES_VAK = {
   },
   {
    "h": "h4",
-   "q": "Welke uitspraak over crimineel gedrag geeft Cleckley volgens het materiaal weer?",
+   "q": "Welke uitspraak over crimineel gedrag past bij Cleckley?",
+   "sleutel": "a83f28f3",
    "o": [
     "Crimineel gedrag is de kern van psychopathie",
     "Psychopathie leidt altijd tot een justitiële carrière",
@@ -877,7 +878,8 @@ window.BES_VAK = {
   },
   {
    "h": "nieuw",
-   "q": "Partnergeweld is volgens het materiaal een specifieke vorm van wat?",
+   "q": "Partnergeweld is een specifieke vorm van wat?",
+   "sleutel": "d3e64c04",
    "o": [
     "Georganiseerde criminaliteit",
     "Seksueel geweld buitenshuis",
@@ -1045,7 +1047,8 @@ window.BES_VAK = {
   },
   {
    "h": "h5",
-   "q": "Wat gebeurt er volgens het materiaal als iemand ontoerekeningsvatbaar wordt verklaard?",
+   "q": "Wat gebeurt er als iemand ontoerekeningsvatbaar wordt verklaard?",
+   "sleutel": "35fc079c",
    "o": [
     "Vrijstelling van gevangenisstraf, maar vaak opname in een gespecialiseerde psychiatrische strafinrichting",
     "Een volledige vrijspraak zonder verdere maatregelen",
@@ -1057,7 +1060,8 @@ window.BES_VAK = {
   },
   {
    "h": "h5",
-   "q": "Wat houdt psychische overmacht volgens het materiaal in?",
+   "q": "Wat houdt psychische overmacht in?",
+   "sleutel": "a82509f6",
    "o": [
     "Een onweerstaanbare drang door psychische druk, waarbij elk normaal mens de misdaad zou begaan",
     "Het vooraf en met een kalm hoofd plannen van een misdaad, zonder enige vorm van druk van buitenaf of van binnenuit",
@@ -1093,7 +1097,8 @@ window.BES_VAK = {
   },
   {
    "h": "nieuw",
-   "q": "Wat is het wapenfocus-effect volgens het materiaal?",
+   "q": "Wat is het wapenfocus-effect?",
+   "sleutel": "6e7574f5",
    "o": [
     "Alle aandacht gaat naar het wapen, waardoor de getuige de dader minder goed onthoudt",
     "Alle aandacht gaat naar het gezicht van de dader, waardoor de getuige het wapen niet onthoudt",
@@ -1213,7 +1218,8 @@ window.BES_VAK = {
   },
   {
    "h": "nieuw",
-   "q": "Welk type valse bekentenis ontstaat volgens het materiaal wanneer de verdachte er zelf van overtuigd raakt dat de beschuldigingen waar kunnen zijn?",
+   "q": "Welk type valse bekentenis ontstaat wanneer de verdachte er zelf van overtuigd raakt dat de beschuldigingen waar kunnen zijn?",
+   "sleutel": "bd82fcd1",
    "o": [
     "Geïnternaliseerde valse bekentenis",
     "Vrijwillige valse bekentenis",
@@ -1225,7 +1231,8 @@ window.BES_VAK = {
   },
   {
    "h": "nieuw",
-   "q": "Welke twee factoren kunnen het risico op een valse bekentenis volgens het materiaal vergroten?",
+   "q": "Welke twee factoren kunnen het risico op een valse bekentenis vergroten?",
+   "sleutel": "14e0c6cb",
    "o": [
     "Een onduidelijke herinnering aan het incident en vals bewijsmateriaal",
     "De verdachte is zeer zelfverzekerd en heeft een sterk alibi",
@@ -1477,7 +1484,8 @@ window.BES_VAK = {
   },
   {
    "h": "h7",
-   "q": "Welke reden wordt in de tekst genoemd waarom wetenschappelijk onderzoek in de forensische psychiatrie moeilijk is?",
+   "q": "Waarom is wetenschappelijk onderzoek in de forensische psychiatrie moeilijk?",
+   "sleutel": "2fd6247f",
    "o": [
     "Er zijn te veel forensisch psychiaters om het onderzoek te coördineren",
     "Er zijn geen farmaceutische sponsors",
@@ -2629,7 +2637,8 @@ window.BES_VAK = {
   },
   {
    "h": "h6",
-   "q": "Welke patiënten worden volgens de bron regelmatig geweigerd door instellingen met een lager beveiligingsniveau, waardoor ze langer in een FPC blijven?",
+   "q": "Welke patiënten worden regelmatig geweigerd door instellingen met een lager beveiligingsniveau, waardoor ze langer in een FPC blijven?",
+   "sleutel": "d1627a15",
    "o": [
     "Patiënten met een verstandelijke beperking",
     "Vrouwelijke geïnterneerden",

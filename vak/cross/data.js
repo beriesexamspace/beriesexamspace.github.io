@@ -101,7 +101,8 @@ window.BES_VAK = {
   },
   {
    "h": "h2",
-   "q": "Wat is volgens de tekst het grootste gevaar wanneer het diversiteitsdenken vooral op gelijkwaardigheid focust?",
+   "q": "Wat is het grootste gevaar wanneer het diversiteitsdenken vooral op gelijkwaardigheid focust?",
+   "sleutel": "2d6975e4",
    "o": [
     "De ongelijkheid en de machtsverschillen raken uit beeld en enkel het 'verschil' blijft over",
     "Er komt te veel nadruk op collectieve structuren in plaats van op het individu",
@@ -113,7 +114,8 @@ window.BES_VAK = {
   },
   {
    "h": "h2",
-   "q": "Welke reeks geeft volgens de tekst de vijf veronderstellingen van het diversiteitsdenken weer?",
+   "q": "Welke reeks geeft de vijf veronderstellingen van het diversiteitsdenken weer?",
+   "sleutel": "aad189e0",
    "o": [
     "Cultureel, sociaal, psychisch, biologisch, interpersoonlijk",
     "Meerdimensionaal, machtsgevoelig, dynamisch, contextgebonden, onderling verweven en niet te rangschikken",
@@ -125,7 +127,8 @@ window.BES_VAK = {
   },
   {
    "h": "h2",
-   "q": "Wie noemt de tekst als grondlegger van de 'critical race theory' die uitmondt in intersectioneel feminisme?",
+   "q": "Wie geldt als grondlegger van de 'critical race theory' die uitmondt in intersectioneel feminisme?",
+   "sleutel": "431a044c",
    "o": [
     "Sojourner Truth",
     "Kimberlé Crenshaw",
@@ -137,7 +140,8 @@ window.BES_VAK = {
   },
   {
    "h": "h2",
-   "q": "Hoe omschrijft de tekst intersectionaliteit als identiteitstheorie?",
+   "q": "Hoe omschrijf je intersectionaliteit als identiteitstheorie?",
+   "sleutel": "54908fc6",
    "o": [
     "Als het ordenen van identiteit op basis van één centraal kenmerk",
     "Als machtsgeladen dimensies of assen van maatschappelijke betekenisgeving waarop ieder van ons gesitueerd is",
@@ -149,7 +153,8 @@ window.BES_VAK = {
   },
   {
    "h": "h2",
-   "q": "Iemand wordt tegelijk gediscrimineerd op gender én op afkomst, en die kenmerken versterken elkaar. Welk begrip past hier volgens de tekst het best bij?",
+   "q": "Iemand wordt tegelijk gediscrimineerd op gender én op afkomst, en die kenmerken versterken elkaar. Welk begrip past hier het best bij?",
+   "sleutel": "53c0d2c8",
    "o": [
     "Enculturatie (het ingroeien in de eigen thuiscultuur)",
     "Machtsneutraliteit",
@@ -161,7 +166,8 @@ window.BES_VAK = {
   },
   {
    "h": "h2",
-   "q": "Wat is volgens de tekst het onderscheid tussen enculturatie en acculturatie?",
+   "q": "Wat is het onderscheid tussen enculturatie en acculturatie?",
+   "sleutel": "65c10991",
    "o": [
     "Enculturatie is verandering door contact met andere groepen, acculturatie is het verwerven via socialisatie",
     "Enculturatie is het verwerven van cultuur door op te groeien, acculturatie is verandering door contact met andere groepen",
@@ -173,7 +179,8 @@ window.BES_VAK = {
   },
   {
    "h": "h2",
-   "q": "Welke rij geeft volgens de tekst de vier zichtbare elementen van cultuur weer?",
+   "q": "Welke rij geeft de vier zichtbare elementen van cultuur weer?",
+   "sleutel": "78e406b0",
    "o": [
     "Menselijke natuur, culturen, individuele personen, socialisatie",
     "Kleine machtsafstand, individualisme, masculiniteit, onzekerheidsvermijding",
@@ -197,7 +204,8 @@ window.BES_VAK = {
   },
   {
    "h": "h3",
-   "q": "Waarom typeert de tekst armoede als een wicked problem?",
+   "q": "Waarom is armoede een wicked problem?",
+   "sleutel": "cada7a43",
    "o": [
     "Omdat er telkens een simpele, sluitende oplossing voorhanden is",
     "Omdat maar een kleine groep mensen erbij betrokken raakt",
@@ -269,7 +277,8 @@ window.BES_VAK = {
   },
   {
    "h": "h3",
-   "q": "De tekst koppelt de emotionele en gedragsmatige ontwikkeling van kinderen aan de duur van de armoede. Wat hoort bij langdurige armoede?",
+   "q": "De emotionele en gedragsmatige ontwikkeling van kinderen hangt samen met de duur van de armoede. Wat hoort bij langdurige armoede?",
+   "sleutel": "300a8457",
    "o": [
     "Externaliserend probleemgedrag",
     "Internaliserend probleemgedrag",
@@ -305,7 +314,8 @@ window.BES_VAK = {
   },
   {
    "h": "h4",
-   "q": "Wat wordt in de tekst bedoeld met 'fairness' als kernbegrip van faire diagnostiek?",
+   "q": "Wat wordt bedoeld met 'fairness' als kernbegrip van faire diagnostiek?",
+   "sleutel": "d5024e9a",
    "o": [
     "Het onpartijdig afnemen en toepassen van een test",
     "Het enkel werken met Nederlandstalige testmateriaal",
@@ -353,7 +363,8 @@ window.BES_VAK = {
   },
   {
    "h": "h4",
-   "q": "Welke omschrijving past bij de regulatieve cyclus volgens de tekst?",
+   "q": "Welke omschrijving past bij de regulatieve cyclus?",
+   "sleutel": "32268c93",
    "o": [
     "Generaliserend en gericht op grote steekproeven",
     "Eenmalig en enkel beschrijvend van aard",
@@ -365,7 +376,8 @@ window.BES_VAK = {
   },
   {
    "h": "h4",
-   "q": "Wat zegt de tekst over acculturatie in relatie tot het gebruik van Vlaamse normen?",
+   "q": "Welke uitspraak over acculturatie en het gebruik van Vlaamse normen klopt?",
+   "sleutel": "85e8be03",
    "o": [
     "Normen worden betrouwbaarder als het gezin sterker afwijkt van de gastcultuur",
     "Hoe verder de culturele oriëntatie van het gezin van de gastcultuur af ligt, hoe problematischer Vlaamse normen worden",
@@ -377,7 +389,8 @@ window.BES_VAK = {
   },
   {
    "h": "h4",
-   "q": "Wat is volgens de tekst een aandachtspunt bij advies en verslaggeving over meertalige kinderen?",
+   "q": "Wat is een aandachtspunt bij advies en verslaggeving over meertalige kinderen?",
+   "sleutel": "ede645d7",
    "o": [
     "De thuistaal verzwijgen om vooroordelen te vermijden",
     "Enkel de eindscore doorgeven, zodat het verslag kort en objectief blijft",
@@ -389,7 +402,8 @@ window.BES_VAK = {
   },
   {
    "h": "h5",
-   "q": "Wat delen alle kinderen op de vlucht volgens de samenvatting met elkaar?",
+   "q": "Wat delen alle kinderen op de vlucht met elkaar?",
+   "sleutel": "028ead56",
    "o": [
     "De ervaring van migratie",
     "Dat ze niet begeleid zijn",
@@ -401,7 +415,8 @@ window.BES_VAK = {
   },
   {
    "h": "h5",
-   "q": "Iemand raakt na de migratie vast in over-aanpassing en 'mummificatie'. Welk begrip dekt dit volgens de samenvatting het best?",
+   "q": "Iemand raakt na de migratie vast in over-aanpassing en 'mummificatie'. Welk begrip dekt dit het best?",
+   "sleutel": "3f246c0f",
    "o": [
     "Een verbroken hechting met de achtergebleven familie",
     "Stagnatie in een uitgesteld of gestokt rouwproces",
@@ -413,7 +428,8 @@ window.BES_VAK = {
   },
   {
    "h": "h5",
-   "q": "Hoe ervaart iemand met een veilige hechting de wereld volgens de samenvatting?",
+   "q": "Hoe ervaart iemand met een veilige hechting de wereld?",
+   "sleutel": "f7187a0e",
    "o": [
     "Als onvoorspelbaar en onbetrouwbaar",
     "Als iets waartegen je je moet wapenen",
@@ -425,7 +441,8 @@ window.BES_VAK = {
   },
   {
    "h": "h5",
-   "q": "Een traumatische gebeurtenis is volgens de samenvatting de blootstelling aan:",
+   "q": "Een traumatische gebeurtenis is de blootstelling aan:",
+   "sleutel": "6edecb89",
    "o": [
     "langdurige acculturatiestress in een nieuw land",
     "verlies van eigenwaarde en toekomstvertrouwen",
@@ -437,7 +454,8 @@ window.BES_VAK = {
   },
   {
    "h": "h5",
-   "q": "Een kind herstelt na een eenmalige nare ervaring op eigen kracht, zonder dat de omgeving een grote rol speelt. Welk type veerkracht past hierbij volgens de samenvatting?",
+   "q": "Een kind herstelt na een eenmalige nare ervaring op eigen kracht, zonder dat de omgeving een grote rol speelt. Welk type veerkracht past hierbij?",
+   "sleutel": "a6fe9d21",
    "o": [
     "Minimal impact resilience",
     "Emergent resilience",

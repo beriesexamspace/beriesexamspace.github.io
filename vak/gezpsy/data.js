@@ -281,7 +281,8 @@ window.BES_VAK = {
   },
   {
    "h": "h2",
-   "q": "Wat is volgens de bron de kern van het gedragswiel, de gedragsanalyse?",
+   "q": "Wat is de kern van het gedragswiel, de gedragsanalyse?",
+   "sleutel": "ddc331ae",
    "o": [
     "Het in kaart brengen van alle omgevingsfactoren en voorzieningen waarover een gemeente of wijk beschikt",
     "Het opstellen van beloningssystemen voor gezond gedrag",

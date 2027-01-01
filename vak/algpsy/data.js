@@ -53,7 +53,8 @@ window.BES_VAK = {
  "vragen": [
   {
    "h": "h1",
-   "q": "Wat is volgens de bron de beste definitie van psychologie?",
+   "q": "Wat is de beste definitie van psychologie?",
+   "sleutel": "a37788f6",
    "o": [
     "De wetenschap van het gedrag en de mentale processen",
     "De kunst om via intuïtie het gedrag van anderen te voorspellen",
@@ -77,7 +78,8 @@ window.BES_VAK = {
   },
   {
    "h": "h1",
-   "q": "Waarom gebruikt de bron visuele illusies zoals de Muller-illusie om het nut van psychologie te illustreren?",
+   "q": "Hoe illustreren visuele illusies zoals de Muller-illusie het nut van psychologie?",
+   "sleutel": "57b9c3eb",
    "o": [
     "Om te bewijzen dat onze zintuigen altijd betrouwbaar zijn",
     "Om te laten zien dat kennis volledig aangeboren is",
@@ -113,7 +115,8 @@ window.BES_VAK = {
   },
   {
    "h": "h1",
-   "q": "Welk koppel begrippen sluit het best aan bij het nature-nurture-debat zoals de bron het beschrijft?",
+   "q": "Welk koppel begrippen sluit het best aan bij het nature-nurture-debat?",
+   "sleutel": "b523949a",
    "o": [
     "Rationalisme versus empirisme",
     "Geocentrisme versus heliocentrisme",
@@ -173,7 +176,8 @@ window.BES_VAK = {
   },
   {
    "h": "h1",
-   "q": "De bron noemt een belangrijk verwijt aan Freuds psychoanalyse. Welk?",
+   "q": "Wat is een belangrijk verwijt aan Freuds psychoanalyse?",
+   "sleutel": "53b047ae",
    "o": [
     "Ze richtte zich uitsluitend op observeerbaar gedrag",
     "Ze ontkende het bestaan van onbewuste processen en verklaarde klachten enkel vanuit bewuste keuzes",
@@ -353,7 +357,8 @@ window.BES_VAK = {
   },
   {
    "h": "h3",
-   "q": "Is de fysiologische respons emotiespecifiek volgens de bron?",
+   "q": "Is de fysiologische respons emotiespecifiek?",
+   "sleutel": "20fd6e47",
    "o": [
     "Ja, elke emotie heeft een uniek en betrouwbaar herkenbaar patroon",
     "Nee, er zijn verschillen maar niet specifiek genoeg om het type emotie uit af te leiden",
@@ -713,7 +718,8 @@ window.BES_VAK = {
   },
   {
    "h": "h7",
-   "q": "Wat verstaat de tekst onder 'bewustzijn'?",
+   "q": "Wat verstaat men onder 'bewustzijn'?",
+   "sleutel": "bd0609c3",
    "o": [
     "De subjectieve ervaring van gedachten, herinneringen, emoties en omgevingsprikkels waar je op dit moment besef van hebt",
     "Het geheel van prikkels dat je hersenen registreren zonder dat je er ooit besef van hebt",
@@ -761,7 +767,8 @@ window.BES_VAK = {
   },
   {
    "h": "h7",
-   "q": "Wat is de conclusie van de bron over subliminale reclame, zoals in het bioscooponderzoek?",
+   "q": "Wat is de conclusie over subliminale reclame, zoals in het bioscooponderzoek?",
+   "sleutel": "1b004b2f",
    "o": [
     "Het onderzoek toonde overtuigend aan dat verborgen boodschappen het koopgedrag sterk sturen",
     "De onderzoeksresultaten bleken vervalst en er is geen degelijk bewijs dat subliminale berichten koopgedrag veranderen",
@@ -773,7 +780,8 @@ window.BES_VAK = {
   },
   {
    "h": "h7",
-   "q": "Welke hersenstructuur wordt in de tekst beschreven als onze 'interne klok' die het biologisch ritme regelt?",
+   "q": "Welke hersenstructuur is onze 'interne klok' die het biologisch ritme regelt?",
+   "sleutel": "121fdcca",
    "o": [
     "De hersenstam",
     "De primaire visuele cortex",
@@ -785,7 +793,8 @@ window.BES_VAK = {
   },
   {
    "h": "h7",
-   "q": "Wat is typisch voor de REM-slaap volgens de tekst?",
+   "q": "Wat is typisch voor de REM-slaap?",
+   "sleutel": "e25649ef",
    "o": [
     "Trage deltagolven en de diepste slaap van de nacht",
     "De hoge amplitude van de K-complex en slaapspoelen",
@@ -1277,7 +1286,8 @@ window.BES_VAK = {
   },
   {
    "h": "h5",
-   "q": "Elementen die dicht bij elkaar staan worden als groep waargenomen. Welke Gestaltwet is dit volgens het materiaal?",
+   "q": "Elementen die dicht bij elkaar staan worden als groep waargenomen. Welke Gestaltwet is dit?",
+   "sleutel": "2adcbef9",
    "o": [
     "Nabijheid",
     "Gelijkenis",
@@ -1337,7 +1347,8 @@ window.BES_VAK = {
   },
   {
    "h": "h2",
-   "q": "Iemand die angstig is voor één hond wordt ook angstig voor andere honden. Hoe noemt het materiaal dit proces?",
+   "q": "Iemand die angstig is voor één hond wordt ook angstig voor andere honden. Hoe heet dit proces?",
+   "sleutel": "82ef7016",
    "o": [
     "Stimulusgeneralisatie",
     "Stimulusdiscriminatie",
@@ -1349,7 +1360,8 @@ window.BES_VAK = {
   },
   {
    "h": "h2",
-   "q": "Wat kenmerkt aangeleerde smaakaversie volgens het materiaal?",
+   "q": "Wat kenmerkt aangeleerde smaakaversie?",
+   "sleutel": "5fd58b23",
    "o": [
     "Na een enkele ervaring leert een organisme een voedsel te vermijden als het door ziekte werd gevolgd",
     "Het vereist tientallen herhalingen van dezelfde ervaring",
@@ -1385,7 +1397,8 @@ window.BES_VAK = {
   },
   {
    "h": "h2",
-   "q": "Het weghalen van een aantrekkelijke stimulus na een respons noemt het materiaal:",
+   "q": "Hoe heet het weghalen van een aantrekkelijke stimulus na een respons?",
+   "sleutel": "e9d34d2c",
    "o": [
     "Negatieve straf",
     "Positieve straf",
@@ -1481,7 +1494,8 @@ window.BES_VAK = {
   },
   {
    "h": "h7",
-   "q": "Wat is tolerantie volgens het materiaal?",
+   "q": "Wat is tolerantie?",
+   "sleutel": "171713ee",
    "o": [
     "Een grotere dosis is nodig om hetzelfde effect te bekomen",
     "Het lichaam stopt met het aanmaken van neurotransmitters",
@@ -1541,7 +1555,8 @@ window.BES_VAK = {
   },
   {
    "h": "h3",
-   "q": "Wat zegt de omgekeerde U-functie volgens het materiaal?",
+   "q": "Wat zegt de omgekeerde U-functie?",
+   "sleutel": "dfce5202",
    "o": [
     "Zowel lage als hoge arousal leiden tot slechtere prestaties dan een gemiddeld niveau",
     "Hoe meer arousal, hoe beter de prestatie altijd",
@@ -1553,7 +1568,8 @@ window.BES_VAK = {
   },
   {
    "h": "h3",
-   "q": "Welke van de volgende is een component van emotionele intelligentie volgens het materiaal?",
+   "q": "Welke van de volgende is een component van emotionele intelligentie?",
+   "sleutel": "fa5eba03",
    "o": [
     "Emoties waarnemen",
     "Emoties vermijden",
@@ -1565,7 +1581,8 @@ window.BES_VAK = {
   },
   {
    "h": "h3",
-   "q": "Wat zijn uitingsregels (display rules) volgens het materiaal?",
+   "q": "Wat zijn uitingsregels (display rules)?",
+   "sleutel": "0170480f",
    "o": [
     "Toegelaten manieren om emoties te tonen in een samenleving, die vroeg worden geleerd",
     "Wetten die de politie gebruikt bij verhoren",

@@ -245,7 +245,8 @@ window.BES_VAK = {
   },
   {
    "h": "h2",
-   "q": "Welke omschrijving past het best bij Freuds mensbeeld zoals in de tekst beschreven?",
+   "q": "Welke omschrijving past het best bij Freuds mensbeeld?",
+   "sleutel": "bad55648",
    "o": [
     "Optimistisch en gericht op vrije keuze en toekomstdoelen",
     "Deterministisch en pessimistisch, met nadruk op oorzaak en het onbewuste",
@@ -389,7 +390,8 @@ window.BES_VAK = {
   },
   {
    "h": "h4",
-   "q": "Waar kwam de persoonsgeoriënteerde theorie van Rogers volgens de tekst vandaan?",
+   "q": "Waar kwam de persoonsgeoriënteerde theorie van Rogers vandaan?",
+   "sleutel": "3f624fcf",
    "o": [
     "Uit zijn ervaringen als psychotherapeut in de praktijk",
     "Uit puur theoretisch denkwerk zonder praktijkervaring",
@@ -413,7 +415,8 @@ window.BES_VAK = {
   },
   {
    "h": "h4",
-   "q": "Wat wordt in de tekst beschreven als een kenmerk van een ongezonde persoonlijkheid?",
+   "q": "Wat is een kenmerk van een ongezonde persoonlijkheid?",
+   "sleutel": "adb7bde7",
    "o": [
     "Een klein verschil tussen het zelfconcept en het ideale zelf",
     "Een sterk basisvertrouwen in de menselijke aard",
@@ -629,7 +632,8 @@ window.BES_VAK = {
   },
   {
    "h": "h6",
-   "q": "De vijf grote dimensies worden samengevat met het letterwoord OCEAN. Welke opsomming komt overeen met de vijf factoren uit de tekst?",
+   "q": "De vijf grote dimensies worden samengevat met het letterwoord OCEAN. Welke opsomming komt overeen met de vijf factoren?",
+   "sleutel": "2027a37e",
    "o": [
     "Optimisme, controle, empathie, ambitie, nervositeit",
     "Openheid, consciëntieusheid, extraversie, altruïsme, neuroticisme",
@@ -641,7 +645,8 @@ window.BES_VAK = {
   },
   {
    "h": "h6",
-   "q": "In de tekst wordt een taxonomie tegenover een theorie geplaatst. Waarom is het werk van Costa en McCrae volgens die tekst meer dan alleen een taxonomie?",
+   "q": "Een taxonomie is iets anders dan een theorie. Waarom is het werk van Costa en McCrae meer dan alleen een taxonomie?",
+   "sleutel": "daf8e25d",
    "o": [
     "Omdat ze de trekken enkel benoemen en classificeren zonder verder te gaan",
     "Omdat een taxonomie en een theorie in de praktijk hetzelfde doen, namelijk verschijnselen in vaste categorieën onderbrengen",
@@ -701,7 +706,8 @@ window.BES_VAK = {
   },
   {
    "h": "h6",
-   "q": "Onderzoek in de tekst wijst op zowel stabiliteit als verandering van trekken. Wat wordt gemeld over de ontwikkeling van altruïsme (A) en consciëntieusheid (C)?",
+   "q": "Onderzoek wijst op zowel stabiliteit als verandering van trekken. Hoe ontwikkelen altruïsme (A) en consciëntieusheid (C) zich?",
+   "sleutel": "27c4a906",
    "o": [
     "A en C blijven volledig onveranderd van kindertijd tot volwassenheid",
     "A en C nemen toe van adolescentie naar late volwassenheid",
@@ -713,7 +719,8 @@ window.BES_VAK = {
   },
   {
    "h": "h6",
-   "q": "Hoe kan het mensbeeld van McCrae en Costa volgens de tekst het best worden getypeerd?",
+   "q": "Hoe kan het mensbeeld van McCrae en Costa het best worden getypeerd?",
+   "sleutel": "368d7884",
    "o": [
     "Ze benadrukken sociale invloed boven biologie en het onbewuste boven het bewuste",
     "Ze leggen de nadruk op vrije keuze, want volgens hen kan iemand zijn trekken door wilskracht bijsturen",
@@ -773,7 +780,8 @@ window.BES_VAK = {
   },
   {
    "h": "h7",
-   "q": "Welk biologisch profiel hoort volgens de tekst bij een hoge score op psychoticisme?",
+   "q": "Welk biologisch profiel hoort bij een hoge score op psychoticisme?",
+   "sleutel": "5f79b180",
    "o": [
     "Hoog testosteron en een laag niveau van MAO, waardoor remmingen wegvallen",
     "Laag testosteron en een hoog niveau van MAO, waardoor iemand extra remt",

@@ -25,7 +25,8 @@ window.BES_VAK = {
  "vragen": [
   {
    "h": "h1",
-   "q": "Welke drie grondvoorwaarden zijn volgens de tekst nodig om natuurlijke selectie te laten plaatsvinden?",
+   "q": "Welke drie grondvoorwaarden zijn nodig om natuurlijke selectie te laten plaatsvinden?",
+   "sleutel": "f89f34e2",
    "o": [
     "Mutatie, migratie en genetische drift",
     "Overerving, variatie en selectie",
@@ -37,7 +38,8 @@ window.BES_VAK = {
   },
   {
    "h": "h1",
-   "q": "Waarom is 'survival of the fittest' volgens de bron een misleidende omschrijving van natuurlijke selectie?",
+   "q": "Waarom is 'survival of the fittest' een misleidende omschrijving van natuurlijke selectie?",
+   "sleutel": "ec09a29f",
    "o": [
     "Omdat selectie enkel op groepsniveau werkt en niet op individuen",
     "Omdat niet per se de sterkste of slimste wordt geselecteerd, maar wie in een context meer nakomelingen krijgt",
@@ -61,7 +63,8 @@ window.BES_VAK = {
   },
   {
    "h": "h1",
-   "q": "De onhandig grote staart van een pauw wordt in de tekst gebruikt als voorbeeld van welk proces?",
+   "q": "De onhandig grote staart van een pauw is een voorbeeld van welk proces?",
+   "sleutel": "2e2b8ad3",
    "o": [
     "Verwantenselectie",
     "Rijpingsvertraging",
@@ -73,7 +76,8 @@ window.BES_VAK = {
   },
   {
    "h": "h1",
-   "q": "Wat verklaart volgens de bron waarom gedragsgenetica een 'kwalijke reputatie' heeft?",
+   "q": "Waarom heeft gedragsgenetica een 'kwalijke reputatie'?",
+   "sleutel": "1534384d",
    "o": [
     "Omdat het gebruik van tweelingstudies wetenschappelijk verboden is",
     "Omdat het een racistische mantel kan hebben, met een negatieve ondertoon via onder meer eugenetica",
@@ -85,7 +89,8 @@ window.BES_VAK = {
   },
   {
    "h": "h1",
-   "q": "Waarom is het menselijk brein volgens de tekst 'exceptioneel', ondanks dat het niet de grootste massa heeft?",
+   "q": "Waarom is het menselijk brein 'exceptioneel', ondanks dat het niet de grootste massa heeft?",
+   "sleutel": "67dc7612",
    "o": [
     "Omdat het de grootste relatieve massa heeft ten opzichte van het lichaamsgewicht",
     "Omdat het als enige brein een cortex met zes lagen bezit, wat bij alle andere zoogdieren volledig ontbreekt",
@@ -97,7 +102,8 @@ window.BES_VAK = {
   },
   {
    "h": "h1",
-   "q": "Wat is volgens de tekst de betekenis van de 'rimpeligheid' (groeven) van het brein?",
+   "q": "Wat is de betekenis van de 'rimpeligheid' (groeven) van het brein?",
+   "sleutel": "ec9661b7",
    "o": [
     "Hoe rimpeliger, hoe meer cortex, wat belangrijk is voor cognitieve functies",
     "Rimpeligheid bepaalt rechtstreeks de absolute breinmassa",
@@ -133,7 +139,8 @@ window.BES_VAK = {
   },
   {
    "h": "h1",
-   "q": "In welke volgorde verloopt het snoeien (pruning) volgens de tekst door het brein?",
+   "q": "In welke volgorde verloopt het snoeien (pruning) door het brein?",
+   "sleutel": "98d343f1",
    "o": [
     "Van vooraan naar achteraan, met de prefrontale cortex eerst",
     "Van achteraan naar vooraan, met de prefrontale cortex het laatst",
@@ -157,7 +164,8 @@ window.BES_VAK = {
   },
   {
    "h": "h1",
-   "q": "Wat is een belangrijke kritiek op de evolutionaire psychologie volgens de bron?",
+   "q": "Wat is een belangrijke kritiek op de evolutionaire psychologie?",
+   "sleutel": "955ff62b",
    "o": [
     "Dat ze elke culturele invloed op gedrag onmogelijk acht en cultuur dus buiten haar model houdt",
     "Dat verklaringen vaak 'maar verhalen' zijn die niet empirisch getoetst kunnen worden",
@@ -181,7 +189,8 @@ window.BES_VAK = {
   },
   {
    "h": "h1",
-   "q": "Hoe wordt heritabiliteit (erfelijkheid) in de tekst gedefinieerd?",
+   "q": "Hoe wordt heritabiliteit (erfelijkheid) gedefinieerd?",
+   "sleutel": "a330de1a",
    "o": [
     "De mate waarin een eigenschap door de opvoeding wordt bepaald",
     "De mate waarin variabiliteit in een eigenschap verklaard wordt door genetische variabiliteit, in een bepaalde omgeving of groep",
@@ -745,7 +754,8 @@ window.BES_VAK = {
   },
   {
    "h": "h3",
-   "q": "Op welke stelling over mitochondriaal DNA is de bron gebaseerd?",
+   "q": "Welke stelling over mitochondriaal DNA klopt?",
+   "sleutel": "5a113350",
    "o": [
     "Mitochondriën bevatten in de regel enkel moederlijk DNA uit de eicel",
     "Mitochondriaal DNA komt gelijk van beide ouders",
@@ -901,7 +911,8 @@ window.BES_VAK = {
   },
   {
    "h": "h3",
-   "q": "Een geneesmiddel zoals Prozac (een SSRI) blokkeert de heropname van serotonine. Wat is het gevolg volgens de bron?",
+   "q": "Een geneesmiddel zoals Prozac (een SSRI) blokkeert de heropname van serotonine. Wat is het gevolg?",
+   "sleutel": "5fc39fd9",
    "o": [
     "De presynaptische cel maakt daardoor meer serotonine aan, waardoor er bij elke prikkel grotere hoeveelheden vrijkomen",
     "De vrijgave van serotonine uit de vesikels stopt volledig",

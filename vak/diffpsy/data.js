@@ -73,7 +73,8 @@ window.BES_VAK = {
   },
   {
    "h": "h1",
-   "q": "Wat is volgens de tekst een kennisdomein binnen de psychologie?",
+   "q": "Wat is een kennisdomein binnen de psychologie?",
+   "sleutel": "9adef363",
    "o": [
     "Een verzameling losse feiten zonder onderlinge samenhang of expertise",
     "Een gespecialiseerd gebied dat zich richt op specifieke, beperkte aspecten van de menselijke natuur",
@@ -373,7 +374,8 @@ window.BES_VAK = {
   },
   {
    "h": "h4",
-   "q": "Wat is volgens de tekst het onderscheid tussen een fysiologische indicator en een fysiologisch (biologisch) causaal substraat?",
+   "q": "Wat is het onderscheid tussen een fysiologische indicator en een fysiologisch (biologisch) causaal substraat?",
+   "sleutel": "21712acd",
    "o": [
     "Een indicator wordt met perifere maten zoals hartslag en huidgeleiding vastgesteld, terwijl een causaal substraat per definitie enkel met hersenscans zoals EEG of fMRI kan worden aangetoond",
     "Er is geen verschil, beide begrippen betekenen precies hetzelfde",
@@ -385,7 +387,8 @@ window.BES_VAK = {
   },
   {
    "h": "h4",
-   "q": "Een verlegen student krijgt voor een publiek een verhoogde hartslag. Waarom is die hartslag volgens de tekst een indicator en geen bewijs van een oorzaak?",
+   "q": "Een verlegen student krijgt voor een publiek een verhoogde hartslag. Waarom is die hartslag een indicator en geen bewijs van een oorzaak?",
+   "sleutel": "00cd16c9",
    "o": [
     "Omdat de hartslag bij verlegen mensen te onnauwkeurig wordt gemeten om er conclusies over hun verlegenheid uit te trekken",
     "Omdat een verhoogde hartslag samenhangt met de angstrespons, maar je niet verlegen bent doordat je hartslag stijgt",
@@ -721,7 +724,8 @@ window.BES_VAK = {
   },
   {
    "h": "h6",
-   "q": "Welke kritiek geldt volgens de bron voor Gardners theorie van meervoudige intelligenties?",
+   "q": "Welke kritiek geldt voor Gardners theorie van meervoudige intelligenties?",
+   "sleutel": "fdff3802",
    "o": [
     "Ze meet uitsluitend praktische intelligentie via reactietijd",
     "Ze wordt beschouwd als het meest gevalideerde model van cognitief functioneren",

@@ -531,7 +531,8 @@ window.BES_VAK = {
   },
   {
    "h": "h6",
-   "q": "Welke vier elementen heeft een schenking volgens de samenvatting?",
+   "q": "Welke vier elementen heeft een schenking?",
+   "sleutel": "f50462bf",
    "o": [
     "Aanbod, aanvaarding, betaling en levering",
     "Verarming, verrijking, bevoordelingsbewustheid en bevoordelingswil",
