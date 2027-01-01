@@ -99,6 +99,15 @@
     return a;
   }
 
+  // Een antwoord als "geen van bovenstaande" klopt alleen onderaan: dat blijft na het schudden dus het laatste.
+  // Zelfde regel in vak.js en duel-start.js.
+  const HOORT_ONDERAAN = /^(al(le|les)?|geen|niets)\b.{0,20}\bbovenstaande\b|^(all|none) of (the above|these)\b|^geen van deze opties\b/i;
+  const schudOpties = (lijst, tekstVan) => {
+    const geschud = schud(lijst);
+    const onderaan = item => HOORT_ONDERAAN.test(tekstVan(item).trim());
+    return [...geschud.filter(item => !onderaan(item)), ...geschud.filter(onderaan)];
+  };
+
   // Zet een vraag om naar de vorm van duel_maak/duel_opnieuw. Werkt met de vorm uit data.js ({ h, q, o, a, u })
   // en met de duelvorm ({ vraag, opties, juist, hoofdstuk, uitleg }). Opties worden geschud, juist schuift mee.
   // Zelfde regel als duel-start.js: geen "kies de foute"-vragen (kies), wel a als getal of als lijst met één getal.
@@ -112,7 +121,7 @@
     if (typeof vraag !== 'string' || !vraag.trim() || !Array.isArray(opties) || opties.length < 2 || opties.length > 6) return null;
     if (opties.some(o => typeof o !== 'string' || !o.trim()) || !Number.isInteger(juist) || juist < 0 || juist >= opties.length) return null;
     const uitleg = vakVorm ? v.u : v.uitleg;
-    const volgorde = schud(opties.map((tekst, i) => ({ tekst, i })));
+    const volgorde = schudOpties(opties.map((tekst, i) => ({ tekst, i })), optie => optie.tekst);
     return {
       vraag,
       opties: volgorde.map(o => o.tekst),

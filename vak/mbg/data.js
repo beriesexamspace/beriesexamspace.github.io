@@ -3603,12 +3603,12 @@ window.BES_VAK = {
    "h": "h5",
    "q": "Welke rol speelt ATP bij spiercontractie?",
    "o": [
-    "Alle bovenstaande: brug myosine-actine, losmaken van myosinekop én Ca²⁺ terug naar SR",
     "Enkel het terugpompen van Ca²⁺ naar het sarcoplasmatisch reticulum na de contractie",
     "Enkel losmaken myosinekop van actine",
-    "Enkel binden van Ca²⁺ aan troponine"
+    "Enkel binden van Ca²⁺ aan troponine",
+    "Alle bovenstaande: brug myosine-actine, losmaken van myosinekop én Ca²⁺ terug naar SR"
    ],
-   "a": 0,
+   "a": 3,
    "u": "ATP laat de myosinekop loskomen van actine én pompt Ca²⁺ terug in het sarcoplasmatisch reticulum."
   },
   {
@@ -7061,10 +7061,10 @@ window.BES_VAK = {
    "o": [
     "Temperature only",
     "Blood pH only, since it changes the shape of haemoglobin",
-    "All of the above (pH, O2 concentration, temperature)",
-    "Oxygen concentration only"
+    "Oxygen concentration only",
+    "All of the above (pH, O2 concentration, temperature)"
    ],
-   "a": 2,
+   "a": 3,
    "u": "Het juiste antwoord is: All of the above (pH, O2 concentration, temperature)."
   },
   {
@@ -7109,10 +7109,10 @@ window.BES_VAK = {
    "o": [
     "A",
     "Type O- blood, because it carries no A or B antigens",
-    "All of the above (AB+ = universal recipient)",
-    "B"
+    "B",
+    "All of the above (AB+ = universal recipient)"
    ],
-   "a": 2,
+   "a": 3,
    "u": "Het juiste antwoord is: All of the above (AB+ = universal recipient)."
   },
   {
@@ -7289,10 +7289,10 @@ window.BES_VAK = {
    "o": [
     "The heart only, through changes in stroke volume and heart rate",
     "Baroreceptors only",
-    "All of the above (heart, baroreceptors, medulla oblongata centre)",
-    "Medulla oblongata centre only"
+    "Medulla oblongata centre only",
+    "All of the above (heart, baroreceptors, medulla oblongata centre)"
    ],
-   "a": 2,
+   "a": 3,
    "u": "Het juiste antwoord is: All of the above (heart, baroreceptors, medulla oblongata centre)."
   },
   {
@@ -7467,12 +7467,12 @@ window.BES_VAK = {
    "h": "h8",
    "q": "Which increases the likelihood of a successful organ transplant?",
    "o": [
-    "All of these (match ABO, match MHC, immunosuppressives)",
     "Match MHC only",
     "Match ABO only",
-    "Give the recipient antihistamines before surgery"
+    "Give the recipient antihistamines before surgery",
+    "All of these (match ABO, match MHC, immunosuppressives)"
    ],
-   "a": 0,
+   "a": 3,
    "u": "Het juiste antwoord is: All of these (match ABO, match MHC, immunosuppressives)."
   },
   {
@@ -7720,11 +7720,11 @@ window.BES_VAK = {
    "q": "Which hormone is only present in females?",
    "o": [
     "Prolactin",
-    "None of these choices",
     "Luteinizing hormone",
-    "Oxytocin"
+    "Oxytocin",
+    "None of these choices"
    ],
-   "a": 1,
+   "a": 3,
    "u": "Het juiste antwoord is: None of these choices."
   },
   {
@@ -7745,10 +7745,10 @@ window.BES_VAK = {
    "o": [
     "Testosterone only",
     "LH and FSH only, without testosterone",
-    "All of these (testosterone, LH, FSH)",
-    "Calcitonin only"
+    "Calcitonin only",
+    "All of these (testosterone, LH, FSH)"
    ],
-   "a": 2,
+   "a": 3,
    "u": "Het juiste antwoord is: All of these (testosterone, LH, FSH)."
   },
   {
@@ -7877,10 +7877,10 @@ window.BES_VAK = {
    "o": [
     "Lipids and carbohydrates only, proteins in the stomach",
     "Proteins only",
-    "All of these (proteins, lipids, carbohydrates)",
-    "Vitamins only"
+    "Vitamins only",
+    "All of these (proteins, lipids, carbohydrates)"
    ],
-   "a": 2,
+   "a": 3,
    "u": "Het juiste antwoord is: All of these (proteins, lipids, carbohydrates)."
   },
   {
@@ -12414,10 +12414,10 @@ window.BES_VAK = {
    "o": [
     "ATP levert energie waardoor myosine kruisbruggen met actine kan vormen.",
     "ATP levert energie om calcium terug te transporteren naar de opslag.",
-    "alle bovenstaande",
-    "ATP zorgt ervoor dat myosine loskomt van actine."
+    "ATP zorgt ervoor dat myosine loskomt van actine.",
+    "alle bovenstaande"
    ],
-   "a": 2,
+   "a": 3,
    "u": "Het juiste antwoord is: alle bovenstaande."
   },
   {
@@ -12520,12 +12520,12 @@ window.BES_VAK = {
    "h": "hX",
    "q": "Een persoon met bloedgroep O- (O-negatief) heeft:",
    "o": [
-    "geen van de bovenstaande",
     "type A en B plasma-antilichamen",
     "type A en B antigenen op de rode bloedcellen",
-    "Rh-antigenen op de rode bloedcellen"
+    "Rh-antigenen op de rode bloedcellen",
+    "geen van de bovenstaande"
    ],
-   "a": 1,
+   "a": 0,
    "u": "Het juiste antwoord is: type A en B plasma-antilichamen."
   },
   {
@@ -12533,23 +12533,23 @@ window.BES_VAK = {
    "q": "Een tekort aan rode bloedcellen zou resulteren in:",
    "o": [
     "verhoogde gevoeligheid voor infecties",
-    "al het bovenstaande",
     "vermoeidheid en duizeligheid",
-    "bloedingen en blauwe plekken"
+    "bloedingen en blauwe plekken",
+    "al het bovenstaande"
    ],
-   "a": 2,
+   "a": 1,
    "u": "Het juiste antwoord is: vermoeidheid en duizeligheid."
   },
   {
    "h": "hX",
    "q": "Welke donorbloedgroep zou het meest geschikt zijn voor een transfusie bij een AB+ ontvanger?",
    "o": [
-    "al het bovenstaande",
     "B-",
     "A-",
-    "O- (universele donor)"
+    "O- (universele donor)",
+    "al het bovenstaande"
    ],
-   "a": 0,
+   "a": 3,
    "u": "Het juiste antwoord is: al het bovenstaande."
   },
   {
@@ -12749,11 +12749,11 @@ window.BES_VAK = {
    "q": "Welke van de volgende is/zijn betrokken bij de regulering van de bloeddruk?",
    "o": [
     "hart",
-    "alle bovenstaande",
     "cardiovasculair centrum in de medulla oblongata",
-    "baroreceptoren"
+    "baroreceptoren",
+    "alle bovenstaande"
    ],
-   "a": 1,
+   "a": 3,
    "u": "Het juiste antwoord is: alle bovenstaande."
   },
   {
@@ -13180,12 +13180,12 @@ window.BES_VAK = {
    "h": "hX",
    "q": "Welk van de volgende hormonen komt alleen voor bij vrouwen?",
    "o": [
-    "geen van deze opties",
     "prolactine",
     "oxytocine",
-    "luteïniserend hormoon"
+    "luteïniserend hormoon",
+    "geen van deze opties"
    ],
-   "a": 0,
+   "a": 3,
    "u": "Het juiste antwoord is: geen van deze opties."
   },
   {
@@ -13650,10 +13650,10 @@ window.BES_VAK = {
    "o": [
     "zijn abnormaal gestructureerd",
     "kunnen zich vermenigvuldigen",
-    "al het bovenstaande",
-    "kunnen migreren"
+    "kunnen migreren",
+    "al het bovenstaande"
    ],
-   "a": 2,
+   "a": 3,
    "u": "Het juiste antwoord is: al het bovenstaande."
   },
   {

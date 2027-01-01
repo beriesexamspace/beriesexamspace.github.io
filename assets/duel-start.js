@@ -47,6 +47,15 @@
     return uit;
   }
 
+  // Een antwoord als "geen van bovenstaande" klopt alleen onderaan: dat blijft na het schudden dus het laatste.
+  // Zelfde regel in vak.js en duel-podium.js.
+  const HOORT_ONDERAAN = /^(al(le|les)?|geen|niets)\b.{0,20}\bbovenstaande\b|^(all|none) of (the above|these)\b|^geen van deze opties\b/i;
+  const schudOpties = (lijst, tekstVan) => {
+    const geschud = schud(lijst);
+    const onderaan = item => HOORT_ONDERAAN.test(tekstVan(item).trim());
+    return [...geschud.filter(item => !onderaan(item)), ...geschud.filter(onderaan)];
+  };
+
   // Blokken rustig open en dicht (BES.toon en BES.verberg uit app.js), zodat er niets springt.
   const toon = el => (BES.toon ? BES.toon(el) : (el.hidden = false));
   const verberg = (el, klaar) => { if (BES.verberg) BES.verberg(el, klaar); else { el.hidden = true; klaar?.(); } };
@@ -274,7 +283,7 @@
   // Willekeurige vragen in het formaat van duel_maak; de opties worden geschud en juist schuift mee.
   function maakVragen(lijst, aantal) {
     return schud(lijst).slice(0, aantal).map(vraag => {
-      const volgorde = schud(vraag.o.map((_, index) => index));
+      const volgorde = schudOpties(vraag.o.map((_, index) => index), index => vraag.o[index]);
       return {
         vraag: vraag.q.trim(),
         opties: volgorde.map(index => vraag.o[index].trim()),
