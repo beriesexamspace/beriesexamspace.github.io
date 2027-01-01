@@ -330,7 +330,7 @@
       // Elk bestand één keer; de load-gebeurtenis komt meteen na het uitvoeren, dus window.BES_VAK is dan van dit vak.
       const laadVak = id => laden[id] || (laden[id] = new Promise(resolve => {
         const script = document.createElement('script');
-        script.src = `vak/${id}/data.js?v=95`;
+        script.src = `vak/${id}/data.js?v=96`;
         script.onload = () => { gegevens[id] = window.BES_VAK && window.BES_VAK.id === id ? window.BES_VAK : null; resolve(gegevens[id]); };
         script.onerror = () => { gegevens[id] = null; resolve(null); };
         document.head.append(script);

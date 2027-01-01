@@ -36,6 +36,15 @@
     return result;
   }
 
+  // Een antwoord als "geen van bovenstaande" klopt alleen onderaan: dat blijft na het schudden dus het laatste.
+  // Zelfde regel in duel-start.js en duel-podium.js.
+  const HOORT_ONDERAAN = /^(al(le|les)?|geen|niets)\b.{0,20}\bbovenstaande\b|^(all|none) of (the above|these)\b|^geen van deze opties\b/i;
+  const schudOpties = (lijst, tekstVan) => {
+    const geschud = shuffle(lijst);
+    const onderaan = item => HOORT_ONDERAAN.test(tekstVan(item).trim());
+    return [...geschud.filter(item => !onderaan(item)), ...geschud.filter(onderaan)];
+  };
+
   function fade(element) {
     element.getAnimations?.().forEach(animation => animation.cancel());
     element.hidden = false;
@@ -1298,7 +1307,7 @@
         endedAt: null, warnings: new Set(),
         questions: shuffle(questions).map(question => {
           const answers = Array.isArray(question.a) ? question.a : [question.a];
-          return { question, options: shuffle(question.o.map((text, index) => ({ text, correct: answers.includes(index) }))), pending: new Set(), selected: null };
+          return { question, options: schudOpties(question.o.map((text, index) => ({ text, correct: answers.includes(index) })), option => option.text), pending: new Set(), selected: null };
         }),
         chapters: Object.fromEntries(data.hoofdstukken.map(({ id }) => [id, { answered: 0, good: 0, total: questions.filter(question => question.h === id).length }]))
       };
@@ -2315,7 +2324,7 @@
     // Duel met vrienden (assets/duel-start.js): het vak en de gekozen hoofdstukken, als begin van de keuze in het venster.
     window.BES.vakKeuze = () => ({ vak: data.id, hoofdstukken: [...selected] });
     // duel-toegang.js eerst: die zegt of dit account het duel mag zien (async = false houdt de volgorde vast).
-    ['duel-toegang.js?v=2', 'duel-start.js?v=11'].forEach(bestand => {
+    ['duel-toegang.js?v=2', 'duel-start.js?v=12'].forEach(bestand => {
       const duelScript = document.createElement('script');
       duelScript.src = new URL(bestand, scriptBron).href;
       duelScript.async = false;
