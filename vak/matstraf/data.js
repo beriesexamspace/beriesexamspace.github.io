@@ -611,7 +611,7 @@ window.BES_VAK = {
     "Iemand die een ander van het leven berooft om zelf in leven te blijven"
    ],
    "a": 2,
-   "u": "Een geneesheer die het beroepsgeheim schendt om een gevaarlijke misdadiger aan te geven, is een voorbeeld van rechtvaardiging. De andere drie voorbeelden worden in de bron als geen rechtvaardiging beschouwd."
+   "u": "Een geneesheer die het beroepsgeheim schendt om een gevaarlijke misdadiger aan te geven, is een voorbeeld van rechtvaardiging. De andere drie voorbeelden zijn geen rechtvaardiging."
   },
   {
    "h": "h4",

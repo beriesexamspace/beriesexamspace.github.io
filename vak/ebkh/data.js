@@ -123,7 +123,7 @@ window.BES_VAK = {
     "Het uitsluitend zoeken naar informatie die de eigen visie bevestigt"
    ],
    "a": 2,
-   "u": "Excessive data collection houdt in dat er veel informatie wordt verzameld die niet noodzakelijk relevant is. In de tekst wordt dit gekoppeld aan het aanleggen van overbodige testbatterijen waarvan de gegevens niet benut worden."
+   "u": "Excessive data collection houdt in dat er veel informatie wordt verzameld die niet noodzakelijk relevant is. Denk aan overbodige testbatterijen waarvan de gegevens niet benut worden."
   },
   {
    "h": "h1",
@@ -136,7 +136,7 @@ window.BES_VAK = {
     "De beslissingen worden volledig door formele regels overgenomen"
    ],
    "a": 2,
-   "u": "De tekst stelt dat naarmate de problematiek ernstiger is, beslissingen irrationeler worden en de invloed van persoonlijke normen en waarden groter wordt."
+   "u": "Naarmate de problematiek ernstiger is, worden beslissingen irrationeler en wordt de invloed van persoonlijke normen en waarden groter."
   },
   {
    "h": "h2",
@@ -304,7 +304,7 @@ window.BES_VAK = {
     "Het type problemen en de mate van voorkomen in de populatie"
    ],
    "a": 1,
-   "u": "De situatiegebondenheid, of het gedrag zich in een of meer situaties voordoet (bijvoorbeeld enkel op school of ook thuis), wordt in de bron als zeer belangrijk criterium aangeduid."
+   "u": "De situatiegebondenheid, of het gedrag zich in een of meer situaties voordoet (bijvoorbeeld enkel op school of ook thuis), is een zeer belangrijk criterium."
   },
   {
    "h": "h3",

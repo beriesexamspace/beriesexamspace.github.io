@@ -136,7 +136,7 @@ window.BES_VAK = {
     "Continu"
    ],
    "a": 1,
-   "u": "Nurture verwijst naar de invloed van de omgeving; het idee van de mens als blanco blad waarbij de omgeving bepalend is, hoort bij de nurture-pool (in tegenstelling tot nature: aangeboren, genetisch). In de samenvatting wordt dit gekoppeld aan het behaviorisme."
+   "u": "Nurture verwijst naar de invloed van de omgeving; het idee van de mens als blanco blad waarbij de omgeving bepalend is, hoort bij de nurture-pool (in tegenstelling tot nature: aangeboren, genetisch). Dit idee past bij het behaviorisme."
   },
   {
    "h": "h1",
@@ -149,7 +149,7 @@ window.BES_VAK = {
     "Nature en nurture sluiten elkaar volledig uit"
    ],
    "a": 2,
-   "u": "De samenvatting stelt expliciet dat nature (aangeboren, genetisch) en nurture (omgeving) beide samen de levensloop bepalen."
+   "u": "Nature (aangeboren, genetisch) en nurture (omgeving) bepalen samen de levensloop."
   },
   {
    "h": "h2",
@@ -161,7 +161,7 @@ window.BES_VAK = {
     "Piaget"
    ],
    "a": 1,
-   "u": "Volgens de samenvatting hoort de psychoanalyse bij Freud: het onderbewustzijn stuurt gedrag (ijsberg), met Es/Ich/Über-ich en de psychoseksuele fases."
+   "u": "De psychoanalyse hoort bij Freud: het onderbewustzijn stuurt gedrag (ijsberg), met Es/Ich/Über-ich en de psychoseksuele fases."
   },
   {
    "h": "h2",
@@ -173,7 +173,7 @@ window.BES_VAK = {
     "Fallisch - oraal - anaal - genitaal - latentie"
    ],
    "a": 0,
-   "u": "De samenvatting geeft de psychoseksuele fases van Freud expliciet in de volgorde oraal -> anaal -> fallisch -> latentie -> genitaal."
+   "u": "De psychoseksuele fases van Freud staan in de volgorde oraal -> anaal -> fallisch -> latentie -> genitaal."
   },
   {
    "h": "h2",
@@ -185,7 +185,7 @@ window.BES_VAK = {
     "6 fases"
    ],
    "a": 2,
-   "u": "Volgens de samenvatting beschrijft Erikson (psychosociaal) 8 ontwikkelingsconflicten over heel het leven."
+   "u": "Erikson (psychosociaal) beschrijft 8 ontwikkelingsconflicten over heel het leven."
   },
   {
    "h": "h2",
@@ -210,7 +210,7 @@ window.BES_VAK = {
     "Watson"
    ],
    "a": 0,
-   "u": "De samenvatting koppelt klassieke conditionering aan Pavlov, terwijl operante conditionering (straf/beloning) aan Skinner wordt toegeschreven."
+   "u": "Klassieke conditionering hoort bij Pavlov, operante conditionering (straf/beloning) bij Skinner."
   },
   {
    "h": "h2",
@@ -222,7 +222,7 @@ window.BES_VAK = {
     "Gedrag wordt gestuurd door onbewuste driften en verdrongen conflicten uit de vroege kindertijd"
    ],
    "a": 1,
-   "u": "Volgens de samenvatting kijkt het behaviorisme enkel naar observeerbaar gedrag en externe stimuli, en ziet het de mens als een blanco blad (nurture)."
+   "u": "Het behaviorisme kijkt enkel naar observeerbaar gedrag en externe stimuli, en ziet de mens als een blanco blad (nurture)."
   },
   {
    "h": "h2",
@@ -234,7 +234,7 @@ window.BES_VAK = {
     "Freud - fixatie"
    ],
    "a": 2,
-   "u": "Volgens de samenvatting staat Bandura (sociaal-cognitief) voor modelling: leren door observatie in plaats van trial-and-error."
+   "u": "Bandura (sociaal-cognitief) staat voor modelling: leren door observatie in plaats van trial-and-error."
   },
   {
    "h": "h2",
@@ -246,7 +246,7 @@ window.BES_VAK = {
     "Objectpermanentie"
    ],
    "a": 0,
-   "u": "Volgens de samenvatting is assimilatie het inpassen van iets nieuws in een bestaand schema; accommodatie is het aanpassen van het schema zelf."
+   "u": "Assimilatie is het inpassen van iets nieuws in een bestaand schema; accommodatie is het aanpassen van het schema zelf."
   },
   {
    "h": "h2",
@@ -258,7 +258,7 @@ window.BES_VAK = {
     "Formeel-operationeel"
    ],
    "a": 1,
-   "u": "Volgens de samenvatting is de sensori-motorische fase (0-2 jaar) gekenmerkt door objectpermanentie; conservatie en abstract redeneren horen bij latere fases."
+   "u": "De sensori-motorische fase (0-2 jaar) wordt gekenmerkt door objectpermanentie; conservatie en abstract redeneren horen bij latere fases."
   },
   {
    "h": "h2",
@@ -270,7 +270,7 @@ window.BES_VAK = {
     "Genderconstantie"
    ],
    "a": 2,
-   "u": "Volgens de samenvatting benadrukt de humanistische benadering (Rogers, Maslow) vrije wil en zelfactualisatie als levensdoel (piramide van Maslow)."
+   "u": "De humanistische benadering (Rogers, Maslow) benadrukt vrije wil en zelfactualisatie als levensdoel (piramide van Maslow)."
   },
   {
    "h": "h2",
@@ -282,7 +282,7 @@ window.BES_VAK = {
     "Albert Bandura"
    ],
    "a": 1,
-   "u": "Volgens de samenvatting hoort het contextuele, bio-ecologische model (micro -> meso -> exo -> macro -> chronosysteem) bij Bronfenbrenner."
+   "u": "Het contextuele, bio-ecologische model (micro -> meso -> exo -> macro -> chronosysteem) hoort bij Bronfenbrenner."
   },
   {
    "h": "h2",
@@ -295,7 +295,7 @@ window.BES_VAK = {
     "Vygotsky: psychoseksuele fases; Lorenz: assimilatie en accommodatie"
    ],
    "a": 1,
-   "u": "Volgens de samenvatting staat Vygotsky voor ontwikkeling via interactie met meer kundige leden (cultuuroverdracht) en Lorenz voor gedrag als genetische erfenis met inprenting/sensitieve periodes."
+   "u": "Vygotsky staat voor ontwikkeling via interactie met meer kundige leden (cultuuroverdracht) en Lorenz voor gedrag als genetische erfenis met inprenting/sensitieve periodes."
   },
   {
    "h": "h3",
@@ -308,7 +308,7 @@ window.BES_VAK = {
     "Aanleg komt enkel tot uiting in een specifieke stresscontext"
    ],
    "a": 1,
-   "u": "Volgens de samenvatting betekent epigenetica dat de omgeving de genexpressie beïnvloedt (niet de code zelf), met als voorbeeld de hongerwinter."
+   "u": "Epigenetica betekent dat de omgeving de genexpressie beïnvloedt (niet de code zelf), met als voorbeeld de hongerwinter."
   },
   {
    "h": "h3",
@@ -320,7 +320,7 @@ window.BES_VAK = {
     "Diathese-stress interactie"
    ],
    "a": 2,
-   "u": "De samenvatting omschrijft actieve gen-omgeving correlatie als niche-picking: het individu kiest zelf omgevingen die bij zijn aanleg passen."
+   "u": "Actieve gen-omgeving correlatie is niche-picking: het individu kiest zelf omgevingen die bij zijn aanleg passen."
   },
   {
    "h": "h3",
@@ -345,7 +345,7 @@ window.BES_VAK = {
     "Onmiddellijk de hielprik afnemen"
    ],
    "a": 0,
-   "u": "De samenvatting stelt: APGAR <4 = reanimatie, 4-7 = mogelijk ingrijpen, >7 = normaal. Een score van 3 valt onder de drempel voor reanimatie."
+   "u": "APGAR <4 = reanimatie, 4-7 = mogelijk ingrijpen, >7 = normaal. Een score van 3 valt onder de drempel voor reanimatie."
   },
   {
    "h": "h3",
@@ -357,7 +357,7 @@ window.BES_VAK = {
     "Het beoordelen van de ademhaling en hartslag"
    ],
    "a": 2,
-   "u": "De hielprik of Guthrie-test (3-5 dagen) dient volgens de samenvatting voor genetische screening."
+   "u": "De hielprik of Guthrie-test (3-5 dagen) dient voor genetische screening."
   },
   {
    "h": "h3",
@@ -370,7 +370,7 @@ window.BES_VAK = {
     "Experimenteel onderzoek met controlegroep"
    ],
    "a": 3,
-   "u": "De samenvatting noemt familie-, tweelingen- en adoptieonderzoek als methodes van gedragsgenetica; experimenteel onderzoek met controlegroep hoort daar niet bij."
+   "u": "Familie-, tweelingen- en adoptieonderzoek zijn methodes van gedragsgenetica; experimenteel onderzoek met controlegroep hoort daar niet bij."
   },
   {
    "h": "h3",
@@ -383,7 +383,7 @@ window.BES_VAK = {
     "Omdat teratogenen enkel via de hielprik opgespoord kunnen worden"
    ],
    "a": 1,
-   "u": "De samenvatting vermeldt teratogenen zoals roken, alcohol, drugs en ziektes met expliciete nadruk op 'timing!', wat verwijst naar het moment van blootstelling tijdens de zwangerschap."
+   "u": "Bij teratogenen zoals roken, alcohol, drugs en ziektes is de timing belangrijk: het moment van blootstelling tijdens de zwangerschap beïnvloedt de schade."
   },
   {
    "h": "h3",
@@ -396,7 +396,7 @@ window.BES_VAK = {
     "Normaal geboortegewicht"
    ],
    "a": 2,
-   "u": "De samenvatting definieert laag geboortegewicht als <2500 g; 2200 g valt hieronder maar niet onder extreem prematuur (<1250 g)."
+   "u": "Een laag geboortegewicht is <2500 g; 2200 g valt hieronder maar niet onder extreem prematuur (<1250 g)."
   },
   {
    "h": "h3",
@@ -409,7 +409,7 @@ window.BES_VAK = {
     "Ze wordt veroorzaakt door epigenetische veranderingen bij de baby"
    ],
    "a": 0,
-   "u": "De samenvatting beschrijft postpartum depressie als voorkomend bij ongeveer 10% en als hormonaal van aard."
+   "u": "Postpartum depressie komt voor bij ongeveer 10% en is hormonaal van aard."
   },
   {
    "h": "h4",
@@ -421,7 +421,7 @@ window.BES_VAK = {
     "Onafhankelijke systemen"
    ],
    "a": 1,
-   "u": "Volgens de samenvatting betekent cefalocaudaal 'kop -> teen': de ontwikkeling verloopt van het hoofd naar beneden. Proximodistaal gaat juist van het midden naar buiten."
+   "u": "Cefalocaudaal betekent 'kop -> teen': de ontwikkeling verloopt van het hoofd naar beneden. Proximodistaal gaat juist van het midden naar buiten."
   },
   {
    "h": "h4",
@@ -445,7 +445,7 @@ window.BES_VAK = {
     "Het ontstaan van objectpermanentie"
    ],
    "a": 1,
-   "u": "De samenvatting noemt synaptic pruning bij de hersenontwikkeling; dit is het wegsnoeien van overtollige synapsen. Het verkrijgen van een isolerende laag is myelinisatie."
+   "u": "Synaptic pruning hoort bij de hersenontwikkeling; dit is het wegsnoeien van overtollige synapsen. Het verkrijgen van een isolerende laag is myelinisatie."
   },
   {
    "h": "h4",
@@ -457,7 +457,7 @@ window.BES_VAK = {
     "Accommodatiereflex"
    ],
    "a": 1,
-   "u": "De samenvatting noemt rooting, grasping, Moro en Babinski als reflexen die verdwijnen met toenemende controle. Conservatie en decentratie zijn cognitieve begrippen, accommodatie is een Piaget-mechanisme."
+   "u": "Rooting, grasping, Moro en Babinski zijn reflexen die verdwijnen met toenemende controle. Conservatie en decentratie zijn cognitieve begrippen, accommodatie is een Piaget-mechanisme."
   },
   {
    "h": "h4",
@@ -469,7 +469,7 @@ window.BES_VAK = {
     "De Sally-Anne taak"
    ],
    "a": 2,
-   "u": "Volgens de samenvatting is de 'visual cliff' het experiment dat dieptezicht test. De vreemde situatie meet hechting, Bobo agressie, en Sally-Anne false belief."
+   "u": "De 'visual cliff' is het experiment dat dieptezicht test. De vreemde situatie meet hechting, Bobo agressie, en Sally-Anne false belief."
   },
   {
    "h": "h4",
@@ -482,7 +482,7 @@ window.BES_VAK = {
     "Het gehoor"
    ],
    "a": 1,
-   "u": "De samenvatting stelt dat de tast het best ontwikkeld is, terwijl het zicht beperkt is (best op 20 cm)."
+   "u": "De tast is het best ontwikkeld, terwijl het zicht beperkt is (best op 20 cm)."
   },
   {
    "h": "h4",
@@ -494,7 +494,7 @@ window.BES_VAK = {
     "Formeel-operationeel; eindigt met abstract redeneren"
    ],
    "a": 1,
-   "u": "De samenvatting plaatst de peuter in de sensori-motorische fase (0-2), die eindigt met objectpermanentie en mentale representatie."
+   "u": "De peuter zit in de sensori-motorische fase (0-2), die eindigt met objectpermanentie en mentale representatie."
   },
   {
    "h": "h4",
@@ -507,7 +507,7 @@ window.BES_VAK = {
     "Brabbelen komt enkel voor bij horende kinderen"
    ],
    "a": 1,
-   "u": "De samenvatting noemt als kritiek (violation-of-expectation, Baillargeon) dat vaardigheden eerder verworven worden dan Piaget aannam."
+   "u": "De kritiek (violation-of-expectation, Baillargeon) is dat vaardigheden eerder verworven worden dan Piaget aannam."
   },
   {
    "h": "h4",
@@ -520,7 +520,7 @@ window.BES_VAK = {
     "Het wordt aangeleerd via modelling"
    ],
    "a": 1,
-   "u": "De samenvatting beschrijft brabbelen als universeel, dat ook bij dove kinderen voorkomt. Telegramstijl hoort bij de eerste zinnen, niet bij brabbelen."
+   "u": "Brabbelen is universeel en komt ook bij dove kinderen voor. Telegramstijl hoort bij de eerste zinnen, niet bij brabbelen."
   },
   {
    "h": "h4",
@@ -532,7 +532,7 @@ window.BES_VAK = {
     "Dieptezicht ontstaat door tastcontact"
    ],
    "a": 1,
-   "u": "Volgens de samenvatting toonde Harlow's apenonderzoek aan dat geborgenheid belangrijker is dan voeding ('geborgenheid > voeding')."
+   "u": "Harlow's apenonderzoek toonde aan dat geborgenheid belangrijker is dan voeding ('geborgenheid > voeding')."
   },
   {
    "h": "h4",
@@ -544,7 +544,7 @@ window.BES_VAK = {
     "Integratie, assimilatie, separatie, marginalisatie"
    ],
    "a": 1,
-   "u": "De samenvatting noemt bij hechting (Bowlby/Ainsworth) de stijlen veilig, vermijdend, angstig-ambivalent en gedesorganiseerd. De andere reeksen horen bij opvoedingsstijlen, Freud en acculturatie."
+   "u": "De hechtingsstijlen (Bowlby/Ainsworth) zijn veilig, vermijdend, angstig-ambivalent en gedesorganiseerd. De andere reeksen horen bij opvoedingsstijlen, Freud en acculturatie."
   },
   {
    "h": "h5",
@@ -568,7 +568,7 @@ window.BES_VAK = {
     "Decentratie"
    ],
    "a": 1,
-   "u": "In de pre-operationele fase is het denken egocentrisch: het kind kan zich niet in het perspectief van een ander verplaatsen. De samenvatting benadrukt dat dit NIET hetzelfde is als egoïsme."
+   "u": "In de pre-operationele fase is het denken egocentrisch: het kind kan zich niet in het perspectief van een ander verplaatsen. Dat is NIET hetzelfde als egoïsme."
   },
   {
    "h": "h5",
@@ -618,7 +618,7 @@ window.BES_VAK = {
     "Genderschema-fixatie"
    ],
    "a": 1,
-   "u": "De samenvatting benadrukt 'Gender (NIET geslacht)': gender is het cognitief-sociale aspect, gekoppeld aan het genderschema en de ontwikkeling van geslacht-veranderlijk naar genderconstantie, en is niet hetzelfde als het biologische geslacht."
+   "u": "Gender is het cognitief-sociale aspect, gekoppeld aan het genderschema en de ontwikkeling van geslacht-veranderlijk naar genderconstantie. Het is niet hetzelfde als het biologische geslacht."
   },
   {
    "h": "h5",
@@ -642,7 +642,7 @@ window.BES_VAK = {
     "onlooker → parallel → solitary → unoccupied → cooperative → associative"
    ],
    "a": 1,
-   "u": "Volgens de samenvatting verloopt Partens speltypering van unoccupied → solitary → onlooker → parallel → associative → cooperative."
+   "u": "Partens speltypering verloopt van unoccupied → solitary → onlooker → parallel → associative → cooperative."
   },
   {
    "h": "h5",
@@ -716,7 +716,7 @@ window.BES_VAK = {
     "Kohlberg"
    ],
    "a": 2,
-   "u": "Volgens de samenvatting onderscheidt Cattell fluïde en gekristalliseerde intelligentie; Spearman staat voor de g-factor en Gardner voor 8 types."
+   "u": "Cattell onderscheidt fluïde en gekristalliseerde intelligentie; Spearman staat voor de g-factor en Gardner voor 8 types."
   },
   {
    "h": "h6",
@@ -728,7 +728,7 @@ window.BES_VAK = {
     "Cattell met fluïde intelligentie"
    ],
    "a": 1,
-   "u": "Spearman staat in de samenvatting voor de g-factor, één algemene intelligentiefactor; Gardner verdeelt in 8 types en CHC is de basis van de WISC-V."
+   "u": "Spearman staat voor de g-factor, één algemene intelligentiefactor; Gardner verdeelt in 8 types en CHC is de basis van de WISC-V."
   },
   {
    "h": "h6",
@@ -741,7 +741,7 @@ window.BES_VAK = {
     "De diathese-stresstheorie"
    ],
    "a": 0,
-   "u": "De samenvatting vermeldt expliciet het CHC-model als de basis van de WISC-V."
+   "u": "Het CHC-model is de basis van de WISC-V."
   },
   {
    "h": "h6",
@@ -754,7 +754,7 @@ window.BES_VAK = {
     "IQ > 145"
    ],
    "a": 2,
-   "u": "De samenvatting stelt dat hoogbegaafdheid overeenkomt met een IQ boven 130."
+   "u": "Hoogbegaafdheid komt overeen met een IQ boven 130."
   },
   {
    "h": "h6",
@@ -791,7 +791,7 @@ window.BES_VAK = {
     "Postconventioneel → conventioneel → preconventioneel"
    ],
    "a": 1,
-   "u": "Volgens de samenvatting verloopt Kohlbergs moraliteit van preconventioneel naar conventioneel naar postconventioneel (met 6 subfases). De reeks heteronoom→samenwerking→autonoom hoort bij Piagets moraliteit, niet bij Kohlberg."
+   "u": "Kohlbergs moraliteit verloopt van preconventioneel naar conventioneel naar postconventioneel (met 6 subfases). De reeks heteronoom→samenwerking→autonoom hoort bij Piagets moraliteit, niet bij Kohlberg."
   },
   {
    "h": "h6",
@@ -804,7 +804,7 @@ window.BES_VAK = {
     "Gedrag → conflict → isolement"
    ],
    "a": 0,
-   "u": "De samenvatting beschrijft vriendschap als een ontwikkeling van gedrag, naar vertrouwen, naar psychologische nabijheid."
+   "u": "Vriendschap ontwikkelt zich van gedrag, naar vertrouwen, naar psychologische nabijheid."
   },
   {
    "h": "h6",
@@ -816,7 +816,7 @@ window.BES_VAK = {
     "Nature en nurture"
    ],
    "a": 1,
-   "u": "De attributietheorie in de samenvatting verdeelt oorzaken op de dimensies intern/extern en stabiel/variabel; warmte x controle hoort bij opvoedingsstijlen."
+   "u": "De attributietheorie verdeelt oorzaken op de dimensies intern/extern en stabiel/variabel; warmte x controle hoort bij opvoedingsstijlen."
   },
   {
    "h": "h7",
@@ -828,7 +828,7 @@ window.BES_VAK = {
     "De neiging om je identiteit van anderen over te nemen"
    ],
    "a": 1,
-   "u": "Volgens de samenvatting is de persoonlijke fabel het gevoel uniek/onkwetsbaar te zijn ('mij overkomt dat niet'), wat tot risicogedrag leidt. Optie A beschrijft het imaginaire publiek."
+   "u": "De persoonlijke fabel is het gevoel uniek/onkwetsbaar te zijn ('mij overkomt dat niet'), wat tot risicogedrag leidt. Denken dat iedereen naar je kijkt, is het imaginaire publiek."
   },
   {
    "h": "h7",
@@ -841,7 +841,7 @@ window.BES_VAK = {
     "Sensori-motorisch denken"
    ],
    "a": 2,
-   "u": "De samenvatting koppelt aan adolescentie het formeel-operationeel denken (abstract, propositioneel en hypothetisch), dat slechts door 40-60% volledig wordt bereikt."
+   "u": "Bij de adolescentie hoort het formeel-operationeel denken (abstract, propositioneel en hypothetisch), dat slechts door 40-60% volledig wordt bereikt."
   },
   {
    "h": "h7",
@@ -889,7 +889,7 @@ window.BES_VAK = {
     "Berry"
    ],
    "a": 2,
-   "u": "De samenvatting schrijft exploratie in breedte/diepte en ruminatie toe aan Luyckx. Erikson introduceerde de identiteitscrisis, Marcia de vier statussen en Berry de acculturatiestrategieën."
+   "u": "Exploratie in breedte/diepte en ruminatie horen bij Luyckx. Erikson introduceerde de identiteitscrisis, Marcia de vier statussen en Berry de acculturatiestrategieën."
   },
   {
    "h": "h7",
@@ -938,7 +938,7 @@ window.BES_VAK = {
     "Het stadium van ego-integriteit vs wanhoop"
    ],
    "a": 0,
-   "u": "De samenvatting omschrijft emerging adulthood als 'volwassen volgens wet, nog niet volgens gevoel', met een 'rolloze rol' en quarterlife crisis. Midlife crisis en ego-integriteit horen bij latere fases."
+   "u": "Emerging adulthood is 'volwassen volgens wet, nog niet volgens gevoel', met een 'rolloze rol' en quarterlife crisis. Midlife crisis en ego-integriteit horen bij latere fases."
   },
   {
    "h": "h7",
@@ -951,7 +951,7 @@ window.BES_VAK = {
     "Spermarche en menopauze; vooral laat rijpe jongens negatief"
    ],
    "a": 0,
-   "u": "De samenvatting noemt menarche (~11 j) en spermarche (~12 j) als puberteitsmarkers en stelt dat vroeg rijpen vooral bij meisjes negatief uitpakt. Menopauze en presbyopie horen bij de midden volwassenheid."
+   "u": "Menarche (~11 j) en spermarche (~12 j) zijn de puberteitsmarkers, en vroeg rijpen pakt vooral bij meisjes negatief uit. Menopauze en presbyopie horen bij de midden volwassenheid."
   },
   {
    "h": "h8",
@@ -963,7 +963,7 @@ window.BES_VAK = {
     "Generativiteit"
    ],
    "a": 1,
-   "u": "In de samenvatting staat bij Steinberg's liefde: intimiteit stijgt, passie piekt vroeg, en commitment stijgt traag. Passie is dus de component die vroeg piekt."
+   "u": "Bij Steinberg's liefde stijgt intimiteit, piekt passie vroeg en stijgt commitment traag. Passie is dus de component die vroeg piekt."
   },
   {
    "h": "h8",
@@ -1000,7 +1000,7 @@ window.BES_VAK = {
     "Onderhandeling → ontkenning → boosheid → depressie → aanvaarding"
    ],
    "a": 1,
-   "u": "De samenvatting geeft de 5 fases van Kübler-Ross in deze volgorde: ontkenning → boosheid → onderhandeling → depressie → aanvaarding."
+   "u": "De 5 fases van Kübler-Ross staan in deze volgorde: ontkenning → boosheid → onderhandeling → depressie → aanvaarding."
   },
   {
    "h": "h8",
@@ -1013,7 +1013,7 @@ window.BES_VAK = {
     "1985"
    ],
    "a": 1,
-   "u": "De samenvatting vermeldt: euthanasie legaal sinds 2002, voor zowel fysiek als psychisch lijden."
+   "u": "Euthanasie is in België legaal sinds 2002, voor zowel fysiek als psychisch lijden."
   },
   {
    "h": "h8",
@@ -1038,7 +1038,7 @@ window.BES_VAK = {
     "Tijdelijk lijden"
    ],
    "a": 0,
-   "u": "De samenvatting stelt expliciet dat euthanasie (legaal sinds 2002) geldt bij fysiek én psychisch lijden."
+   "u": "Euthanasie (legaal sinds 2002) kan bij fysiek én psychisch lijden."
   },
   {
    "h": "h8",
@@ -1050,7 +1050,7 @@ window.BES_VAK = {
     "Wear-and-tear theorie"
    ],
    "a": 1,
-   "u": "Bij succesvol ouder worden noemt de samenvatting de activity theorie en koppelt daar selectieve optimalisatie aan. Disengagement gaat juist over terugtrekken."
+   "u": "Bij succesvol ouder worden hoort selectieve optimalisatie bij de activity theorie. Disengagement gaat juist over terugtrekken."
   },
   {
    "h": "h8",
@@ -1075,7 +1075,7 @@ window.BES_VAK = {
     "Wear-and-tear theorie"
    ],
    "a": 2,
-   "u": "De samenvatting noemt bij succesvol ouder worden drie benaderingen: disengagement (terugtrekken), activity (selectieve optimalisatie) en continuiteit. Disengagement = zich geleidelijk terugtrekken uit sociale rollen en activiteiten."
+   "u": "Bij succesvol ouder worden zijn er drie benaderingen: disengagement (terugtrekken), activity (selectieve optimalisatie) en continuiteit. Disengagement = zich geleidelijk terugtrekken uit sociale rollen en activiteiten."
   },
   {
    "h": "h1",

@@ -42,7 +42,7 @@ window.BES_VAK = {
     "Ze bleef bewust een tak van de geneeskunde"
    ],
    "a": 0,
-   "u": "De tekst zegt dat de psychologie als een van de laatste wetenschappen loskomt van de filosofie. De etymologie psyche-logos betekent studie van de geest."
+   "u": "De psychologie komt als een van de laatste wetenschappen los van de filosofie. De etymologie psyche-logos betekent studie van de geest."
   },
   {
    "h": "h1",
@@ -400,7 +400,7 @@ window.BES_VAK = {
     "Volledig steunen op instrumentele rationaliteit"
    ],
    "a": 2,
-   "u": "De tekst opent met de stelling dat de ware moraal samenvalt met versmelting met de kosmische eenheid, tegenover het hyperindividualisme waarin het ego centraal staat."
+   "u": "De ware moraal valt samen met versmelting met de kosmische eenheid, tegenover het hyperindividualisme waarin het ego centraal staat."
   },
   {
    "h": "h2",
@@ -413,7 +413,7 @@ window.BES_VAK = {
     "Onverschillig"
    ],
    "a": 0,
-   "u": "De tekst noemt Nietzsche zeer pessimistisch over het zelfbewustzijn, terwijl denkers als Jonas en Heidegger juist positieve emoties aan het bewustzijn koppelen."
+   "u": "Nietzsche is zeer pessimistisch over het zelfbewustzijn, terwijl denkers als Jonas en Heidegger juist positieve emoties aan het bewustzijn koppelen."
   },
   {
    "h": "h2",
@@ -426,7 +426,7 @@ window.BES_VAK = {
     "De onvermijdelijke vooruitgang van de wetenschap volgens Comte"
    ],
    "a": 2,
-   "u": "Dit is precies de gedachte over de vergankelijkheid van het bestaan die de tekst aan Keynes koppelt: we voelen ons belangrijk, maar zijn maar een lichtflits."
+   "u": "Dit is precies de gedachte over de vergankelijkheid van het bestaan van Keynes: we voelen ons belangrijk, maar zijn maar een lichtflits."
   },
   {
    "h": "h2",
@@ -439,7 +439,7 @@ window.BES_VAK = {
     "Cognitief is transcendent, instrumenteel is direct waarneembaar"
    ],
    "a": 0,
-   "u": "De tekst omschrijft cognitieve rationaliteit als weten om te weten en instrumentele rationaliteit als weten om toe te passen."
+   "u": "Cognitieve rationaliteit is weten om te weten en instrumentele rationaliteit is weten om toe te passen."
   },
   {
    "h": "h2",
@@ -1893,7 +1893,7 @@ window.BES_VAK = {
     "Cognitieve en instrumentele rationaliteit"
    ],
    "a": 2,
-   "u": "De bron splitst het bewustzijn op in het bewustzijn van de wereld en het zelfbewustzijn. Dat laatste is het bewustzijn van onszelf: 'ik besta'."
+   "u": "Het bewustzijn valt op te splitsen in het bewustzijn van de wereld en het zelfbewustzijn. Dat laatste is het bewustzijn van onszelf: 'ik besta'."
   },
   {
    "h": "h2",

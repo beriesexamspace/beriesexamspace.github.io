@@ -54,7 +54,7 @@ window.BES_VAK = {
     "De studie van sociale groepsdynamiek en cultuurverschillen tussen mensen"
    ],
    "a": 2,
-   "u": "De tekst definieert cognitieve psychologie als de wetenschappelijke studie van mentale processen, met domeinen zoals perceptie, aandacht, geheugen, taal en redeneren."
+   "u": "Cognitieve psychologie is de wetenschappelijke studie van mentale processen, met domeinen zoals perceptie, aandacht, geheugen, taal en redeneren."
   },
   {
    "h": "h1",
@@ -67,7 +67,7 @@ window.BES_VAK = {
     "Linguïstiek"
    ],
    "a": 3,
-   "u": "De tekst noemt neurowetenschappen, linguïstiek (onderzoek naar taal), computerwetenschappen en filosofie als inspiratiebronnen."
+   "u": "De inspiratiebronnen zijn neurowetenschappen, linguïstiek (onderzoek naar taal), computerwetenschappen en filosofie."
   },
   {
    "h": "h1",
@@ -104,7 +104,7 @@ window.BES_VAK = {
     "Interviews en hersenletsel"
    ],
    "a": 0,
-   "u": "De tekst geeft aan dat afhankelijke variabelen meestal reactietijden en nauwkeurigheid zijn. Oogbewegingen, breinactivatie, vragenlijsten en verbale rapportage worden als andere, minder gebruikte maten vermeld."
+   "u": "Afhankelijke variabelen zijn meestal reactietijden en nauwkeurigheid. Oogbewegingen, breinactivatie, vragenlijsten en verbale rapportage zijn andere, minder gebruikte maten."
   },
   {
    "h": "h1",
@@ -190,7 +190,7 @@ window.BES_VAK = {
     "Zinloos materiaal blijft beter hangen dan zinvol materiaal"
    ],
    "a": 1,
-   "u": "Volgens de tekst manifesteert het vergeten zich vooral in het begin, waarna de curve afvlakt. Bij zinloos materiaal daalt de curve juist dieper en sneller."
+   "u": "Het vergeten gebeurt vooral in het begin, waarna de curve afvlakt. Bij zinloos materiaal daalt de curve juist dieper en sneller."
   },
   {
    "h": "h2",
@@ -798,7 +798,7 @@ window.BES_VAK = {
     "Veralgemening"
    ],
    "a": 2,
-   "u": "Analogie trekt een conclusie door aan te nemen dat wat voor het ene geval geldt (muizenbrein) ook voor een gelijkend geval geldt (mensenbrein). De tekst noemt dit expliciet als voorbeeld van inductie."
+   "u": "Analogie trekt een conclusie door aan te nemen dat wat voor het ene geval geldt (muizenbrein) ook voor een gelijkend geval geldt (mensenbrein). Het is een vorm van inductie."
   },
   {
    "h": "h7",
@@ -835,7 +835,7 @@ window.BES_VAK = {
     "Je schrijft gedrag van anderen te veel toe aan hun karakter en te weinig aan de situatie"
    ],
    "a": 3,
-   "u": "Bij de fundamentele attributiefout worden dispositionele (interne) factoren van anderen overschat en situationele (externe) factoren onderschat, zelfs bij duidelijk zichtbare situationele oorzaken. De eerste optie beschrijft juist de self-serving bias."
+   "u": "Bij de fundamentele attributiefout worden dispositionele (interne) factoren van anderen overschat en situationele (externe) factoren onderschat, zelfs bij duidelijk zichtbare situationele oorzaken. Je eigen succes aan jezelf toeschrijven en je falen aan de omstandigheden is juist de self-serving bias."
   },
   {
    "h": "h7",

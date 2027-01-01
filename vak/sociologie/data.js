@@ -2340,7 +2340,7 @@ window.BES_VAK = {
       "a": [
         5
       ],
-      "u": "Een socioloog zoekt de verklaring niet bij god, de natuur of losse individuele behoeften, maar bij de sociale verhoudingen waarin mensen leven. Geen van de opgesomde mogelijkheden dekt dat, dus de laatste optie is de juiste."
+      "u": "Een socioloog zoekt de verklaring niet bij god, de natuur of losse individuele behoeften, maar bij de sociale verhoudingen waarin mensen leven. Geen van de opgesomde mogelijkheden dekt dat, dus 'geen van bovenstaande' is juist."
     },
     {
       "h": "h18",

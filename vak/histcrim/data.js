@@ -916,7 +916,7 @@ window.BES_VAK = {
     "De medische wetenschap"
    ],
    "a": 3,
-   "u": "De bron stelt dat de medische wetenschap eerst criminaliteit als 'ziekte' zag. Andere disciplines, zoals biologie, frenologie, psychiatrie en sociologie, volgden later."
+   "u": "De medische wetenschap zag als eerste criminaliteit als 'ziekte'. Andere disciplines, zoals biologie, frenologie, psychiatrie en sociologie, volgden later."
   },
   {
    "h": "h7",
@@ -1471,7 +1471,7 @@ window.BES_VAK = {
     "de invoering van arbeidsstraffen en taakstraffen"
    ],
    "a": 1,
-   "u": "De tekst noemt het eeuwige debat tussen voor- en tegenstanders van hulp of straf, dus heropvoeding versus vergelding. Tijdens de twee eeuwen pendelde het strafbeleid steeds tussen deze twee polen."
+   "u": "Het eeuwige debat loopt tussen voor- en tegenstanders van hulp of straf, dus heropvoeding versus vergelding. Tijdens de twee eeuwen pendelde het strafbeleid steeds tussen deze twee polen."
   },
   {
    "h": "h10",
@@ -1484,7 +1484,7 @@ window.BES_VAK = {
     "van straf voor het algemeen belang naar louter particuliere vergelding"
    ],
    "a": 2,
-   "u": "De tekst noemt de verschuiving van de wreedaardige straf op het lichaam naar de straf van vrijheidsberoving. Die laatste werd gezien als behandeling, in lijn met het beeld van de zieke crimineel."
+   "u": "De wreedaardige straf op het lichaam maakte plaats voor de straf van vrijheidsberoving. Die laatste werd gezien als behandeling, in lijn met het beeld van de zieke crimineel."
   },
   {
    "h": "h10",
@@ -1521,7 +1521,7 @@ window.BES_VAK = {
     "Eén: enkel bij het verhaal van de historicus"
    ],
    "a": 1,
-   "u": "De bron onderscheidt drie interpretatieproblemen. Het eerste zit bij de registratie door een waarnemer, het tweede bij het lezen van de bron door de historicus en het derde bij het ordenen van de feiten in een verhaal."
+   "u": "Er zijn drie interpretatieproblemen. Het eerste zit bij de registratie door een waarnemer, het tweede bij het lezen van de bron door de historicus en het derde bij het ordenen van de feiten in een verhaal."
   },
   {
    "h": "h10",
@@ -1534,7 +1534,7 @@ window.BES_VAK = {
     "De Franse Revolutie van 1789"
    ],
    "a": 2,
-   "u": "De bron stelt dat de opkomst van het publieke strafrecht in Europa start met het Karolingische Rijk (8ste-10de eeuw). Dit was een eerste hiërarchisch staatsverband met een publiek strafrecht voor vrije mensen."
+   "u": "De opkomst van het publieke strafrecht in Europa start met het Karolingische Rijk (8ste-10de eeuw). Dit was een eerste hiërarchisch staatsverband met een publiek strafrecht voor vrije mensen."
   },
   {
    "h": "h10",

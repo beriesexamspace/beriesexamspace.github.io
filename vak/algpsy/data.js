@@ -62,7 +62,7 @@ window.BES_VAK = {
     "Een verzameling volkswijsheden over hoe de mens denkt"
    ],
    "a": 0,
-   "u": "De bron omschrijft psychologie als de wetenschap van het gedrag en de mentale processen: het meetbare externe gedrag wordt gebruikt om interne processen te begrijpen."
+   "u": "Psychologie is de wetenschap van het gedrag en de mentale processen: het meetbare externe gedrag wordt gebruikt om interne processen te begrijpen."
   },
   {
    "h": "h1",
@@ -124,7 +124,7 @@ window.BES_VAK = {
     "Positivisme versus dualisme"
    ],
    "a": 0,
-   "u": "De bron koppelt rationalisme (nativisme, aanleg, nature) aan empirisme (tabula rasa, ervaring en opvoeding, nurture) als de filosofische kern van het nature-nurture-debat."
+   "u": "Rationalisme (nativisme, aanleg, nature) tegenover empirisme (tabula rasa, ervaring en opvoeding, nurture) is de filosofische kern van het nature-nurture-debat."
   },
   {
    "h": "h1",
@@ -366,7 +366,7 @@ window.BES_VAK = {
     "Nee, er zijn helemaal geen fysiologische verschillen tussen emoties"
    ],
    "a": 1,
-   "u": "Volgens de tekst zijn er wel verschillen in fysiologische respons tussen emoties, maar ze zijn niet specifiek genoeg om er het exacte type emotie uit af te leiden."
+   "u": "Er zijn wel verschillen in fysiologische respons tussen emoties, maar ze zijn niet specifiek genoeg om er het exacte type emotie uit af te leiden."
   },
   {
    "h": "h3",
@@ -727,7 +727,7 @@ window.BES_VAK = {
     "De opslag van alle informatie in het langetermijngeheugen, waaruit je herinneringen ophaalt zodra je aandacht ergens op richt"
    ],
    "a": 0,
-   "u": "Bewustzijn is volgens de bron de subjectieve ervaring van dat waar je nu besef van hebt, zoals gedachten, herinneringen, emoties en omgevingsstimuli."
+   "u": "Bewustzijn is de subjectieve ervaring van dat waar je nu besef van hebt, zoals gedachten, herinneringen, emoties en omgevingsstimuli."
   },
   {
    "h": "h7",
@@ -789,7 +789,7 @@ window.BES_VAK = {
     "De nucleus suprachiasmaticus"
    ],
    "a": 3,
-   "u": "De nucleus suprachiasmaticus is volgens de bron verantwoordelijk voor ons biologisch ritme en werkt als onze interne klok, die zelfs zonder licht-donkersignalen doorloopt."
+   "u": "De nucleus suprachiasmaticus is verantwoordelijk voor ons biologisch ritme en werkt als onze interne klok, die zelfs zonder licht-donkersignalen doorloopt."
   },
   {
    "h": "h7",
@@ -826,7 +826,7 @@ window.BES_VAK = {
     "We onthouden eerst weinig en gaan pas na weken echt vergeten"
    ],
    "a": 1,
-   "u": "Volgens de bron vergeten we snel in de eerste dagen na het leren en daarna veel trager, terwijl een deel permanent behouden blijft."
+   "u": "We vergeten snel in de eerste dagen na het leren en daarna veel trager, terwijl een deel permanent behouden blijft."
   },
   {
    "h": "h8",
@@ -838,7 +838,7 @@ window.BES_VAK = {
     "Dat aandacht geen enkele rol speelt bij het rapporteren van letters"
    ],
    "a": 2,
-   "u": "De bron stelt dat we heel veel info kort bijhouden (80-85%), maar dat die binnen minder dan 500 ms vervaagt. Daarom kon men bij gerichte rapportage nog een volledige rij weergeven."
+   "u": "We houden heel veel info kort bij (80-85%), maar die vervaagt binnen minder dan 500 ms. Daarom kon men bij gerichte rapportage nog een volledige rij weergeven."
   },
   {
    "h": "h8",
@@ -862,7 +862,7 @@ window.BES_VAK = {
     "Primacy betreft de eerste woorden die naar het LTG gaan, recency de laatste woorden die nog vers in het KTG zitten"
    ],
    "a": 3,
-   "u": "De bron beschrijft het primacy-effect als de eerste woorden die via herhaling in het LTG komen, en het recency-effect als de laatste woorden die nog het verst in het KTG zitten."
+   "u": "Bij het primacy-effect komen de eerste woorden via herhaling in het LTG. Bij het recency-effect zitten de laatste woorden nog het verst in het KTG."
   },
   {
    "h": "h8",
@@ -898,7 +898,7 @@ window.BES_VAK = {
     "Of het woord uit vier letters bestond"
    ],
    "a": 2,
-   "u": "De betekenisvraag (is het een dier?) zorgt voor diepere verwerking en werd volgens de bron het best onthouden: hoe dieper je verwerkt, hoe beter je geheugen."
+   "u": "De betekenisvraag (is het een dier?) zorgt voor diepere verwerking en werd het best onthouden: hoe dieper je verwerkt, hoe beter je geheugen."
   },
   {
    "h": "h8",

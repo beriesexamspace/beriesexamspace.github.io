@@ -47,7 +47,7 @@ window.BES_VAK = {
     "Omdat selectie alleen bij dieren en niet bij mensen optreedt"
    ],
    "a": 1,
-   "u": "De tekst benadrukt dat selectie niet per se de sterkste of slimste betreft; 'natuurlijke selectie' is beter, want het gaat om eigenschappen die in een bepaalde context samenhangen met groter reproductief succes."
+   "u": "Selectie betreft niet per se de sterkste of slimste. 'Natuurlijke selectie' is een betere term, want het gaat om eigenschappen die in een bepaalde context samenhangen met groter reproductief succes."
   },
   {
    "h": "h1",
@@ -85,7 +85,7 @@ window.BES_VAK = {
     "Omdat het aantoont dat omgeving geen enkele rol speelt"
    ],
    "a": 1,
-   "u": "De tekst noemt dat de leer van de overerfbaarheid van gedrag een racistische mantel kan hebben, met een sterke negatieve ondertoon via onder andere eugenetica."
+   "u": "De leer van de overerfbaarheid van gedrag kan een racistische mantel hebben, met een sterke negatieve ondertoon via onder andere eugenetica."
   },
   {
    "h": "h1",
@@ -1184,7 +1184,7 @@ window.BES_VAK = {
     "Om een duidelijk EEG-signaal te krijgen, is het noodzakelijk dat EPSP's gesynchroniseerd optreden in parallel gelegen piramidale neuronen."
    ],
    "a": 3,
-   "u": "EEG is zeer gevoelig voor bewegingsartefacten (stelling A is fout). EEG heeft een SLECHTE spatiale resolutie, MEG heeft een betere (stelling B is fout). EEG meet EPSP's, géén actiepotentialen (stelling C is fout)."
+   "u": "EPSP's zijn zo klein dat je ze pas duidelijk meet als veel parallel gelegen piramidale neuronen ze tegelijk hebben. EEG is juist zeer gevoelig voor bewegingsartefacten, heeft een slechtere spatiale resolutie dan MEG en meet EPSP's, geen actiepotentialen."
   },
   {
    "h": "h4",
@@ -1256,7 +1256,7 @@ window.BES_VAK = {
     "Functionele MRI-scans gebruiken uitsluitend de neurologische conventie."
    ],
    "a": 1,
-   "u": "Bij radiologische conventie (zoals bij CT/MRI) kijk je vanaf de voeten: jouw links is de rechts van de patiënt. Bij de neurologische conventie (stelling A) is de linker hemisfeer gewoon links op de foto."
+   "u": "Bij radiologische conventie (zoals bij CT/MRI) kijk je vanaf de voeten: jouw links is de rechts van de patiënt. Bij de neurologische conventie staat de linker hemisfeer gewoon links op de foto."
   },
   {
    "h": "h3",
@@ -1508,7 +1508,7 @@ window.BES_VAK = {
     "Een actiepotentiaal in een ongemyeliniseerd axon verplaatst zich via saltatorische conductie."
    ],
    "a": 3,
-   "u": "Saltatorische (springende) conductie gebeurt uitsluitend in gemyeliniseerde axonen. Bij ongemyeliniseerde axonen schuift het signaal traag en continu op. Stellingen A, B en C zijn correcte beschrijvingen van de actiepotentiaal."
+   "u": "Saltatorische (springende) conductie gebeurt uitsluitend in gemyeliniseerde axonen. Bij ongemyeliniseerde axonen schuift het signaal traag en continu op. De andere drie stellingen beschrijven de actiepotentiaal correct."
   },
   {
    "h": "h4",
@@ -1592,7 +1592,7 @@ window.BES_VAK = {
     "Een hoge hartslagvariabiliteit (HRV) is een indicatie van een overactief sympathisch zenuwstelsel en chronische stress."
    ],
    "a": 2,
-   "u": "C is juist. A is fout Parasympathisch vernauwt de pupil, sympathisch verwijdt). B is fout Sympathisch is thoracaal/lumbaal, parasympathisch is craniosacraal). D is fout HOGE hartslagvariabiliteit wijst op een gezonde, rustige en flexibele parasympathische toestand)."
+   "u": "Het enterisch zenuwstelsel werkt grotendeels onafhankelijk van het brein. De andere stellingen zijn fout: het parasympathisch stelsel vernauwt de pupil (sympathisch verwijdt), het sympathisch stelsel ontspringt thoracaal/lumbaal (parasympathisch is craniosacraal), en een hoge hartslagvariabiliteit wijst op een gezonde, rustige en flexibele parasympathische toestand."
   },
   {
    "h": "h4",
@@ -1652,7 +1652,7 @@ window.BES_VAK = {
     "Ze laat grote moleculen zoals neurotransmitters moeiteloos passeren via diffusie."
    ],
    "a": 2,
-   "u": "Het braakcentrum (area postrema) moet de giftige stoffen in het bloed kunnen \" proeven \" om te beslissen of je moet overgeven, daarom is de barrière hier zwakker. De rest is fout: de cellen sluiten naadloos op elkaar aan zonder kiertjes (B is fout)."
+   "u": "Het braakcentrum (area postrema) moet de giftige stoffen in het bloed kunnen \"proeven\" om te beslissen of je moet overgeven. Daarom is de barrière hier zwakker. Elders sluiten de cellen naadloos op elkaar aan, zonder kiertjes."
   },
   {
    "h": "h2",

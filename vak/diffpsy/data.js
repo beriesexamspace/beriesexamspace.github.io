@@ -781,7 +781,7 @@ window.BES_VAK = {
     "Arousal, valentie, motivatie en herinnering"
    ],
    "a": 0,
-   "u": "De tekst definieert een emotie via vier componenten: een specifieke subjectieve ervaring (gevoel/affect), lichamelijke veranderingen (meestal in het zenuwstelsel), een invloed op denken/cognitie en specifieke actietendensen waarbij de kans op bepaald gedrag stijgt."
+   "u": "Een emotie heeft vier componenten: een specifieke subjectieve ervaring (gevoel/affect), lichamelijke veranderingen (meestal in het zenuwstelsel), een invloed op denken/cognitie en specifieke actietendensen waarbij de kans op bepaald gedrag stijgt."
   },
   {
    "h": "h7",

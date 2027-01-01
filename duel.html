@@ -338,7 +338,7 @@
         if (!bekend || !/^[a-z0-9]+(-[a-z0-9]+)*$/.test(vak)) return;
         vakGeladen = vak;
         const script = document.createElement('script');
-        script.src = 'vak/' + vak + '/data.js?v=94';
+        script.src = 'vak/' + vak + '/data.js?v=95';
         script.async = true;
         // De wachtkamer toont Aanpassen pas als de vragen er zijn.
         script.onload = () => document.dispatchEvent(new CustomEvent('bes:vak-geladen', { detail: { vak } }));
