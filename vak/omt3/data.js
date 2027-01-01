@@ -177,7 +177,7 @@ window.BES_VAK = {
     "Hypotheses statistisch verifiëren"
    ],
    "a": 2,
-   "u": "Volgens de bron dient het kwalitatief interview om theorie te genereren en inzicht te krijgen, terwijl kwantitatieve methodes aan verificatie doen."
+   "u": "Het kwalitatief interview dient om theorie te genereren en inzicht te krijgen, terwijl kwantitatieve methodes aan verificatie doen."
   },
   {
    "h": "h2",
@@ -189,7 +189,7 @@ window.BES_VAK = {
     "Een kwantitatieve survey met het oog op generaliseerbaarheid"
    ],
    "a": 2,
-   "u": "De bron gebruikt net dit voorbeeld: bij een 'hoe ervaren'-vraag past een kwalitatief interview dat diepere betekenissen zoekt, zonder nadruk op generaliseerbaarheid."
+   "u": "Bij een 'hoe ervaren'-vraag past een kwalitatief interview dat diepere betekenissen zoekt, zonder nadruk op generaliseerbaarheid."
   },
   {
    "h": "h2",
@@ -201,7 +201,7 @@ window.BES_VAK = {
     "Het bereiken van een statistisch significant aantal"
    ],
    "a": 2,
-   "u": "De bron omschrijft saturatie als het moment waarop je niets nieuws meer hoort, wat mede bepaalt hoeveel mensen je uiteindelijk interviewt."
+   "u": "Saturatie is het moment waarop je niets nieuws meer hoort. Dat bepaalt mede hoeveel mensen je uiteindelijk interviewt."
   },
   {
    "h": "h2",
@@ -213,7 +213,7 @@ window.BES_VAK = {
     "Op voorhand geschreven, gesloten vragen met beperkte antwoordmogelijkheden"
    ],
    "a": 3,
-   "u": "Gestructureerde interviews werken volgens de bron met op voorhand geschreven, gesloten vragen en beperkte antwoordmogelijkheden, en leunen aan bij de kwantitatieve benadering."
+   "u": "Gestructureerde interviews werken met op voorhand geschreven, gesloten vragen en beperkte antwoordmogelijkheden, en leunen aan bij de kwantitatieve benadering."
   },
   {
    "h": "h2",
@@ -237,7 +237,7 @@ window.BES_VAK = {
     "Gebrek aan kennis over de organisatie"
    ],
    "a": 2,
-   "u": "Volgens de bron heeft een insider veel kennis en vertrouwen, maar loopt hij het gevaar van een persoonlijke focus waardoor de interpretatie bedreigd wordt."
+   "u": "Een insider heeft veel kennis en vertrouwen, maar loopt het gevaar van een persoonlijke focus waardoor de interpretatie bedreigd wordt."
   },
   {
    "h": "h2",
@@ -249,7 +249,7 @@ window.BES_VAK = {
     "Omdat inlezen bij kwalitatief onderzoek verboden is"
    ],
    "a": 2,
-   "u": "De bron stelt dat je bij emerging topics beter niet te veel inleest, zodat je vragen niet sturend geformuleerd worden en de theorie kan opborrelen uit de data."
+   "u": "Bij emerging topics lees je je beter niet te veel in, zodat je vragen niet sturend geformuleerd worden en de theorie kan opborrelen uit de data."
   },
   {
    "h": "h2",
@@ -262,7 +262,7 @@ window.BES_VAK = {
     "Als een exhaustief scenario met vaste volgorde"
    ],
    "a": 0,
-   "u": "De leidraad is volgens de bron een niet-exhaustieve, aanpasbare lijst met topics met een niet-stringente volgorde, bedoeld als leidraad en niet als scenario, met de geïnterviewde centraal."
+   "u": "De leidraad is een niet-exhaustieve, aanpasbare lijst met topics met een niet-stringente volgorde, bedoeld als leidraad en niet als scenario, met de geïnterviewde centraal."
   },
   {
    "h": "h2",
@@ -274,7 +274,7 @@ window.BES_VAK = {
     "Het tempo wordt volledig door de interviewer bepaald"
    ],
    "a": 1,
-   "u": "De bron benadrukt dat de geïnterviewde veel meer aan het woord is dan de interviewer, die actief luistert, weinig praat, stiltes toelaat en niet onderbreekt."
+   "u": "De geïnterviewde is veel meer aan het woord dan de interviewer, die actief luistert, weinig praat, stiltes toelaat en niet onderbreekt."
   },
   {
    "h": "h2",
@@ -286,7 +286,7 @@ window.BES_VAK = {
     "Een interview is een conversatie met een doel, met een veel actievere interactiecomponent"
    ],
    "a": 3,
-   "u": "De bron stelt dat een interview geen gewone dagdagelijkse conversatie is maar een conversatie met een doel, waarbij de interactiecomponent veel actiever en groter is en je data van alle deelnemers verzamelt."
+   "u": "Een interview is geen gewone dagdagelijkse conversatie maar een conversatie met een doel, waarbij de interactiecomponent veel actiever en groter is en je data van alle deelnemers verzamelt."
   },
   {
    "h": "h2",
@@ -298,7 +298,7 @@ window.BES_VAK = {
     "Om de duur van het interview op voorhand te kunnen voorspellen"
    ],
    "a": 1,
-   "u": "Volgens de bron helpt opnemen de interviewer om de aandacht bij het gesprek te houden en bevordert het de transcriptie, waardoor het bijna essentieel is bij kwalitatieve interviews."
+   "u": "Opnemen helpt de interviewer om de aandacht bij het gesprek te houden en bevordert de transcriptie, waardoor het bijna essentieel is bij kwalitatieve interviews."
   },
   {
    "h": "h2",
@@ -310,7 +310,7 @@ window.BES_VAK = {
     "Er wordt gewerkt met multiple-choice en quota sampling"
    ],
    "a": 2,
-   "u": "De bron beschrijft het ongestructureerde interview, bijvoorbeeld bij daklozen, waarbij de persoon zelf het gespreksonderwerp bepaalt en je geen zicht hebt op waar je begint of uitkomt."
+   "u": "Bij een ongestructureerd interview, bijvoorbeeld bij daklozen, bepaalt de persoon zelf het gespreksonderwerp en heb je geen zicht op waar je begint of uitkomt."
   },
   {
    "h": "h3",
@@ -382,7 +382,7 @@ window.BES_VAK = {
     "Dat er voldoende respondenten aselect gesampled zijn uit de populatie"
    ],
    "a": 0,
-   "u": "Data saturatie houdt in dat verdere observaties niets meer bijdragen. De bron merkt op dat je sneller saturatie bereikt naarmate je gerichter kijkt."
+   "u": "Data saturatie houdt in dat verdere observaties niets meer bijdragen. Je bereikt sneller saturatie naarmate je gerichter kijkt."
   },
   {
    "h": "h3",
@@ -662,7 +662,7 @@ window.BES_VAK = {
     "Beide richten zich uitsluitend op non-verbale geluiden"
    ],
    "a": 0,
-   "u": "In de tekst wordt grounded theory omschreven als labelen en content analyse als beschrijven, bijvoorbeeld het beschrijven van woorden of thema's in krantenartikelen."
+   "u": "Grounded theory labelt en content analyse beschrijft, bijvoorbeeld woorden of thema's in krantenartikelen."
   },
   {
    "h": "h5",

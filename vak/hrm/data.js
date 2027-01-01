@@ -356,7 +356,7 @@ window.BES_VAK = {
     "Dat ze allesbehalve wetenschappelijk zijn en er weinig of geen bewijs voor de veronderstelde structuren bestaat"
    ],
    "a": 3,
-   "u": "Volgens de tekst zijn deze modellen allesbehalve wetenschappelijk: de meeste mensen zijn gemiddeld en zowel introvert als extravert, en er is weinig bewijs dat behoeften georganiseerd zijn volgens de hiërarchie die Maslow voorstelt. Zulke instrumenten mogen niet gebruikt worden om aan te nemen of te promoten."
+   "u": "Deze modellen zijn allesbehalve wetenschappelijk: de meeste mensen zijn gemiddeld en zowel introvert als extravert, en er is weinig bewijs dat behoeften georganiseerd zijn volgens de hiërarchie die Maslow voorstelt. Zulke instrumenten mogen niet gebruikt worden om aan te nemen of te promoten."
   },
   {
    "h": "h3",
@@ -573,7 +573,7 @@ window.BES_VAK = {
     "HR metrics gebruiken enkel externe databases, terwijl HR analytics enkel interne databases gebruiken"
    ],
    "a": 1,
-   "u": "Volgens de bron gaan HR metrics automatisch en beschrijven ze de situatie, terwijl HR analytics de uitkomsten willen voorspellen en het effect van een interventie willen zien."
+   "u": "HR metrics gaan automatisch en beschrijven de situatie, terwijl HR analytics de uitkomsten willen voorspellen en het effect van een interventie willen zien."
   },
   {
    "h": "h5",
@@ -585,7 +585,7 @@ window.BES_VAK = {
     "Omdat andere bedrijven hun cijfers nooit delen"
    ],
    "a": 1,
-   "u": "De bron benadrukt dat benchmarking vaak moeilijk is omdat je organisatie uniek is, waardoor een vergelijking met andere bedrijven niet zomaar opgaat."
+   "u": "Benchmarking is vaak moeilijk omdat je organisatie uniek is, waardoor een vergelijking met andere bedrijven niet zomaar opgaat."
   },
   {
    "h": "h5",
@@ -645,7 +645,7 @@ window.BES_VAK = {
     "Abilities horen bij de job, skills horen bij de context"
    ],
    "a": 1,
-   "u": "In de bron worden abilities omschreven als natuurlijk gegeven, terwijl skills geleerde gedragingen zijn."
+   "u": "Abilities zijn een natuurlijk gegeven, terwijl skills geleerde gedragingen zijn."
   },
   {
    "h": "h5",
@@ -837,7 +837,7 @@ window.BES_VAK = {
     "Task performance, contextual performance en counterproductive performance"
    ],
    "a": 3,
-   "u": "De bron onderscheidt task performance (in-role, volgens jobbeschrijving), contextual performance (organisationeel burgerschap) en counterproductive performance (bv. stelen of te laat komen)."
+   "u": "Er zijn drie soorten: task performance (in-role, volgens jobbeschrijving), contextual performance (organisationeel burgerschap) en counterproductive performance (bv. stelen of te laat komen)."
   },
   {
    "h": "h7",

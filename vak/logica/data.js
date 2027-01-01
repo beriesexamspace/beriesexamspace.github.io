@@ -42,7 +42,7 @@ window.BES_VAK = {
     "Alle bestaande theorieen definitief bewijzen zonder enige onzekerheid"
    ],
    "a": 1,
-   "u": "Volgens de tekst is het doel van de wetenschap greep krijgen en houden op de werkelijkheid, met theorieen als hulpmiddel."
+   "u": "Het doel van de wetenschap is greep krijgen en houden op de werkelijkheid, met theorieen als hulpmiddel."
   },
   {
    "h": "h1",
@@ -55,7 +55,7 @@ window.BES_VAK = {
     "Een religieuze functie"
    ],
    "a": 1,
-   "u": "De tekst zegt dat we willen verklaren maar ook willen overleven in diezelfde wereld, wat wijst op een voorspellende functie."
+   "u": "We willen verklaren maar ook overleven in diezelfde wereld. Dat wijst op een voorspellende functie."
   },
   {
    "h": "h1",
@@ -194,7 +194,7 @@ window.BES_VAK = {
     "Ze worden met logische middelen samengesteld uit al verifieerbare zinnen"
    ],
    "a": 0,
-   "u": "Type (3) is niet zelf verifieerbaar, maar heet confirmeerbaar omdat je er met logische middelen wel verifieerbare uitspraken uit kunt afleiden. De laatste optie beschrijft eerder type (2)."
+   "u": "Type (3) is niet zelf verifieerbaar, maar heet confirmeerbaar omdat je er met logische middelen wel verifieerbare uitspraken uit kunt afleiden. Uitspraken die met logische middelen zijn samengesteld uit verifieerbare zinnen, horen eerder bij type (2)."
   },
   {
    "h": "h2",
@@ -218,7 +218,7 @@ window.BES_VAK = {
     "Ze is geen wetenschappelijke uitspraak"
    ],
    "a": 3,
-   "u": "De tekst stelt dat een H waaruit geen enkel verifieerbaar feit E te deduceren valt, geen wetenschappelijke uitspraak is."
+   "u": "Een H waaruit geen enkel verifieerbaar feit E te deduceren valt, is geen wetenschappelijke uitspraak."
   },
   {
    "h": "h2",
@@ -291,7 +291,7 @@ window.BES_VAK = {
     "Een kleur die smaragden pas na observatie krijgen"
    ],
    "a": 2,
-   "u": "Volgens de afspraak in de tekst is een object grauw als het groen is vóór 1 januari 2050 en blauw daarna."
+   "u": "Volgens de afspraak is een object grauw als het groen is vóór 1 januari 2050 en blauw daarna."
   },
   {
    "h": "h2",
@@ -536,7 +536,7 @@ window.BES_VAK = {
     "Kuhns paradigma's en Poppers verificatieprincipe"
    ],
    "a": 0,
-   "u": "Volgens de tekst is Lakatos' aanpak een synthese van Poppers normatieve rationalisme en Kuhns descriptieve irrationalisme over de wetenschappelijke ontwikkeling."
+   "u": "Lakatos' aanpak is een synthese van Poppers normatieve rationalisme en Kuhns descriptieve irrationalisme over de wetenschappelijke ontwikkeling."
   },
   {
    "h": "h5",
@@ -548,7 +548,7 @@ window.BES_VAK = {
     "Wetenschappelijke revoluties voorstellen als plotse, irrationele omwentelingen"
    ],
    "a": 1,
-   "u": "Lakatos interpreteert of reconstrueert de werkelijke gebeurtenissen consequent als rationele of logische stappen. Volgens de tekst gaat dat juist in tegen Kuhns theorie."
+   "u": "Lakatos interpreteert of reconstrueert de werkelijke gebeurtenissen consequent als rationele of logische stappen. Dat gaat juist in tegen Kuhns theorie."
   },
   {
    "h": "h5",
@@ -572,7 +572,7 @@ window.BES_VAK = {
     "De onderzoeksgemeenschap die het programma draagt en die met haar gezag bepaalt welke hypothesen als onaantastbaar gelden"
    ],
    "a": 1,
-   "u": "De harde kern is volgens de tekst de interne structuur aan overtuigingen die wetenschappers niet, of enkel in uitzonderlijke omstandigheden, wensen op te geven."
+   "u": "De harde kern is de interne structuur aan overtuigingen die wetenschappers niet, of enkel in uitzonderlijke omstandigheden, wensen op te geven."
   },
   {
    "h": "h5",
@@ -633,7 +633,7 @@ window.BES_VAK = {
     "Het is nodig om normale van andersoortige wetenschap te onderscheiden"
    ],
    "a": 0,
-   "u": "Volgens de tekst is een te makkelijke veroordeling zonder kennis van zaken even onaanvaardbaar als de praktijken zelf. Ze illustreert wetenschappelijke arrogantie die steunt op autoriteit in plaats van op argument."
+   "u": "Een te makkelijke veroordeling zonder kennis van zaken is even onaanvaardbaar als de praktijken zelf. Ze illustreert wetenschappelijke arrogantie die steunt op autoriteit in plaats van op argument."
   },
   {
    "h": "h5",

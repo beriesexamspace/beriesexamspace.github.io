@@ -75,7 +75,7 @@ window.BES_VAK = {
     "Op de biologische rijping van het kind"
    ],
    "a": 0,
-   "u": "De bron stelt dat pedagogiek zich met haar activiteiten richt op concrete opvoedings- en onderwijsprocessen, waarbij nog geen onderscheid gemaakt is tussen wetenschappelijke en niet-academische aandacht."
+   "u": "Pedagogiek richt zich met haar activiteiten op concrete opvoedings- en onderwijsprocessen, waarbij nog geen onderscheid gemaakt is tussen wetenschappelijke en niet-academische aandacht."
   },
   {
    "h": "h1",
@@ -101,7 +101,7 @@ window.BES_VAK = {
     "De leerpsychologie"
    ],
    "a": 2,
-   "u": "De bron koppelt inzichten over de cognitieve ontwikkeling van kinderen en jongeren aan de ontwikkelingspsychologie, een van de disciplines waaruit de pedagogiek put."
+   "u": "Inzichten over de cognitieve ontwikkeling van kinderen en jongeren komen uit de ontwikkelingspsychologie, een van de disciplines waaruit de pedagogiek put."
   },
   {
    "h": "h1",
@@ -127,7 +127,7 @@ window.BES_VAK = {
     "Meten, verhelderen en optimaliseren"
    ],
    "a": 2,
-   "u": "De bron onderscheidt de (ped)agogische werkelijkheid (praktijk), de (ped)agogische theorieen (objecttheoretisch niveau) en de wetenschapstheorie (metatheoretisch niveau)."
+   "u": "De drie niveaus zijn de (ped)agogische werkelijkheid (praktijk), de (ped)agogische theorieen (objecttheoretisch niveau) en de wetenschapstheorie (metatheoretisch niveau)."
   },
   {
    "h": "h1",
@@ -140,7 +140,7 @@ window.BES_VAK = {
     "Verklaringen ontstaan los van de analyse van de werkelijkheid"
    ],
    "a": 1,
-   "u": "De bron benadrukt dat er nooit, voor geen enkel verschijnsel, op pedagogisch niveau maar een verklaring is; theorieen zijn per definitie meervoudig en groeien uit de analyse van de werkelijkheid."
+   "u": "Er is nooit, voor geen enkel verschijnsel, op pedagogisch niveau maar een verklaring; theorieen zijn per definitie meervoudig en groeien uit de analyse van de werkelijkheid."
   },
   {
    "h": "h1",
@@ -189,7 +189,7 @@ window.BES_VAK = {
     "Georganiseerde en geprofessionaliseerde socialisatie"
    ],
    "a": 3,
-   "u": "De bron omschrijft onderwijs als georganiseerde en geprofessionaliseerde socialisatie: het systematisch inlijven van nieuwkomers in groepsverband, uitgevoerd door professionals."
+   "u": "Onderwijs is georganiseerde en geprofessionaliseerde socialisatie: het systematisch inlijven van nieuwkomers in groepsverband, uitgevoerd door professionals."
   },
   {
    "h": "h2",
@@ -385,7 +385,7 @@ window.BES_VAK = {
     "Omdat docenten hun eigen visie hierover niet mogen overdragen"
    ],
    "a": 2,
-   "u": "De tekst geeft aan dat je 'lief zijn met elkaar' moeilijk kunt testen, je kunt er geen meerkeuze-examen over maken, wat de moeilijkheid van het toetsen van waarden illustreert."
+   "u": "'Lief zijn met elkaar' kun je moeilijk testen: je kunt er geen meerkeuze-examen over maken. Dat illustreert hoe moeilijk het is om waarden te toetsen."
   },
   {
    "h": "h3",
@@ -397,7 +397,7 @@ window.BES_VAK = {
     "Dat scholen een vast en door de overheid opgelegd waardenpakket moeten overdragen aan alle leerlingen"
    ],
    "a": 0,
-   "u": "Volgens de tekst verwijst 'waardevormend onderwijs' naar het gegeven dat de rol van het onderwijs in het meegeven van normen en waarden aanzienlijk is toegenomen."
+   "u": "'Waardevormend onderwijs' verwijst naar het gegeven dat de rol van het onderwijs in het meegeven van normen en waarden aanzienlijk is toegenomen."
   },
   {
    "h": "h3",
@@ -410,7 +410,7 @@ window.BES_VAK = {
     "De 12de eeuw"
    ],
    "a": 1,
-   "u": "De tekst plaatst het technisch-instrumenteel denken, met weinig plaats voor waarden en meer nadruk op taal en rekenen, in de jaren '80."
+   "u": "Het technisch-instrumenteel denken, met weinig plaats voor waarden en meer nadruk op taal en rekenen, hoort bij de jaren '80."
   },
   {
    "h": "h3",
@@ -436,7 +436,7 @@ window.BES_VAK = {
     "Maximumdoelstellingen die de overheid oplegt en die elke leerling van 12 en 18 jaar volledig moet halen"
    ],
    "a": 1,
-   "u": "De tekst omschrijft eindtermen als de door de overheid bepaalde minimumdoelstellingen die zij verwacht van de meerderheid van 12-jarigen en 18-jarigen."
+   "u": "Eindtermen zijn de door de overheid bepaalde minimumdoelstellingen die zij verwacht van de meerderheid van 12-jarigen en 18-jarigen."
   },
   {
    "h": "h3",
@@ -448,7 +448,7 @@ window.BES_VAK = {
     "Vakoverschrijdende eindtermen gelden enkel in het lager onderwijs"
    ],
    "a": 1,
-   "u": "Volgens de tekst moeten vakspecifieke eindtermen behaald worden, terwijl je bij vakoverschrijdende eindtermen enkel moet aantonen dat eraan gewerkt wordt."
+   "u": "Vakspecifieke eindtermen moeten behaald worden, terwijl je bij vakoverschrijdende eindtermen enkel moet aantonen dat eraan gewerkt wordt."
   },
   {
    "h": "h3",
@@ -473,7 +473,7 @@ window.BES_VAK = {
     "Omdat het reflexief vermogen van mensen overschat"
    ],
    "a": 0,
-   "u": "De tekst noemt waarderelativisme gevaarlijk omdat het tolerantie boven alles stelt."
+   "u": "Waarderelativisme is gevaarlijk omdat het tolerantie boven alles stelt."
   },
   {
    "h": "h3",
@@ -499,7 +499,7 @@ window.BES_VAK = {
     "Het volledig verdwijnen van eindtermen uit het secundair onderwijs"
    ],
    "a": 1,
-   "u": "De tekst noemt bij de knelpunten onder meer onvoldoende vaardigheden van leraren, docenten weten zich vaak geen raad met kritische situaties in de klas, wat aandacht vraagt in de lerarenopleiding."
+   "u": "Leraren hebben vaak onvoldoende vaardigheden en weten zich geen raad met kritische situaties in de klas. Dat vraagt aandacht in de lerarenopleiding."
   },
   {
    "h": "h4",
@@ -524,7 +524,7 @@ window.BES_VAK = {
     "Men laat kinderen te vroeg beginnen met studeren"
    ],
    "a": 0,
-   "u": "De tekst stelt dat men de toekomst tegemoet probeert te komen door precies te herhalen wat men in het verleden deed, waardoor veel kinderen vervreemden."
+   "u": "Men probeert de toekomst tegemoet te komen door precies te herhalen wat men in het verleden deed, waardoor veel kinderen vervreemden."
   },
   {
    "h": "h4",
@@ -548,7 +548,7 @@ window.BES_VAK = {
     "Talige en cijfermatige leerlingen"
    ],
    "a": 1,
-   "u": "De tekst beschrijft dat het onderwijs mensen opdeelt in academisch slim en non-academisch slim, gebaseerd op een specifieke kijk op intelligentie."
+   "u": "Het onderwijs deelt mensen op in academisch slim en non-academisch slim, gebaseerd op een specifieke kijk op intelligentie."
   },
   {
    "h": "h4",
@@ -584,7 +584,7 @@ window.BES_VAK = {
     "Kinderen worden per interesse en niet per leeftijd ingedeeld"
    ],
    "a": 1,
-   "u": "Als fabrieksvoorbeeld noemt de tekst de bel die meermaals rinkelt, afzonderlijke faciliteiten en specialisatie in aparte vakken zoals wetenschap en wiskunde."
+   "u": "Typisch voor het fabrieksmodel zijn de bel die meermaals rinkelt, afzonderlijke faciliteiten en specialisatie in aparte vakken zoals wetenschap en wiskunde."
   },
   {
    "h": "h4",
@@ -658,7 +658,7 @@ window.BES_VAK = {
     "Het bevorderen van samenwerking tussen leerlingen"
    ],
    "a": 0,
-   "u": "Volgens de bron vertrekt het behaviorisme vanuit concrete gedragsdoelen: er ligt vooraf een doel vast dat men via een leertraject wil bereiken."
+   "u": "Het behaviorisme vertrekt vanuit concrete gedragsdoelen: er ligt vooraf een doel vast dat men via een leertraject wil bereiken."
   },
   {
    "h": "h5",
@@ -671,7 +671,7 @@ window.BES_VAK = {
     "Als een onderdeel van mastery learning"
    ],
    "a": 2,
-   "u": "De bron noemt eindtermen het beste voorbeeld van een zeer actueel restant van het behaviorisme."
+   "u": "Eindtermen zijn het beste voorbeeld van een zeer actueel restant van het behaviorisme."
   },
   {
    "h": "h5",
@@ -745,7 +745,7 @@ window.BES_VAK = {
     "Opportunity to learn"
    ],
    "a": 2,
-   "u": "Perseverance staat voor de tijd die een lerende wíl besteden aan een leerproces en wordt in de bron gekoppeld aan de motivatie van de lerende."
+   "u": "Perseverance staat voor de tijd die een lerende wíl besteden aan een leerproces en hangt samen met de motivatie van de lerende."
   },
   {
    "h": "h5",
@@ -896,7 +896,7 @@ window.BES_VAK = {
     "Het verband tussen levenslang leren en metacognitie geldt enkel voor mensen met een diploma hoger onderwijs"
    ],
    "a": 2,
-   "u": "Volgens de tekst kennen mensen met een hoge participatiegraad (levenslang leren na een opleiding) een zeer hoge graad van metacognitie."
+   "u": "Mensen met een hoge participatiegraad (levenslang leren na een opleiding) kennen een zeer hoge graad van metacognitie."
   },
   {
    "h": "h6",
@@ -994,7 +994,7 @@ window.BES_VAK = {
     "Leren is het verbinden van gespecialiseerde knooppunten"
    ],
    "a": 1,
-   "u": "In de samenvatting wordt cognitivisme omschreven als een proces waarbij informatie wordt verkregen en opgeslagen, tegenover gedrag (reageren op stimuli), constructivisme en connectivisme."
+   "u": "Cognitivisme is een proces waarbij informatie wordt verkregen en opgeslagen, tegenover gedrag (reageren op stimuli), constructivisme en connectivisme."
   },
   {
    "h": "h8",

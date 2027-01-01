@@ -614,7 +614,7 @@ window.BES_VAK = {
     "Kwantitatieve kennis"
    ],
    "a": 2,
-   "u": "Vloeiende intelligentie verwijst volgens de bron naar het redeneervermogen om nieuwe problemen aan te pakken in nieuwe situaties, terwijl gekristalliseerde kennis juist cultureel gebonden is."
+   "u": "Vloeiende intelligentie verwijst naar het redeneervermogen om nieuwe problemen aan te pakken in nieuwe situaties, terwijl gekristalliseerde kennis juist cultureel gebonden is."
   },
   {
    "h": "h5",
@@ -626,7 +626,7 @@ window.BES_VAK = {
     "HB garandeert dat het latere leven zonder problemen verloopt"
    ],
    "a": 2,
-   "u": "De bron stelt dat HB niet enkel samenvalt met IQ en geen garantie op succes in het latere leven biedt. Een longitudinaal onderzoek van 25 jaar ontkrachtte de mythe dat alles vanzelf goed gaat voor HB."
+   "u": "HB valt niet enkel samen met IQ en biedt geen garantie op succes in het latere leven. Een longitudinaal onderzoek van 25 jaar ontkrachtte de mythe dat alles vanzelf goed gaat voor HB."
   },
   {
    "h": "h5",
@@ -687,7 +687,7 @@ window.BES_VAK = {
     "Omdat de vragenlijsten voor leerstoornissen hoogbegaafdheid automatisch uitsluiten zodra de schoolresultaten zwak zijn"
    ],
    "a": 0,
-   "u": "Volgens de bron maskeren een leerstoornis en HB elkaar, waardoor kinderen vaak geen adequate begeleiding krijgen. Dit brengt niet-cognitieve gevolgen mee zoals laag zelfvertrouwen en een slechte relatie met school."
+   "u": "Een leerstoornis en HB maskeren elkaar, waardoor kinderen vaak geen adequate begeleiding krijgen. Dit brengt niet-cognitieve gevolgen mee zoals laag zelfvertrouwen en een slechte relatie met school."
   },
   {
    "h": "h5",
@@ -700,7 +700,7 @@ window.BES_VAK = {
     "Omdat vragenlijsten enkel de vloeiende intelligentie meten"
    ],
    "a": 2,
-   "u": "De bron stelt dat vragenlijsten beperkt onderscheidend vermogen hebben door gedeelde kenmerken van HB en ADHD, zoals beperkte aandacht, suboptimale werkstrategieën en het vermijden van taken die inspanning vragen."
+   "u": "Vragenlijsten hebben een beperkt onderscheidend vermogen door gedeelde kenmerken van HB en ADHD, zoals beperkte aandacht, suboptimale werkstrategieën en het vermijden van taken die inspanning vragen."
   },
   {
    "h": "h5",
@@ -724,7 +724,7 @@ window.BES_VAK = {
     "Hoogbegaafdheid komt bij minder dan 0,1% van de bevolking voor"
    ],
    "a": 2,
-   "u": "De bron vermeldt een prevalentie van ongeveer 1 leerling per klas en circa 2,5% van de Vlamingen, en merkt op dat HB bij jongeren vaak niet erkend of onderzocht wordt."
+   "u": "De prevalentie is ongeveer 1 leerling per klas en circa 2,5% van de Vlamingen. HB wordt bij jongeren vaak niet erkend of onderzocht."
   },
   {
    "h": "h5",
@@ -736,7 +736,7 @@ window.BES_VAK = {
     "In de veerkrachtbenadering beschermt HB en kan men veerkrachtig met stressoren omgaan, terwijl HB in de risicobenadering juist valkuilen vormt"
    ],
    "a": 3,
-   "u": "Volgens de bron ziet de veerkrachtbenadering HB als beschermend, waarbij men veerkrachtig met stressoren kan omgaan, terwijl de risicobenadering HB als bron van valkuilen ziet met meer kans op sociaal-emotionele moeilijkheden en kwetsbaarheid."
+   "u": "De veerkrachtbenadering ziet HB als beschermend, waarbij men veerkrachtig met stressoren kan omgaan, terwijl de risicobenadering HB als bron van valkuilen ziet met meer kans op sociaal-emotionele moeilijkheden en kwetsbaarheid."
   },
   {
    "h": "h6",
@@ -934,7 +934,7 @@ window.BES_VAK = {
     "Separatie"
    ],
    "a": 3,
-   "u": "Separatie of scheiding houdt in dat men speciale instellingen en aparte instituten voorziet, en dit wordt in de tekst benoemd als de meest voorkomende oplossing."
+   "u": "Separatie of scheiding houdt in dat men speciale instellingen en aparte instituten voorziet. Dit is de meest voorkomende oplossing."
   },
   {
    "h": "h7",
@@ -1006,7 +1006,7 @@ window.BES_VAK = {
     "De grootte van de klasgroep"
    ],
    "a": 1,
-   "u": "Volgens de tekst is de ICT-infrastructuur een hoge voorspeller van schoolsucces, waardoor scholen ook moeten inzetten op online alternatieven om alle leerlingen te betrekken."
+   "u": "De ICT-infrastructuur is een hoge voorspeller van schoolsucces, waardoor scholen ook moeten inzetten op online alternatieven om alle leerlingen te betrekken."
   },
   {
    "h": "h8",

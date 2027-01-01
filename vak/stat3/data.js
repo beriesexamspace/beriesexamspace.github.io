@@ -658,7 +658,7 @@ window.BES_VAK = {
     "De data zijn niet normaal verdeeld, wat het gevonden verband onbetrouwbaar maakt"
    ],
    "a": 2,
-   "u": "Een significante, hoge positieve rs betekent dat er voldoende bewijs is voor een sterk positief verband tussen de twee ordinale variabelen. In de bron werd dit in APA-stijl zo geformuleerd."
+   "u": "Een significante, hoge positieve rs betekent dat er voldoende bewijs is voor een sterk positief verband tussen de twee ordinale variabelen."
   },
   {
    "h": "h6",

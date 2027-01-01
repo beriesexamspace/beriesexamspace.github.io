@@ -274,7 +274,7 @@ window.BES_VAK = {
     "Betrouwbaarheid is nodig voor validiteit, maar op zich niet genoeg"
    ],
    "a": 3,
-   "u": "De tekst stelt dat betrouwbaarheid een noodzakelijke, maar geen voldoende voorwaarde is voor validiteit. Een test moet dus eerst consistent meten voordat hij geldig kan zijn."
+   "u": "Betrouwbaarheid is een noodzakelijke, maar geen voldoende voorwaarde voor validiteit. Een test moet dus eerst consistent meten voordat hij geldig kan zijn."
   },
   {
    "h": "h3",
@@ -311,7 +311,7 @@ window.BES_VAK = {
     "Bij het voorspellen van toekomstig gedrag"
    ],
    "a": 1,
-   "u": "Volgens de tekst wordt interbeoordelaarsbetrouwbaarheid vooral gebruikt bij observatie of kwalitatief onderzoek, waar de scores van beide observatoren met elkaar zouden moeten correleren."
+   "u": "Interbeoordelaarsbetrouwbaarheid wordt vooral gebruikt bij observatie of kwalitatief onderzoek, waar de scores van beide observatoren met elkaar zouden moeten correleren."
   },
   {
    "h": "h3",
@@ -362,7 +362,7 @@ window.BES_VAK = {
     "0,30"
    ],
    "a": 1,
-   "u": "De tekst noemt 0,70 als de typische cut-offwaarde voor Cronbach's Alfa."
+   "u": "De typische cut-offwaarde voor Cronbach's Alfa is 0,70."
   },
   {
    "h": "h3",
@@ -400,7 +400,7 @@ window.BES_VAK = {
     "Ze werken beide alleen met nominale variabelen"
    ],
    "a": 0,
-   "u": "De tekst noemt face validity en content validity de twee subjectieve manieren om constructvaliditeit te beoordelen, tegenover de empirische manieren zoals criterium-, convergente en discriminante validiteit."
+   "u": "Face validity en content validity zijn de twee subjectieve manieren om constructvaliditeit te beoordelen, tegenover de empirische manieren zoals criterium-, convergente en discriminante validiteit."
   },
   {
    "h": "h3",
@@ -740,7 +740,7 @@ window.BES_VAK = {
     "Testeffect: gebruik bij de nameting een andere versie van de test"
    ],
    "a": 1,
-   "u": "Systematische uitval verstoort de testresultaten. De tekst raadt aan de data te schrappen van deelnemers die wel de pretest, maar niet de posttest deden."
+   "u": "Systematische uitval verstoort de testresultaten. Daarom schrap je de data van deelnemers die wel de pretest, maar niet de posttest deden."
   },
   {
    "h": "h6",
@@ -790,7 +790,7 @@ window.BES_VAK = {
     "Een suikerpil als placebo geven aan de controlegroep"
    ],
    "a": 3,
-   "u": "Tegen instrumentation noemt de tekst de pretest verwijderen, aantonen dat beide methoden equivalent zijn, en counterbalancing van de volgorde. Een placebo hoort bij het placebo-effect, niet bij instrumentation."
+   "u": "Tegen instrumentation helpen de pretest verwijderen, aantonen dat beide methoden equivalent zijn, en counterbalancing van de volgorde. Een placebo hoort bij het placebo-effect, niet bij instrumentation."
   },
   {
    "h": "h7",

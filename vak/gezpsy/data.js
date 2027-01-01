@@ -169,7 +169,7 @@ window.BES_VAK = {
     "Primaire preventie elimineert oorzaken, secundaire spoort ziekte vroegtijdig op en behandelt, tertiaire voorkomt verdere invalidering"
    ],
    "a": 3,
-   "u": "Volgens de bron elimineert primaire preventie de oorzaken, spoort secundaire preventie ziekte vroegtijdig op en behandelt ze, en voorkomt tertiaire preventie verdere invalidering."
+   "u": "Primaire preventie elimineert de oorzaken, secundaire preventie spoort ziekte vroegtijdig op en behandelt ze, en tertiaire preventie voorkomt verdere invalidering."
   },
   {
    "h": "h2",
@@ -193,7 +193,7 @@ window.BES_VAK = {
     "Middelen zo verdelen dat rekening wordt gehouden met verschillen in behoefte en toegang"
    ],
    "a": 3,
-   "u": "De bron benadrukt dat men niet naar equality maar naar equity moet streven, omdat de toegang tot zorg ongelijk is voor onder meer armere mensen en mensen met een migratieachtergrond."
+   "u": "Men moet niet naar equality maar naar equity streven, omdat de toegang tot zorg ongelijk is voor onder meer armere mensen en mensen met een migratieachtergrond."
   },
   {
    "h": "h2",
@@ -217,7 +217,7 @@ window.BES_VAK = {
     "Mensen verplichten tot gezond gedrag via wetgeving"
    ],
    "a": 2,
-   "u": "Nudging is volgens de bron een techniek om mensen een duwtje in de juiste richting te geven, waarbij men vooral inwerkt op de context of omgeving."
+   "u": "Nudging is een techniek om mensen een duwtje in de juiste richting te geven, waarbij men vooral inwerkt op de context of omgeving."
   },
   {
    "h": "h2",
@@ -229,7 +229,7 @@ window.BES_VAK = {
     "75% reflectief/automatisch en 25% bewust"
    ],
    "a": 2,
-   "u": "De bron stelt dat ongeveer 95% van het gedrag reflectief of automatisch verloopt en slechts 5% bewust, waarbij bewuste controle veel inspanning vraagt van de prefrontale cortex."
+   "u": "Ongeveer 95% van het gedrag verloopt reflectief of automatisch en slechts 5% bewust, waarbij bewuste controle veel inspanning vraagt van de prefrontale cortex."
   },
   {
    "h": "h2",
@@ -241,7 +241,7 @@ window.BES_VAK = {
     "Vrijwillige motivatie geldt alleen voor kinderen, MOETivatie alleen voor volwassenen"
    ],
    "a": 1,
-   "u": "Volgens de bron is gedrag bij vrijwillige motivatie plezierig, zinvol en passend bij eigen waarden en identiteit, terwijl MOETivatie betekent dat men gemotiveerd is omdat het toch moet."
+   "u": "Bij vrijwillige motivatie is gedrag plezierig, zinvol en passend bij eigen waarden en identiteit, terwijl MOETivatie betekent dat men gemotiveerd is omdat het toch moet."
   },
   {
    "h": "h2",
@@ -265,7 +265,7 @@ window.BES_VAK = {
     "Een hoge aanwezigheid van psychische symptomen gecombineerd met veel welbevinden"
    ],
    "a": 2,
-   "u": "Optimale geestelijke gezondheid is volgens de bron de wisselwerking tussen minimale aanwezigheid van symptomen of psychopathologie en de aanwezigheid van een hoog mentaal welbevinden."
+   "u": "Optimale geestelijke gezondheid is de wisselwerking tussen minimale aanwezigheid van symptomen of psychopathologie en de aanwezigheid van een hoog mentaal welbevinden."
   },
   {
    "h": "h2",

@@ -758,7 +758,7 @@ window.BES_VAK = {
     "Zelfbewust, zelfsturend, sociaal, empathisch, ondernemend en conventioneel"
    ],
    "a": 1,
-   "u": "Holland gebruikt het RIASEC-model: realistisch, onderzoekend, artistiek, sociaal, ondernemend en conventioneel. De eerste optie lijkt op de Big Five, maar dat is een ander model."
+   "u": "Holland gebruikt het RIASEC-model: realistisch, onderzoekend, artistiek, sociaal, ondernemend en conventioneel. Openheid, consciëntieusheid, extraversie, altruïsme en neuroticisme horen bij de Big Five, maar dat is een ander model."
   },
   {
    "h": "h2",

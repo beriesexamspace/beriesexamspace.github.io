@@ -438,7 +438,7 @@ window.BES_VAK = {
     "Werkgerelateerde aanpassingsstoornissen"
    ],
    "a": 1,
-   "u": "De tekst stelt dat de meeste winst in de eerste acht sessies wordt geboekt, met als uitzondering trauma en persoonlijkheidsstoornissen, waar het proces trager verloopt."
+   "u": "De meeste winst wordt in de eerste acht sessies geboekt, met als uitzondering trauma en persoonlijkheidsstoornissen, waar het proces trager verloopt."
   },
   {
    "h": "h4",
@@ -582,7 +582,7 @@ window.BES_VAK = {
     "Een volledig ingevuld therapiecontract"
    ],
    "a": 1,
-   "u": "De tekst stelt dat werkrelatie en vertrouwen een noodzakelijke voorwaarde zijn om te kunnen verkennen en informatie te verzamelen."
+   "u": "Werkrelatie en vertrouwen zijn een noodzakelijke voorwaarde om te kunnen verkennen en informatie te verzamelen."
   },
   {
    "h": "h4",

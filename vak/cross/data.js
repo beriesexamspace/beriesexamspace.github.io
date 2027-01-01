@@ -323,7 +323,7 @@ window.BES_VAK = {
     "Het weglaten van elk gesprek met de cliënt"
    ],
    "a": 0,
-   "u": "Fairness staat in de tekst voor de onpartijdige toepassing van een test."
+   "u": "Fairness staat voor de onpartijdige toepassing van een test."
   },
   {
    "h": "h4",
@@ -424,7 +424,7 @@ window.BES_VAK = {
     "Emergent resilience"
    ],
    "a": 1,
-   "u": "Bij een uitgesteld of gestokt rouwproces koppelt de tekst stagnatie aan over-aanpassing en mummificatie."
+   "u": "Bij een uitgesteld of gestokt rouwproces hoort stagnatie bij over-aanpassing en mummificatie."
   },
   {
    "h": "h5",
@@ -450,7 +450,7 @@ window.BES_VAK = {
     "feitelijke of dreigende dood, ernstige verwonding of seksueel geweld"
    ],
    "a": 3,
-   "u": "De tekst omschrijft een traumatische gebeurtenis als blootstelling aan feitelijke of dreigende dood, ernstige verwonding of seksueel geweld."
+   "u": "Een traumatische gebeurtenis is blootstelling aan feitelijke of dreigende dood, ernstige verwonding of seksueel geweld."
   },
   {
    "h": "h5",

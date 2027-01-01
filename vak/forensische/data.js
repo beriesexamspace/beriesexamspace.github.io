@@ -645,7 +645,7 @@ window.BES_VAK = {
     "Preventie van normoverschrijdend gedrag, diagnostiek en behandeling"
    ],
    "a": 3,
-   "u": "De forensische psycholoog is volgens het materiaal gespecialiseerd in preventie van crimineel of normoverschrijdend gedrag, forensische psychodiagnostiek en/of de behandeling van plegers of slachtoffers."
+   "u": "De forensische psycholoog is gespecialiseerd in preventie van crimineel of normoverschrijdend gedrag, forensische psychodiagnostiek en/of de behandeling van plegers of slachtoffers."
   },
   {
    "h": "h5",

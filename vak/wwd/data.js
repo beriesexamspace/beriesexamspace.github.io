@@ -227,7 +227,7 @@ window.BES_VAK = {
     "Omdat ze een principe is dat je zonder bewijs aanneemt of niet"
    ],
    "a": 2,
-   "u": "Wie zegt dat de wet vals is, veronderstelt al dat iets niet tegelijk waar en vals kan zijn, en spreekt zichzelf dus tegen: de wet is de basis van de rationaliteit. De laatste optie is Humes kritiek op het principe van voldoende reden."
+   "u": "Wie zegt dat de wet vals is, veronderstelt al dat iets niet tegelijk waar en vals kan zijn, en spreekt zichzelf dus tegen: de wet is de basis van de rationaliteit. Een principe dat je zonder bewijs aanneemt of niet, is Humes kritiek op het principe van voldoende reden."
   },
   {
    "h": "h2",
@@ -239,7 +239,7 @@ window.BES_VAK = {
     "Verandering bestaat echt, maar alleen in het verleden en in de toekomst"
    ],
    "a": 1,
-   "u": "Verandering veronderstelt dat iets van bestaan naar niet-bestaan gaat of omgekeerd, en dat is uitgesloten. Daarom ontkende Parmenides tijd en verandering; de eerste optie is het standpunt van Herakleitos."
+   "u": "Verandering veronderstelt dat iets van bestaan naar niet-bestaan gaat of omgekeerd, en dat is uitgesloten. Daarom ontkende Parmenides tijd en verandering. Dat verandering reëel is en eenheid op een hoger niveau ontstaat, is het standpunt van Herakleitos."
   },
   {
    "h": "h2",
@@ -383,7 +383,7 @@ window.BES_VAK = {
     "We komen eerst ter wereld en bepalen pas daarna zelf wat we zijn"
    ],
    "a": 3,
-   "u": "Volgens Sartres existentialisme ligt niet vooraf vast wie of wat we zijn: we bestaan eerst en bepalen dan zelf onze essentie. De eerste optie past bij de teleologie van Aristoteles, de derde bij Plato."
+   "u": "Volgens Sartres existentialisme ligt niet vooraf vast wie of wat we zijn: we bestaan eerst en bepalen dan zelf onze essentie. Een vast doel van bij het begin past bij de teleologie van Aristoteles, een ziel die de ware ideeën al kende bij Plato."
   },
   {
    "h": "h2",
@@ -1511,7 +1511,7 @@ window.BES_VAK = {
     "Een stelling pas aannemen als de zintuigen ze bevestigen"
    ],
    "a": 1,
-   "u": "Een dogma neem je aan zonder bewijs, gewoon omdat iemand zei dat het zo is. De tweede optie is een cirkelredenering, de derde een regressus ad infinitum."
+   "u": "Een dogma neem je aan zonder bewijs, gewoon omdat iemand zei dat het zo is. Een bewijs dat op de stelling zelf steunt is een cirkelredenering, en elke gedachte op een vorige laten steunen is een regressus ad infinitum."
   },
   {
    "h": "h3",

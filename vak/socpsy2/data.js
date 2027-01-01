@@ -45,7 +45,7 @@ window.BES_VAK = {
     "De hoeveelheid middelen die je gedurende je leven weet te verzamelen"
    ],
    "a": 1,
-   "u": "Fitness gaat volgens de tekst om je aantal nakomelingen uit je eigen genen, in vergelijking met anderen in je omgeving. Optie 1 beschrijft adaptatie, niet fitness."
+   "u": "Fitness gaat om je aantal nakomelingen uit je eigen genen, in vergelijking met anderen in je omgeving. Je aanpassen aan je omgeving is adaptatie, niet fitness."
   },
   {
    "h": "h1",
@@ -82,7 +82,7 @@ window.BES_VAK = {
     "Stiefkinderen hebben altijd een sterkere hechting met stiefouders"
    ],
    "a": 1,
-   "u": "De tekst noemt bij stiefouders minder zorg en meer misbruik, passend bij een kleinere genetische overlap."
+   "u": "Bij stiefouders is er minder zorg en meer misbruik, passend bij een kleinere genetische overlap."
   },
   {
    "h": "h1",
@@ -863,7 +863,7 @@ window.BES_VAK = {
     "Een reflex is diffuus en langdurig, terwijl een emotie kort en gericht is"
    ],
    "a": 2,
-   "u": "Volgens de tekst is een reflex een reactie zonder cognitie, terwijl een emotie een impuls tot handelen is waarbij cognities wel betrokken zijn."
+   "u": "Een reflex is een reactie zonder cognitie, terwijl een emotie een impuls tot handelen is waarbij cognities wel betrokken zijn."
   },
   {
    "h": "h7",

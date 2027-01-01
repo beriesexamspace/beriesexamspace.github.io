@@ -356,7 +356,7 @@ window.BES_VAK = {
     "Omdat middelen de bloed-hersenbarriere niet passeren en daardoor geen invloed hebben op de diagnose"
    ],
    "a": 0,
-   "u": "Volgens de bron geldt exclusie: als de patient geintoxiceerd is, kan dat het gedrag verklaren en kan er geen ander ziektebeeld worden vastgesteld."
+   "u": "Er geldt exclusie: als de patient geintoxiceerd is, kan dat het gedrag verklaren en kan er geen ander ziektebeeld worden vastgesteld."
   },
   {
    "h": "h3",
@@ -381,7 +381,7 @@ window.BES_VAK = {
     "Sedativa (angstremmende werking)"
    ],
    "a": 2,
-   "u": "De bron plaatst cocaine, amfetamine, nicotine en cafeine bij de psychoanaleptica, de stoffen met een stimulerende werking."
+   "u": "Cocaine, amfetamine, nicotine en cafeine horen bij de psychoanaleptica, de stoffen met een stimulerende werking."
   },
   {
    "h": "h3",
@@ -394,7 +394,7 @@ window.BES_VAK = {
     "Een voorbijgaande spraakstoornis waarbij de patient moeizaam articuleert maar helder blijft"
    ],
    "a": 1,
-   "u": "De bron beschrijft alcoholhallucinose als een heel levendige, meestal visuele hallucinatie die meestal veel angst en agitatie opwekt, zoals beestjes die over de muur kruipen."
+   "u": "Alcoholhallucinose is een heel levendige, meestal visuele hallucinatie die meestal veel angst en agitatie opwekt, zoals beestjes die over de muur kruipen."
   },
   {
    "h": "h3",
@@ -407,7 +407,7 @@ window.BES_VAK = {
     "Het gebruik is met zekerheid nog binnen de normale richtlijnen"
    ],
    "a": 1,
-   "u": "Volgens de bron duidt een bevestigend antwoord op een van de CAGE-vragen op een verhoogd risico dat verder moet worden verkend, waarna afstemming met de patient volgt."
+   "u": "Een bevestigend antwoord op een van de CAGE-vragen duidt op een verhoogd risico dat verder moet worden verkend, waarna afstemming met de patient volgt."
   },
   {
    "h": "h3",
@@ -420,7 +420,7 @@ window.BES_VAK = {
     "Als een voorbijgaande fase die vanzelf verdwijnt bij volwassenheid"
    ],
    "a": 2,
-   "u": "Vanuit neurowetenschappelijk onderzoek stelt de bron dat iemand met verslavingspathologie in essentie een hersenziekte heeft, tegenover de oudere opvatting dat het om een zwak persoon zou gaan."
+   "u": "Neurowetenschappelijk onderzoek ziet verslavingspathologie in essentie als een hersenziekte, tegenover de oudere opvatting dat het om een zwak persoon zou gaan."
   },
   {
    "h": "h3",
@@ -433,7 +433,7 @@ window.BES_VAK = {
     "Ongeveer een derde blijft abstinent, een derde blijft doordrinken en een derde sterft binnen tien jaar"
    ],
    "a": 3,
-   "u": "De bron beschrijft de prognose als een derde abstinent, een derde die blijft doordrinken en een derde die binnen tien jaar sterft."
+   "u": "Ongeveer een derde wordt abstinent, een derde blijft doordrinken en een derde sterft binnen tien jaar."
   },
   {
    "h": "h3",
@@ -446,7 +446,7 @@ window.BES_VAK = {
     "Omdat motivering enkel in de onderhoudende fase een rol speelt"
    ],
    "a": 1,
-   "u": "De bron stelt dat je niet eerst het gedrag moet proberen veranderen maar eerst moet motiveren om de patient mee te krijgen, mede omdat ziektebesef vaak nog niet aanwezig is."
+   "u": "Je moet niet eerst het gedrag proberen te veranderen, maar eerst motiveren om de patient mee te krijgen, mede omdat ziektebesef vaak nog niet aanwezig is."
   },
   {
    "h": "h4",
@@ -592,7 +592,7 @@ window.BES_VAK = {
     "Aanhoudende gedachten aan de dood"
    ],
    "a": 1,
-   "u": "Anhedonie wordt in de bron omschreven als de afwezigheid van het vermogen om plezier te beleven, en valt onder de affectieve symptomen van een depressieve episode."
+   "u": "Anhedonie is de afwezigheid van het vermogen om plezier te beleven, en valt onder de affectieve symptomen van een depressieve episode."
   },
   {
    "h": "h5",
@@ -604,7 +604,7 @@ window.BES_VAK = {
     "Minstens 5 symptomen gedurende minstens twee jaar"
    ],
    "a": 1,
-   "u": "De bron stelt dat een depressieve episode 5 of meer symptomen vereist gedurende ten minste twee weken."
+   "u": "Een depressieve episode vereist 5 of meer symptomen gedurende ten minste twee weken."
   },
   {
    "h": "h5",
@@ -902,7 +902,7 @@ window.BES_VAK = {
     "Omdat de diagnostiek bij kinderen enkel via gestandaardiseerde tests verloopt"
    ],
    "a": 1,
-   "u": "De bron stelt dat kinderen afhankelijk zijn van het gezin en dat bij hen gegevens van andere informanten sterk meewegen, waardoor er altijd een heteroanamnese is. Bij volwassenen richt men zich op de patiënt zelf, tenzij er geen ziekte-inzicht is."
+   "u": "Kinderen zijn afhankelijk van het gezin en bij hen wegen gegevens van andere informanten sterk mee, waardoor er altijd een heteroanamnese is. Bij volwassenen richt men zich op de patiënt zelf, tenzij er geen ziekte-inzicht is."
   },
   {
    "h": "h7",
@@ -915,7 +915,7 @@ window.BES_VAK = {
     "Het gedrag verdwijnt vanzelf zodra het kind ouder wordt zonder interventie"
    ],
    "a": 3,
-   "u": "De bron noemt als kenmerken onder meer: niet passend bij de leeftijd, aanwezig in meerdere situaties, nadelige invloed op functioneren, lijden bij kind of omgeving en niet te corrigeren. Spontaan verdwijnen is geen criterium."
+   "u": "De kenmerken zijn onder meer: niet passend bij de leeftijd, aanwezig in meerdere situaties, nadelige invloed op functioneren, lijden bij kind of omgeving en niet te corrigeren. Spontaan verdwijnen is geen criterium."
   },
   {
    "h": "h7",
@@ -928,7 +928,7 @@ window.BES_VAK = {
     "Agressie, bedrog en regelovertreding"
    ],
    "a": 0,
-   "u": "De bron beschrijft de triade van ADHD als aandachtstekort, hyperactiviteit (motorische of verbale onrust) en impulsiviteit."
+   "u": "De triade van ADHD bestaat uit aandachtstekort, hyperactiviteit (motorische of verbale onrust) en impulsiviteit."
   },
   {
    "h": "h7",
@@ -941,7 +941,7 @@ window.BES_VAK = {
     "De symptomen moeten minstens zes maanden na de puberteit beginnen"
    ],
    "a": 1,
-   "u": "Volgens de bron vraagt het age-of-onset-criterium dat enkele symptomen voor het twaalfde levensjaar aanwezig waren (in DSM-IV was dat nog zeven jaar)."
+   "u": "Het age-of-onset-criterium vraagt dat enkele symptomen voor het twaalfde levensjaar aanwezig waren (in DSM-IV was dat nog zeven jaar)."
   },
   {
    "h": "h7",
@@ -954,7 +954,7 @@ window.BES_VAK = {
     "Comorbiditeit speelt enkel bij volwassenen met ADHD een rol"
    ],
    "a": 2,
-   "u": "De bron stelt dat een zuivere ADHD-problematiek amper voorkomt, dat ongeveer 3/4de comorbide is en dat de comorbide problemen vaak de behandeling sturen."
+   "u": "Een zuivere ADHD-problematiek komt amper voor: ongeveer 3/4de is comorbide, en de comorbide problemen sturen vaak de behandeling."
   },
   {
    "h": "h7",
@@ -980,7 +980,7 @@ window.BES_VAK = {
     "Extreme male brain-theorie"
    ],
    "a": 0,
-   "u": "De bron omschrijft zwakke centrale coherentie als het vastlopen van de informatieverwerking op het niveau van detailperceptie, waardoor een globaal beeld moeilijker tot stand komt."
+   "u": "Zwakke centrale coherentie is het vastlopen van de informatieverwerking op het niveau van detailperceptie, waardoor een globaal beeld moeilijker tot stand komt."
   },
   {
    "h": "h7",
@@ -993,7 +993,7 @@ window.BES_VAK = {
     "CD kent naast gedrag ook emotionele criteria, ODD enkel gedragscriteria"
    ],
    "a": 1,
-   "u": "Volgens de bron heeft de oppositioneel-opstandige stoornis items op zowel gedrags- als emotioneel niveau, terwijl de normoverschrijdende gedragsstoornis enkel criteria op gedragsniveau bevat."
+   "u": "De oppositioneel-opstandige stoornis heeft items op zowel gedrags- als emotioneel niveau, terwijl de normoverschrijdende gedragsstoornis enkel criteria op gedragsniveau bevat."
   },
   {
    "h": "h7",
@@ -1005,7 +1005,7 @@ window.BES_VAK = {
     "Twee erfelijkheidsprofielen: een groep waarbij de gedragsproblemen volledig genetisch bepaald zijn, en een groep waarbij ze uitsluitend door opvoedingsfouten van de ouders ontstaan"
    ],
    "a": 0,
-   "u": "De bron beschrijft Moffitts taxonomie als twee cohortes: life-course persistent (start in de kinderleeftijd, persistent, samenspel intrinsieke en psychosociale problemen) en adolescent limited (start in de adolescentie, tijdelijk, maturity gap en peers)."
+   "u": "Moffitts taxonomie kent twee cohortes: life-course persistent (start in de kinderleeftijd, persistent, samenspel intrinsieke en psychosociale problemen) en adolescent limited (start in de adolescentie, tijdelijk, maturity gap en peers)."
   },
   {
    "h": "h7",
@@ -1017,7 +1017,7 @@ window.BES_VAK = {
     "Aandachtstekort, hyperactiviteit en impulsiviteit gedurende minstens zes maanden"
    ],
    "a": 1,
-   "u": "De bron noemt drie voorwaarden: een ernstige psychiatrische stoornis, een acute gevaarsituatie met oorzakelijk verband met die stoornis, en dat gedwongen opname de enige mogelijkheid is om de patiënt te beveiligen en te behandelen."
+   "u": "Er zijn drie voorwaarden: een ernstige psychiatrische stoornis, een acute gevaarsituatie met oorzakelijk verband met die stoornis, en dat gedwongen opname de enige mogelijkheid is om de patiënt te beveiligen en te behandelen."
   },
   {
    "h": "h8",
@@ -1054,7 +1054,7 @@ window.BES_VAK = {
     "Een kortdurende volledige verlamming bij het inslapen of ontwaken, waarbij de persoon niet kan bewegen of spreken"
    ],
    "a": 1,
-   "u": "De bron omschrijft kataplexie als korte episodes van plotseling bilateraal tonusverlies van de spieren, meestal gepaard aan intense emotie. Het is een kernkenmerk van narcolepsie."
+   "u": "Kataplexie zijn korte episodes van plotseling bilateraal tonusverlies van de spieren, meestal gepaard aan intense emotie. Het is een kernkenmerk van narcolepsie."
   },
   {
    "h": "h8",
@@ -1067,7 +1067,7 @@ window.BES_VAK = {
     "Pavor nocturnus, behandeld met stressreductie"
    ],
    "a": 2,
-   "u": "De bron noemt het obstructief slaapapneusyndroom (OSAS) als meest voorkomende vorm, met veelvuldige ademstops. Behandeling gebeurt met een CPAP-toestel of chirurgie bij anatomische afwijkingen."
+   "u": "Het obstructief slaapapneusyndroom (OSAS) is de meest voorkomende vorm, met veelvuldige ademstops. Behandeling gebeurt met een CPAP-toestel of chirurgie bij anatomische afwijkingen."
   },
   {
    "h": "h8",
@@ -1092,7 +1092,7 @@ window.BES_VAK = {
     "Bij dwang ontbreekt elke spanning vooraf, bij drang ontbreekt elk plezier achteraf"
    ],
    "a": 0,
-   "u": "Volgens de bron is dwang egodistoon, vreemd en angstig beleefd met intrinsieke motivatie tot behandeling, terwijl drang deel is van de identiteit, spanning geeft vooraf en lust achteraf, met vaak externe motivatie via justitie."
+   "u": "Dwang is egodistoon, vreemd en angstig beleefd met intrinsieke motivatie tot behandeling, terwijl drang deel is van de identiteit, spanning geeft vooraf en lust achteraf, met vaak externe motivatie via justitie."
   },
   {
    "h": "h8",
@@ -1105,7 +1105,7 @@ window.BES_VAK = {
     "Chemische castratie met anti-androgenen"
    ],
    "a": 1,
-   "u": "De bron koppelt vroegtijdige zaadlozing aan behandeling met SSRI's of clomipramine, terwijl opwindings- en orgasmestoornissen eerder met een erectiepil worden aangepakt. Biologisch behandelen gebeurt pas na de start van psychotherapie."
+   "u": "Vroegtijdige zaadlozing wordt behandeld met SSRI's of clomipramine, terwijl opwindings- en orgasmestoornissen eerder met een erectiepil worden aangepakt. Biologisch behandelen gebeurt pas na de start van psychotherapie."
   },
   {
    "h": "h8",
@@ -1118,7 +1118,7 @@ window.BES_VAK = {
     "Dyspareunie betreft een tekort aan lubricatie, vaginisme een tekort aan verlangen"
    ],
    "a": 1,
-   "u": "De bron plaatst bij dyspareunie de fysische component op de voorgrond (recidiverende genitale pijn bij geslachtsgemeenschap), terwijl vaginisme draait om een onwillekeurige spasme van het buitenste derde van de vagina met grote psychische component."
+   "u": "Bij dyspareunie staat de fysische component op de voorgrond (recidiverende genitale pijn bij geslachtsgemeenschap), terwijl vaginisme draait om een onwillekeurige spasme van het buitenste derde van de vagina met grote psychische component."
   },
   {
    "h": "h9",
@@ -1130,7 +1130,7 @@ window.BES_VAK = {
     "Een aangeboren afwijking van het karakter die volledig genetisch vastligt en zich onafhankelijk van de omgeving ontwikkelt"
    ],
    "a": 1,
-   "u": "Volgens de bron gaat het om een duurzaam, star patroon van innerlijke ervaringen en gedragingen dat binnen de cultuur van de betrokkene afwijkt van de verwachtingen. Middelen of somatische aandoeningen zijn juist uitsluitingscriteria."
+   "u": "Het gaat om een duurzaam, star patroon van innerlijke ervaringen en gedragingen dat binnen de cultuur van de betrokkene afwijkt van de verwachtingen. Middelen of somatische aandoeningen zijn juist uitsluitingscriteria."
   },
   {
    "h": "h9",
@@ -1181,7 +1181,7 @@ window.BES_VAK = {
     "Medicamenteuze behandeling met SSRI's"
    ],
    "a": 1,
-   "u": "De bron koppelt dialectische gedragstherapie aan impulsief-destructief gedrag, gericht op het aanleren van constructieve vaardigheden en een zinvol bestaan."
+   "u": "Dialectische gedragstherapie past bij impulsief-destructief gedrag en is gericht op het aanleren van constructieve vaardigheden en een zinvol bestaan."
   },
   {
    "h": "h9",
