@@ -1,4 +1,4 @@
-// Eenmalig venster: vraagt studenten Psychologie (VUB) om de brief aan de opleiding te tekenen.
+// Eenmalig venster: vraagt studenten van de VUB om de brief aan de opleidingen te tekenen.
 // Niet voor nieuwe accounts (die krijgen al de kennismaking) en nooit een tweede keer. Zelf bekijken: hub.html?petitie=1
 (() => {
   const SLEUTEL = 'bes_petitie_gezien';
@@ -19,8 +19,8 @@
         </div>
       </div>
       <div class="petitie-tekst">
-        <h2 id="petitie-kop">Teken je mee voor de juiste leerstof?</h2>
-        <p>We vragen de opleiding Psychologie of onze hoofdstukken nog kloppen, en of we met hun leerstof oefenvragen mogen maken. Hoe meer studenten tekenen, hoe sterker de vraag.</p>
+        <h2 id="petitie-kop">Teken je mee voor elk vak van de VUB?</h2>
+        <p>We willen dat elk vak van de VUB op de site komt. Daarvoor vragen we docenten om hun leerstof te delen. Hoe meer studenten tekenen, hoe sterker de vraag.</p>
         <div class="petitie-knoppen">
           <a class="knop" href="steunbrief.html">Lees de brief →</a>
           <button class="knop-secundair" type="button">Niet nu</button>
@@ -37,13 +37,16 @@
 
   document.addEventListener('DOMContentLoaded', async () => {
     if (proef) { window.setTimeout(toon, 700); return; }
-    if (lees(SLEUTEL) || lees('bes_steunbrief') || !['1ba', '2ba', '3ba'].includes(lees('bes_jaar'))) return;
+    if (lees(SLEUTEL) || lees('bes_steunbrief')) return;
     const auth = window.BES?.auth;
     try {
       await auth?.gereed;
       const gebruiker = await auth?.gebruiker?.();
       const gemaakt = Date.parse(gebruiker?.created_at || '');
       if (!Number.isFinite(gemaakt) || Date.now() - gemaakt < DRIE_DAGEN) return;
+      // Alleen voor de VUB: de richting van het account, of anders het jaar dat op dit toestel gekozen is.
+      const richting = await auth.richting().catch(() => null);
+      if (richting ? !richting.startsWith('vub-') : !/^([123]ba|crim[123])$/.test(lees('bes_jaar') || '')) return;
       // Op een ander toestel al getekend: dan niet meer vragen. Lukt het ophalen niet, dan vragen we het een andere keer.
       const { data, error } = await auth.client.rpc('brief_stand');
       if (error || !data) return;
