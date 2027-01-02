@@ -57,15 +57,16 @@ window.BES_VAK = {
   },
   {
    "h": "h1",
-   "q": "Welk type verzorgingsstaat wordt gekenmerkt door universele, wettelijk verankerde voorzieningen die individuele burgers beschermen en gebaseerd zijn op de menselijke waardigheid?",
+   "q": "In een land heeft elke burger bij wet recht op een breed pakket voorzieningen, omdat men vindt dat ieder mens een waardig bestaan verdient. Welk model van verzorgingsstaat herken je?",
    "o": [
-    "Residuele of liberale verzorgingsstaat",
-    "Sociaal democratische verzorgingsstaat",
-    "Rudimentaire verzorgingsstaat",
-    "Institutionele verzorgingsstaat"
+    "Het liberale, residuele model",
+    "Het conservatief-corporatistische model",
+    "Het rudimentaire model",
+    "Het sociaaldemocratische model"
    ],
-   "a": 1,
-   "u": "De sociaal democratische verzorgingsstaat kent een scala van universele, wettelijk verankerde voorzieningen die individuele burgers beschermen en steunen op de aanname van de menselijke waardigheid."
+   "a": 3,
+   "u": "Universele, wettelijk vastgelegde rechten vanuit menselijke waardigheid typeren het sociaaldemocratische model. In het residuele model komt de overheid pas tussen als markt en gezin tekortschieten.",
+   "sleutel": "93d152a2"
   },
   {
    "h": "h1",
@@ -261,15 +262,16 @@ window.BES_VAK = {
   },
   {
    "h": "h3",
-   "q": "Welk begrip beschrijft een situatie waarin de ontwikkeling van een minderjarige bedreigd is doordat zijn fysieke, psychische of seksuele integriteit is aangetast of zijn ontplooiingskansen in het gedrang komen?",
+   "q": "Een leerkracht merkt dat de veiligheid en de ontplooiing van een leerling ernstig in het gedrang komen door de situatie thuis. Met welke term duidt de jeugdhulp dit aan?",
    "o": [
-    "Maatschappelijke Noodzaak (MaNo)",
-    "Rechtstreeks Toegankelijke Jeugdhulp (RTJ)",
-    "Verontrustende situatie (VOS)",
-    "Verdeelde intersectorale ondeelbaarheid"
+    "Verontrustende situatie, afgekort VOS",
+    "Een maatschappelijke noodzaak (MaNo)",
+    "Het rechtstreeks toegankelijke aanbod (RTJ)",
+    "Een als misdrijf omschreven feit (MOF)"
    ],
-   "a": 2,
-   "u": "Een verontrustende situatie (VOS) is een samensmelting van een misdrijf omschreven feit (MOF) en een problematische opvoedingssituatie (POS). De ontwikkeling van de minderjarige is er bedreigd."
+   "a": 0,
+   "u": "Men spreekt van een verontrustende situatie wanneer de integriteit of de ontplooiingskansen van een minderjarige bedreigd zijn. Een MOF gaat over feiten die de jongere zelf pleegde, en RTJ is een vorm van hulpaanbod.",
+   "sleutel": "51a222ef"
   },
   {
    "h": "h3",
@@ -597,15 +599,16 @@ window.BES_VAK = {
   },
   {
    "h": "h5",
-   "q": "Welke dienst helpt mensen met een beperking of gezondheidsprobleem om geschikt werk te vinden en te houden?",
+   "q": "Hanne heeft een chronische aandoening en vraagt hulp om een passende job te zoeken en die ook te kunnen behouden. Naar welke dienst verwijs je haar?",
    "o": [
-    "Kennis en Ondersteuningscentrum (KOC)",
-    "Gespecialiseerd Team Bemiddeling (GTB)",
-    "Observatie, Diagnose en Behandelunits (ODB-units)",
-    "Gespecialiseerde Opleidings-, Begeleidings- en Bemiddelingsdienst (GOB)"
+    "Een Kennis- en Ondersteuningscentrum (KOC)",
+    "Het GTB, dat gespecialiseerd is in arbeidsbemiddeling",
+    "Een unit voor observatie, diagnose en behandeling (ODB)",
+    "Een multifunctioneel centrum (MFC)"
    ],
    "a": 1,
-   "u": "Het Gespecialiseerd Team Bemiddeling (GTB) helpt mensen met een beperking of gezondheidsprobleem om geschikt werk te vinden en te houden."
+   "u": "GTB begeleidt mensen met een beperking of gezondheidsprobleem bij het vinden en houden van geschikt werk. Een MFC biedt ondersteuning aan minderjarigen en is geen arbeidsbemiddelaar.",
+   "sleutel": "9944470d"
   },
   {
    "h": "h5",
@@ -633,15 +636,16 @@ window.BES_VAK = {
   },
   {
    "h": "h5",
-   "q": "Welke dienst heeft jarenlange expertise op het vlak van opleiding en werk voor personen met een handicap?",
+   "q": "Een jongvolwassene met een handicap wil eerst een vak aanleren, met begeleiding en bemiddeling in hetzelfde traject. Welk soort organisatie is hierin al jarenlang gespecialiseerd en verzorgt ook zelf opleidingen?",
    "o": [
-    "Gespecialiseerd Team Bemiddeling en Begeleiding (GTB) van de VDAB",
-    "Gespecialiseerde Opleidings-, Begeleidings- en Bemiddelingsdienst (GOB)",
-    "Vergunde Zorgaanbieder (VZA)",
-    "Multifunctioneel Centrum (MFC)"
+    "Een multifunctioneel centrum (MFC)",
+    "Een vergunde zorgaanbieder (VZA)",
+    "Een Gespecialiseerde Opleidings-, Begeleidings- en Bemiddelingsdienst (GOB)",
+    "Een dienst ondersteuningsplan (DOP)"
    ],
-   "a": 1,
-   "u": "De Gespecialiseerde Opleidings-, Begeleidings- en Bemiddelingsdienst (GOB) heeft jarenlange expertise op het vlak van opleiding en werk voor personen met een handicap."
+   "a": 2,
+   "u": "Een GOB combineert opleiding, begeleiding en bemiddeling voor personen met een arbeidshandicap. Zorgaanbieders en multifunctionele centra bieden zorg en ondersteuning, geen beroepsopleiding.",
+   "sleutel": "87fdbeab"
   },
   {
    "h": "h6",
@@ -705,15 +709,16 @@ window.BES_VAK = {
   },
   {
    "h": "h6",
-   "q": "Welk mobiel team pakt clienten met een chronische zorgnood aan?",
+   "q": "Iemand leeft al jaren met een ernstige psychiatrische aandoening en heeft thuis langdurige, intensieve opvolging nodig. Welke mobiele werkvorm is hiervoor in de eerste plaats bedoeld?",
    "o": [
-    "Mobiel Crisisteam (MCT)",
-    "Psychiatrisch Zorgteam in Thuissituatie (PZT)",
-    "Psychiatrisch Expertise Team (PET)",
-    "Mobiel Behandelteam (MBT)"
+    "Het Mobiel Crisisteam (MCT)",
+    "Een Psychiatrisch Expertise Team (PET)",
+    "De spoedopname van een ziekenhuis",
+    "Het Mobiel Behandelteam (MBT)"
    ],
    "a": 3,
-   "u": "Het Mobiel Behandelteam (MBT) pakt clienten met een chronische zorgnood aan; het Mobiel Crisisteam (MCT) richt zich op clienten met een acute zorgnood."
+   "u": "Het Mobiel Behandelteam richt zich op cliënten met een langdurige zorgnood. Het Mobiel Crisisteam is er voor acute situaties en grijpt korter in.",
+   "sleutel": "9b441668"
   },
   {
    "h": "h6",
@@ -813,15 +818,16 @@ window.BES_VAK = {
   },
   {
    "h": "h6",
-   "q": "Welk begrip past bij deze omschrijving: een dynamische vorm van zorg waarbij zorg wordt aangeboden door meerdere hulpverleners?",
+   "q": "Een patiënt gaat van ziekenhuis naar huis, en psychiater, thuisverpleging en huisarts stemmen hun zorg over die grens heen op elkaar af. Welke term past hierbij?",
    "o": [
     "Transmurale zorg",
-    "Herstelbenadering",
+    "Herstelgerichte zorg",
     "Ambulante revalidatie",
     "Mantelzorg"
    ],
    "a": 0,
-   "u": "Transmurale zorg is een dynamische vorm van zorg waarbij zorg wordt aangeboden door meerdere hulpverleners."
+   "u": "Transmurale zorg loopt letterlijk 'over de muren' van voorzieningen heen en wordt door meerdere hulpverleners samen geboden. Mantelzorg is zorg door mensen uit de eigen omgeving.",
+   "sleutel": "f221717c"
   }
  ],
  "hacks": [

@@ -1128,639 +1128,692 @@ window.BES_VAK = {
   },
   {
    "h": "h4",
-   "q": "Hoeveel van de volgende stellingen over laesie-studies zijn JUIST? 1. Radiofrequente (RF) laesies vernietigen de cellichamen in een specifieke regio, maar sparen de axonen die door dat gebied lopen. 2. Muscimol is een GABA-agonist die zorgt voor een influx van chloorionen, waardoor een tijdelijke chemische inhibitie ontstaat. 3. Bij immuunmethodes wordt een toxisch eiwit (zoals saporine) ingebracht dat zich bindt aan alle neuronen in een specifieke hersenregio. 4. Experimentele ablatie is bij mensen uitsluitend een historische praktijk (zoals lobotomie) en wordt tegenwoordig klinisch nooit meer toegepast.",
+   "q": "Een student noteert vier beweringen over het uitschakelen van hersenweefsel. Hoeveel ervan kloppen? 1. Een excitotoxische laesie spaart de axonen van elders die enkel door het gebied heen lopen. 2. Na een inspuiting met muscimol komt de geremde regio na verloop van tijd weer normaal in werking. 3. Saporine gekoppeld aan een antilichaam doodt alleen de neuronen die het bijbehorende eiwit dragen. 4. Bij patiënten met ernstige epilepsie wordt vandaag nooit meer hersenweefsel weggenomen.",
    "o": [
-    "0",
     "1",
+    "2",
+    "3",
+    "4"
+   ],
+   "a": 2,
+   "u": "De eerste drie kloppen: excitotoxines werken op cellichamen, muscimol remt maar tijdelijk en immunotoxines treffen enkel cellen met het juiste doelwit. Resectie wordt nog altijd klinisch toegepast bij moeilijk behandelbare epilepsie.",
+   "sleutel": "d427e5a2"
+  },
+  {
+   "h": "h4",
+   "q": "Een overzichtsartikel vergelijkt manieren om hersencellen te beïnvloeden. Welke zin uit dat artikel bevat een FOUT?",
+   "o": [
+    "Optogenetica is intussen een routinebehandeling waarbij men bij veel patiënten lichtbronnen in het brein plaatst.",
+    "Glutamaat inspuiten prikkelt cellichamen en dendrieten, terwijl axonen die er enkel passeren niet reageren.",
+    "Met TMS kan men de activiteit in een oppervlakkig stukje schors zowel opdrijven als onderdrukken.",
+    "tDCS is makkelijker mee te nemen en minder duur dan TMS, maar richt zich minder scherp op één plek."
+   ],
+   "a": 0,
+   "u": "Optogenetica vereist dat cellen genetisch lichtgevoelig worden gemaakt en is daarom vooral een methode voor proefdieronderzoek, geen gangbare behandeling. De andere zinnen beschrijven glutamaatstimulatie, TMS en tDCS correct.",
+   "sleutel": "fe126318"
+  },
+  {
+   "h": "h4",
+   "q": "Een neuroloog wil bij een levende persoon met beginnende bewegingsklachten nagaan of de dopamine-aanmaak in het striatum verminderd is. Welk onderzoek vraagt die aan?",
+   "o": [
+    "Een MRI die enkel de bouw van het weefsel toont",
+    "Microdialyse met een sonde in het striatum",
+    "Een fMRI tijdens een bewegingstaak",
+    "Een PET-scan na toediening van radioactief L-DOPA"
+   ],
+   "a": 3,
+   "u": "Een radioactieve voorloper van dopamine wordt opgenomen door dopaminerge uiteinden, en PET toont waar en hoeveel. MRI en fMRI zeggen niets specifiek over een neurotransmitter en microdialyse is invasief.",
+   "sleutel": "e81f7823"
+  },
+  {
+   "h": "h4",
+   "q": "Een onderzoeksgroep bespreekt technieken om banen in het brein te volgen. Hoeveel van deze uitspraken zijn JUIST? 1. PHA-L wijst uit naar welke gebieden de neuronen op de inspuitplaats hun axonen sturen. 2. Wie Fluorogold inspuit bij eindknoppen, vindt de stof later terug in de bijbehorende cellichamen. 3. Het pseudorabiësvirus springt over synapsen en onthult zo een keten van aanvoerende neuronen. 4. Deze tracers worden ook bij gezonde vrijwilligers ingespoten, omdat men het resultaat op een scan kan aflezen.",
+   "o": [
+    "3",
+    "1",
+    "4",
+    "2"
+   ],
+   "a": 0,
+   "u": "PHA-L is een anterograde tracer, Fluorogold een retrograde en het pseudorabiësvirus een transneuronale retrograde. De laatste uitspraak is fout: men moet na afloop het weefsel versnijden en onder de microscoop bekijken, dus dit kan niet bij levende mensen.",
+   "sleutel": "a70750ba"
+  },
+  {
+   "h": "h4",
+   "q": "Vier studenten vergelijken EEG en MEG. Wie heeft gelijk?",
+   "o": [
+    "Lotte: wie beweegt tijdens de meting stoort een EEG veel minder dan een MEG.",
+    "Jonas: MEG volgt de tijd even goed als EEG, maar lokaliseert de bron minder nauwkeurig.",
+    "Amira: een bruikbaar EEG ontstaat wanneer veel evenwijdige piramidecellen tegelijk EPSP's krijgen.",
+    "Seppe: de golven op een EEG zijn vooral opgetelde actiepotentialen uit de schors."
+   ],
+   "a": 2,
+   "u": "Eén EPSP is veel te zwak om op de schedel te meten, pas gelijktijdige activiteit in evenwijdig gerichte piramidecellen telt op. MEG lokaliseert juist beter dan EEG, en EEG is erg gevoelig voor beweging.",
+   "sleutel": "2f8f34a4"
+  },
+  {
+   "h": "h4",
+   "q": "Drie van deze vier metingen registreren (onder meer) spieractiviteit. Welke meting doet dat NIET?",
+   "o": [
+    "Motorisch opgewekte potentialen (MEP) na TMS",
+    "De huidgeleidingsrespons (GSR)",
+    "Registratie boven de zygomaticus major bij een glimlach",
+    "De kinspiermeting tijdens een polysomnografie"
+   ],
+   "a": 1,
+   "u": "De huidgeleiding verandert door de activiteit van zweetklieren en weerspiegelt opwinding. De andere drie metingen steunen op elektromyografie, dus op elektrische activiteit van spieren.",
+   "sleutel": "6d7cc0f4"
+  },
+  {
+   "h": "h4",
+   "q": "Hoeveel van deze uitspraken over beeldvorming zijn JUIST? 1. Op een MRI kun je veel fijnere anatomische details onderscheiden dan op een PET-scan. 2. PET volgt snelle veranderingen in hersenactiviteit beter dan fMRI. 3. Metaal in het lichaam kan op een CT-beeld stervormige strepen veroorzaken. 4. Bij iemand met een klassieke pacemaker kan de magneet van een MRI gevaarlijk zijn.",
+   "o": [
+    "1",
+    "2",
+    "4",
+    "3"
+   ],
+   "a": 3,
+   "u": "De uitspraken 1, 3 en 4 kloppen. De tweede niet: PET bouwt zijn beeld op over een veel langere tijd dan fMRI en heeft dus de slechtste temporele resolutie van de twee.",
+   "sleutel": "c53d805b"
+  },
+  {
+   "h": "h4",
+   "q": "Tijdens een EEG-studie horen proefpersonen een reeks identieke piepjes, met af en toe een lager geluid ertussen. Welke component verwacht je bij dat afwijkende geluid, en waarom?",
+   "o": [
+    "Een N400, omdat de klank niet bij de betekenis van de reeks past.",
+    "Een P300, omdat een onverwachte prikkel de aandacht trekt.",
+    "Geen P300, omdat die alleen bij beelden voorkomt.",
+    "Een N400, omdat de regelmaat van de reeks grammaticaal wordt doorbroken."
+   ],
+   "a": 1,
+   "u": "De P300 is een positieve piek bij zeldzame, onverwachte prikkels, zowel visueel als auditief. De N400 hoort bij betekenisverwerking, bijvoorbeeld een woord dat inhoudelijk niet in de zin past.",
+   "sleutel": "fe30087f"
+  },
+  {
+   "h": "h4",
+   "q": "Welke interpretatie van een lichamelijke meting is FOUT?",
+   "o": [
+    "Sterke schommelingen in de tijd tussen hartslagen in rust wijzen op veel parasympathische invloed.",
+    "Een stijging van de huidgeleiding komt tot stand via het sympathische zenuwstelsel.",
+    "Wie spontaan andermans gezichtsuitdrukking nabootst, scoort doorgaans ook hoger op empathie als trek.",
+    "Wijder wordende pupillen bij een moeilijke taak bewijzen dat alleen het parasympathische stelsel aan het werk is."
+   ],
+   "a": 3,
+   "u": "Pupilgrootte wordt door twee takken geregeld: sympathische activiteit verwijdt en parasympathische vernauwt. Verwijding kan dus nooit louter als parasympathische reactie worden gelezen.",
+   "sleutel": "fa56e2a9"
+  },
+  {
+   "h": "h4",
+   "q": "In een labo krijgt een stagiair vier potjes met de etiketten snijden, fixeren, doorspoelen (perfusie) en kleuren. In welke volgorde moet het proefdierbrein deze bewerkingen ondergaan?",
+   "o": [
+    "Doorspoelen, fixeren, snijden, kleuren",
+    "Fixeren, doorspoelen, snijden, kleuren",
+    "Doorspoelen, kleuren, fixeren, snijden",
+    "Fixeren, snijden, doorspoelen, kleuren"
+   ],
+   "a": 0,
+   "u": "Eerst wordt het bloed uit de vaten gespoeld, daarna maakt een fixeermiddel zoals formol het weefsel stevig en houdbaar. Pas dan kan men dunne coupes snijden en die kleuren.",
+   "sleutel": "6201c052"
+  },
+  {
+   "h": "h4",
+   "q": "Op een CT-beeld in radiologische weergave zie je een letsel aan de linkerkant van de afbeelding. Wat mag je daaruit afleiden?",
+   "o": [
+    "Het letsel zit in de linker hemisfeer, want het beeld geeft de patiënt ongespiegeld weer.",
+    "Het letsel zit vooraan in het brein, want links op het beeld staat voor anterieur.",
+    "Het letsel zit in de rechter hemisfeer, want je kijkt als het ware vanaf de voeten.",
+    "Het letsel zit in de rechter hemisfeer, want je kijkt als het ware van boven op de kruin."
+   ],
+   "a": 2,
+   "u": "In de radiologische conventie bekijk je de snede vanaf het voeteinde, zodat links op het beeld overeenkomt met de rechterzijde van de patiënt. In de neurologische conventie staat links gewoon links.",
+   "sleutel": "7bb821a2"
+  },
+  {
+   "h": "h3",
+   "q": "Stel dat in een neuron in rust uitsluitend de elektrostatische druk werkt, en diffusie even niet meetelt. Wat zou er dan met natriumionen buiten het axon gebeuren?",
+   "o": [
+    "Ze blijven buiten, omdat de binnenkant positief geladen is.",
+    "Ze worden de cel in getrokken door de negatieve lading binnenin.",
+    "Ze bewegen niet, omdat lading alleen invloed heeft op chloor.",
+    "Ze worden weggeduwd door de negatieve eiwitten in de cel."
+   ],
+   "a": 1,
+   "u": "In rust is de binnenkant negatief ten opzichte van buiten, en tegengestelde ladingen trekken elkaar aan. Natrium is positief en wordt dus naar binnen getrokken.",
+   "sleutel": "ec4e9115"
+  },
+  {
+   "h": "h4",
+   "q": "Een onderzoeker twijfelt tussen stroomstootjes via een elektrode en het inspuiten van glutamaat in een hersenkern. Hoeveel van deze uitspraken gelden voor BEIDE? 1. Ze vernietigen het weefsel in het doelgebied. 2. Ze kunnen zowel remmende als prikkelende neuronen ter plaatse activeren. 3. Ze wekken activiteit op een kunstmatige manier op, die niet lijkt op het natuurlijke patroon. 4. Ze vereisen dat er een canule wordt ingeplant.",
+   "o": [
+    "1",
+    "3",
+    "4",
+    "2"
+   ],
+   "a": 3,
+   "u": "Alleen de uitspraken 2 en 3 gelden voor allebei. Stimulatie vernietigt niets, en een canule is enkel nodig om een stof toe te dienen; stroom gaat via een elektrode.",
+   "sleutel": "782db44f"
+  },
+  {
+   "h": "h4",
+   "q": "Na een verkeersongeval vermoedt men dat bij een patiënt lange axonbundels in de witte stof zijn beschadigd. Welke beeldvormingstechniek is het meest aangewezen om die banen te volgen?",
+   "o": [
+    "Diffusie-tensorbeeldvorming (DTI)",
+    "Een Nissl-kleuring van de schors",
+    "Een SPECT-scan van de doorbloeding",
+    "Autoradiografie na toediening van 2-DG"
+   ],
+   "a": 0,
+   "u": "DTI meet in welke richting water zich verplaatst, en dat verloopt vooral langs axonbundels. Nissl-kleuring en autoradiografie vragen weefsel onder de microscoop of op film en tonen geen vezelbanen bij een levende mens.",
+   "sleutel": "cca2503d"
+  },
+  {
+   "h": "h4",
+   "q": "Een deelneemster vraagt welke ongemakken of beperkingen bij een fMRI-onderzoek horen. De proefleider noemt er vier, maar vergist zich bij één. Welke?",
+   "o": [
+    "Het toestel maakt tijdens de metingen veel lawaai.",
+    "U krijgt een kleine dosis röntgenstraling binnen.",
+    "Als u uw hoofd beweegt, kan de meting onbruikbaar worden.",
+    "Heel snelle denkprocessen kunnen we in de tijd niet goed volgen."
+   ],
+   "a": 1,
+   "u": "fMRI werkt met een sterk magneetveld en radiogolven, zonder ioniserende straling. Röntgenstraling hoort bij CT.",
+   "sleutel": "64e69a9e"
+  },
+  {
+   "h": "h1",
+   "q": "Een labo wil nagaan wat een bepaald gen doet in het volwassen muizenbrein. Bij een gewone knock-out zou het antwoord misleidend kunnen zijn. Welke aanpak lost dat op, en waarom?",
+   "o": [
+    "Een knock-out in apen, omdat genen in muizen niet blijvend uitgeschakeld kunnen worden.",
+    "Een immunotoxine zoals saporine, omdat die het gen stillegt zonder cellen te beschadigen.",
+    "Een conditionele knock-out, omdat het brein dan normaal opgroeit en niet vooraf kan compenseren.",
+    "Een lichtgevoelig eiwit, omdat elke uitschakeling van een gen blootstelling aan licht vereist."
+   ],
+   "a": 2,
+   "u": "Als een gen vanaf het begin ontbreekt, kan het ontwikkelende brein het gemis opvangen via andere wegen. Door het gen pas later uit te schakelen, meet je de rol ervan zonder die compensatie.",
+   "sleutel": "bcd0ea21"
+  },
+  {
+   "h": "h3",
+   "q": "Een farmaceut zoekt een stof die de werking van een neurotransmitter op twee manieren VERSTERKT. Welk profiel voldoet?",
+   "o": [
+    "Ze stimuleert de autoreceptoren en versnelt de enzymatische afbraak.",
+    "Ze blokkeert de postsynaptische receptoren en verhindert het vullen van de vesikels.",
+    "Ze legt het aanmaakenzym stil en prikkelt tegelijk de postsynaptische receptoren.",
+    "Ze blokkeert de autoreceptoren en remt de heropname."
+   ],
+   "a": 3,
+   "u": "Zonder werkende autoreceptoren valt de rem op de afgifte weg, en door remming van de heropname blijft de stof langer in de spleet. Beide effecten zijn agonistisch.",
+   "sleutel": "bedf3142"
+  },
+  {
+   "h": "h3",
+   "q": "Twee neuronen zijn zo verbonden dat een spanningsverandering vrijwel zonder vertraging overslaat, zonder dat er vesikels aan te pas komen. Wat voor verbinding is dit?",
+   "o": [
+    "Een elektrische synaps via gap junctions",
+    "Een chemische synaps van axon op dendriet",
+    "Een chemische synaps van axon op cellichaam",
+    "Een chemische synaps van axon op axon"
+   ],
+   "a": 0,
+   "u": "Bij gap junctions vormen kanalen een directe brug tussen twee cellen, zodat ionen meteen oversteken. Synapsen die naar de contactplaats worden genoemd, zoals axo-dendritisch of axo-axonaal, werken hier met neurotransmitters.",
+   "sleutel": "9adbf74e"
+  },
+  {
+   "h": "h1",
+   "q": "Hoeveel van deze uitspraken over erfelijkheid en evolutie zijn JUIST? 1. Twee willekeurige mensen verschillen in ongeveer de helft van hun DNA. 2. Een GWAS begint bij een eigenschap en zoekt welke genvarianten daarmee samenhangen. 3. Als eeneiige tweelingen een meer gelijke omgeving hebben dan twee-eiige, kan Falconers formule de erfelijkheid te hoog schatten. 4. Zelf nakomelingen krijgen draagt bij aan iemands directe fitness.",
+   "o": [
+    "1",
+    "3",
+    "2",
+    "4"
+   ],
+   "a": 1,
+   "u": "De uitspraken 2, 3 en 4 kloppen. Mensen delen onderling het overgrote deel van hun DNA, ongeveer 99,9 procent, dus de eerste uitspraak is ver mis.",
+   "sleutel": "fe0f793c"
+  },
+  {
+   "h": "h2",
+   "q": "Een klein infarct treft enkel de mediale knievormige kern van de thalamus. Welk schorsgebied krijgt daardoor geen normale aanvoer meer?",
+   "o": [
+    "De primaire visuele cortex",
+    "De primaire somatosensorische cortex",
+    "De primaire auditieve cortex",
+    "De primaire motorische cortex"
+   ],
+   "a": 2,
+   "u": "De mediale knievormige kern is het schakelstation voor gehoor. De laterale knievormige kern bedient het zien.",
+   "sleutel": "a37a4dcc"
+  },
+  {
+   "h": "h2",
+   "q": "Een arts legt uit: met deze doorsnede verdeel je het hoofd in een bovenste en een onderste deel, en op één plakje zie je links, rechts, voor en achter. Welk snijvlak bedoelt de arts?",
+   "o": [
+    "Het horizontale vlak",
+    "Het sagittale vlak",
+    "Het coronale vlak",
+    "Het midsagittale vlak"
+   ],
+   "a": 0,
+   "u": "Een horizontale (axiale) snede loopt evenwijdig met de grond wanneer je rechtop staat. Een coronale snede scheidt voor van achter en een sagittale links van rechts.",
+   "sleutel": "bb7ebcf8"
+  },
+  {
+   "h": "h2",
+   "q": "Bij een patiënt worden de vezels doorgenomen die de twee hemisferen onderling verbinden in een grote witte boog, om epilepsie in te dijken. Om welke structuur en welk soort vezels gaat het?",
+   "o": [
+    "De fornix, met associatievezels",
+    "De gyrus cinguli, met projectievezels",
+    "De massa intermedia, met projectievezels",
+    "Het corpus callosum, met commissurale vezels"
+   ],
+   "a": 3,
+   "u": "Commissurale vezels verbinden de linker- en rechterhemisfeer, en het corpus callosum is daarvan de grootste bundel. Associatievezels blijven binnen één hemisfeer en projectievezels lopen naar lager gelegen structuren.",
+   "sleutel": "263ef5fb"
+  },
+  {
+   "h": "h2",
+   "q": "Iemand heeft letsel in het onderste deel van de hersenstam, net boven het ruggenmerg, precies waar de piramidebanen van zijde wisselen. Welke structuur is getroffen?",
+   "o": [
+    "Het tectum",
+    "De medulla oblongata",
+    "Het cerebellum",
+    "De hypothalamus"
+   ],
+   "a": 1,
+   "u": "De kruising van de piramidebanen ligt onderaan in de medulla oblongata, caudaal van de pons. Daardoor stuurt elke hemisfeer vooral de andere lichaamshelft aan.",
+   "sleutel": "29f26c7c"
+  },
+  {
+   "h": "h2",
+   "q": "Een patiënt voelt niets meer op één gezichtshelft en kan aan die kant slecht kauwen. Welke hersenzenuw is vermoedelijk beschadigd?",
+   "o": [
+    "De nervus olfactorius (I)",
+    "De nervus opticus (II)",
+    "De nervus trigeminus (V)",
+    "De nervus vagus (X)"
+   ],
+   "a": 2,
+   "u": "De trigeminus is een dikke gemengde zenuw die zijdelings uit de pons komt. Ze brengt het gevoel van het gezicht binnen en stuurt de kauwspieren aan.",
+   "sleutel": "f3d0c499"
+  },
+  {
+   "h": "h2",
+   "q": "Op een coronale snede ligt tegen de zijwand van de laterale ventrikel een kern met een dikke kop en een lange, dunner wordende uitloper. Hoe heet ze?",
+   "o": [
+    "De nucleus caudatus",
+    "De globus pallidus",
+    "De amygdala",
+    "De substantia nigra"
+   ],
+   "a": 0,
+   "u": "De nucleus caudatus volgt de kromming van de laterale ventrikel en dankt zijn naam aan de staartvorm. Samen met het putamen vormt hij het dorsale striatum.",
+   "sleutel": "cb40cb25"
+  },
+  {
+   "h": "h2",
+   "q": "Een tumor drukt op de schors aan weerszijden van de sulcus calcarinus. In welke kwab zit die, en welk zintuig komt het eerst in gevaar?",
+   "o": [
+    "Temporaalkwab, het gehoor",
+    "Occipitaalkwab, het zicht",
+    "Pariëtaalkwab, de tastzin",
+    "Frontaalkwab, de reuk"
+   ],
+   "a": 1,
+   "u": "De primaire visuele cortex ligt rond de sulcus calcarinus, achteraan in de occipitale kwab.",
+   "sleutel": "1f61b88b"
+  },
+  {
+   "h": "h2",
+   "q": "Wanneer men bij proefdieren het grijs rond het aquaduct elektrisch prikkelt, reageren ze veel minder op pijn. Welke koppeling van ligging en rol klopt voor dit periaquaductale grijs?",
+   "o": [
+    "Het ligt in het diencephalon en verdeelt zintuiglijke informatie over de schors.",
+    "Het ligt in het metencephalon en regelt vooral evenwicht en houding.",
+    "Het ligt in het tegmentum en is betrokken bij pijnonderdrukking en automatische gedragingen.",
+    "Het ligt in de medulla en is het centrum voor de hartslag."
+   ],
+   "a": 2,
+   "u": "Het PAG omringt het cerebrale aquaduct in het tegmentum van de middenhersenen. Prikkeling ervan remt pijn, en het stuurt ook reeksen van aangeboren bewegingen mee aan.",
+   "sleutel": "76a6228b"
+  },
+  {
+   "h": "h2",
+   "q": "Na een operatie waarbij aan beide kanten de structuur met de gyrus dentatus en de hoorn van Ammon werd beschadigd, treden ernstige problemen op. Welke structuur was dat?",
+   "o": [
+    "De insula",
+    "De corpora mammillaria",
+    "De thalamus",
+    "De hippocampus"
+   ],
+   "a": 3,
+   "u": "De gyrus dentatus en de velden van de cornu Ammonis zijn onderdelen van de hippocampus, die onmisbaar is om nieuwe herinneringen vast te leggen.",
+   "sleutel": "40df63b0"
+  },
+  {
+   "h": "h2",
+   "q": "Welke klier met een voor- en een achterkwab wordt via een dun steeltje rechtstreeks door de hypothalamus aangestuurd?",
+   "o": [
+    "De hypofyse",
+    "De epifyse",
+    "De schildklier",
+    "De bijnier"
+   ],
+   "a": 0,
+   "u": "De hypofyse hangt via het infundibulum onder de hypothalamus en bestaat uit de adenohypofyse vooraan en de neurohypofyse achteraan. De epifyse of pijnappelklier ligt elders en heeft die tweedeling niet.",
+   "sleutel": "deca0476"
+  },
+  {
+   "h": "h2",
+   "q": "De colliculi superiores en inferiores liggen samen in één deel van de middenhersenen, waarvan de naam 'dak' betekent. Welk deel is dat?",
+   "o": [
+    "Het tegmentum",
+    "Het tectum",
+    "De vermis",
+    "De pons"
+   ],
+   "a": 1,
+   "u": "Het tectum vormt de rugzijde van het mesencephalon en draagt de vier heuveltjes. Het tegmentum ligt eronder, meer naar de buikzijde.",
+   "sleutel": "38a7703c"
+  },
+  {
+   "h": "h1",
+   "q": "Hoeveel van deze uitspraken zijn JUIST? 1. Wanneer eeneiige tweelingen gelijker worden behandeld dan twee-eiige, kan een tweelingenstudie de rol van genen overschatten. 2. Men spreekt van pleiotropie wanneer talrijke genen samen één eigenschap bepalen. 3. Geen enkel dier heeft een zwaarder brein dan de mens. 4. Een GWAS gaat uit van waargenomen eigenschappen en zoekt daarbij passende genvarianten.",
+   "o": [
+    "1",
+    "3",
+    "2",
+    "4"
+   ],
+   "a": 2,
+   "u": "De uitspraken 1 en 4 kloppen. Pleiotropie is het omgekeerde, namelijk één gen met meerdere effecten, en onder andere olifanten en potvissen hebben een zwaarder brein dan wij.",
+   "sleutel": "471ac8e4"
+  },
+  {
+   "h": "h3",
+   "q": "Een leerlinge legt aan een klasgenoot de zenuwimpuls uit. Bij welke zin moet die haar verbeteren?",
+   "o": [
+    "Op lange termijn houdt een pomp die ATP verbruikt de ionenverschillen in stand.",
+    "De stijgende fase komt doordat natrium door spanningsgevoelige kanalen naar binnen schiet.",
+    "De cel wordt even extra negatief doordat kaliumkanalen traag dichtgaan.",
+    "In een axon zonder myeline springt het signaal van de ene knoop van Ranvier naar de volgende."
+   ],
+   "a": 3,
+   "u": "Sprongsgewijze geleiding kan alleen bij myeline, waar de insnoeringen tussen de scheden liggen. In een ongemyeliniseerd axon schuift de actiepotentiaal stap voor stap en trager op.",
+   "sleutel": "10d115fe"
+  },
+  {
+   "h": "h4",
+   "q": "Proefpersonen bekijken korte filmpjes van lachende gezichten. Je wil nagaan of zij ongemerkt mee beginnen te lachen, ook als je niets ziet bewegen. Wat registreer je?",
+   "o": [
+    "EMG boven de zygomaticus major",
+    "EDA boven de corrugator supercilii",
+    "EEG boven de masseter",
+    "MEG boven de zygomaticus major"
+   ],
+   "a": 0,
+   "u": "EMG pikt ook heel zwakke spieractiviteit op, en de zygomaticus major trekt de mondhoeken omhoog. EDA meet zweetklieren, EEG en MEG meten hersenactiviteit.",
+   "sleutel": "33e3443d"
+  },
+  {
+   "h": "h3",
+   "q": "Hoeveel van deze koppelingen tussen een steuncel en haar taak zijn JUIST? 1. Astrocyt: halen glucose uit het bloed en leveren lactaat aan neuronen. 2. Oligodendrocyt: maakt myeline in hersenen en ruggenmerg. 3. Microglia: ruimen als afweercellen afval en dode cellen op. 4. Schwanncel: helpt een beschadigd axon in een perifere zenuw opnieuw uitgroeien.",
+   "o": [
+    "1",
+    "4",
     "2",
     "3"
    ],
    "a": 1,
-   "u": "Slechts 1 stelling is juist: nr. 2. Stelling 1 is fout: RF-laesies vernietigen ALLES, excitotoxische laesies sparen de axonen. Stelling 3 is fout: Immuunmethodes (saporine) binden enkel aan specifieke eiwitten/neuronen (bv. enkel cholinerge neuronen), niet allemaal. Stelling 4 is fout: resectie/ablatie wordt nog steeds klinisch toegepast bij o. a. ernstige epilepsie."
-  },
-  {
-   "h": "h4",
-   "q": "Welke stelling over hersenstimulatie is FOUT?",
-   "o": [
-    "Chemische stimulatie (bv. met glutamaat) is specifieker dan elektrische stimulatie omdat het enkel soma en dendrieten activeert, en geen axonen.",
-    "Transcraniële magnetische stimulatie (TMS) kan zowel neuronen exciteren als inhiberen in een bepaalde oppervlakkige regio.",
-    "Optogenetica maakt gebruik van lichtgevoelige eiwitten en wordt via glasvezelkabels of LED-lampjes ook klinisch toegepast bij menselijke patiënten.",
-    "tDCS is een goedkopere en meer draagbare techniek dan TMS, maar is minder focaal (nauwkeurig)."
-   ],
-   "a": 2,
-   "u": "Optogenetica wordt (nog) niet bij menselijke patiënten toegepast, enkel bij proefdieren (genetisch gewijzigde virussen inspuiten mag niet zomaar)."
-  },
-  {
-   "h": "h4",
-   "q": "Je leest een wetenschappelijk artikel over onderzoek naar de ziekte van Parkinson. Men wil via een scan onderzoeken of er een tekort is aan dopamine in het striatum van een levende patiënt. Welke methode is hiervoor het meest geschikt?",
-   "o": [
-    "Een structurele MRI-scan January 25, 2026 5 21 PM",
-    "Een PET-scan met radioactieve L DOPA",
-    "Een fMRI-scan",
-    "Microdialyse"
-   ],
-   "a": 1,
-   "u": "Om neurotransmitters of eiwitten in vivo zichtbaar te maken gebruik je PET met een radioactieve tracer (zoals L DOPA."
-  },
-  {
-   "h": "h4",
-   "q": "Hoeveel van de volgende stellingen over tracing-methoden zijn JUIST? 1. Bij anterograde tracing (zoals met PHA (L) wordt de tracer opgenomen door de dendrieten of het soma en getransporteerd naar de eindknoppen. 2. Fluorogold wordt gebruikt voor retrograde tracing en reist van de eindknoop terug naar het cellichaam. 3. Transneuronale tracing met het pseudorabiësvirus brengt afferente netwerken in kaart. 4. Tracing-methoden kunnen rechtstreeks en pijnloos worden toegepast op levende menselijke proefpersonen.",
-   "o": [
-    "1",
-    "2",
-    "3",
-    "4"
-   ],
-   "a": 2,
-   "u": "(1, 2 en 3 zijn juist). Stelling 4 is fout: tracing vereist dissectie van de hersenen om de weefsels na afloop onder de microscoop te bekijken (histologie), en kan dus niet bij levende mensen."
-  },
-  {
-   "h": "h4",
-   "q": "Welke stelling over EEG en MEG is JUIST?",
-   "o": [
-    "Een belangrijk voordeel van EEG ten opzichte van MEG is een geringere gevoeligheid voor bewegingsartefacten.",
-    "EEG en MEG hebben beide een uitstekende temporele resolutie, maar EEG heeft een betere spatiale resolutie dan MEG.",
-    "EEG meet voornamelijk de optelsom van actiepotentialen van corticale neuronen.",
-    "Om een duidelijk EEG-signaal te krijgen, is het noodzakelijk dat EPSP's gesynchroniseerd optreden in parallel gelegen piramidale neuronen."
-   ],
-   "a": 3,
-   "u": "EPSP's zijn zo klein dat je ze pas duidelijk meet als veel parallel gelegen piramidale neuronen ze tegelijk hebben. EEG is juist zeer gevoelig voor bewegingsartefacten, heeft een slechtere spatiale resolutie dan MEG en meet EPSP's, geen actiepotentialen."
-  },
-  {
-   "h": "h4",
-   "q": "Wat past NIET in het rijtje met betrekking tot perifere metingen?",
-   "o": [
-    "Zygomaticus major",
-    "Polysomnografie",
-    "Motor-Evoked Potentials MEPs",
-    "Galvanic Skin Response GSR"
-   ],
-   "a": 3,
-   "u": "GSR is een meting van electrodermale activiteit (zweet/arousal). Zygomaticus, MEPs en polysomnografie horen allemaal bij EMG (spieractiviteit meten)."
-  },
-  {
-   "h": "h4",
-   "q": "Hoeveel van de volgende stellingen over scans en hun resoluties zijn JUIST? 1. PET heeft een betere spatiale resolutie dan MRI. 2. fMRI heeft een betere temporele resolutie dan PET. 3. Bij een CT-scan kunnen metalen implantaten (zoals een stent) zorgen voor stervormige \" streak artifacts \" op het beeld. 4. Een nadeel van MRI is dat het levensgevaarlijk is voor patiënten met een pacemaker.",
-   "o": [
-    "1",
-    "2",
-    "3",
-    "4"
-   ],
-   "a": 2,
-   "u": "Stellingen 2, 3 en 4 zijn juist). Stelling 1 is fout: MRI heeft een veel betere spatiale resolutie dan PET (PET geeft' vegen')."
-  },
-  {
-   "h": "h4",
-   "q": "Welke combinatie is JUIST in verband met ERP-componenten?",
-   "o": [
-    "N 400; treedt op bij grammaticale fouten in een zin.",
-    "P 300; positieve piek die optreedt wanneer de aandacht getrokken wordt door een onverwachte stimulus (zoals een afwijkende toon).",
-    "N 400; geeft een hogere piek bij patiënten met schizofrenie.",
-    "P 300; treedt enkel op bij visuele, niet bij auditieve stimuli."
-   ],
-   "a": 1,
-   "u": "P 300 treedt op bij een onverwachte stimulus die de aandacht trekt. N 400 reageert NIET op grammaticale fouten, maar op betekenis (semantiek) en is net kleiner bij schizofrenie."
-  },
-  {
-   "h": "h4",
-   "q": "Welke uitspraak over gedragsfysiologie is FOUT?",
-   "o": [
-    "Een hoge hartslagvariabiliteit (HRV) wijst op een dominante activiteit van het parasympathisch zenuwstelsel in rust.",
-    "Electrodermale activiteit (EDA) wordt uitsluitend aangestuurd door het sympathisch zenuwstelsel.",
-    "Pupilverwijding tijdens een cognitief zware taak (zoals een incongruente Stroop-taak) is uitsluitend een parasympathische reactie.",
-    "Automatische mimicry (gemeten via EMG in het gezicht) correleert positief met dispositionele empathie."
-   ],
-   "a": 2,
-   "u": "Pupilverwijding is niet uitsluitend parasympathisch; het wordt zowel door het sympathisch (verwijding) als parasympathisch (vernauwing) zenuwstelsel gestuurd."
-  },
-  {
-   "h": "h4",
-   "q": "Bij het voorbereiden van hersenweefsel voor histologisch onderzoek onderneemt men verschillende stappen. Wat is de JUISTE chronologische volgorde?",
-   "o": [
-    "Fixatie-Perfusie-Versnijden-Kleuring",
-    "Perfusie-Kleuring-Fixatie-Versnijden",
-    "Perfusie-Fixatie-Versnijden-Kleuring",
-    "Fixatie-Versnijden-Perfusie-Kleuring"
-   ],
-   "a": 2,
-   "u": "Perfusie (bloed eruit) (Fixatie (formol erin) Versnijden Kleuring."
-  },
-  {
-   "h": "h4",
-   "q": "Welke stelling met betrekking tot conventies is JUIST?",
-   "o": [
-    "Bij de neurologische conventie bevindt de rechter hemisfeer van de patiënt zich aan de linkerkant van de foto.",
-    "Bij de radiologische conventie bekijk je de hersenen vanuit het perspectief van het voeteind van de patiënt.",
-    "Een laesie die op een radiologische scan links wordt afgebeeld, bevindt zich daadwerkelijk in de linker hersenhelft.",
-    "Functionele MRI-scans gebruiken uitsluitend de neurologische conventie."
-   ],
-   "a": 1,
-   "u": "Bij radiologische conventie (zoals bij CT/MRI) kijk je vanaf de voeten: jouw links is de rechts van de patiënt. Bij de neurologische conventie staat de linker hemisfeer gewoon links op de foto."
+   "u": "Alle vier de koppelingen kloppen. Vooral het onderscheid tussen oligodendrocyten (centraal) en Schwanncellen (perifeer) is belangrijk, omdat herstel van axonen vooral perifeer lukt.",
+   "sleutel": "9186ac2f"
   },
   {
    "h": "h3",
-   "q": "Vul aan: Bij rust zal de elektrostatische druk...",
+   "q": "Vier stoffen grijpen in op dezelfde synaps. Welke ervan werkt als antagonist?",
    "o": [
-    "Chloor naar de binnenkant van het axon trekken.",
-    "Natrium naar de binnenkant van het axon trekken.",
-    "Kalium naar de buitenkant van het axon duwen.",
-    "Organische anionen naar de binnenkant van het axon trekken."
+    "Een stof die de heropname-eiwitten blokkeert",
+    "Een stof die het afbrekende enzym uitschakelt",
+    "Een stof die de autoreceptoren activeert",
+    "Een stof die de voorloper van de neurotransmitter aanlevert"
    ],
-   "a": 1,
-   "u": "Binnen de cel is het in rust negatief. De elektrostatische druk trekt positieve ionen zoals natrium dus naar binnen en duwt negatieve ionen (chloor, organische anionen) naar buiten. Kalium wordt door de elektrostatische druk juist binnengehouden; het is de concentratiegradiënt die kalium naar buiten duwt."
+   "a": 2,
+   "u": "Geactiveerde autoreceptoren melden aan het neuron dat er genoeg is, waardoor de afgifte daalt. De andere drie ingrepen zorgen juist voor meer werkzame neurotransmitter.",
+   "sleutel": "1cb9ea51"
   },
   {
    "h": "h4",
-   "q": "Wat hebben elektrische en chemische stimulatie gemeenschappelijk? Hoeveel stellingen zijn JUIST? 1. Ze vernielen beide zowel axonen als het cellichaam. 2. Ze hebben beide invloed op zowel inhiberende als exciterende neuronen in het doelgebied. 3. Ze zijn beide weinig ecologisch valide. 4. Ze zijn beide afhankelijk van het implanteren van een cannula.",
-   "o": [
-    "1",
-    "2",
-    "3",
-    "4"
-   ],
-   "a": 1,
-   "u": "(Stellingen 2 en 3 zijn juist). Stelling 1 is fout: elektrische stimulatie vernietigt geen weefsel, het activeert het. Stelling 4 is fout: elektrische stimulatie gebruikt een elektrode, chemische gebruikt een cannula."
-  },
-  {
-   "h": "h4",
-   "q": "Een onderzoeker wil de verbindingen en vezelbanen (witte stof) in de hersenen van een levende mens in kaart brengen. Welke techniek kiest hij?",
-   "o": [
-    "Nissl-kleuring",
-    "DTI (Diffusion Tensor Imaging)",
-    "SPECT-scan",
-    "Autoradiografie met 2 DG"
-   ],
-   "a": 1,
-   "u": "DTI meet waterdiffusie in de axonen (witte stof)."
-  },
-  {
-   "h": "h4",
-   "q": "Wat past NIET in het rijtje als het gaat om nadelen van een fMRI 1. scan?",
-   "o": [
-    "Gevoelig voor bewegingsartefacten",
-    "Zeer luidruchtig",
-    "Blootstelling aan lichte ioniserende röntgenstraling",
-    "Temporele resolutie is te traag voor extreem snelle psychische processen"
-   ],
-   "a": 2,
-   "u": "MRI (en fMRI) werkt met magnetische velden, NIET met röntgenstraling (ioniserende straling is bij CT."
-  },
-  {
-   "h": "h1",
-   "q": "Een voorwaardelijke (conditionele) knock-out mutatie wordt in de gedragsgenetica vaak gebruikt in plaats van een klassieke knock-out. Waarom?",
-   "o": [
-    "Omdat het de dieren immuun maakt voor saporine.",
-    "Omdat men het gen pas op latere leeftijd uitschakelt, zodat het dier zich eerst normaal kan ontwikkelen en compensatiemechanismen worden vermeden.",
-    "Omdat klassieke knock-out genen uitsluitend bij primaten werken, en niet bij muizen.",
-    "Omdat het gen enkel uitschakelt als de muis wordt blootgesteld aan specifieke golflengtes van licht."
-   ],
-   "a": 1,
-   "u": "Bij voorwaardelijke knock-out voorkom je dat het brein van het dier zich tijdens de jeugd al aanpast aan het missen van het gen."
-  },
-  {
-   "h": "h3",
-   "q": "Welke combinatie beschrijft een AGONISTISCHE werking op een synaps correct?",
-   "o": [
-    "Inactivatie van het synthetisch enzym én stimulering van de receptor.",
-    "Inhibitie van de reuptake én het blokkeren van autoreceptoren.",
-    "Het blokkeren van de postsynaptische receptoren én inhibitie van vesikelvulling.",
-    "Stimuleren van autoreceptoren én verhogen van enzymatische deactivatie."
-   ],
-   "a": 1,
-   "u": "Reuptake remmen = meer neurotransmitter in de spleet = agonistisch. Autoreceptoren blokkeren = rem op de vrijgave weghalen = meer neurotransmitter in de spleet = agonistisch."
-  },
-  {
-   "h": "h3",
-   "q": "In welk type synaps vindt er GEEN chemische transmissie met neurotransmitters plaats, maar diffunderen ionen direct van het ene naar het andere neuron?",
-   "o": [
-    "Axo-dendritische synapsen",
-    "Axo-somatische synapsen",
-    "Gap junctions (elektrische synapsen)",
-    "Axo-axonische synapsen"
-   ],
-   "a": 2,
-   "u": "Gap junctions verbinden de cellen fysiek; ionen vloeien direct door."
-  },
-  {
-   "h": "h1",
-   "q": "Hoeveel van de volgende stellingen over genetica en evolutie zijn JUIST? 1. De mens deelt ongeveer 1% van zijn DNA met een willekeurige andere mens. 2. GWAS 3. Genome-Wide Association Study) vertrekt vanuit het fenotype om polygenetische eigenschappen in kaart te brengen. 4. De Formule van Falconer overschat vaak de genetische effecten door de' equal environment assumption'. 5. Vruchtbaarheidsselectie is een vorm van directe fitness.",
-   "o": [
-    "1",
-    "2",
-    "3",
-    "4"
-   ],
-   "a": 2,
-   "u": "Drie stellingen kloppen. De eerste niet: twee willekeurige mensen delen ongeveer 99,9 procent van hun DNA, dus het verschil is maar 0,1 procent."
-  },
-  {
-   "h": "h2",
-   "q": "Welke combinatie in verband met thalamische projecties is JUIST?",
-   "o": [
-    "Anterieure nucleus - primaire auditieve cortex",
-    "Ventraal laterale kern - primaire visuele cortex",
-    "Mediale knievormige kern - somatosensorische cortex",
-    "Laterale knievormige kern - primaire visuele cortex"
-   ],
-   "a": 3,
-   "u": "Laterale knievormige kern gaat naar primair visueel. Mediale = auditief. Ventraal lateraal = motorisch."
-  },
-  {
-   "h": "h2",
-   "q": "Je bekijkt een hersensnede waarbij je tegelijkertijd een overzicht hebt van de linker-én rechterhemisfeer, en je zowel de anterieure (voorkant) als posterieure (achterkant) structuren kunt zien. Je kijkt van bovenaf. Welke coupe is dit?",
-   "o": [
-    "Sagittaal",
-    "Coronaal",
-    "Horizontaal",
-    "Frontaal"
-   ],
-   "a": 2,
-   "u": "Een horizontale snede (ook wel axiaal genoemd) kijkt van bovenaf."
-  },
-  {
-   "h": "h2",
-   "q": "Bij een mediale sagittale doorsnede van het brein zie je een grote, witte, boogvormige structuur die beide hemisferen met elkaar verbindt. Wat is de naam van deze structuur en uit welk type vezels bestaat deze?",
-   "o": [
-    "Fornix-Associatievezels",
-    "Corpus Callosum-Commissurale vezels",
-    "Gyrus cingulus-Projectievezels",
-    "Massa intermedia-Commissurale vezels"
-   ],
-   "a": 1,
-   "u": "Het corpus callosum verbindt homologe gebieden van de twee hemisferen met commissurale vezels."
-  },
-  {
-   "h": "h2",
-   "q": "Je bekijkt het rhombencephalon. Welke structuur bevindt zich caudaal ten opzichte van de pons en bevat de decussatie (kruising) van de piramidebanen?",
-   "o": [
-    "Tectum",
-    "Cerebellum",
-    "Medulla oblongata",
-    "Hypothalamus"
-   ],
-   "a": 2,
-   "u": "De piramidebanen kruisen onderaan in de medulla oblongata."
-  },
-  {
-   "h": "h2",
-   "q": "Welke hersenzenuw is enorm groot, komt aan de zijkant (lateraal) van de pons naar buiten en staat in voor de gevoeligheid van het hoofd en de kauwspieren?",
-   "o": [
-    "N. Olfactorius I",
-    "N. Opticus II",
-    "N. Trigeminus V",
-    "N. Vagus X"
-   ],
-   "a": 2,
-   "u": "De nervus trigeminus (hersenzenuw V) is de gigantische zenuw aan de pons."
-  },
-  {
-   "h": "h2",
-   "q": "(Op een coronale (frontale) doorsnede van de hersenen zijn de basale ganglia goed te zien. Welke structuur ligt als een langgerekte' staart' net naast de laterale ventrikels?",
-   "o": [
-    "Globus pallidus",
-    "Nucleus caudatus",
-    "Amygdala",
-    "Substantia nigra"
-   ],
-   "a": 1,
-   "u": "De nucleus caudatus (\" kern met een staart \") vormt samen met het putamen het dorsaal striatum."
-  },
-  {
-   "h": "h2",
-   "q": "Welke van de volgende kwabben is de locatie van de sulcus calcarinus, en welke primaire sensorische cortex bevindt zich daar?",
-   "o": [
-    "Temporale kwab-Auditief",
-    "Frontale kwab-Motorisch",
-    "Occipitale kwab-Visueel",
-    "Pariëtale kwab-Somatosensorisch"
-   ],
-   "a": 2,
-   "u": "Occipitaal, rondom de calcarine fissuur."
-  },
-  {
-   "h": "h2",
-   "q": "Waar bevindt zich het periaquaductale grijs (PAG) en wat is de primaire functie?",
-   "o": [
-    "In het diencephalon; verdeelcentrum voor zintuigen.",
-    "Rondom het cerebraal aquaduct in het tegmentum; lichaamseigen pijnstilling en automatische bewegingen.",
-    "In het metencephalon; regulatie van slaap en waakzaamheid.",
-    "In de medulla; regulatie van hartslag."
-   ],
-   "a": 1,
-   "u": "Het PAG ligt in het tegmentum rondom het aquaduct."
-  },
-  {
-   "h": "h2",
-   "q": "De \" hoorn van Ammon \" en de \" gyrus dentatus \" zijn kenmerkende substructuren van een specifiek hersendeel dat eruitziet als een zeepaardje op de vloer van de laterale ventrikel. Welk hersendeel is dit?",
-   "o": [
-    "Insula",
-    "Hippocampus",
-    "Corpora mammilaria",
-    "Thalamus"
-   ],
-   "a": 1,
-   "u": "De hippocampus bestaat uit o. a. de CA Cornus Ammonis/Hoorn van Ammon) en gyrus dentatus."
-  },
-  {
-   "h": "h2",
-   "q": "Welke klier hangt via het infundibulum (steeltje) vast aan de hypothalamus en bestaat uit een anterieur en posterieur deel?",
-   "o": [
-    "Pijnappelklier (Epifyse)",
-    "Hypofyse (Pituitary gland)",
-    "Olijfkern",
-    "Amygdala"
-   ],
-   "a": 1,
-   "u": "De hypofyse (bestaande uit de adeno-en neurohypofyse)."
-  },
-  {
-   "h": "h2",
-   "q": "Je bekijkt de hersenstam vanaf de dorsale (rug) kant. Je ziet vier kleine heuveltjes (de corpora quadrigemina). Hoe heet dit specifieke gebied van het mesencephalon?",
-   "o": [
-    "Tegmentum",
-    "Tectum",
-    "Vermis",
-    "Pons"
-   ],
-   "a": 1,
-   "u": "Het tectum (' dak') bevat de 4 colliculi."
-  },
-  {
-   "h": "h1",
-   "q": "Hoeveel van de volgende stellingen over gedragsgenetica en evolutie zijn JUIST? 1. De' equal environment assumption' stelt dat eeneiige en twee-eiige tweelingen exact dezelfde omgevingsinvloeden delen, wat er in de praktijk vaak voor zorgt dat genetische effecten worden overschat. 2. Pleiotropie betekent dat één fenotypische eigenschap (zoals intelligentie) door honderden verschillende genen wordt bepaald. 3. Mensen hebben het absoluut zwaarste brein en het meeste aantal neuronen van alle levende diersoorten. 4. GWAS 5. Genome-Wide Association Study) is een methode die vertrekt vanuit het fenotype.",
-   "o": [
-    "1",
-    "2",
-    "3",
-    "4"
-   ],
-   "a": 1,
-   "u": "Stelling 1 is JUIST (de equal environment assumption overschat vaak de erfelijke factor omdat eeneiige tweelingen ook prenatale omgevingen zoals placenta vaker delen). Stelling 4 is JUIST GWAS vertrekt vanuit het fenotype). Stelling 2 is FOUT Pleiotropie = 1 gen voor meerdere eigenschappen. Polygenetisch = meerdere genen voor 1 eigenschap). Stelling 3 is FOUT Olifanten/potvissen hebben grotere en zwaardere hersenen dan mensen)."
-  },
-  {
-   "h": "h3",
-   "q": "Welke stelling over de actiepotentiaal is FOUT?",
-   "o": [
-    "De natrium-kaliumpomp verbruikt heel veel energie (ATP) en is cruciaal voor het herstellen van de concentratiegradiënten op lange termijn.",
-    "Tijdens depolarisatie openen de spanningsafhankelijke natriumkanalen en stroomt natrium massaal de cel binnen.",
-    "Hyperpolarisatie ontstaat doordat de kaliumkanalen traag sluiten, waardoor er te veel kalium de cel verlaat en de membraanpotentiaal negatiever wordt dan 70 mV.",
-    "Een actiepotentiaal in een ongemyeliniseerd axon verplaatst zich via saltatorische conductie."
-   ],
-   "a": 3,
-   "u": "Saltatorische (springende) conductie gebeurt uitsluitend in gemyeliniseerde axonen. Bij ongemyeliniseerde axonen schuift het signaal traag en continu op. De andere drie stellingen beschrijven de actiepotentiaal correct."
-  },
-  {
-   "h": "h4",
-   "q": "Je wil onderzoeken of een proefpersoon onbewust andermans gezichtsuitdrukkingen imiteert (automatische mimicry). Welke methode en welke spier ga je hiervoor primair gebruiken?",
-   "o": [
-    "EDA; Corrugator supercilii",
-    "EMG; Zygomaticus major",
-    "EEG; Masseter",
-    "MEG; Zygomaticus major"
-   ],
-   "a": 1,
-   "u": "EMG meet de spieractiviteit. De Zygomaticus major is de glimlachspier en wordt gebruikt om onbewuste mimicry (of leedvermaak) te meten. De Corrugator is de fronsspier."
-  },
-  {
-   "h": "h3",
-   "q": "Hoeveel van de volgende stellingen over steuncellen (glia) zijn JUIST? 1. Astrocyten spelen een cruciale rol in de energievoorziening door glucose uit het bloed om te zetten in lactaat voor de neuronen. 2. Oligodendrocyten vormen myelineschedes in het centrale zenuwstelsel. 3. Microglia fungeren als het immuunsysteem van het brein en ruimen dode cellen op (fagocytose). 4. Schwann-cellen kunnen bijdragen aan het herstel van beschadigde axonen in het perifere zenuwstelsel.",
-   "o": [
-    "1",
-    "2",
-    "3",
-    "4"
-   ],
-   "a": 3,
-   "u": "Alle functies van de gliacellen zijn hier perfect correct beschreven."
-  },
-  {
-   "h": "h3",
-   "q": "Een antagonistische drug heeft als effect dat de synaptische transmissie wordt afgeremd. Welk van de volgende mechanismen is ANTAGONISTISCH?",
-   "o": [
-    "Het blokkeren van de reuptake-eiwitten.",
-    "Het inactiveren van het enzym dat de neurotransmitter in de synapsspleet afbreekt.",
-    "Het stimuleren van de presynaptische autoreceptoren.",
-    "Het toedienen van een precursor (voorloperstof) van de neurotransmitter."
-   ],
-   "a": 2,
-   "u": "Autoreceptoren zijn de \" rem \" van het presynaptisch neuron. Als je de rem stimuleert, rem je de afgifte van de neurotransmitter af. Dat is dus antagonistisch! De opties A, B en D zorgen juist voor méér activiteit (agonistisch)."
-  },
-  {
-   "h": "h4",
-   "q": "Welke van de volgende onderzoeksmethoden heeft een ZEER SLECHTE temporele resolutie, maar kan wel gebruikt worden om specifieke neurotransmitters (zoals dopamine) in het levende menselijke brein in kaart te brengen?",
+   "q": "Een team wil zien waar in het levende brein dopaminereceptoren zitten en aanvaardt daarbij dat de meting in de tijd erg traag is. Welke techniek past?",
    "o": [
     "fMRI",
-    "PET-scan",
     "MEG",
-    "DTI"
-   ],
-   "a": 1,
-   "u": "Een PET-scan heeft een extreem slechte temporele resolutie (tientallen seconden), maar doordat je een radioactieve vloeistof inspuit (zoals L (DOPA) kun je perfect specifieke neurotransmitters in levend weefsel zien."
-  },
-  {
-   "h": "h2",
-   "q": "Hoeveel van de volgende stellingen over de hersenstam en het ruggenmerg zijn JUIST? 1. De ventrale hoorn van het ruggenmerg bevat de cellichamen van efferente motorneuronen. 2. De DCML-baan (dorsal column/medial lemniscus) is een stijgende baan die zintuiglijke informatie naar de hersenen brengt. 3. De pons en het cerebellum behoren beide tot het metencephalon. 4. De medulla oblongata bevat kernen die vitale functies zoals ademhaling en hartslag reguleren.",
-   "o": [
-    "1",
-    "2",
-    "3",
-    "4"
+    "DTI",
+    "PET"
    ],
    "a": 3,
-   "u": "Dit zijn stuk voor stuk feiten uit de anatomie van het ruggenmerg en de hersenstam."
-  },
-  {
-   "h": "h4",
-   "q": "Wat is een nadeel van experimentele ablatie (zoals een radiofrequente laesie bij proefdieren) ten opzichte van tijdelijke chemische inhibitie (met muscimol)?",
-   "o": [
-    "Ablatie vernietigt uitsluitend de cellichamen en niet de axonen.",
-    "Ablatie is onomkeerbaar en vereist een \" sham \" (schijn) controleprocedure om de effecten van de operatie zelf uit te sluiten.",
-    "Ablatie activeert de cellen in plaats van ze te remmen.",
-    "Ablatie kan alleen worden toegepast op de buitenste schorslaag (cortex)."
-   ],
-   "a": 1,
-   "u": "Chemische inhibitie (met muscimol) verdrijft vanzelf, waardoor het dier weer normaal functioneert. Ablatie verbrandt/vernietigt de cellen permanent, waardoor je een controlegroep moet opensnijden zonder de cellen te verbranden (sham) om te zien of het effect niet gewoon van de operatie zelf kwam."
+   "u": "Bij PET kan men een radioactieve stof inspuiten die aan een specifiek molecule bindt, maar het opbouwen van een beeld duurt lang. fMRI en MEG maken geen specifieke neurotransmitters zichtbaar en DTI toont vezelbanen.",
+   "sleutel": "59538dcc"
   },
   {
    "h": "h2",
-   "q": "Welke stelling over het autonome zenuwstelsel is JUIST?",
+   "q": "Hoeveel van deze uitspraken zijn JUIST? 1. De motorneuronen die spieren aansturen hebben hun cellichaam in de ventrale hoorn. 2. Via de dorsale kolom en de mediale lemniscus klimt gevoelsinformatie naar de hersenen. 3. Cerebellum en pons worden samen tot het metencephalon gerekend. 4. Ademhaling en hartslag worden mee geregeld door kernen in de medulla oblongata.",
    "o": [
-    "Het parasympathisch zenuwstelsel zorgt voor pupilverwijding en het stimuleren van zweetklieren.",
-    "De preganglionaire neuronen van het sympathisch zenuwstelsel ontspringen voornamelijk in het craniosacrale (hersenstam en heiligbeen) gebied.",
-    "Het enterisch zenuwstelsel (\" gut brain \") bevat miljoenen neuronen en beïnvloedt onder andere de spijsvertering onafhankelijk van het brein.",
-    "Een hoge hartslagvariabiliteit (HRV) is een indicatie van een overactief sympathisch zenuwstelsel en chronische stress."
-   ],
-   "a": 2,
-   "u": "Het enterisch zenuwstelsel werkt grotendeels onafhankelijk van het brein. De andere stellingen zijn fout: het parasympathisch stelsel vernauwt de pupil (sympathisch verwijdt), het sympathisch stelsel ontspringt thoracaal/lumbaal (parasympathisch is craniosacraal), en een hoge hartslagvariabiliteit wijst op een gezonde, rustige en flexibele parasympathische toestand."
-  },
-  {
-   "h": "h4",
-   "q": "Bij EEG-onderzoek kijkt men vaak naar specifieke frequentiebanden (hersengolven). Welke combinatie van frequentieband en mentale toestand is JUIST?",
-   "o": [
-    "Delta-golven - Actieve concentratie",
-    "Bèta-golven - Diepe slaap",
-    "Alpha-golven - Ontspanning/Rust",
-    "Theta-golven - Hoge cognitieve functies"
-   ],
-   "a": 2,
-   "u": "Delta = diepe slaap. Bèta = actieve concentratie/alertheid. Theta = slaperig/dagdromen."
-  },
-  {
-   "h": "h2",
-   "q": "Welke van de volgende structuren behoort NIET tot het limbisch systeem?",
-   "o": [
-    "Gyrus cingulus",
-    "Amygdala",
-    "Globus pallidus",
-    "Corpora mammilaria"
-   ],
-   "a": 2,
-   "u": "De globus pallidus behoort tot de Basale Ganglia (motoriek), niet tot het limbisch systeem (emotie/geheugen)."
-  },
-  {
-   "h": "h4",
-   "q": "Hoeveel van de volgende stellingen over ERP's (Event-Related Potentials) zijn FOUT? 1. De N 400- piek treedt op wanneer een proefpersoon een woord leest dat semantisch (qua betekenis) niet in de zin past. 2. Een ERP wordt zichtbaar door de EEG-signalen van slechts één enkele trial (prikkel) nauwkeurig te bekijken zonder ruis te filteren. 3. De P 300- piek ontstaat alleen bij zeer verwachte en voorspelbare stimuli. 4. Om ERP's te meten heb je een apparaat nodig met een zeer hoge temporele resolutie, zoals fMRI.",
-   "o": [
+    "4",
     "1",
     "2",
-    "3",
-    "4"
-   ],
-   "a": 2,
-   "u": "Alleen stelling 1 is JUIST (N 400 = semantische fouten). 2 is FOUT (je moet juist het gemiddelde van heel veel trials nemen om ruis weg te filteren). 3 is FOUT P 300 ontstaat juist bij onverwachte, zeldzame stimuli). 4 is FOUT (fMRI heeft een slechte temporele resolutie, je gebruikt hier EEG of MEG voor)."
-  },
-  {
-   "h": "h4",
-   "q": "Wat is het primaire doel van Nissl-kleuring in histologisch onderzoek?",
-   "o": [
-    "Het zichtbaar maken van axonen in de witte stof.",
-    "Het selectief aankleuren van de cellichamen (soma's), wat helpt om de dichtheid van neuronen in de cortex te zien.",
-    "Het detecteren van virussen in transneuronale tracing.",
-    "Het live volgen van de bloeddoorstroming in een proefdier."
-   ],
-   "a": 1,
-   "u": "Nissl-kleuring bindt zich aan het ruw endoplasmatisch reticulum in het cellichaam (soma) en niet aan de axonen. Hierdoor zie je heel mooi de dichtheid van cellen."
-  },
-  {
-   "h": "h2",
-   "q": "Wat is JUIST over de bloed-breinbarrière?",
-   "o": [
-    "Ze is overal in het brein even sterk, zonder uitzonderingen.",
-    "Ze ontstaat doordat er kleine kiertjes zitten tussen de cellen van de haarvaatjes in het CZS.",
-    "Ze is zwakker in de area postrema, het gebied in de hersenstam dat instaat voor de braakreflex.",
-    "Ze laat grote moleculen zoals neurotransmitters moeiteloos passeren via diffusie."
-   ],
-   "a": 2,
-   "u": "Het braakcentrum (area postrema) moet de giftige stoffen in het bloed kunnen \"proeven\" om te beslissen of je moet overgeven. Daarom is de barrière hier zwakker. Elders sluiten de cellen naadloos op elkaar aan, zonder kiertjes."
-  },
-  {
-   "h": "h2",
-   "q": "Welk onderdeel van het brein wordt beschouwd als het \" verdeelcentrum \" voor sensorische informatie (behalve geur)?",
-   "o": [
-    "Thalamus",
-    "Hypothalamus",
-    "Tectum",
-    "Basale ganglia"
+    "3"
    ],
    "a": 0,
-   "u": "De thalamus (\" binnenste kamer \") stuurt alle zintuiglijke informatie, behalve de reuk, door naar de juiste plekken in de cortex."
-  },
-  {
-   "h": "h3",
-   "q": "Bij een metabotrope receptor (G-proteïne gekoppeld):",
-   "o": [
-    "Opent het ionkanaal direct na binding van de neurotransmitter, wat zorgt voor een zeer snelle reactie.",
-    "Komt er een cascade aan reacties op gang (\" second messenger \"), wat leidt tot een tragere maar langdurigere en veelzijdigere verandering in de cel.",
-    "Ontstaat er altijd onmiddellijk een actiepotentiaal.",
-    "Wordt de neurotransmitter onmiddellijk afgebroken door enzymen."
-   ],
-   "a": 1,
-   "u": "Een ionotrope receptor opent onmiddellijk. Een metabotrope receptor (G-proteïne) werkt trager, maar veelzijdiger via een second messenger."
+   "u": "Alle vier kloppen: ventraal is motorisch, de DCML-baan is stijgend, het metencephalon omvat pons en cerebellum en de medulla bevat vitale centra.",
+   "sleutel": "90382247"
   },
   {
    "h": "h4",
-   "q": "Welke hersenzenuw is gemengd (zowel sensorisch als motorisch) en heeft belangrijke vertakkingen naar het parasympathische zenuwstelsel in de romp (borst en buik)?",
+   "q": "Een onderzoekster kiest voor muscimol in plaats van een radiofrequente laesie om de rol van een hersenkern te testen. Welk nadeel van de laesie vermijdt ze daarmee?",
    "o": [
-    "N. Opticus II",
-    "N. Facialis VII",
-    "N. Vagus X",
-    "N. Hypoglossus XII"
+    "Dat de laesie enkel de cellichamen treft en passerende axonen spaart",
+    "Dat de schade blijvend is, zodat het dier niet als zijn eigen controle kan dienen",
+    "Dat de laesie de neuronen overprikkelt in plaats van ze uit te schakelen",
+    "Dat de laesie uitsluitend in de buitenste schors uitgevoerd kan worden"
    ],
-   "a": 2,
-   "u": "De nervus vagus (' zwervende zenuw') zwerft helemaal naar beneden naar de organen in de borst en buik en is cruciaal voor het parasympathisch zenuwstelsel."
+   "a": 1,
+   "u": "Muscimol schakelt de kern maar tijdelijk uit, zodat je hetzelfde dier met en zonder uitschakeling kunt vergelijken. Een radiofrequente laesie is onherroepelijk en vernietigt alles, ook passerende axonen.",
+   "sleutel": "64f76a63"
   },
   {
    "h": "h2",
-   "q": "Wat is de juiste omschrijving van de \" Massa intermedia \"?",
+   "q": "Vier studiemaatjes vatten elk iets samen over de autonome sturing van het lichaam. Welke samenvatting klopt?",
    "o": [
-    "Het is een andere naam voor het corpus callosum.",
-    "Het is een vouw in de dura mater tussen de twee hersenhelften.",
-    "Het is een bruggetje van grijze stof dat dwars door de derde ventrikel loopt en de linker-en rechterkant van de thalamus verbindt.",
-    "Het is de plek in de medulla waar de motorische piramidebanen kruisen."
+    "Bij gevaar vernauwen de pupillen doordat het parasympathische deel het overneemt.",
+    "De sympathische preganglionaire neuronen vertrekken uit de hersenstam en het heiligbeen.",
+    "De darmwand heeft een eigen netwerk van neuronen dat grotendeels zelfstandig de vertering regelt.",
+    "Sterk wisselende tussenpozen tussen hartslagen wijzen op langdurige stress."
    ],
    "a": 2,
-   "u": "De massa intermedia is het grijze bruggetje dat door de derde ventrikel loopt en de twee thalamus-helften verbindt."
+   "u": "Dat netwerk is het enterische zenuwstelsel, met miljoenen neuronen. Bij gevaar verwijden de pupillen sympathisch, het sympathische stelsel vertrekt thoracaal en lumbaal, en een hoge hartslagvariabiliteit is juist gunstig.",
+   "sleutel": "db4dd841"
+  },
+  {
+   "h": "h4",
+   "q": "Een proefpersoon zit rustig met gesloten ogen te ontspannen, maar is wakker. Welk ritme verwacht je vooral op het EEG?",
+   "o": [
+    "Delta, want dat hoort bij inspannende concentratie",
+    "Bèta, want dat hoort bij de diepste slaap",
+    "Theta, want dat hoort bij zwaar denkwerk",
+    "Alfa, want dat hoort bij een rustige waaktoestand"
+   ],
+   "a": 3,
+   "u": "Alfagolven zijn typisch voor ontspannen wakker zijn, vooral met de ogen dicht. Delta hoort bij diepe slaap en bèta bij actieve alertheid.",
+   "sleutel": "b98610fc"
+  },
+  {
+   "h": "h2",
+   "q": "Een atlas zet op één bladzijde onderdelen van het limbisch systeem, maar er is een vreemde eend bij geslopen. Welke?",
+   "o": [
+    "Globus pallidus",
+    "Gyrus cinguli",
+    "Amygdala",
+    "Corpora mammillaria"
+   ],
+   "a": 0,
+   "u": "De globus pallidus hoort bij de basale ganglia, die vooral bij de sturing van beweging betrokken zijn. De andere drie spelen een rol in emotie en geheugen.",
+   "sleutel": "f44c9975"
+  },
+  {
+   "h": "h4",
+   "q": "Hoeveel van deze uitspraken over event-related potentials zijn FOUT? 1. Een zin die eindigt op een inhoudelijk vreemd woord lokt een N400 uit. 2. Eén enkele aanbieding volstaat om een zuivere ERP te zien. 3. De P300 verschijnt vooral bij prikkels die men volledig zag aankomen. 4. fMRI is het aangewezen toestel om ERP's te registreren.",
+   "o": [
+    "1",
+    "3",
+    "2",
+    "4"
+   ],
+   "a": 1,
+   "u": "Alleen de eerste uitspraak klopt, dus drie zijn fout. Men moet vele trials middelen om ruis weg te werken, de P300 hoort bij onverwachte prikkels en ERP's worden uit het EEG gehaald, niet uit fMRI.",
+   "sleutel": "c7d5b378"
+  },
+  {
+   "h": "h4",
+   "q": "Een onderzoeker wil in hersencoupes tellen hoe dicht de neuronen opeengepakt zitten in verschillende schorslagen. Waarom is een Nissl-kleuring daarvoor geschikt?",
+   "o": [
+    "Ze kleurt vooral de myeline rond de lange uitlopers.",
+    "Ze volgt een virus dat van cel naar cel springt.",
+    "Ze kleurt vooral de cellichamen, zodat elke cel als een stip telbaar wordt.",
+    "Ze laat de bloedstroom door het weefsel live zien."
+   ],
+   "a": 2,
+   "u": "De kleurstof bindt aan materiaal in het soma, onder meer aan het ruw endoplasmatisch reticulum. Axonen blijven vrijwel ongekleurd, zodat de celdichtheid goed zichtbaar wordt.",
+   "sleutel": "e060fb28"
+  },
+  {
+   "h": "h2",
+   "q": "Een giftige stof in het bloed veroorzaakt braken, hoewel ze het grootste deel van het brein niet kan binnendringen. Wat verklaart dit?",
+   "o": [
+    "Haarvaten in het hele centrale zenuwstelsel hebben openingen tussen hun cellen.",
+    "Grote moleculen diffunderen overal vrij door de wand van de hersenvaten.",
+    "De barrière is overal even dicht, dus het signaal komt enkel via de neus.",
+    "Ter hoogte van de area postrema is de bloed-breinbarrière zwakker, zodat het braakcentrum het bloed kan controleren."
+   ],
+   "a": 3,
+   "u": "De area postrema in de hersenstam moet gifstoffen kunnen opmerken en is daarom beter doorlaatbaar. Elders sluiten de cellen van de vaatwand nauw aaneen.",
+   "sleutel": "8023e82a"
+  },
+  {
+   "h": "h2",
+   "q": "Informatie van oog, oor en huid maakt een tussenstop voor ze de schors bereikt, reukinformatie niet op dezelfde manier. Waar ligt dat schakelstation?",
+   "o": [
+    "In de thalamus",
+    "In de hypothalamus",
+    "In het tectum",
+    "In de basale ganglia"
+   ],
+   "a": 0,
+   "u": "De thalamus geeft bijna alle zintuiglijke informatie door aan de juiste schorsgebieden. De reukzin is de uitzondering en bereikt de schors zonder eerst langs de thalamus te gaan.",
+   "sleutel": "5c01a05c"
   },
   {
    "h": "h3",
-   "q": "Hoeveel stellingen over synapsen zijn JUIST? 1. Bij een chemische synaps smelten de vesikels samen met het presynaptisch membraan om neurotransmitters vrij te geven via exocytose. 2. Calcium-ionen 3. $Ca ^ 4. 2 5. $) zijn essentieel voor het vrijgeven van neurotransmitters in de synapsspleet. 6. Autoreceptoren bevinden zich op het postsynaptisch membraan en triggeren altijd een EPSP. 7. Bij elektrische synapsen (gap junctions) diffunderen ionen direct van cel naar cel.",
+   "q": "Een neurotransmitter veroorzaakt in een cel een effect dat pas na een tijdje begint, lang aanhoudt en via boodschappers in de cel meerdere processen raakt. Welk soort receptor zit hier aan het werk?",
    "o": [
+    "Een ionotrope receptor die zelf als ionkanaal opengaat",
+    "Een metabotrope receptor die een G-proteïne in gang zet",
+    "Een heropname-eiwit dat de transmitter terugpompt",
+    "Een enzym in de spleet dat de transmitter afbreekt"
+   ],
+   "a": 1,
+   "u": "Metabotrope receptoren werken via een G-proteïne en second messengers, wat trager maar veelzijdiger is. Ionotrope receptoren openen meteen een kanaal en geven een snel, kort effect.",
+   "sleutel": "2340e97a"
+  },
+  {
+   "h": "h4",
+   "q": "Welke hersenzenuw voert zowel signalen aan als af en reikt met parasympathische takken tot bij hart, longen en darmen?",
+   "o": [
+    "De nervus opticus (II)",
+    "De nervus facialis (VII)",
+    "De nervus vagus (X)",
+    "De nervus hypoglossus (XII)"
+   ],
+   "a": 2,
+   "u": "De vagus of 'zwervende zenuw' loopt van de hersenstam tot in borst en buik en is de belangrijkste parasympathische verbinding met de organen daar.",
+   "sleutel": "040a6c0f"
+  },
+  {
+   "h": "h2",
+   "q": "Op een midsagittale snede zie je midden in de derde ventrikel een klein rond vlakje grijze stof liggen. Wat is daar doorgesneden?",
+   "o": [
+    "Een uitloper van het corpus callosum",
+    "Een plooi van de dura mater",
+    "De kruising van de piramidebanen",
+    "De massa intermedia, het brugje tussen beide thalami"
+   ],
+   "a": 3,
+   "u": "Die verbinding bestaat uit grijze stof en overspant de derde ventrikel van de ene thalamushelft naar de andere. Het corpus callosum is witte stof en ligt hoger.",
+   "sleutel": "65fa90a9"
+  },
+  {
+   "h": "h3",
+   "q": "Hoeveel van deze uitspraken over signaaloverdracht zijn JUIST? 1. Bij exocytose versmelt een blaasje met het membraan van het zendende neuron en komt de inhoud vrij. 2. De instroom van calcium is nodig om die afgifte op gang te brengen. 3. Autoreceptoren zitten op de ontvangende cel en wekken daar altijd een EPSP op. 4. Via gap junctions gaan ionen rechtstreeks van de ene cel naar de andere.",
+   "o": [
+    "3",
     "1",
     "2",
-    "3",
     "4"
    ],
-   "a": 2,
-   "u": "Stelling 3 is FOUT. Autoreceptoren bevinden zich op het PREsynaptisch membraan, niet het postsynaptische, en ze werken altijd modulerend/remmend op de eigen cel."
+   "a": 0,
+   "u": "Drie uitspraken kloppen. Autoreceptoren zitten op het zendende neuron zelf en regelen daar de eigen afgifte, meestal door die te remmen.",
+   "sleutel": "659fa166"
   },
   {
    "h": "h2",
-   "q": "Welk gebied in de hersenen staat bekend als het belangrijkste beloningscentrum en speelt een cruciale rol bij verslaving?",
+   "q": "Een rat drukt onophoudelijk op een hendel die een elektrode in haar ventrale striatum activeert. Welke kern wordt hier vermoedelijk geprikkeld?",
    "o": [
-    "Nucleus ruber",
-    "Cerebellum",
-    "Nucleus accumbens (ventraal striatum)",
-    "Gyrus dentatus"
-   ],
-   "a": 2,
-   "u": "De nucleus accumbens (het ventraal striatum) speelt een gigantische rol in beloning en het ervaren van genot/euforie, en is dus de hoofdrolspeler bij verslavingen."
-  },
-  {
-   "h": "h2",
-   "q": "Je bekijkt de hersenen in een midsagittale doorsnede. Je ziet de pons. Welke structuur bevindt zich direct DORS А AL (aan de rugkant) van de pons?",
-   "o": [
-    "Hypothalamus",
-    "Cerebellum",
-    "Medulla",
-    "Thalamus"
+    "De nucleus ruber",
+    "De nucleus accumbens",
+    "De nucleus dentatus",
+    "De nucleus ambiguus"
    ],
    "a": 1,
-   "u": "Als je aan de buikkant (ventraal) de pons ziet uitstulpen, ligt het cerebellum daar direct achter aan de rugkant (dorsaal)."
+   "u": "De nucleus accumbens vormt het ventrale striatum en is een centraal onderdeel van het beloningssysteem. Daarom speelt ze ook een grote rol bij verslaving.",
+   "sleutel": "c67c8615"
   },
   {
    "h": "h2",
-   "q": "Een patiënt heeft schade opgelopen aan de primaire motorische cortex. In welke kwab, en ten opzichte van de sulcus centralis, bevindt deze schade zich?",
+   "q": "Een chirurg wil vanuit de achterkant van het hoofd de pons bereiken. Welke structuur ligt daarbij in de weg, vlak achter de pons?",
    "o": [
-    "Pariëtale kwab; posterieur van de sulcus centralis.",
-    "Frontale kwab; anterieur van de sulcus centralis.",
-    "Frontale kwab; posterieur van de sulcus centralis.",
-    "Pariëtale kwab; anterieur van de sulcus centralis."
-   ],
-   "a": 1,
-   "u": "De sulcus centralis scheidt de frontale en pariëtale kwab. Ervoor (anterieur) ligt de primaire motorische cortex, erachter (posterieur) de primaire somatosensorische cortex."
-  },
-  {
-   "h": "h2",
-   "q": "Tussen welke twee hersenvliezen stroomt het cerebrospinaal vocht (CSF) en bevindt zich het spinnenweb-achtige weefsel?",
-   "o": [
-    "Tussen de schedel en de dura mater.",
-    "Tussen de dura mater en de arachnoïde mater.",
-    "Tussen de arachnoïde mater en de pia mater (subarachnoïdale ruimte).",
-    "Tussen de pia mater en de cortex."
+    "De hypothalamus",
+    "De thalamus",
+    "Het cerebellum",
+    "De medulla oblongata"
    ],
    "a": 2,
-   "u": "Het vocht (CSF) en het spinnenweb-weefsel bevinden zich in de sub arachnoïdale ruimte, oftewel ónder de arachnoïde mater en bóven de pia mater."
+   "u": "Het cerebellum ligt dorsaal van de pons, met de vierde ventrikel ertussen. De medulla ligt eronder en de thalamus en hypothalamus liggen hoger.",
+   "sleutel": "22d9730b"
+  },
+  {
+   "h": "h2",
+   "q": "Na een beroerte kan iemand de linkerhand niet meer gericht bewegen doordat de primaire motorische cortex geraakt is. Waar moet je het letsel zoeken?",
+   "o": [
+    "Achter de centrale groeve, in de pariëtale kwab",
+    "Achter de centrale groeve, in de frontale kwab",
+    "Voor de centrale groeve, in de pariëtale kwab",
+    "Voor de centrale groeve, in de frontale kwab"
+   ],
+   "a": 3,
+   "u": "De sulcus centralis vormt de grens tussen de frontale en de pariëtale kwab. De motorische schors ligt er net voor, de somatosensorische schors er net achter.",
+   "sleutel": "4cf8b484"
+  },
+  {
+   "h": "h2",
+   "q": "Bij een lumbaalpunctie neemt men hersenvocht af uit de ruimte met de fijne, webachtige draden. Tussen welke lagen zit die ruimte?",
+   "o": [
+    "Tussen het spinnenwebvlies en het zachte hersenvlies",
+    "Tussen het bot en het harde hersenvlies",
+    "Tussen het harde hersenvlies en het spinnenwebvlies",
+    "Tussen het zachte hersenvlies en het zenuwweefsel"
+   ],
+   "a": 0,
+   "u": "Het hersenvocht circuleert in de subarachnoïdale ruimte, onder de arachnoidea en boven de pia mater. De pia mater ligt strak tegen het zenuwweefsel zelf.",
+   "sleutel": "6fd8071d"
   },
   {
    "h": "h2",
@@ -1776,75 +1829,81 @@ window.BES_VAK = {
   },
   {
    "h": "h2",
-   "q": "Als we via de \" Neuraxis \" van de hersenstam richting de prefrontale cortex navigeren, in welke richting bewegen we ons dan primair?",
+   "q": "Een elektrode wordt langs de neuraxis verschoven van de middenhersenen naar een punt vlak achter het voorhoofd. Welke richtingsterm beschrijft die verplaatsing?",
    "o": [
     "Caudaal",
+    "Rostraal",
     "Ventraal",
-    "Rostraal/Anterieur",
     "Posterieur"
    ],
-   "a": 2,
-   "u": "De neuraxis loopt van het ruggenmerg naar boven en buigt dan af naar voren richting je neus/voorhoofd. Je beweegt je dus rostraal (richting de neus) of anterieur (voorkant)."
+   "a": 1,
+   "u": "Rostraal betekent in de richting van de snuit of neus langs de neuraxis. Caudaal is het tegenovergestelde, richting staart.",
+   "sleutel": "cfc145a6"
   },
   {
    "h": "h2",
-   "q": "Waar bevindt zich de vierde ventrikel?",
+   "q": "Een zwelling van het cerebellum drukt de holte ervoor dicht, zodat hersenvocht zich opstapelt. Welke holte wordt samengedrukt en in welk hersengebied ligt ze?",
    "o": [
-    "In het diencephalon, precies tussen de twee helften van de thalamus.",
-    "In het mesencephalon, als een smal buisje (aquaduct).",
-    "In het rhombencephalon, tussen de pons/medulla en het cerebellum.",
-    "In het telencephalon, diep in de frontale kwab."
+    "De derde ventrikel, in het diencephalon",
+    "Het cerebrale aquaduct, in het mesencephalon",
+    "De vierde ventrikel, in het rhombencephalon",
+    "De laterale ventrikel, in het telencephalon"
    ],
    "a": 2,
-   "u": "De 4 e ventrikel is de ruimte tussen de pons/medulla aan de voorkant en het cerebellum aan de achterkant."
+   "u": "De vierde ventrikel ligt ingeklemd tussen de pons en medulla vooraan en het cerebellum achteraan, allemaal delen van het rhombencephalon.",
+   "sleutel": "7d2bb861"
   },
   {
    "h": "h2",
-   "q": "Je kijkt naar een horizontale snede van het brein. De' hoorn' van de laterale ventrikel die naar voren (richting het voorhoofd) wijst, bevindt zich in de...",
+   "q": "Elke laterale ventrikel stuurt uitlopers in verschillende kwabben. In welke kwab steekt de anterieure hoorn?",
    "o": [
-    "Occipitale kwab",
-    "Pariëtale kwab",
-    "Temporale kwab",
-    "Frontale kwab"
+    "In de occipitale kwab",
+    "In de temporale kwab",
+    "In de pariëtale kwab",
+    "In de frontale kwab"
    ],
    "a": 3,
-   "u": "De laterale ventrikels hebben hoorns. De anterieure hoorn (voorste hoorn) wijst recht in de frontale kwab."
+   "u": "De anterieure of voorste hoorn wijst naar voren en ligt in de frontale kwab. De achterste hoorn reikt occipitaal en de onderste temporaal.",
+   "sleutel": "95cf430b"
   },
   {
    "h": "h2",
-   "q": "Welk deel van de basale ganglia ligt als een grote, ronde \" schelp \" helemaal aan de buitenkant (lateraal) van de globus pallidus?",
+   "q": "Je gaat op een snede van de middellijn weg naar buiten en passeert eerst de globus pallidus. Welk onderdeel van het striatum kom je meteen daarna tegen?",
    "o": [
-    "Putamen",
-    "Caudatus",
-    "Amygdala",
-    "Substantia nigra"
+    "Het putamen",
+    "De nucleus caudatus",
+    "De amygdala",
+    "De substantia nigra"
    ],
    "a": 0,
-   "u": "Putamen betekent letterlijk' schelp'. Het is het meest lateraal gelegen deel van het striatum in de basale ganglia."
+   "u": "Het putamen omsluit de globus pallidus aan de zijkant, als een schaal. De nucleus caudatus ligt meer naar het midden, tegen de laterale ventrikel.",
+   "sleutel": "af7abc34"
   },
   {
    "h": "h2",
-   "q": "Op een afbeelding van het limbisch systeem zie je een ronde, amandelvormige kern die aan het uiteinde (vaak net voor/onder) de hippocampus ligt. Dit is de...",
+   "q": "Bij een patiënte zijn aan beide kanten de amandelvormige kernen vooraan in de slaapkwab verkalkt, en ze herkent angst op gezichten slecht. Welke structuur is aangetast?",
    "o": [
-    "Gyrus cingulus",
-    "Amygdala",
-    "Septum pellucidum",
-    "Olfactorische bulbus"
+    "De gyrus cinguli",
+    "De amygdala",
+    "Het septum pellucidum",
+    "De bulbus olfactorius"
    ],
    "a": 1,
-   "u": "Amygdala is letterlijk Latijn voor' amandel'. Deze zit vast aan het uiteinde van de hippocampus."
+   "u": "De amygdala dankt haar naam aan de amandelvorm, ligt bij het voorste uiteinde van de hippocampus en is belangrijk voor de verwerking van angst.",
+   "sleutel": "680712a8"
   },
   {
    "h": "h2",
-   "q": "Waar bevinden de colliculi superiores en colliculi inferiores (corpora quadrigemina) zich exact?",
+   "q": "Om bij een proefdier de colliculi te beschadigen, moet je weten aan welke kant van welk hersendeel ze liggen. Wat klopt?",
    "o": [
-    "Op het ventrale oppervlak van de medulla.",
-    "Op het dorsale oppervlak van de pons.",
-    "Op het dorsale oppervlak van het mesencephalon (het Tectum).",
-    "Aan de onderkant van de thalamus."
+    "Aan de buikzijde van de medulla oblongata",
+    "Aan de rugzijde van de pons",
+    "Aan de rugzijde van de middenhersenen",
+    "Aan de onderzijde van de thalamus"
    ],
    "a": 2,
-   "u": "Het tectum (' dak') is het achterste/dorsale deel van de middenhersenen, waarop de 4 heuveltjes (colliculi superiores en inferiores) liggen."
+   "u": "De colliculi superiores en inferiores vormen samen het tectum, het dorsale deel van het mesencephalon.",
+   "sleutel": "d2ea1140"
   },
   {
    "h": "h3",

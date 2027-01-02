@@ -532,15 +532,16 @@ window.BES_VAK = {
   },
   {
    "h": "h5",
-   "q": "Wat beschouwen moderne evolutionaire biologen als het basismechanisme van evolutie?",
+   "q": "Een hedendaagse evolutiebioloog vat Darwins idee opnieuw samen. Welke formulering beschrijft het basisproces zoals die nu meestal wordt gegeven?",
    "o": [
-    "Natuurlijke selectie",
-    "Toename van functionaliteit",
-    "Seksuele selectie",
-    "Differentiële genreproductie"
+    "Soorten worden stap voor stap steeds doelmatiger gebouwd",
+    "Individuen met de meeste aantrekkingskracht vinden vaker een partner",
+    "Organismen geven eigenschappen door die ze tijdens hun leven verwierven",
+    "Sommige genen komen vaker in volgende generaties terecht dan andere"
    ],
    "a": 3,
-   "u": "Hedendaagse evolutionaire biologen herformuleerden Darwins theorie naar differentiële genreproductie: sommige genen, namelijk die welke tot overleving en voortplanting leiden, hebben meer kans om overgeërfd te worden dan andere."
+   "u": "Men spreekt van differentiële genreproductie: genen die bijdragen aan overleven en voortplanten worden vaker doorgegeven. Natuurlijke en seksuele selectie zijn manieren waarop dat verschil ontstaat, en verworven eigenschappen worden zo niet overgeërfd.",
+   "sleutel": "b55d8343"
   },
   {
    "h": "h5",

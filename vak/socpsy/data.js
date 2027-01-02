@@ -361,15 +361,16 @@ window.BES_VAK = {
   },
   {
    "h": "h3",
-   "q": "De beschikbaarheidsheuristiek houdt in dat mensen een oordeel vormen op basis van...",
+   "q": "Na veel nieuwsberichten over haaienaanvallen schat Yara de kans daarop veel te hoog in, omdat de voorbeelden haar zo te binnen schieten. Welke vuistregel speelt hier?",
    "o": [
-    "Hoe sterk iets lijkt op een typisch voorbeeld van een categorie",
-    "Hoe gemakkelijk ze zich iets kunnen herinneren",
-    "Een willekeurig beginpunt waarop ze onvoldoende corrigeren",
-    "De onderlinge relaties tussen objecten in een scène"
+    "De representativiteitsheuristiek",
+    "De ankerheuristiek",
+    "De beschikbaarheidsheuristiek",
+    "De simulatieheuristiek"
    ],
-   "a": 1,
-   "u": "Bij de beschikbaarheidsheuristiek baseert men het oordeel op hoe makkelijk iets uit het geheugen op te roepen is, wat niet altijd representatief is voor de werkelijkheid."
+   "a": 2,
+   "u": "Bij de beschikbaarheidsheuristiek leidt men frequentie af uit het gemak waarmee voorbeelden opkomen. Representativiteit draait om gelijkenis met een categorie en verankering om een beginwaarde.",
+   "sleutel": "cdce0958"
   },
   {
    "h": "h3",

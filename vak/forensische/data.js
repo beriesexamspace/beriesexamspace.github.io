@@ -1497,15 +1497,16 @@ window.BES_VAK = {
   },
   {
    "h": "h5",
-   "q": "Welke psychotherapeutische stroming legt de nadruk op de emotionele belevingswereld van de patiënt en op de relatie tussen therapeut en patiënt?",
+   "q": "Een therapeute vraagt een cliënt met grensoverschrijdend gedrag wat die voelt op het moment dat zij een afspraak verzet, en gebruikt wat er tussen hen beiden gebeurt als oefenterrein. Bij welke stroming sluit deze werkwijze het best aan?",
    "o": [
-    "Cognitieve gedragstherapie",
-    "Systeemtherapie",
-    "Experiëntiële psychotherapie",
-    "Psychodynamische therapie"
+    "De experiëntiële therapie",
+    "De cognitieve gedragstherapie",
+    "De systeemtherapie",
+    "De psychodynamische therapie"
    ],
-   "a": 2,
-   "u": "Experiëntiële psychotherapie onderzoekt welke emoties samenhangen met het ongewenste gedrag en hoe die zich tonen binnen de therapeutische relatie. CGT is protocolmatig, systeemtherapie kijkt naar relaties in systemen en psychodynamische therapie naar onbewuste processen."
+   "a": 0,
+   "u": "Experiëntiële therapie richt zich op de beleving en gevoelens in het hier en nu en op de therapeutische relatie. Cognitieve gedragstherapie werkt meer protocolmatig, systeemtherapie met de omgeving en psychodynamische therapie vooral met onbewuste processen.",
+   "sleutel": "9a842c8e"
   },
   {
    "h": "h5",
@@ -1737,15 +1738,16 @@ window.BES_VAK = {
   },
   {
    "h": "h3",
-   "q": "Wat staat bij frontotemporale dementie vaak meer op de voorgrond dan geheugenproblemen?",
+   "q": "Een man van 58 maakt sinds een jaar ongepaste opmerkingen tegen onbekenden en toont weinig rem, terwijl hij zich afspraken nog goed herinnert. Welke vorm van dementie past het best bij dit begin?",
    "o": [
-    "Gedrags- en persoonlijkheidsveranderingen",
-    "Bevingen en bewegingsproblemen",
-    "Visuele hallucinaties in de avonduren",
-    "Geleidelijk verlies van taal en lezen"
+    "De ziekte van Alzheimer",
+    "Frontotemporale dementie",
+    "Vasculaire dementie na een enkel klein infarct",
+    "Dementie bij de ziekte van Parkinson"
    ],
-   "a": 0,
-   "u": "Bij frontotemporale dementie zijn gedrags- en persoonlijkheidsveranderingen zoals ontremming en sociaal onaangepast gedrag vaak belangrijker dan geheugenproblemen, door schade aan de voorste hersendelen."
+   "a": 1,
+   "u": "Bij frontotemporale dementie tast de schade eerst de voorste hersendelen aan, zodat gedrag en persoonlijkheid veranderen terwijl het geheugen lang relatief gespaard blijft. Bij Alzheimer staan geheugenklachten meestal vroeg op de voorgrond.",
+   "sleutel": "26f99055"
   },
   {
    "h": "h3",
@@ -2013,15 +2015,16 @@ window.BES_VAK = {
   },
   {
    "h": "h10",
-   "q": "Welke middelen werken als glutamaat-antagonisten en geven zo een dempend en vervreemdend effect op de waarneming?",
+   "q": "Iemand vertelt dat hij zich na gebruik los van zijn lichaam en de omgeving voelde, en de arts legt uit dat de stof de werking van glutamaat blokkeert. Over welke groep middelen kan het gaan?",
    "o": [
-    "Cocaïne en amfetamines",
-    "LSD en psilocybine",
-    "Lachgas en ketamine",
-    "Morfine en fentanyl"
+    "Stimulantia zoals cocaïne",
+    "Klassieke psychedelica zoals LSD",
+    "Dissociatieve middelen zoals ketamine en lachgas",
+    "Opioïden zoals morfine"
    ],
    "a": 2,
-   "u": "Lachgas en ketamine onderdrukken de werking van glutamaat. Dat leidt tot een dempend en vervreemdend effect op de waarneming."
+   "u": "Ketamine en lachgas remmen glutamaatreceptoren van het NMDA-type, wat een dempende, vervreemdende ervaring geeft. LSD werkt vooral via serotonine, cocaïne via dopamine en noradrenaline en morfine via opioïdreceptoren.",
+   "sleutel": "dbf0d748"
   },
   {
    "h": "h10",
@@ -2325,15 +2328,16 @@ window.BES_VAK = {
   },
   {
    "h": "h1",
-   "q": "Wat is het pilootproject Feniks?",
+   "q": "Een man die een zedenfeit pleegde, wil al tijdens zijn straf in een therapeutisch leefklimaat aan zichzelf werken. Wat biedt het pilootproject Feniks hem?",
    "o": [
-    "Een programma in Brussel waarbij deelnemers zelfstandig werken met een handboek",
-    "Een Canadees vrijwilligersnetwerk voor vrijgelaten zedenplegers",
-    "Een programma in Hasselt dat vooral pretherapeutische ondersteuning biedt",
-    "Een aparte afdeling voor zedenplegers in de gevangenis van Dendermonde"
+    "Een handboek dat hij in Brussel zelfstandig doorwerkt",
+    "Een kring van Canadese vrijwilligers die hem na zijn vrijlating omringt",
+    "Voorbereidende gesprekken in Hasselt voor wie nog niet aan therapie toe is",
+    "Een verblijf op een afzonderlijke afdeling van de gevangenis in Dendermonde"
    ],
    "a": 3,
-   "u": "Binnen Feniks verblijven zedenplegers op een aparte afdeling in de gevangenis van Dendermonde, met focus op behandeling en re-integratie. I.T.E.R. is het Brusselse handboekprogramma en Spectra het pretherapeutische programma in Hasselt."
+   "u": "Feniks groepeert plegers van seksuele feiten op een eigen afdeling in Dendermonde, waar behandeling en voorbereiding op terugkeer al tijdens de detentie starten.",
+   "sleutel": "2d45f51d"
   },
   {
    "h": "h11",
@@ -2445,15 +2449,16 @@ window.BES_VAK = {
   },
   {
    "h": "h11",
-   "q": "Wat is de Female Additional Manual (FAM)?",
+   "q": "Een deskundige schat met de HCR-20 het geweldrisico van een vrouw in en vindt dat belangrijke factoren ontbreken. Welk hulpmiddel is daarvoor bedoeld?",
    "o": [
-    "Een aanvulling op de HCR-20 met risicofactoren die specifiek relevant zijn voor vrouwen",
-    "Een vrouwelijke versie van de PCL-R met een lagere cut-offscore",
-    "Een behandelprotocol voor zelfbeschadiging bij vrouwen",
-    "Een handleiding voor medicatie tijdens zwangerschap"
+    "De FAM, die vrouwspecifieke risicofactoren toevoegt",
+    "De PCL-R, die met een aparte vrouwenversie psychopathie meet",
+    "Een protocol dat enkel de behandeling van zelfverwonding beschrijft",
+    "Een richtlijn voor geneesmiddelen bij zwangere gedetineerden"
    ],
    "a": 0,
-   "u": "De FAM wordt als aanvulling op de HCR-20 gebruikt om vrouwspecifieke risicofactoren mee te nemen. Over de toegevoegde waarde bestaat nog discussie."
+   "u": "De Female Additional Manual vervangt de HCR-20 niet, maar vult die aan met factoren die bij vrouwen relevant kunnen zijn. Over de meerwaarde ervan wordt nog gediscussieerd.",
+   "sleutel": "f915aa13"
   },
   {
    "h": "h11",
@@ -2613,15 +2618,16 @@ window.BES_VAK = {
   },
   {
    "h": "h5",
-   "q": "Wat is de kamer voor de bescherming van de maatschappij (KBM)?",
+   "q": "Een geïnterneerde vraagt of die onder voorwaarden buiten de gesloten setting mag gaan wonen. Welke instantie beslist daarover?",
    "o": [
-    "Een afdeling binnen de gevangenis waar geïnterneerden verblijven",
-    "Een dienst die gedetineerden met een drugsproblematiek begeleidt",
-    "Een kamer binnen de strafuitvoeringsrechtbank die bevoegd is voor beslissingen over internering",
-    "Een team van justitieassistenten dat gerechtelijke voorwaarden controleert"
+    "De directie van de psychiatrische annex",
+    "De kamer voor de bescherming van de maatschappij, binnen de strafuitvoeringsrechtbank",
+    "Het justitiehuis, via de justitieassistent die de voorwaarden opvolgt",
+    "Het centrum geestelijke gezondheidszorg dat de behandeling geeft"
    ],
-   "a": 2,
-   "u": "De KBM mag niet verward worden met de SURB zelf. Ze maakt deel uit van de strafuitvoeringsrechtbank en beslist over de uitvoering van interneringsmaatregelen."
+   "a": 1,
+   "u": "De KBM is een kamer van de strafuitvoeringsrechtbank en neemt de beslissingen over de uitvoering van de internering, zoals plaatsing en invrijheidstelling op proef. Hulpverleners en justitieassistenten adviseren of volgen op, maar beslissen niet.",
+   "sleutel": "de04b48d"
   },
   {
    "h": "h6",

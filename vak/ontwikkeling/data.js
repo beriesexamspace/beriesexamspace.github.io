@@ -732,16 +732,16 @@ window.BES_VAK = {
   },
   {
    "h": "h6",
-   "q": "Welk model vormt de basis van de WISC-V intelligentietest?",
+   "q": "Een psycholoog wil weten op welke theorie over de structuur van intelligentie de indexscores van de WISC-V vooral steunen. Wat is het antwoord?",
    "sleutel": "7a3095ef",
    "o": [
-    "Het CHC-model",
-    "Het model van Gardner",
-    "De g-factor van Spearman",
-    "De diathese-stresstheorie"
+    "De theorie van meervoudige intelligenties van Gardner",
+    "De Cattell-Horn-Carroll-theorie",
+    "Spearmans opvatting dat er enkel één algemene factor is",
+    "Sternbergs triarchische theorie"
    ],
-   "a": 0,
-   "u": "Het CHC-model is de basis van de WISC-V."
+   "a": 1,
+   "u": "De WISC-V leunt op het CHC-model, dat brede cognitieve vaardigheden onder een algemene factor plaatst. Daardoor krijg je naast een totaalscore ook scores voor deelgebieden."
   },
   {
    "h": "h6",

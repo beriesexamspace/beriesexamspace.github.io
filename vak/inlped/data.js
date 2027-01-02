@@ -1046,27 +1046,29 @@ window.BES_VAK = {
   },
   {
    "h": "h8",
-   "q": "Wat is GEEN basisassumptie van het cognitivisme?",
+   "q": "Een lector ontwerpt een les volgens het cognitivisme. Welke gedachte past NIET bij dat uitgangspunt?",
    "o": [
-    "De lerende is de hoofdverantwoordelijke voor het instructieproces.",
-    "De voorkennis van elke individuele lerende staat centraal.",
-    "Het werkgeheugen kan maar een beperkt aantal kenniselementen tegelijk verwerken.",
-    "Leren draait om het coderen, opslaan en later ophalen van informatie."
+    "Ik activeer eerst wat elke student al over het onderwerp weet.",
+    "Ik bied niet te veel nieuwe elementen tegelijk aan, want het werkgeheugen is beperkt.",
+    "Of er geleerd wordt, is in de eerste plaats de verantwoordelijkheid van de student, niet van mij.",
+    "Ik help studenten informatie zo te ordenen dat ze die later terugvinden."
    ],
-   "a": 0,
-   "u": "Bij het cognitivisme blijft de instructieverantwoordelijke de hoofdverantwoordelijke, want leren is er het gevolg van instructie. Dat de lerende zelf de eindverantwoordelijke is, hoort bij het constructivisme. De drie andere uitspraken zijn wel kernideeen van het cognitivisme."
+   "a": 2,
+   "u": "Het cognitivisme ziet leren als gevolg van instructie, zodat de instructieverantwoordelijke de hoofdverantwoordelijkheid draagt. De lerende als eindverantwoordelijke is een idee van het constructivisme.",
+   "sleutel": "b84a926f"
   },
   {
    "h": "h8",
-   "q": "Wat hoort NIET bij sponsored mobility?",
+   "q": "Een land organiseert zijn onderwijs volgens sponsored mobility. Welke maatregel zou daar NIET thuishoren?",
    "o": [
-    "Selectie op zeer jonge leeftijd op basis van geteste leermogelijkheden.",
-    "Open toelating met permanente selectie doorheen de hele schoolloopbaan.",
-    "Vanaf jonge leeftijd gescheiden leerroutes volgens begaafdheid.",
-    "Homogene leerlingengroepen volgens het expeditiemodel."
+    "Een test op jonge leeftijd die bepaalt wie tot de sterke richting wordt toegelaten",
+    "Aparte trajecten voor begaafde en minder begaafde kinderen vanaf het begin",
+    "Klassen die zijn samengesteld uit leerlingen van een gelijkaardig niveau",
+    "Iedereen laten instappen en gedurende de hele loopbaan telkens opnieuw selecteren"
    ],
-   "a": 1,
-   "u": "Open toelating en permanente selectie horen bij contest mobility, het veldloopmodel met heterogene groepen en herhaalde kansen om je talent te tonen. Sponsored mobility doet net het omgekeerde met vroege selectie en gescheiden, homogene leerroutes."
+   "a": 3,
+   "u": "Open toelating met voortdurende selectie kenmerkt contest mobility, het veldloopmodel. Sponsored mobility of het expeditiemodel selecteert vroeg en houdt de groepen daarna gescheiden en homogeen.",
+   "sleutel": "7442f625"
   },
   {
    "h": "h8",
@@ -1106,27 +1108,29 @@ window.BES_VAK = {
   },
   {
    "h": "h8",
-   "q": "Wat hoort NIET bij mastery learning?",
+   "q": "Een school zegt met mastery learning te werken. Welke praktijk verraadt dat ze het principe NIET goed toepast?",
    "o": [
-    "De leerstof opsplitsen in kleine leereenheden met een diagnostische toets per eenheid.",
-    "Wel einddoelen opstellen, maar het vereiste eindniveau niet bekendmaken aan de lerenden.",
-    "Ervan uitgaan dat lerenden vooral verschillen in de tijd die ze nodig hebben en niet in hun mogelijkheden.",
-    "Werken met een feedback- en correctiemechanisme, dus bijkomende instructie na de toets."
+    "De leraar houdt geheim welk niveau leerlingen per onderdeel moeten halen.",
+    "Na elke kleine eenheid volgt een toets die toont wat nog niet beheerst wordt.",
+    "Wie de toets niet haalt, krijgt extra uitleg en een nieuwe kans.",
+    "Tragere leerlingen krijgen meer tijd, in de overtuiging dat ze de stof aankunnen."
    ],
-   "a": 1,
-   "u": "Mastery learning is criteriumgericht: de doelen en het beheersingsniveau, meestal 75 tot 90 procent, liggen op voorhand vast en zijn net wel bekend bij de lerende. De drie andere zaken zijn kernprincipes van Carroll en Bloom."
+   "a": 0,
+   "u": "Mastery learning is criteriumgericht: doelen en vereist beheersingsniveau liggen vooraf vast en zijn gekend bij de lerenden. Kleine eenheden, diagnostische toetsen, correctie en extra tijd horen er juist bij.",
+   "sleutel": "3c3f67fa"
   },
   {
    "h": "h8",
-   "q": "Wat is GEEN uitgangspunt van de reformpedagogiek?",
+   "q": "Welke uitspraak zou je van een aanhanger van de reformpedagogiek NIET verwachten?",
    "o": [
-    "Het kind staat centraal en niet de leerstof of de leerdoelen.",
-    "Er gaat veel aandacht naar samenwerken en naar de klas als gemeenschap.",
-    "Sport en kunst zijn belangrijker dan taal en rekenen.",
-    "De eigen leefwereld van het kind is het vertrekpunt van het leren."
+    "We vertrekken van wat het kind zelf meemaakt en bezighoudt.",
+    "Rekenen en taal mogen plaats ruimen omdat sport en kunst nu eenmaal meer waard zijn.",
+    "De klas is een kleine gemeenschap waarin kinderen leren samenwerken.",
+    "Niet het leerplan maar het kind vormt het middelpunt van ons onderwijs."
    ],
-   "a": 2,
-   "u": "De reformpedagogiek vertrekt van het kind, zijn leefwereld en de gemeenschap, maar zet vakken niet tegen elkaar op in een rangorde waarin sport en kunst boven taal en rekenen komen. De drie andere punten zijn wel klassieke uitgangspunten."
+   "a": 1,
+   "u": "Reformpedagogen willen een brede vorming rond het kind en zijn leefwereld, maar stellen geen rangorde op waarin sport en kunst boven taal en rekenen staan.",
+   "sleutel": "7004992b"
   },
   {
    "h": "h8",
@@ -1202,15 +1206,16 @@ window.BES_VAK = {
   },
   {
    "h": "h8",
-   "q": "Wat was GEEN kritiek op het constructivisme?",
+   "q": "Vier collega's praten over de zwakke punten van het constructivisme. Wie verwoordt iets dat GEEN kritiek op die stroming is?",
    "o": [
-    "Het is te weinig empirisch onderbouwd, want de inzichten zijn nooit experimenteel getoetst.",
-    "Er is algemene consensus dat het een volwaardige leertheorie is, ze moet alleen nog verder ontwikkeld worden.",
-    "Als de kern van kennis niet overdraagbaar is naar een andere lerende, kan je moeilijk van een leertheorie spreken.",
-    "Het bouwt enkel voort op fenomenen en theorieen die al bestonden en plakt daar achteraf een naam op."
+    "An: de beweringen zijn nauwelijks met experimenten nagegaan.",
+    "Bram: als je kennis niet aan een ander kunt overdragen, is het bezwaarlijk een leertheorie.",
+    "Chiara: iedereen is het erover eens dat het een volwaardige leertheorie is die enkel nog moet rijpen.",
+    "Dries: het geeft vooral een nieuwe naam aan verschijnselen en theorieën die al bestonden."
    ],
-   "a": 1,
-   "u": "Van consensus is geen sprake, want het constructivisme wordt eerder een filosofie of epistemologie genoemd dan een getoetste theorie. De drie andere punten zijn wel klassieke kritieken uit de cursus."
+   "a": 2,
+   "u": "Over de status bestaat net geen overeenstemming; velen noemen het eerder een filosofie of epistemologie dan een leertheorie. De andere drie zijn echte bezwaren.",
+   "sleutel": "22b3c9dd"
   },
   {
    "h": "h8",
@@ -1238,15 +1243,16 @@ window.BES_VAK = {
   },
   {
    "h": "h8",
-   "q": "Wat is GEEN kritiek op situerend leren?",
+   "q": "Een opleiding voor koks laat studenten volledig in een restaurantkeuken leren. Welke opmerking is GEEN typisch bezwaar tegen dit situerend leren?",
    "o": [
-    "Er ontstaat een spanning tussen algemeen vormende leerdoelen en beroepsgerichte leerdoelen.",
-    "Er is geen systematische kennisopbouw zoals in een schoolse context.",
-    "Wie iets in een bepaalde context leert toepassen, kan dat daarom nog niet in andere contexten.",
-    "Doordat er in de praktijk geleerd wordt, is de kennis minder grondig verwerkt en opgeslagen."
+    "De kennis komt brokstuksgewijs binnen, zonder de opbouw die een les biedt.",
+    "Wat studenten in deze keuken kunnen, lukt hen daarom nog niet elders.",
+    "Door de drukte van de praktijk wordt de leerstof maar oppervlakkig verwerkt.",
+    "De opleiding moet kiezen tussen algemene vorming en voorbereiding op een beroep."
    ],
-   "a": 0,
-   "u": "Het spanningsveld tussen vormende en beroepsgerichte doelen is een algemene onderwijsdiscussie en geen verwijt aan het situerend leren zelf. De drie andere punten zijn wel de klassieke kritieken: geen systematische opbouw, een transferprobleem en een minder grondige verwerking."
+   "a": 3,
+   "u": "De afweging tussen algemene vorming en beroepsgerichtheid is een brede discussie over onderwijsdoelen. Gebrek aan systematiek, moeizame transfer en oppervlakkige verwerking zijn wel gerichte bezwaren tegen situerend leren.",
+   "sleutel": "10f8efcc"
   },
   {
    "h": "h8",
@@ -1370,15 +1376,16 @@ window.BES_VAK = {
   },
   {
    "h": "h8",
-   "q": "Wat is een geprogrammeerde instructie?",
+   "q": "Een leerling werkt alleen aan een pakket dat de stof in kleine stapjes aanbiedt, na elk stapje een vraag stelt en meteen meldt of het antwoord klopt. Waarvan is dit een voorbeeld, en wat staat daarin centraal?",
    "o": [
-    "Een aanpak waarbij de leerkracht klassikaal alle leerstof voordoet terwijl de klas in stilte luistert",
-    "Een systeem waarbij lerenden in groep een authentiek probleem oplossen zonder vooraf bepaalde doelen",
-    "Een contract tussen leerkracht en leerling waarin het gewenste gedrag en de bijhorende beloning vooraf schriftelijk worden vastgelegd",
-    "Een instructiesysteem dat de leermaterialen en de media centraal zet, zodat de lerende volledig zelfstandig kan studeren"
+    "Van geprogrammeerde instructie, waarbij het leermateriaal de instructie draagt",
+    "Van klassikaal onderwijs, waarbij de leraar alles voor de groep demonstreert",
+    "Van probleemgestuurd leren, waarbij een groep zelf de doelen bepaalt",
+    "Van contingency contracting, waarbij een schriftelijke afspraak het gedrag stuurt"
    ],
-   "a": 3,
-   "u": "Geprogrammeerde instructie (Pressey, Skinner en Crowder) stelt het leermateriaal en de media centraal, zodat iemand in kleine stappen en op eigen tempo alleen door de leerstof kan gaan, met onmiddellijke feedback. Optie drie beschrijft contingency contracting en optie twee past bij het constructivisme."
+   "a": 0,
+   "u": "Geprogrammeerde instructie, verbonden met Pressey, Skinner en Crowder, legt de sturing in materiaal en media, zodat de lerende zelfstandig en op eigen tempo vordert met onmiddellijke feedback.",
+   "sleutel": "74374e02"
   },
   {
    "h": "h8",
@@ -1490,15 +1497,16 @@ window.BES_VAK = {
   },
   {
    "h": "h8",
-   "q": "Wat past NIET bij zelfregulerend leren?",
+   "q": "Een directeur wil zelfregulerend leren invoeren. Welke verwachting van die directeur is NIET realistisch?",
    "o": [
-    "Je begint er het best zo vroeg mogelijk mee",
-    "Het toepassen ervan levert onmiddellijk een positief effect op",
-    "Sommige onderzoekers vonden jonge kinderen er vroeger te jong voor",
-    "Het veronderstelt cognitieve, metacognitieve en affectieve leervaardigheden"
+    "We kunnen er best al in de lagere school mee beginnen.",
+    "Na de eerste weken zullen de resultaten meteen duidelijk beter zijn.",
+    "Leerlingen hebben hiervoor ook metacognitieve en affectieve vaardigheden nodig.",
+    "Vroeger dachten sommigen dat jonge kinderen dit nog niet aankonden."
    ],
    "a": 1,
-   "u": "Metacognitieve en zelfregulerende vaardigheden kennen een trage ontwikkeling, dus een onmiddellijk positief effect mag je niet verwachten. Juist daarom pleit de cursus ervoor om er al in het basisonderwijs mee te starten, terwijl men vroeger dacht dat kinderen onder de tien jaar er nog niet klaar voor waren."
+   "u": "Metacognitieve en zelfregulerende vaardigheden ontwikkelen zich traag, dus winst is pas op langere termijn te verwachten. Juist daarom is een vroege start zinvol.",
+   "sleutel": "6e6c1ea1"
   },
   {
    "h": "h8",
@@ -1514,15 +1522,16 @@ window.BES_VAK = {
   },
   {
    "h": "h8",
-   "q": "Wat hoort NIET bij situated learning en anchored instruction?",
+   "q": "Welke werkvorm is op zich GEEN uitwerking van situated learning of anchored instruction?",
    "o": [
-    "Situated learning kan overkoepelend gebruikt worden voor leren in een realistische context",
-    "Peer teaching, waarbij medelerenden elkaar de leerstof uitleggen",
-    "Bij anchored instruction werk je met een representatie van een authentieke situatie",
-    "Instructieverantwoordelijken moeten probleemsituaties kunnen beheersen"
+    "Rekenen leren aan de hand van een videoverhaal over het plannen van een echte reis",
+    "Stagiairs laten leren terwijl ze in een echt bedrijf meedraaien",
+    "Leerlingen in duo's elkaar de regels uit het handboek laten uitleggen",
+    "Een leraar die een realistisch probleem inbrengt en het zelf goed beheerst"
    ],
-   "a": 1,
-   "u": "Peer teaching of peer tutoring is een vorm van samenwerkend leren waarbij medelerenden elkaar uitleg geven, en dat staat los van het verankeren van leren in een realistische context. De drie andere uitspraken beschrijven wel situated learning en anchored instruction."
+   "a": 2,
+   "u": "Elkaar uitleg geven is peer teaching, een vorm van samenwerkend leren die geen realistische context vereist. Situated learning en anchored instruction draaien om leren dat in een echte of nagebootste situatie verankerd is.",
+   "sleutel": "ba7b071b"
   },
   {
    "h": "h8",
