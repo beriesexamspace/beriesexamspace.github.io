@@ -26,7 +26,7 @@
   <script src="assets/vakken.js?v=101"></script>
   <script src="assets/config.js?v=89" defer></script>
   <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.45.4/dist/umd/supabase.js" defer></script>
-  <script src="assets/auth.js?v=102" defer></script>
+  <script src="assets/auth.js?v=104" defer></script>
   <script src="assets/plan.js?v=90" defer></script>
   <script src="assets/activiteit.js?v=90" defer></script>
   <style>
@@ -90,9 +90,6 @@
     .ep-punt h4 { margin: 0; font-size: 1rem; }
     .ep-punt p { margin: 2px 0 0; color: var(--ink-soft); font-size: .8125rem; }
     .ep-punt-knoppen { display: flex; flex-wrap: wrap; gap: 12px; }
-    .ep-brug { margin: 12px 0 0; padding: 14px 16px; border-radius: 12px; background: var(--surface); font-size: .9375rem; line-height: 1.55; white-space: pre-line; }
-    .ep-brug:empty { display: none; }
-    .ep-brug:not(:empty) { animation: menu-open 200ms var(--ease); }
     @media (max-width: 560px) {
       .ep-punt-boven { flex-direction: column; align-items: stretch; }
       .ep-examen { grid-template-columns: minmax(0, 1fr) auto; }
@@ -121,7 +118,6 @@
       <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="site-menu">Menu</button>
       <ul class="navigation-links" id="site-menu">
         <li><a href="hub.html#hoe-werkt-het">Hoe werkt het</a></li>
-        <li><a href="hub.html#wie-is-berie">Over mij</a></li>
         <li><a href="whatsapp.html">WhatsApp-groep</a></li>
         <li><a href="insturen/formulier.html">Insturen</a></li>
       </ul>
@@ -185,7 +181,7 @@
     <p class="footer-brand">Berie's Exam Space</p>
     <div class="footer-details">
       <p>Duidelijk leren. Rustig groeien.</p>
-      <p class="project-label">Een project van MB Industries</p>
+      <p class="project-label">Een project van Berat Yıldırım</p>
     </div>
   </footer>
 
@@ -268,8 +264,6 @@
 
       let client = null;
       let gebruiker = null;
-      // Ezelsbruggetjes van Comit zitten in Plus (een oud 'pro' telt als Plus).
-      let plusOk = false;
       let examens = [];
       let scores = new Map();
       // Lukte het laden van je voortgang? Zo niet, dan rekenen we geen plan op een lege voortgang.
@@ -563,44 +557,6 @@
         $('ep-agenda-melding').textContent = 'Je agenda-bestand is gedownload. Open het om ' + (planDagen.length === 1 ? 'je plandag' : 'de ' + planDagen.length + ' plandagen') + ' in je agenda te zetten. Verschuift je plan, zet het dan gewoon opnieuw in je agenda.';
       });
 
-      // Zonder Plus: de reden met een link naar Abonnement, en de pop-up Kies je plan (app.js).
-      const brugReden = 'Ezelsbruggetjes van Comit zitten in Plus.';
-      const toonPlusSlot = (doel, reden) => {
-        const link = el('a', 'tekstlink', 'Probeer Plus een maand');
-        link.href = 'abonnement.html';
-        link.dataset.kiesPlan = 'plus';
-        link.dataset.reden = reden;
-        doel.replaceChildren(reden + ' ', link);
-        if (BES.kiesPlan) BES.kiesPlan({ nodig: 'plus', reden });
-      };
-
-      // Ezelsbruggetjes van Comit (Plus) voor een zwak hoofdstuk, op basis van een paar vragen met het juiste antwoord.
-      // Zegt Comit dat dit in Plus zit (status 403 met fout 'plus', of het oude 'pro'), dan de uitleg van Comit met de link.
-      async function ezelsbrug(vak, hoofdstuk, doel, knop) {
-        if (!plusOk) { toonPlusSlot(doel, brugReden); return; }
-        knop.disabled = true;
-        doel.textContent = 'Comit denkt even na.';
-        try {
-          const data = await laadVak(vak);
-          const vragen = (data ? data.vragen : []).filter((vraag) => vraag.h === hoofdstuk.id).slice(0, 5);
-          let context = '';
-          vragen.forEach((vraag) => {
-            const juist = Array.isArray(vraag.a) ? vraag.a.map((i) => vraag.o[i]).join(', ') : vraag.o[vraag.a];
-            const stuk = 'Vraag: ' + vraag.q + '\nJuiste antwoord: ' + juist + '\n\n';
-            if (context.length + stuk.length <= 1500) context += stuk;
-          });
-          const { data: antwoord, error } = await client.functions.invoke('comit', { body: { soort: 'ezelsbrug', vraag: 'Ezelsbruggetjes voor het hoofdstuk ' + hoofdstuk.naam + ' van ' + (vakNaam.get(vak) || vak) + '.', context } });
-          let inhoud = error ? null : antwoord;
-          // Bij status 4xx of 5xx zit het antwoord van de functie in error.context (een Response).
-          if (error) { try { inhoud = error.context && typeof error.context.json === 'function' ? await error.context.json() : null; } catch { inhoud = null; } }
-          if (inhoud && (inhoud.fout === 'plus' || inhoud.fout === 'pro')) toonPlusSlot(doel, typeof inhoud.tekst === 'string' && inhoud.tekst.trim() ? inhoud.tekst.trim() : brugReden);
-          else doel.textContent = !error && inhoud && !inhoud.fout && inhoud.tekst ? inhoud.tekst : 'Comit kan nu even niet nadenken. Probeer het zo opnieuw.';
-        } catch {
-          doel.textContent = 'Comit kan nu even niet nadenken. Probeer het zo opnieuw.';
-        }
-        knop.disabled = false;
-      }
-
       async function toonWeek() {
         const vanaf = plusDagen(vandaag, -13);
         const { data: sessies, error: sessiesFout } = await client.from('sessies').select('goed,totaal,gemaakt_op').eq('user_id', gebruiker.id).gte('gemaakt_op', vanaf.toISOString());
@@ -632,15 +588,9 @@
           const knoppen = el('div', 'ep-punt-knoppen');
           const oefen = el('a', 'knop-secundair', 'Oefen');
           oefen.href = 'vak/' + encodeURIComponent(vak) + '/?hoofdstuk=' + encodeURIComponent(hoofdstuk.id);
-          const brugKnop = el('button', 'knop-secundair', 'Ezelsbruggetjes');
-          brugKnop.type = 'button';
-          if (!plusOk) brugKnop.append(el('span', 'label', 'Plus'));
-          const brug = el('p', 'ep-brug');
-          brug.setAttribute('role', 'status');
-          brugKnop.addEventListener('click', () => ezelsbrug(vak, hoofdstuk, brug, brugKnop));
-          knoppen.append(oefen, brugKnop);
+          knoppen.append(oefen);
           boven.append(tekstDeel, knoppen);
-          punt.append(boven, brug);
+          punt.append(boven);
           return punt;
         }));
       }
@@ -668,8 +618,6 @@
         gebruiker = auth ? await auth.gebruiker() : null;
         client = auth && auth.client;
         if (!gebruiker || !client) { status.textContent = 'Log in om je examenplan te zien.'; return; }
-        // Er is geen abonnement meer: ezelsbruggetjes van Comit voor iedereen.
-        plusOk = true;
         const { data: voortgang, error: voortgangFout } = await client.from('voortgang').select('vak,hoofdstuk,laatst_goed,laatst_totaal').eq('user_id', gebruiker.id);
         voortgangOk = !voortgangFout;
         scores = new Map((voortgang || []).filter((rij) => !rij.vak.endsWith('__hard') && rij.laatst_totaal >= 3).map((rij) => [rij.vak + '|' + rij.hoofdstuk, rij.laatst_goed / rij.laatst_totaal]));

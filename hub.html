@@ -15,17 +15,16 @@
   <meta property="og:image:height" content="630">
   <meta property="og:url" content="https://beriesexamspace.com/hub.html">
   <meta name="twitter:card" content="summary_large_image">
-  <script src="assets/updates.js?v=97"></script>
+  <script src="assets/updates.js?v=98"></script>
   <script>
     // Welkomstscherm (Wat is nieuw) één keer per persoon per versie.
     // Op dit toestel al gezien: meteen door. Anders even wachten op het account (misschien al gezien op een ander toestel).
     (() => {
       try {
         // hub.html?welkom laat de hele kennismaking opnieuw zien, zoals bij een nieuw account:
-        // welkomstscherm, Begrepen, het voorstelscherm van Comit en de balk die binnenschuift.
+        // welkomstscherm, Begrepen en de balk die binnenschuift.
         if (new URLSearchParams(window.location.search).has('welkom')) {
           window.localStorage.removeItem('bes_versie_gezien');
-          window.localStorage.removeItem('bes_comit_voorgesteld');
           window.location.replace('nieuw.html' + window.location.hash);
           return;
         }
@@ -63,16 +62,15 @@
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="assets/style.css?v=98">
   <link rel="stylesheet" href="assets/intro.css?v=96">
-  <link rel="stylesheet" href="assets/hub.css?v=1">
+  <link rel="stylesheet" href="assets/hub.css?v=2">
   <script src="assets/meten.js?v=2"></script>
   <script src="assets/app.js?v=97"></script>
   <script src="assets/intro.js?v=95"></script>
   <script src="assets/vakken.js?v=101"></script>
   <script src="assets/config.js?v=89" defer></script>
   <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.45.4/dist/umd/supabase.js" defer></script>
-  <script src="assets/auth.js?v=103" defer></script>
+  <script src="assets/auth.js?v=104" defer></script>
   <script src="assets/plan.js?v=90" defer></script>
-  <script src="assets/comit.js?v=90" defer></script>
   <script src="assets/activiteit.js?v=90" defer></script>
   <style>
     html { scroll-behavior: smooth; }
@@ -135,45 +133,7 @@
     :where(html.has-hover) a.kaart.jaar[data-jaar]:not([aria-disabled="true"]):active { transform: scale(.99); }
 
     .hub-sectie { scroll-margin-top: 88px; }
-    /* Wie is Berie: donkerrood blok (de kleur van de foto), tekst links, de hele staande foto rechts; op de telefoon staat de foto boven de tekst. */
-    .hub-wie-kaart { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 42%); padding: 0; overflow: hidden; border: 0; background: #450c11; color: #fff; }
-    .hub-wie-tekst { display: flex; flex-direction: column; align-items: flex-start; justify-content: center; gap: 16px; padding: clamp(28px, 5vw, 56px); }
-    .hub-wie-tekst h2 { margin: 0; color: #fff; font-size: clamp(1.75rem, 4vw, 2.5rem); font-weight: 700; line-height: 1.1; letter-spacing: -.03em; }
-    .hub-wie-tekst p { max-width: 36ch; margin: 0; color: rgba(255, 255, 255, .8); font-size: 1.0625rem; line-height: 1.65; }
-    .hub-wie-tekst .knop-secundair { margin-top: 8px; border-color: rgba(255, 255, 255, .4); background: transparent; color: #fff; }
-    :where(html.has-hover) .hub-wie-tekst .knop-secundair:hover { border-color: #fff; background: rgba(255, 255, 255, .14); color: #fff; }
-    .hub-wie-tekst .knop-secundair:focus-visible { outline-color: #fff; }
-    .hub-wie-foto { background: #450c11; }
-    .hub-wie-foto img { display: block; width: 100%; height: auto; }
-    @media (max-width: 720px) {
-      .hub-wie-kaart { grid-template-columns: minmax(0, 1fr); }
-      .hub-wie-foto { order: -1; }
-      .hub-wie-tekst { padding: 24px 22px 28px; }
-    }
     .kaart-binnenkort { cursor: default; opacity: .8; }
-    /* Comit: een eigen knop in het midden onder de drie jaren, met een rand in teal naar blauw. */
-    .hub-comit { display: flex; justify-content: center; margin-top: 28px; animation: rise 400ms var(--ease) 150ms both; }
-    .hub-comit-knop { display: flex; align-items: center; gap: 14px; width: min(100%, 480px); min-height: 72px; padding: 12px 14px 12px 12px; border: 1.5px solid var(--transparent); border-radius: var(--pill); background: linear-gradient(var(--card), var(--card)) padding-box, linear-gradient(135deg, var(--teal), var(--accent)) border-box; color: var(--ink); text-decoration: none; box-shadow: 0 10px 28px var(--shadow-primary-color); transition: transform 200ms var(--ease), box-shadow 200ms var(--ease); }
-    .hub-comit-logo { display: grid; flex: 0 0 48px; place-items: center; width: 48px; height: 48px; border-radius: 50%; background: var(--accent-zacht); transition: transform 200ms var(--ease); }
-    .hub-comit-tekst { display: grid; flex: 1 1 auto; gap: 2px; min-width: 0; }
-    .hub-comit-titel { display: flex; flex-wrap: wrap; align-items: center; gap: 6px; font-size: 1.0625rem; font-weight: 600; line-height: 1.3; }
-    .hub-comit-titel .label { flex: 0 0 auto; padding: 3px 8px; }
-    .hub-comit-sub { color: var(--ink-soft); font-size: .875rem; line-height: 1.4; }
-    .hub-comit-knop .pijl { background: var(--accent); color: var(--white); }
-    :where(html.has-hover) .hub-comit-knop:hover { transform: translateY(-2px); box-shadow: 0 14px 34px var(--shadow-primary-hover-color); }
-    :where(html.has-hover) .hub-comit-knop:hover .hub-comit-logo { transform: rotate(-6deg); }
-    :where(html.has-hover) .hub-comit-knop:hover .pijl { transform: translateX(2px); }
-    .hub-comit-knop:active { transform: scale(.98); }
-    @media (max-width: 600px) {
-      .hub-comit-knop { gap: 10px; }
-      .hub-comit-titel { font-size: 1rem; }
-      .hub-comit-titel .label { padding-inline: 6px; }
-    }
-    @media (prefers-reduced-motion: reduce) {
-      .hub-comit { animation: none; }
-      .hub-comit-knop, .hub-comit-logo, .hub-comit-knop .pijl { transition: none; }
-      .hub-comit-knop:is(:hover, :active), .hub-comit-knop:hover .hub-comit-logo, .hub-comit-knop:hover .pijl { transform: none; }
-    }
     .kaart-binnenkort .kaart-label { flex: 0 0 auto; padding: 4px 10px; border-radius: var(--radius-pill); background: var(--surface); color: var(--ink-soft); font-size: .75rem; font-weight: 600; line-height: 1.4; white-space: nowrap; }
 
 
@@ -247,7 +207,6 @@
       <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="site-menu">Menu</button>
       <ul class="navigation-links" id="site-menu">
         <li><a href="hub.html#hoe-werkt-het">Hoe werkt het</a></li>
-        <li><a href="hub.html#wie-is-berie">Over mij</a></li>
         <li><a href="whatsapp.html">WhatsApp-groep</a></li>
         <li><a href="insturen/formulier.html">Insturen</a></li>
       </ul>
@@ -387,16 +346,6 @@
             </a>
           </div>
         </div>
-        <div class="hub-comit">
-          <a class="hub-comit-knop" href="comit.html">
-            <span class="hub-comit-logo" data-hub-comit-logo aria-hidden="true"></span>
-            <span class="hub-comit-tekst">
-              <span class="hub-comit-titel"><span>Praat met Comit</span> <span class="label">Demo</span></span>
-              <span class="hub-comit-sub">Je studiemaatje voor leren en je vakken.</span>
-            </span>
-            <span class="pijl" aria-hidden="true">→</span>
-          </a>
-        </div>
       </section>
 
       <section class="sectie" aria-labelledby="widgets-kop">
@@ -468,19 +417,6 @@
 
       </section>
 
-      <section class="sectie hub-sectie hub-wie" id="wie-is-berie" aria-labelledby="wie-kop">
-        <div class="kaart hub-wie-kaart">
-          <div class="hub-wie-tekst">
-            <h2 id="wie-kop">Wie is Berie?</h2>
-            <p>Ik ben Berie. Ik ben afgestudeerd in industriële elektrische automatisering en heb een eigen bedrijf in de bouw en in webdesign. Zin om te horen hoe dat zo kwam?</p>
-            <a class="knop-secundair" href="over-mij.html">Lees verder →</a>
-          </div>
-          <div class="hub-wie-foto">
-            <img src="assets/berie-foto.jpg?v=89" width="920" height="1239" alt="Berie in profiel, in de schaduw voor een donkerrode achtergrond" loading="lazy" decoding="async">
-          </div>
-        </div>
-      </section>
-
       <section class="sectie hub-sectie" id="nieuw" aria-labelledby="nieuw-kop">
         <h2 class="sectie-kop" id="nieuw-kop">Wat is nieuw</h2>
         <div class="kaart">
@@ -497,7 +433,7 @@
     <p class="footer-brand">Berie's Exam Space</p>
     <div class="footer-details">
       <p>Duidelijk leren. Rustig groeien.</p>
-      <p class="project-label">Een project van MB Industries</p>
+      <p class="project-label">Een project van Berat Yıldırım</p>
     </div>
   </footer>
 
@@ -636,7 +572,7 @@
       });
 
       const sectionForHash = hash => {
-        if (hash !== '#nieuw' && hash !== '#hoe-werkt-het' && hash !== '#wie-is-berie') return null;
+        if (hash !== '#nieuw' && hash !== '#hoe-werkt-het') return null;
         return document.getElementById(hash.slice(1));
       };
       let scrollRequest = 0;
@@ -677,13 +613,6 @@
     })();
   </script>
   <script>
-    // Comit-logo in de knop onder de jaren (BES.comitLogo uit assets/comit.js).
-    document.addEventListener("DOMContentLoaded", () => {
-      if (typeof window.BES?.comitLogo !== "function") return;
-      document.querySelectorAll("[data-hub-comit-logo]").forEach((plek) => plek.append(window.BES.comitLogo(30)));
-    });
-  </script>
-  <script>
     // Het aantal vakken op de jaarkaartjes van een richting telt vanzelf mee met assets/vakken.js.
     (function () {
       var vakken = window.BES_VAKKEN || [];
@@ -713,6 +642,6 @@
     })();
   </script>
   <script src="assets/widgets.js?v=1"></script>
-  <script src="assets/layout.js?v=1"></script>
+  <script src="assets/layout.js?v=2"></script>
 </body>
 </html>

@@ -171,8 +171,6 @@
     let counts = countsFor(level);
     const chapterNames = Object.fromEntries(data.hoofdstukken.map(chapter => [chapter.id, chapter.naam]));
     let selected = selections.get(level);
-    // Comit-onderdelen die bij Plus horen (assets/plan.js).
-    let plusOk = false;
     // Foutenlijst (supabase/fouten.sql): open fouten van dit vak, als sleutels. ?fouten=1 begint meteen met oefenen.
     let openFouten = new Set();
     let foutenUitUrl = new URLSearchParams(window.location.search).get('fouten') === '1';
@@ -558,9 +556,8 @@
     }
 
     function planToepassen(plan) {
-      // Er is geen abonnement meer: iedereen krijgt wat Plus had, dus geen simulatielimiet en alle hulp van Comit.
+      // Er is geen abonnement meer: iedereen krijgt wat Plus had, dus geen simulatielimiet.
       accountPlan = 'plus';
-      plusOk = true;
       planBekend = Boolean(plan);
       markeerSimulatie();
     }
@@ -1466,7 +1463,6 @@
       if (training) {
         byId('uitleg-tekst').textContent = current.question.u;
         toonHackBijFout(current);
-        toonWaarom(current);
         toonBlok(byId('uitleg'));
         // Op een telefoon kan de uitleg onder de vouw staan; scrollNaar slaat over als hij al in beeld is.
         scrollNaar(byId('uitleg'), 240);
@@ -1582,13 +1578,12 @@
             item.append(create('p', '', `Juiste antwoord: ${entry.question.o[entry.question.a]}`));
           }
           item.append(create('p', '', entry.question.u));
-          if (waaromKan(entry)) item.append(waaromBlok(entry));
           item.append(reportButton(entry.question, session.level, session.mode));
           byId('overzicht-vragen').append(item);
         });
         telSimulatie();
       }
-      renderComit(answers, correct);
+      toonRondeTip(answers, correct);
       toonVooruitgang(good, answers.length, session);
       bewaarSessie(good, answers.length, answers, correct);
       bewaarFouten(answers, correct);
@@ -1760,9 +1755,9 @@
       }).then(() => {}, () => {});
     }
 
-    // Comit-basis met vaste regels: sterke en zwakke hoofdstukken uit deze ronde, plus één tip met een knop.
-    function renderComit(answers, correct) {
-      const kaart = byId('comit');
+    // Tip na een ronde, met vaste regels: sterke en zwakke hoofdstukken, plus één volgende stap met een knop.
+    function toonRondeTip(answers, correct) {
+      const kaart = byId('ronde-tip');
       if (!kaart) return;
       const perHoofdstuk = data.hoofdstukken.map(chapter => {
         const group = answers.filter(entry => entry.question.h === chapter.id);
@@ -1793,9 +1788,9 @@
         knopTekst = `Oefen ${eerste.chapter.naam} →`;
         knopActie = () => start(vragen, 'training', lastRun.level, lastRun.secondsPerQuestion);
       }
-      byId('comit-regels').replaceChildren(...regels.map(regel => create('p', '', regel)));
-      byId('comit-tip').textContent = tip;
-      const knop = byId('comit-knop');
+      byId('ronde-tip-regels').replaceChildren(...regels.map(regel => create('p', '', regel)));
+      byId('ronde-tip-tekst').textContent = tip;
+      const knop = byId('ronde-tip-knop');
       knop.textContent = knopTekst;
       knop.onclick = knopActie;
     }
@@ -1849,7 +1844,7 @@
     }
 
     // Studie-hacks "Voor jou" (voor elk account): je zwakste hoofdstukken in dit vak (Normaal, minstens 3 vragen, onder 80 procent)
-    // met hun eigen hacks, of anders de eerste kernpunten uit de theorie. De ezelsbruggetjes van Comit per hoofdstuk zitten in Plus.
+    // met hun eigen hacks, of anders de eerste kernpunten uit de theorie.
     function renderVoorJou() {
       const hacks = byId('hacks-inhoud');
       if (!hacks) return;
@@ -1895,65 +1890,10 @@
           setMode('training');
           start(vragen, 'training', 'normaal', 0);
         });
-        const brug = create('button', 'knop-secundair', 'Ezelsbruggetjes van Comit');
-        brug.type = 'button';
-        if (planBekend && !plusOk) brug.append(create('span', 'label', 'Plus'));
-        const uitkomst = create('p', 'hack-brug');
-        uitkomst.setAttribute('aria-live', 'polite');
-        brug.addEventListener('click', () => maakEzelsbrug(chapter, brug, uitkomst));
-        knoppen.append(oefen, brug);
-        punt.append(knoppen, uitkomst);
+        knoppen.append(oefen);
+        punt.append(knoppen);
         blok.append(punt);
       });
-    }
-
-    // Comit-onderdelen die in Plus zitten (ezelsbruggetjes en "Waarom niet mijn antwoord?"): de reden met een link
-    // naar Abonnement, en de pop-up Kies je plan (app.js).
-    function toonComitSlot(uitkomst, reden) {
-      const link = create('a', 'tekstlink', 'Probeer Plus een maand');
-      link.href = '../../abonnement.html';
-      link.dataset.kiesPlan = 'plus';
-      link.dataset.reden = reden;
-      uitkomst.replaceChildren(reden + ' ', link);
-      BES.kiesPlan?.({ nodig: 'plus', reden });
-    }
-
-    // Vraag aan de Edge Function comit. Geeft { tekst, limiet, plus } terug: plus is true als de functie zegt dat dit
-    // in Plus zit (status 403 met fout 'plus', of het oude 'pro'); tekst is dan de uitleg van de functie.
-    // Bij een andere fout is tekst leeg. Zonder verbinding gooit de aanroep.
-    async function vraagComit(client, body) {
-      const { data: antwoord, error } = await client.functions.invoke('comit', { body });
-      let inhoud = error ? null : antwoord;
-      // Bij status 4xx of 5xx zit het antwoord van de functie in error.context (een Response).
-      if (error) {
-        try { inhoud = typeof error.context?.json === 'function' ? await error.context.json() : null; } catch { inhoud = null; }
-      }
-      const plus = inhoud?.fout === 'plus' || inhoud?.fout === 'pro';
-      const tekst = typeof inhoud?.tekst === 'string' && (plus || (!error && !inhoud.fout)) ? inhoud.tekst.trim() : '';
-      return { tekst, limiet: Boolean(!error && inhoud?.limiet), plus };
-    }
-
-    async function maakEzelsbrug(chapter, knop, uitkomst) {
-      const reden = 'Ezelsbruggetjes van Comit zitten in Plus.';
-      if (planBekend && !plusOk) { toonComitSlot(uitkomst, reden); return; }
-      const client = BES.auth?.client;
-      if (!client) return;
-      knop.disabled = true;
-      uitkomst.textContent = 'Comit denkt even na.';
-      let achtergrond = '';
-      data.vragen.filter(question => question.h === chapter.id).slice(0, 5).forEach(question => {
-        const juist = Array.isArray(question.a) ? question.a.map(index => question.o[index]).join(', ') : question.o[question.a];
-        const stuk = `Vraag: ${question.q}\nJuiste antwoord: ${juist}\n\n`;
-        if (achtergrond.length + stuk.length <= 1500) achtergrond += stuk;
-      });
-      try {
-        const antwoord = await vraagComit(client, { soort: 'ezelsbrug', vraag: `Ezelsbruggetjes voor het hoofdstuk ${chapter.naam} van ${data.naam}.`, context: achtergrond });
-        if (antwoord.plus) toonComitSlot(uitkomst, antwoord.tekst || reden);
-        else uitkomst.textContent = antwoord.tekst || 'Comit kan nu even niet nadenken. Probeer het zo opnieuw.';
-      } catch {
-        uitkomst.textContent = 'Comit kan nu even niet nadenken. Probeer het zo opnieuw.';
-      }
-      knop.disabled = false;
     }
 
     // Bij een fout antwoord in Training meteen de hack van dat hoofdstuk, als die bestaat (voor elk account).
@@ -1967,111 +1907,6 @@
       const hack = !correctAnswer(entry) ? data.hacks.find(item => item.h === entry.question.h) : null;
       regel.hidden = !hack;
       if (hack) regel.textContent = `Hack: ${hack.kop ? hack.kop.trim() + '. ' : ''}${hack.t}`;
-    }
-
-    // "Waarom niet mijn antwoord?" (Plus): bij een fout antwoord op een vraag met één juist antwoord legt Comit uit waarom
-    // jouw keuze niet klopt. Antwoorden blijven op dit toestel bewaard per vak, vraag en gekozen optie, dus een herhaling kost niets.
-    // Het ene juiste antwoord van een vraag (ook "Kies 1 antwoord" als lijst), of null bij meerdere juiste antwoorden.
-    const enigJuist = question => Array.isArray(question.a) ? (question.a.length === 1 ? question.a[0] : null) : question.a;
-    const waaromKan = entry => enigJuist(entry.question) !== null && !entry.unanswered && entry.selected?.length === 1 && !correctAnswer(entry);
-
-    function toonWaarom(entry) {
-      byId('waarom-blok')?.remove();
-      if (!waaromKan(entry)) return;
-      const blok = waaromBlok(entry);
-      blok.id = 'waarom-blok';
-      byId('uitleg').append(blok);
-    }
-
-    function waaromBlok(entry) {
-      const blok = create('div', 'waarom-blok');
-      const knop = create('button', 'knop-secundair waarom-knop', 'Waarom niet mijn antwoord?');
-      knop.type = 'button';
-      if (planBekend && !plusOk) knop.append(create('span', 'label', 'Plus'));
-      const uitkomst = create('p', 'waarom-antwoord');
-      // De uitleg is zelf geen live-region meer, dus het antwoord van Comit meldt zich overal zelf.
-      uitkomst.setAttribute('aria-live', 'polite');
-      knop.addEventListener('click', () => vraagWaarom(entry, knop, uitkomst));
-      blok.append(knop, uitkomst);
-      return blok;
-    }
-
-    const waaromBewaarSleutel = `bes_waarom_${data.id}`;
-    function leesWaarom() {
-      try {
-        const bewaard = JSON.parse(window.localStorage.getItem(waaromBewaarSleutel));
-        return bewaard && typeof bewaard === 'object' ? bewaard : {};
-      } catch { return {}; }
-    }
-    function bewaarWaarom(sleutel, tekst) {
-      try {
-        const bewaard = leesWaarom();
-        delete bewaard[sleutel];
-        bewaard[sleutel] = tekst;
-        // Alleen de laatste 40 antwoorden per vak.
-        const sleutels = Object.keys(bewaard);
-        sleutels.slice(0, Math.max(0, sleutels.length - 40)).forEach(oud => delete bewaard[oud]);
-        window.localStorage.setItem(waaromBewaarSleutel, JSON.stringify(bewaard));
-      } catch {}
-    }
-
-    // Vraag, opties, keuze, juist antwoord en de bestaande uitleg; samen hooguit 1500 tekens.
-    function waaromContext(question, gekozen) {
-      const opties = question.o.map((optie, index) => `${index + 1}) ${optie.slice(0, 200)}`).join('\n');
-      const basis = [
-        `Vak: ${data.naam.slice(0, 100)}`,
-        `Oefenvraag: ${question.q.slice(0, 500)}`,
-        ...(question.kies === 'fout' ? ['Bij deze vraag moest de student de foute uitspraak kiezen.'] : []),
-        `Opties:\n${opties}`,
-        `Gekozen antwoord van de student: ${gekozen.slice(0, 200)}`,
-        `Juiste antwoord: ${question.o[enigJuist(question)].slice(0, 200)}`
-      ].join('\n');
-      const ruimte = 1500 - basis.length - 22;
-      return (ruimte > 40 ? `${basis}\nUitleg bij de vraag: ${question.u.slice(0, ruimte)}` : basis).slice(0, 1500);
-    }
-
-    async function vraagWaarom(entry, knop, uitkomst) {
-      // Bezig vanaf de eerste klik, ook tijdens het opvragen van het plan: twee snelle klikken geven één aanroep.
-      if (knop.getAttribute('aria-busy') === 'true') return;
-      knop.setAttribute('aria-busy', 'true');
-      try {
-        const reden = 'Met Plus legt Comit uit waarom jouw antwoord niet klopt.';
-        const plan = BES.plan ? await BES.plan().catch(() => null) : null;
-        if (planVan(plan) !== 'plus') {
-          uitkomst.classList.add('is-slot');
-          toonComitSlot(uitkomst, reden);
-          return;
-        }
-        uitkomst.classList.remove('is-slot');
-        const gekozen = entry.options[entry.selected[0]]?.text;
-        if (!gekozen) return;
-        const sleutel = `${vraagSleutel(entry.question)}|${tekstHash(gekozen)}`;
-        const bewaard = leesWaarom()[sleutel];
-        if (typeof bewaard === 'string' && bewaard) { uitkomst.textContent = bewaard; return; }
-        const fout = 'Comit kan nu even niet antwoorden. Probeer het later opnieuw.';
-        const client = BES.auth?.client;
-        if (!client?.functions) { uitkomst.textContent = fout; return; }
-        knop.setAttribute('aria-disabled', 'true');
-        uitkomst.classList.add('is-laden');
-        uitkomst.textContent = 'Comit denkt even na.';
-        const vraag = 'Leg in hooguit 4 zinnen uit waarom het gekozen antwoord van de student niet klopt bij deze oefenvraag, en wat het juiste antwoord anders maakt. Baseer je alleen op de oefenvraag, de opties en de uitleg die je meekrijgt.';
-        try {
-          const antwoord = await vraagComit(client, { vraag, context: waaromContext(entry.question, gekozen) });
-          const tekst = antwoord.tekst;
-          // Zit dit volgens Comit in Plus: de uitleg met de link naar Abonnement, niet bewaren.
-          if (antwoord.plus) { uitkomst.classList.add('is-slot'); toonComitSlot(uitkomst, tekst || reden); }
-          // Daglimiet van Comit: de melding tonen, maar niet bewaren.
-          else if (tekst && antwoord.limiet) uitkomst.textContent = tekst;
-          else if (tekst) { uitkomst.textContent = tekst; bewaarWaarom(sleutel, tekst); }
-          else uitkomst.textContent = fout;
-        } catch {
-          uitkomst.textContent = fout;
-        }
-      } finally {
-        knop.removeAttribute('aria-busy');
-        knop.removeAttribute('aria-disabled');
-        uitkomst.classList.remove('is-laden');
-      }
     }
 
     // Klaar-meter (voor elk account): bovenaan Oefenen hoe klaar je bent voor dit vak op Normaal, van 0 tot 100

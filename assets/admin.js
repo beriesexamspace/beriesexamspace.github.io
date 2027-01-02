@@ -156,10 +156,6 @@
         hulp.voet(kaart, 'Lezen', 'beheer.html#feedback-kop');
       }
     },
-    comit: {
-      naam: 'Comit', uitleg: 'Hoeveel vragen Comit vandaag en deze week kreeg.',
-      bouw(kaart, c) { groot(kaart, Number(c.o.comit.vandaag) || 0, 'vragen vandaag', `${hulp.getal(Number(c.o.comit.week) || 0)} deze week, van ${c.o.comit.mensen_week} studenten.`); }
-    },
     boeken: {
       naam: 'Boeken', uitleg: 'Hoeveel boeken te koop staan en verkocht zijn.',
       bouw(kaart, c) { const m = (c.o.boeken.meldingen || []).length; groot(kaart, c.o.boeken.te_koop, 'te koop', `${c.o.boeken.verkocht} verkocht. ${m === 1 ? '1 melding' : m + ' meldingen'}.`); hulp.voet(kaart, 'Bekijken', 'beheer.html#boeken-kop'); }
@@ -196,7 +192,7 @@
 
   bes.widgetSet = {
     sleutel: 'admin_',
-    standaard: ['online', 'leren', 'accounts', 'ingelogd', 'wie', 'oefenaars', 'nieuw', 'topvakken', 'vragen', 'insturen', 'feedback', 'comit'],
+    standaard: ['online', 'leren', 'accounts', 'ingelogd', 'wie', 'oefenaars', 'nieuw', 'topvakken', 'vragen', 'insturen', 'feedback'],
     maak: hulpjes => { hulp = hulpjes; return WIDGETS; },
     async haal(user, lokaal) {
       const inhoud = document.getElementById('admin-inhoud');

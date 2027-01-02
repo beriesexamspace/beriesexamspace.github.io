@@ -27,7 +27,7 @@
   <script src="assets/catalogus.js?v=93"></script>
   <script src="assets/config.js?v=89" defer></script>
   <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.45.4/dist/umd/supabase.js" defer></script>
-  <script src="assets/auth.js?v=102" defer></script>
+  <script src="assets/auth.js?v=104" defer></script>
   <script src="assets/plan.js?v=90" defer></script>
   <style>
     .beheer-wrap { max-width: 760px; }
@@ -256,7 +256,6 @@
       <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="site-menu">Menu</button>
       <ul class="navigation-links" id="site-menu">
         <li><a href="hub.html#hoe-werkt-het">Hoe werkt het</a></li>
-        <li><a href="hub.html#wie-is-berie">Over mij</a></li>
         <li><a href="whatsapp.html">WhatsApp-groep</a></li>
         <li><a href="insturen/formulier.html">Insturen</a></li>
       </ul>
@@ -422,7 +421,6 @@
                 <option value="vragen">Vragen geoefend</option>
                 <option value="score">Score</option>
                 <option value="geoefend">Laatst geoefend</option>
-                <option value="comit">Vragen aan Comit</option>
                 <option value="fouten">Open fouten</option>
               </select>
               <button class="beheer-sorteer-richting" type="button" id="beheer-sorteer-richting" aria-describedby="beheer-sorteer-op"></button>
@@ -439,11 +437,6 @@
           <div class="beheer-cijfers" id="beheer-oefenen"></div>
           <p class="beheer-lijst-uitleg">Top 6 vakken, laatste 30 dagen</p>
           <div class="kaart" style="margin-top: 12px"><ul class="beheer-rijen" id="beheer-vakken"></ul></div>
-        </section>
-
-        <section class="beheer-sectie" aria-labelledby="comit-kop">
-          <h2 class="sectie-kop" id="comit-kop">Comit</h2>
-          <div class="beheer-cijfers" id="beheer-comit"></div>
         </section>
 
         <section class="beheer-sectie" aria-labelledby="feedback-kop">
@@ -504,7 +497,7 @@
     <p class="footer-brand">Berie's Exam Space</p>
     <div class="footer-details">
       <p>Duidelijk leren. Rustig groeien.</p>
-      <p class="project-label">Een project van MB Industries</p>
+      <p class="project-label">Een project van Berat Yıldırım</p>
     </div>
   </footer>
 
@@ -1742,7 +1735,7 @@
             bevestigd: rij.bevestigd ? 1 : 0, plan: planRang,
             rondes: Number(rij.rondes) || 0, vragen: Number(rij.vragen) || 0,
             score: rij.score === null || rij.score === undefined ? null : Number(rij.score),
-            comit: Number(rij.comit_vragen) || 0, fouten: Number(rij.open_fouten) || 0
+            fouten: Number(rij.open_fouten) || 0
           };
           li.dataset.zoek = [rij.naam, rij.bijnaam, rij.email].filter(Boolean).join(' ').toLowerCase();
           // Wat iemand intypte: zonder stuurtekens en zonder tekens die de leesrichting omdraaien; een mailadres met vreemde tekens wordt geen link.
@@ -1777,7 +1770,6 @@
             ['Plan', planTekst(rij)],
             ['Geoefend', rij.rondes + (rij.rondes === 1 ? ' ronde, ' : ' rondes, ') + rij.vragen + (rij.vragen === 1 ? ' vraag' : ' vragen') + (rij.score === null ? '' : ', ' + rij.score + '% goed')],
             ['Laatst geoefend', wanneer(rij.laatst_geoefend)],
-            ['Vragen aan Comit', rij.comit_vragen],
             ['Open fouten', rij.open_fouten]
           ].forEach(([term, waarde]) => {
             const paar = el('div');
@@ -1818,12 +1810,6 @@
           li.append(el('span', '', vakNaam.get(rij.vak) || rij.vak), el('small', '', rij.sessies + (rij.sessies === 1 ? ' ronde' : ' rondes') + ' in 30 dagen'));
           return li;
         }), 'De laatste 30 dagen nog niet geoefend.');
-
-        cijfers('beheer-comit', [
-          [o.comit.vandaag, 'vragen vandaag'],
-          [o.comit.week, 'vragen deze week'],
-          [o.comit.mensen_week, 'mensen deze week']
-        ]);
 
         cijfers('beheer-feedback-cijfers', [
           [o.feedback.week, 'deze week'],
