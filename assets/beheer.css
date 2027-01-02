@@ -1,0 +1,244 @@
+/* Beheer binnen de Admin-pagina (admin.html, tabs). Het script staat in assets/beheer.js. */
+.a-tabs { display: flex; flex-wrap: wrap; gap: 8px; margin: 0 0 28px; }
+.a-tab { display: inline-flex; align-items: center; gap: 8px; min-height: 44px; padding: 0 18px; border: 1px solid var(--line); border-radius: var(--pill); background: var(--card); color: var(--ink); font: inherit; font-size: .9375rem; font-weight: 600; cursor: pointer; touch-action: manipulation; transition: background-color 180ms var(--ease), border-color 180ms var(--ease), color 180ms var(--ease), transform 150ms var(--ease); }
+:where(html.has-hover) .a-tab:not([aria-selected="true"]):hover { border-color: var(--accent); }
+.a-tab:active { transform: scale(.97); }
+.a-tab:focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; }
+.a-tab[aria-selected="true"] { border-color: var(--accent-vlak); background: var(--accent-vlak); color: #fff; }
+.a-tab-tel { min-width: 22px; padding: 0 7px; border-radius: var(--pill); background: var(--teal-zacht); color: var(--teal-tekst); font-size: .8125rem; line-height: 22px; text-align: center; font-variant-numeric: tabular-nums; }
+.a-tab[aria-selected="true"] .a-tab-tel { background: rgba(255, 255, 255, .22); color: #fff; }
+.a-paneel.is-nieuw { animation: a-paneel 260ms var(--ease); }
+@keyframes a-paneel { from { opacity: 0; transform: translateY(8px); } }
+.a-paneel > .beheer-sectie:first-child { margin-top: 0; }
+.a-twee { display: grid; gap: 40px 24px; margin-top: 40px; }
+.a-kolom { min-width: 0; }
+.a-kolom > .beheer-sectie:first-child { margin-top: 0; }
+#paneel-overzicht > .sectie { margin-top: 0; padding-top: 0; }
+@media (min-width: 900px) {
+  .a-twee { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+@media (max-width: 600px) { .a-tab { padding: 0 14px; font-size: .875rem; } }
+@media (prefers-reduced-motion: reduce) { .a-tab { transition: none; } .a-paneel.is-nieuw { animation: none; } }
+
+#beheer-inhoud:not([hidden]) { animation: menu-open 200ms var(--ease); }
+.beheer-tegels { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 16px; }
+.beheer-tegel { padding: 20px 22px; }
+.beheer-tegel .getal { display: block; font-size: 2rem; font-weight: 700; line-height: 1.1; font-variant-numeric: tabular-nums; }
+.beheer-tegel .uitleg { display: block; margin-top: 6px; color: var(--ink-soft); font-size: .875rem; }
+.beheer-dagen { margin-top: 32px; }
+.beheer-dagen .sectie-kop { margin-bottom: 12px; }
+.beheer-lijst { display: grid; gap: 6px; margin: 0; padding: 0; list-style: none; font-size: .875rem; }
+.beheer-lijst li { display: grid; grid-template-columns: 96px minmax(0, 1fr) 64px; align-items: center; gap: 12px; }
+.beheer-lijst .dag { color: var(--ink-soft); font-variant-numeric: tabular-nums; }
+.beheer-lijst .balk { height: 10px; border-radius: 5px; background: var(--surface); overflow: hidden; }
+.beheer-lijst .balk i { display: block; height: 100%; border-radius: inherit; background: var(--teal); min-width: 0; transition: width 320ms var(--ease); }
+.beheer-lijst li.beheer-leeg { display: block; }
+.beheer-lijst .aantal { text-align: right; font-weight: 600; font-variant-numeric: tabular-nums; }
+.beheer-lijst .aantal small { color: var(--ink-soft); font-weight: 400; }
+.beheer-status { margin: 0; color: var(--ink-soft); }
+.beheer-sectie { margin-top: 40px; }
+.beheer-sectie .sectie-kop { margin-bottom: 14px; }
+.beheer-tegels.is-vier { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+.beheer-cijfers { display: grid; grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); gap: 12px; }
+.beheer-cijfer { padding: 14px 16px; }
+.beheer-cijfer .getal { display: block; font-size: 1.375rem; font-weight: 700; font-variant-numeric: tabular-nums; }
+.beheer-cijfer .uitleg { display: block; margin-top: 2px; color: var(--ink-soft); font-size: .8125rem; }
+.beheer-rijen { display: grid; gap: 0; margin: 0; padding: 0; list-style: none; }
+.beheer-rijen li { display: flex; flex-wrap: wrap; align-items: baseline; justify-content: space-between; gap: 4px 12px; padding: 10px 0; border-bottom: 1px solid var(--line); font-size: .9375rem; }
+.beheer-rijen li:last-child { border-bottom: 0; }
+.beheer-rijen small { color: var(--ink-soft); font-size: .8125rem; }
+.beheer-plan { padding: 2px 8px; border-radius: var(--pill); background: var(--surface); color: var(--ink-soft); font-size: .75rem; font-weight: 600; }
+.beheer-plan[data-plan="plus"] { background: var(--teal-zacht); color: var(--teal-tekst); }
+.beheer-feedback li { display: block; }
+.beheer-feedback li { transition: opacity .2s ease; }
+.beheer-feedback .beheer-inst-zet { margin-top: 12px; }
+.beheer-feedback-lijst + .beheer-inst-zet { margin-top: 12px; }
+.beheer-feedback p { white-space: pre-line; margin: 4px 0 0; color: var(--ink); font-size: .9375rem; line-height: 1.5; overflow-wrap: anywhere; }
+.beheer-boeken-kaart { margin-top: 12px; }
+/* Korte uitleg boven een lijst die bewust ingekort is (de SQL geeft maar een paar rijen terug). */
+.beheer-lijst-uitleg { margin: 12px 0 0; color: var(--ink-soft); font-size: .8125rem; }
+.beheer-boek-meldingen li { display: block; }
+.beheer-boek-meldingen strong, .beheer-boek-meldingen p { overflow-wrap: anywhere; }
+.beheer-boek-meldingen strong { display: block; margin-bottom: 4px; }
+.beheer-boek-meldingen p { margin: 6px 0 10px; line-height: 1.5; }
+.beheer-boek-acties, .beheer-inst-acties { display: flex; flex-wrap: wrap; gap: 8px; }
+.beheer-boek-acties button, .beheer-inst-acties button { min-height: 44px; max-width: 100%; white-space: normal; }
+.beheer-boek-bevestiging, .beheer-inst-bevestiging { margin-top: 10px; padding: 12px; border: 1px solid var(--line); border-radius: 12px; background: var(--surface); }
+.beheer-boek-bevestiging:not([hidden]), .beheer-inst-bevestiging:not([hidden]) { animation: menu-open 200ms var(--ease); }
+.beheer-boek-status { margin: 10px 0 0; color: var(--ink-soft); font-size: .9375rem; overflow-wrap: anywhere; }
+.beheer-boek-status:empty { margin: 0; }
+.beheer-leeg { margin: 0; color: var(--ink-soft); font-size: .9375rem; }
+.beheer-verborgen { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
+/* De menubalk is op deze pagina vast 56px hoog: de zoekbalk plakt er direct onder, zonder kier waar de kaarten doorheen schijnen. */
+.beheer-zoek { position: sticky; z-index: 5; top: 56px; display: flex; flex-wrap: wrap; align-items: center; gap: 8px 12px; margin: 0 -4px 12px; padding: 12px 4px 8px; background: var(--bg); }
+.beheer-zoek.is-vast::before, .beheer-zoek.is-vast::after { content: ''; position: absolute; left: 0; right: 0; pointer-events: none; }
+.beheer-zoek.is-vast::before { bottom: 100%; height: 56px; background: var(--bg); }
+.beheer-zoek.is-vast::after { top: 100%; height: 16px; background: linear-gradient(var(--bg), transparent); }
+.beheer-zoek-veld { position: relative; flex: 1 1 260px; display: flex; min-width: 0; }
+.beheer-zoek-veld svg { position: absolute; top: 50%; left: 16px; width: 20px; height: 20px; translate: 0 -50%; fill: none; stroke: var(--ink-soft); stroke-width: 2; stroke-linecap: round; pointer-events: none; }
+.beheer-zoek input { flex: 1 1 auto; min-width: 0; min-height: 48px; padding: 10px 16px 10px 44px; border: 1px solid var(--line); border-radius: var(--pill); background: var(--input-bg); color: var(--ink); font: inherit; font-size: 1rem; transition: border-color 150ms var(--ease), box-shadow 150ms var(--ease); }
+.beheer-zoek input:focus { outline: none; border-color: var(--accent); box-shadow: 0 0 0 3px var(--accent-zacht); }
+.beheer-zoek small { flex: 1 1 100%; color: var(--ink-soft); font-size: .8125rem; font-variant-numeric: tabular-nums; }
+.beheer-sorteer { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; flex: 0 1 auto; }
+.beheer-sorteer label { color: var(--ink-soft); font-size: .875rem; }
+.beheer-sorteer select { min-height: 44px; padding: 8px 40px 8px 16px; border: 1px solid var(--line); border-radius: var(--pill); background: var(--input-bg) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%238e8e93' stroke-width='2' stroke-linecap='round'%3E%3Cpath d='m6 9 6 6 6-6'/%3E%3C/svg%3E") no-repeat right 14px center / 18px; color: var(--ink); font: inherit; font-size: .9375rem; appearance: none; cursor: pointer; }
+.beheer-zoek :is(select, .beheer-sorteer-richting) { min-height: 48px; }
+/* Even breed bij elke volgorde, zodat het zoekveld niet verspringt. */
+.beheer-zoek .beheer-sorteer-richting { min-width: 164px; }
+/* Alleen bij toetsenbord een blauwe rand. Chrome rekent een keuzelijst ook na een muisklik tot :focus-visible, dus het script zet data-muis. */
+.beheer-sorteer select:focus-visible { outline: none; border-color: var(--accent); box-shadow: 0 0 0 3px var(--accent-zacht); }
+.beheer-sorteer select[data-muis]:focus-visible { border-color: var(--line); box-shadow: none; }
+.beheer-sorteer-richting { min-height: 44px; padding: 8px 18px; border: 1px solid var(--line); border-radius: var(--pill); background: var(--surface); color: var(--ink); font: inherit; font-size: .9375rem; font-weight: 600; cursor: pointer; white-space: nowrap; }
+:where(html.has-hover) .beheer-sorteer-richting:hover { border-color: var(--accent); }
+/* Op de telefoon zou een vaste balk het halve scherm vullen, ook liggend: daar scrolt hij gewoon mee. */
+@media (max-width: 639px), (max-height: 520px) {
+  .beheer-zoek { position: static; padding-top: 0; }
+}
+@media (max-width: 639px) {
+  .beheer-zoek-veld { flex-basis: 100%; }
+}
+.beheer-accounts { display: grid; gap: 12px; margin: 0; padding: 0; list-style: none; }
+.beheer-accounts .beheer-leeg { padding: 8px 0; }
+.beheer-geen { margin: 8px 0 0; color: var(--ink-soft); font-size: .9375rem; }
+.beheer-account { padding: 18px 20px; }
+.beheer-account[hidden] { display: none; }
+.beheer-account-kop { display: flex; align-items: center; gap: 12px; }
+.beheer-account-letter { display: grid; flex: 0 0 44px; place-items: center; width: 44px; height: 44px; border-radius: 50%; background: var(--surface); color: var(--ink-soft); font-size: 1.125rem; font-weight: 700; }
+.beheer-account[data-plan="plus"] .beheer-account-letter { background: var(--teal-zacht); color: var(--teal-tekst); }
+.beheer-account-wie { display: grid; flex: 1 1 auto; gap: 2px; min-width: 0; }
+.beheer-account-naam { font-size: 1.0625rem; font-weight: 600; line-height: 1.3; overflow-wrap: anywhere; }
+.beheer-account-labels { display: flex; flex-wrap: wrap; align-self: flex-start; justify-content: flex-end; gap: 6px; }
+.beheer-account-mail { position: relative; justify-self: start; margin-top: 0; color: var(--accent); font-size: .9375rem; overflow-wrap: anywhere; text-decoration: none; }
+.beheer-account-mail::after { content: ''; position: absolute; inset: -11px -4px; }
+:where(html.has-hover) .beheer-account-mail:hover { text-decoration: underline; }
+.beheer-account-gegevens { display: grid; grid-template-columns: repeat(auto-fill, minmax(130px, 1fr)); gap: 10px 16px; margin: 16px 0 0; padding-top: 14px; border-top: 1px solid var(--line); }
+.beheer-account-gegevens div { min-width: 0; }
+.beheer-account-gegevens dt { color: var(--ink-soft); font-size: .75rem; }
+.beheer-account-gegevens dd { margin: 2px 0 0; font-size: .875rem; font-variant-numeric: tabular-nums; overflow-wrap: anywhere; }
+.beheer-plan.is-beheerder { background: none; color: var(--ink); box-shadow: inset 0 0 0 1px var(--line); }
+.beheer-over { display: grid; gap: 6px; margin: 16px 0 0; padding-top: 14px; border-top: 1px solid var(--line); }
+.beheer-over p { margin: 0; }
+.beheer-over-kop { color: var(--ink-soft); font-size: .75rem; }
+.beheer-over-regel { font-size: .875rem; font-weight: 600; overflow-wrap: anywhere; }
+.beheer-over-tekst { font-size: .9375rem; line-height: 1.55; white-space: pre-line; overflow-wrap: anywhere; }
+/* Ingestuurd materiaal */
+.beheer-inst-teller { display: inline-block; margin-left: 10px; color: var(--ink-soft); font-size: .9375rem; font-weight: 500; letter-spacing: 0; font-variant-numeric: tabular-nums; }
+.beheer-inst-intro { max-width: 36rem; margin: -6px 0 16px; color: var(--ink-soft); font-size: .9375rem; line-height: 1.5; }
+.beheer-inst-losse[hidden], .beheer-inst[hidden] { display: none; }
+.beheer-inst-status { margin: 0 0 12px; color: var(--ink-soft); font-size: .9375rem; overflow-wrap: anywhere; }
+.beheer-inst-status:empty { margin: 0; }
+.beheer-inst-lijst { display: grid; gap: 12px; margin: 0; padding: 0; list-style: none; }
+.beheer-inst { padding: 18px 20px; }
+.beheer-inst-kop { display: flex; flex-wrap: wrap; align-items: baseline; justify-content: space-between; gap: 4px 16px; }
+.beheer-inst-richting { min-width: 0; font-size: 1.0625rem; font-weight: 600; line-height: 1.3; overflow-wrap: anywhere; }
+.beheer-inst-datum { color: var(--ink-soft); font-size: .8125rem; font-variant-numeric: tabular-nums; white-space: nowrap; }
+.beheer-inst-gegevens { display: grid; grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); gap: 10px 16px; margin: 12px 0 0; }
+.beheer-inst-gegevens div { display: grid; min-width: 0; }
+.beheer-inst-gegevens dt { color: var(--ink-soft); font-size: .75rem; }
+.beheer-inst-gegevens dd { margin: 2px 0 0; font-size: .875rem; font-variant-numeric: tabular-nums; overflow-wrap: anywhere; }
+.beheer-inst-gegevens .beheer-account-mail { font-size: .875rem; }
+.beheer-inst-geen { color: var(--ink-soft); }
+.beheer-inst-let { margin: 12px 0 0; padding: 8px 12px; border-radius: 10px; background: var(--surface); color: var(--ink-soft); font-size: .875rem; line-height: 1.45; }
+.beheer-inst-bestanden { display: grid; margin: 14px 0 0; padding: 0; list-style: none; border-top: 1px solid var(--line); }
+.beheer-inst-bestand { display: grid; grid-template-columns: 34px minmax(0, 1fr) auto; align-items: center; gap: 8px 14px; padding: 12px 0; border-bottom: 1px solid var(--line); }
+.beheer-inst-bestand:last-child { border-bottom: 0; padding-bottom: 2px; }
+.beheer-inst-bestand.is-leeg { display: block; color: var(--ink-soft); font-size: .9375rem; }
+/* Elk bestand als klein vel papier met een omgeslagen hoek; het type komt uit het opslagpad, niet uit de naam die iemand intypte. */
+.beheer-inst-type { position: relative; display: flex; align-items: flex-end; justify-content: center; box-sizing: border-box; width: 34px; height: 42px; padding-bottom: 7px; border-radius: 6px; background: var(--teal-zacht); color: var(--teal-tekst); font-size: .625rem; font-weight: 700; line-height: 1; letter-spacing: .02em; clip-path: polygon(0 0, calc(100% - 11px) 0, 100% 11px, 100% 100%, 0 100%); }
+.beheer-inst-type::after { content: ''; position: absolute; top: 0; right: 0; width: 11px; height: 11px; border-bottom-left-radius: 3px; background: var(--teal); opacity: .5; }
+.beheer-inst-bestand-wat { display: grid; gap: 2px; min-width: 0; }
+.beheer-inst-bestand-naam { font-size: .9375rem; font-weight: 500; line-height: 1.35; overflow-wrap: anywhere; }
+.beheer-inst-bestand-wat small { color: var(--ink-soft); font-size: .8125rem; font-variant-numeric: tabular-nums; }
+.beheer-inst-bestand.is-gewist .beheer-inst-type { opacity: .45; }
+.beheer-inst-bestand.is-gewist .beheer-inst-bestand-naam { color: var(--ink-soft); text-decoration: line-through; }
+.beheer-inst-download { display: inline-flex; align-items: center; justify-content: center; gap: 6px; min-height: 44px; padding: 0 16px; border: 1px solid var(--line); border-radius: var(--pill); background: var(--card); color: var(--accent); font: inherit; font-size: .875rem; font-weight: 600; white-space: nowrap; cursor: pointer; touch-action: manipulation; transition: border-color 150ms var(--ease), background-color 150ms var(--ease), transform 150ms var(--ease); }
+.beheer-inst-download svg { width: 16px; height: 16px; fill: none; stroke: currentColor; stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; }
+:where(html.has-hover) .beheer-inst-download:not([aria-busy="true"]):not(:disabled):hover { border-color: var(--accent); background: var(--surface); }
+.beheer-inst-download:not([aria-busy="true"]):not(:disabled):active { transform: scale(.97); }
+.beheer-inst-download[aria-busy="true"] { opacity: .55; cursor: progress; }
+.beheer-inst-download:disabled { opacity: .45; cursor: default; }
+/* Wissen is bijzaak naast downloaden: een kleine knop in de foutkleur; de bevestiging houdt de grote knoppen. */
+.beheer-inst-wis { display: inline-flex; align-items: center; justify-content: center; min-height: 44px; padding: 0 16px; border: 1px solid var(--line); border-radius: var(--pill); background: var(--card); color: var(--fout); font: inherit; font-size: .875rem; font-weight: 600; cursor: pointer; touch-action: manipulation; transition: border-color 150ms var(--ease), background-color 150ms var(--ease), transform 150ms var(--ease); }
+:where(html.has-hover) .beheer-inst-wis:not(:disabled):hover, .beheer-inst-wis[aria-expanded="true"] { border-color: var(--fout); background: var(--fout-zacht); }
+.beheer-inst-wis:not(:disabled):active { transform: scale(.97); }
+.beheer-inst-wis:disabled, .beheer-boek-acties .knop-secundair:disabled, .beheer-inst-acties .knop-secundair:disabled { opacity: .45; transform: none; cursor: default; }
+.beheer-inst-acties { margin-top: 14px; }
+.beheer-inst-bevestiging .beheer-inst-acties { margin-top: 0; }
+.beheer-inst-bevestiging p { margin: 0 0 10px; font-size: .9375rem; line-height: 1.5; overflow-wrap: anywhere; }
+.beheer-inst-melding { margin: 10px 0 0; color: var(--fout); font-size: .9375rem; line-height: 1.5; overflow-wrap: anywhere; }
+.beheer-inst-melding:empty { margin: 0; }
+.beheer-inst-losse { margin-top: 28px; }
+.beheer-inst-subkop { margin: 0 0 12px; font-size: 1.0625rem; font-weight: 600; line-height: 1.3; }
+/* Instuurscherm: een eigen scherm binnen Beheer (knop bij Ingestuurd materiaal). Eerst de scholen, dan per school de vakken.
+   Met het scherm open staat de rest van Beheer uit beeld; de wissel fadet uit en in (BES.wissel in het script). */
+.beheer-wrap.toont-scherm > :not(.beheer-scherm), .beheer-wrap:not(.toont-scherm) > .beheer-scherm { display: none; }
+/* De knop zit in een rij die rustig openschuift; de ruimte eronder zit in de rij zelf, zodat niets springt. */
+.beheer-inst-schermrij { padding-bottom: 18px; }
+.beheer-scherm-terug { border: 0; background: none; font-family: inherit; cursor: pointer; touch-action: manipulation; }
+.beheer-scherm-lijst { display: grid; gap: 12px; margin: 0; padding: 0; list-style: none; }
+.beheer-scherm-school { width: 100%; padding: 18px 20px; font: inherit; text-align: left; cursor: pointer; touch-action: manipulation; }
+.beheer-scherm-school .kaart-titel, .beheer-scherm-vakknop .kaart-titel { font-size: 1.0625rem; overflow-wrap: anywhere; }
+.beheer-scherm-school .kaart-sub, .beheer-scherm-vakknop .kaart-sub { font-size: .875rem; font-variant-numeric: tabular-nums; }
+.beheer-scherm-richting + .beheer-scherm-richting { margin-top: 32px; }
+.beheer-scherm-richting .sectie-kop { margin-bottom: 12px; font-size: 1.125rem; overflow-wrap: anywhere; }
+/* Een vak klapt open met zijn inzendingen; de pijl draait mee. De ruimte zit in het paneel zelf, zodat niets springt. */
+/* Geen overflow: hidden op de kaart, anders valt de focusrand van de knop weg. De knop volgt zelf de ronde hoeken. */
+.beheer-scherm-vak { padding: 0; }
+.beheer-scherm-vakknop { display: flex; align-items: center; justify-content: space-between; gap: 16px; width: 100%; min-height: 64px; padding: 14px 20px; border: 0; border-radius: 15px; background: none; color: inherit; font: inherit; text-align: left; cursor: pointer; touch-action: manipulation; transition: background-color 150ms var(--ease); }
+.beheer-scherm-vakknop[aria-expanded="true"] { border-bottom-left-radius: 0; border-bottom-right-radius: 0; }
+.beheer-scherm-vakknop .kaart-tekst { gap: 4px; }
+:where(html.has-hover) .beheer-scherm-vakknop:hover { background: var(--surface); }
+:where(html.has-hover) .beheer-scherm-vakknop:hover .pijl { background: var(--accent); color: var(--white); }
+.beheer-scherm-vakknop[aria-expanded="true"] .pijl { transform: rotate(90deg); }
+.beheer-scherm-vakknop:active .pijl { transform: scale(.94); }
+.beheer-scherm-vakknop[aria-expanded="true"]:active .pijl { transform: rotate(90deg) scale(.94); }
+.beheer-scherm-paneel { padding: 2px 20px 18px; }
+/* In het instuurscherm staat elke inzending als blok in haar vak: geen kaart in een kaart, en de richting staat al in de kop van het scherm. */
+.beheer-scherm-paneel .beheer-inst-lijst { gap: 0; }
+.beheer-scherm-paneel .kaart.beheer-inst { padding: 0; border: 0; border-radius: 0; background: none; box-shadow: none; }
+.beheer-scherm-paneel .kaart.beheer-inst + .beheer-inst { margin-top: 20px; padding-top: 20px; border-top: 1px solid var(--line); }
+.beheer-scherm-vak:not(.is-weggezet) .beheer-inst-richting { display: none; }
+.beheer-scherm-weggezet { margin-top: 32px; }
+.beheer-scherm-geen { margin: 0; color: var(--ink-soft); }
+.beheer-scherm .beheer-inst-status:not(:empty) { margin-bottom: 28px; }
+/* Wegzetten: de gewone actie als je klaar bent, rustig in de accentkleur; wissen blijft de kleine rode knop ernaast. */
+.beheer-inst-zet { display: inline-flex; align-items: center; justify-content: center; min-height: 44px; padding: 0 16px; border: 1px solid var(--line); border-radius: var(--pill); background: var(--card); color: var(--accent); font: inherit; font-size: .875rem; font-weight: 600; cursor: pointer; touch-action: manipulation; transition: border-color 150ms var(--ease), background-color 150ms var(--ease), transform 150ms var(--ease); }
+:where(html.has-hover) .beheer-inst-zet:not(:disabled):hover { border-color: var(--accent); background: var(--surface); }
+.beheer-inst-zet:not(:disabled):active { transform: scale(.97); }
+.beheer-inst-zet:disabled { opacity: .45; transform: none; cursor: default; }
+.beheer-inst-zet[aria-busy="true"] { opacity: .55; cursor: progress; }
+@media (max-width: 600px) {
+  .beheer-tegels, .beheer-tegels.is-vier { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .beheer-lijst li { grid-template-columns: 72px minmax(0, 1fr) 56px; }
+  .beheer-inst-teller { display: block; margin: 6px 0 0; }
+  .beheer-inst { padding: 16px; }
+  .beheer-scherm-school { padding: 16px; }
+  .beheer-scherm-vakknop { padding: 14px 16px; }
+  .beheer-scherm-paneel { padding: 2px 16px 16px; }
+}
+@media (max-width: 480px) {
+  .beheer-inst-bestand { grid-template-columns: 34px minmax(0, 1fr); }
+  .beheer-inst-type { align-self: start; }
+  .beheer-inst-download { grid-column: 2; justify-self: start; }
+}
+
+/* Bekijk als student */
+.bekijk-kies { margin-top: 20px; padding: 20px; border: 1px solid var(--line); border-radius: 16px; background: var(--surface); }
+.bekijk-kies.is-erin { animation: bekijk-erin 220ms var(--ease, ease-out); }
+.bekijk-kies-vraag { margin: 0 0 14px; color: var(--ink-soft); font-size: .9375rem; }
+.bekijk-kies-zoek { width: 100%; min-height: 48px; margin: 0 0 14px; padding: 10px 16px; border: 1px solid var(--line); border-radius: 12px; background: var(--card, var(--bg)); color: var(--ink); font: inherit; font-size: 16px; transition: border-color 160ms, box-shadow 160ms; }
+.bekijk-kies-zoek:focus { outline: none; border-color: var(--accent); box-shadow: 0 0 0 4px var(--accent-zacht, rgba(63,185,178,.18)); }
+.bekijk-kies-lijst { display: flex; flex-direction: column; gap: 6px; max-height: 440px; overflow-y: auto; overscroll-behavior: contain; }
+.bekijk-kies-lijst.is-wissel { animation: bekijk-erin 200ms var(--ease, ease-out); }
+.bekijk-kies-lijst button { display: flex; align-items: center; justify-content: space-between; gap: 12px; width: 100%; min-height: 48px; padding: 10px 16px; border: 1px solid var(--line); border-radius: 12px; background: var(--card, var(--surface)); color: var(--ink); font: inherit; font-size: .9375rem; font-weight: 600; text-align: left; cursor: pointer; transition: border-color 160ms, transform 160ms; }
+.bekijk-kies-lijst button:active { transform: scale(.99); }
+:where(html.has-hover) .bekijk-kies-lijst button:hover { border-color: var(--accent); }
+.bekijk-kies-lijst button .bekijk-kies-extra { flex: none; color: var(--ink-soft); font-size: .875rem; font-weight: 400; }
+.bekijk-kies-lijst button.is-terug { border-style: dashed; }
+.bekijk-kies-leeg { margin: 4px 0; color: var(--ink-soft); font-size: .9375rem; }
+@keyframes bekijk-erin { from { opacity: 0; transform: translateY(6px); } to { opacity: 1; transform: none; } }
+@media (prefers-reduced-motion: reduce) { .bekijk-kies.is-erin, .bekijk-kies-lijst.is-wissel { animation: none; } }
+
+@media (min-width: 900px) {
+  .beheer-accounts { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}

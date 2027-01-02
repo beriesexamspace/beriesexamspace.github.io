@@ -237,6 +237,22 @@
     return menu;
   }
 
+  // De brief aan de VUB in de navigatiebalk, zodat je later terugvindt waar je tekende. Niet voor studenten van Maastricht.
+  function zetBriefLink(navigation) {
+    const links = navigation.querySelector('.navigation-links');
+    const lees = sleutel => { try { return window.localStorage.getItem(sleutel) || ''; } catch { return ''; } };
+    if (!links || (lees('bes_richting') || lees('bes_jaar')).startsWith('um')) return;
+    const item = document.createElement('li');
+    item.setAttribute('data-brief-nav', '');
+    const link = document.createElement('a');
+    // Al getekend: meteen naar het stuk waar je kunt aanpassen of weghalen.
+    link.href = pagePrefix + 'steunbrief.html' + (lees('bes_steunbrief') === '1' ? '#sb-teken-titel' : '');
+    link.textContent = 'VUB-brief';
+    if (window.location.pathname.endsWith('/steunbrief.html')) link.setAttribute('aria-current', 'page');
+    item.append(link);
+    links.append(item);
+  }
+
   function renderAccount() {
     document.querySelectorAll('nav.navigation, nav.nav-vol').forEach((navigation, index) => {
       let controls = navigation.querySelector('.account-controls');
@@ -248,7 +264,7 @@
         original.replaceWith(controls);
       }
       controls.replaceChildren();
-      navigation.querySelectorAll('.account-uitloggen-mobiel, [data-account-uitloggen], [data-beheer-nav]').forEach(link => link.remove());
+      navigation.querySelectorAll('.account-uitloggen-mobiel, [data-account-uitloggen], [data-beheer-nav], [data-brief-nav]').forEach(link => link.remove());
       if (!currentUser) {
         beheerderBelofte = null;
         const login = document.createElement('a');
@@ -259,6 +275,7 @@
         return;
       }
       controls.append(maakProfielMenu(index));
+      zetBriefLink(navigation);
       // Admin als laatste link in de navigatiebalk, alleen voor de beheerder.
       const eigenaar = currentUser.id;
       isBeheerder().then(ja => {

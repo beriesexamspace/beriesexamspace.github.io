@@ -23,16 +23,19 @@
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="assets/style.css?v=98">
   <link rel="stylesheet" href="assets/admin.css?v=1">
+  <link rel="stylesheet" href="assets/beheer.css?v=1">
   <script src="assets/app.js?v=97" defer></script>
   <script src="assets/vakken.js?v=102"></script>
   <script src="assets/catalogus.js?v=93"></script>
   <script src="assets/config.js?v=89" defer></script>
   <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.45.4/dist/umd/supabase.js" defer></script>
-  <script src="assets/auth.js?v=104" defer></script>
+  <script src="assets/auth.js?v=105" defer></script>
   <script src="assets/plan.js?v=90" defer></script>
   <style>
     .a-kop { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 16px; }
     .a-kop h1 { margin: 0; }
+    /* Een melding zonder spaties breekt af in plaats van uit de kaart te lopen. */
+    .widget p { overflow-wrap: anywhere; }
     .a-knoppen { display: flex; flex-wrap: wrap; gap: 12px; }
     .a-live { display: inline-flex; align-items: center; gap: 6px; color: var(--teal-tekst) !important; font-weight: 600; }
     .a-live::before { content: ''; width: 8px; height: 8px; border-radius: 50%; background: var(--teal); animation: a-klop 2s ease-in-out infinite; }
@@ -77,20 +80,182 @@
         <h1 id="admin-titel">Admin</h1>
         <div class="a-knoppen">
           <a class="knop-secundair" href="handtekeningen.html">Handtekeningen</a>
-          <a class="knop-secundair" href="beheer.html">Open Beheer</a>
         </div>
       </header>
-      <p class="sub" id="admin-status" role="status">Even laden.</p>
-      <section class="sectie" id="admin-inhoud" aria-labelledby="widgets-kop" hidden>
-        <div class="widgets-kop">
-          <h2 class="sectie-kop" id="widgets-kop">Vandaag</h2>
-          <span class="label gedimd" id="widgets-voorbeeld" hidden>Voorbeeldcijfers</span>
+      <div class="a-tabs" id="admin-tabs" role="tablist" aria-label="Onderdelen van Admin" hidden>
+        <button class="a-tab" id="tab-overzicht" type="button" role="tab" data-tab="overzicht" aria-controls="paneel-overzicht" aria-selected="true">Overzicht</button>
+        <button class="a-tab" id="tab-accounts" type="button" role="tab" data-tab="accounts" aria-controls="paneel-accounts" aria-selected="false" tabindex="-1">Accounts</button>
+        <button class="a-tab" id="tab-ingestuurd" type="button" role="tab" data-tab="ingestuurd" aria-controls="paneel-ingestuurd" aria-selected="false" tabindex="-1">Ingestuurd</button>
+        <button class="a-tab" id="tab-feedback" type="button" role="tab" data-tab="feedback" aria-controls="paneel-feedback" aria-selected="false" tabindex="-1">Feedback</button>
+        <button class="a-tab" id="tab-boeken" type="button" role="tab" data-tab="boeken" aria-controls="paneel-boeken" aria-selected="false" tabindex="-1">Boeken</button>
+        <button class="a-tab" id="tab-cijfers" type="button" role="tab" data-tab="cijfers" aria-controls="paneel-cijfers" aria-selected="false" tabindex="-1">Cijfers</button>
+        <button class="a-tab" id="tab-bekijk" type="button" role="tab" data-tab="bekijk" aria-controls="paneel-bekijk" aria-selected="false" tabindex="-1">Bekijk als student</button>
+      </div>
+      <div class="a-paneel" id="paneel-overzicht" role="tabpanel" aria-labelledby="tab-overzicht">
+        <p class="sub" id="admin-status" role="status">Even laden.</p>
+        <section class="sectie" id="admin-inhoud" aria-labelledby="widgets-kop" hidden>
+          <div class="widgets-kop">
+            <h2 class="sectie-kop" id="widgets-kop">Vandaag</h2>
+            <span class="label gedimd" id="widgets-voorbeeld" hidden>Voorbeeldcijfers</span>
+          </div>
+          <div class="widgets-rooster" id="widgets"></div>
+        </section>
+      </div>
+      <div id="admin-beheer" hidden>
+        <p class="beheer-status" id="beheer-status" role="status">Even laden.</p>
+        <div id="beheer-inhoud" hidden>
+          <div class="a-paneel" id="paneel-accounts" role="tabpanel" aria-labelledby="tab-accounts" hidden>
+          <div class="beheer-tegels is-vier">
+            <div class="kaart beheer-tegel"><span class="getal" id="tegel-accounts">0</span><span class="uitleg">accounts</span></div>
+            <div class="kaart beheer-tegel"><span class="getal" id="tegel-nieuw">0</span><span class="uitleg">nieuw deze week</span></div>
+            <div class="kaart beheer-tegel"><span class="getal" id="tegel-week">0</span><span class="uitleg">oefenden de laatste 7 dagen</span></div>
+            <div class="kaart beheer-tegel"><span class="getal" id="tegel-plus">0</span><span class="uitleg">met Plus</span></div>
+          </div>
+
+          <section class="beheer-sectie" aria-labelledby="nieuwste-kop">
+            <h2 class="sectie-kop" id="nieuwste-kop">Alle accounts <span class="beheer-inst-teller" id="accounts-teller"></span></h2>
+            <div id="accounts-blok">
+            <div class="beheer-zoek" role="search">
+              <label class="beheer-verborgen" for="beheer-zoek">Zoek een account</label>
+              <div class="beheer-zoek-veld">
+                <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+                <input id="beheer-zoek" type="search" placeholder="Zoek op naam of e-mail" autocomplete="off" spellcheck="false">
+              </div>
+              <div class="beheer-sorteer">
+                <label for="beheer-sorteer-op">Sorteer op</label>
+                <select id="beheer-sorteer-op">
+                  <option value="gemaakt">Account gemaakt</option>
+                  <option value="ingelogd">Laatst ingelogd</option>
+                  <option value="naam">Naam</option>
+                  <option value="via">Inloggen via</option>
+                  <option value="bevestigd">E-mail bevestigd</option>
+                  <option value="plan">Plan</option>
+                  <option value="rondes">Rondes geoefend</option>
+                  <option value="vragen">Vragen geoefend</option>
+                  <option value="score">Score</option>
+                  <option value="geoefend">Laatst geoefend</option>
+                  <option value="fouten">Open fouten</option>
+                </select>
+                <button class="beheer-sorteer-richting" type="button" id="beheer-sorteer-richting" aria-describedby="beheer-sorteer-op"></button>
+              </div>
+              <small id="beheer-zoek-aantal" aria-live="polite"></small>
+            </div>
+            <ul class="beheer-accounts" id="beheer-nieuwste"></ul>
+            <p class="beheer-geen" id="beheer-geen" hidden>Niemand gevonden met die naam of dat e-mailadres.</p>
+            </div>
+          </section>
+          </div>
+          <div class="a-paneel beheer-wrap" id="paneel-ingestuurd" role="tabpanel" aria-labelledby="tab-ingestuurd" hidden>
+          <section class="beheer-sectie" id="beheer-inst" aria-labelledby="inst-kop">
+            <h2 class="sectie-kop" id="inst-kop" tabindex="-1">Ingestuurd materiaal <span class="beheer-inst-teller" id="inst-teller"></span></h2>
+            <p class="beheer-inst-intro">Samenvattingen, notities en cursussen die studenten instuurden. Office-bestanden open je altijd in Beveiligde weergave; zet nooit macro's aan.</p>
+            <div class="beheer-inst-schermrij" id="inst-scherm-rij" hidden>
+              <button class="knop" id="inst-scherm-knop" type="button">Kijk naar je instuurscherm</button>
+            </div>
+            <p class="beheer-inst-status" id="inst-status" role="status"></p>
+            <p class="beheer-leeg" id="inst-leeg">Even laden.</p>
+            <div class="beheer-inst-losse" id="inst-losse" hidden>
+              <h3 class="beheer-inst-subkop" id="inst-losse-kop" tabindex="-1">Losse bestanden</h3>
+              <p class="beheer-inst-intro">Mappen in de opslag die bij geen inzending horen, meestal van een poging die halverwege stopte.</p>
+              <p class="beheer-inst-status" id="inst-losse-status" role="status"></p>
+              <ul class="beheer-inst-lijst" id="inst-losse-lijst" aria-label="Mappen zonder inzending"></ul>
+            </div>
+          </section>
+
+          <section class="beheer-scherm" id="inst-scherm" aria-labelledby="scherm-titel">
+            <button class="terug tekstlink beheer-scherm-terug" id="scherm-terug" type="button">← Terug naar Ingestuurd</button>
+            <header class="pagina-kop">
+              <h1 id="scherm-titel" tabindex="-1">Instuurscherm</h1>
+              <p class="pagina-sub" id="scherm-sub"></p>
+            </header>
+            <p class="beheer-inst-status" id="scherm-status" role="status"></p>
+            <div id="scherm-inhoud"></div>
+          </section>
+          </div>
+          <div class="a-paneel" id="paneel-feedback" role="tabpanel" aria-labelledby="tab-feedback" hidden>
+          <section class="beheer-sectie" aria-labelledby="feedback-kop">
+            <h2 class="sectie-kop" id="feedback-kop">Feedback</h2>
+            <div class="beheer-cijfers" id="beheer-feedback-cijfers"></div>
+            <p class="beheer-lijst-uitleg" id="beheer-feedback-uitleg">De 5 nieuwste</p>
+            <div class="kaart beheer-feedback-lijst" style="margin-top: 12px"><ul class="beheer-rijen beheer-feedback" id="beheer-feedback"></ul></div>
+            <button class="beheer-inst-zet" id="beheer-feedback-toon" type="button" aria-expanded="false" aria-controls="beheer-feedback-weg" hidden></button>
+            <div id="beheer-feedback-weg" hidden>
+              <div class="kaart" style="margin-top: 12px"><ul class="beheer-rijen beheer-feedback" id="beheer-feedback-klaar" aria-label="Weggezette feedback"></ul></div>
+            </div>
+            <p class="beheer-boek-status" id="beheer-feedback-status" role="status"></p>
+          </section>
+          </div>
+          <div class="a-paneel" id="paneel-boeken" role="tabpanel" aria-labelledby="tab-boeken" hidden>
+          <section class="beheer-sectie" id="beheer-boeken" aria-labelledby="boeken-kop">
+            <h2 class="sectie-kop" id="boeken-kop" tabindex="-1">Boeken</h2>
+            <div class="beheer-cijfers" id="beheer-boeken-cijfers"></div>
+            <p class="beheer-lijst-uitleg">De 10 nieuwste meldingen</p>
+            <div class="kaart beheer-boeken-kaart">
+              <ul class="beheer-rijen beheer-boek-meldingen" id="beheer-boek-meldingen" aria-label="Nieuwste boekmeldingen"></ul>
+            </div>
+            <p class="beheer-boek-status" id="beheer-boek-status" role="status"></p>
+          </section>
+          </div>
+          <div class="a-paneel" id="paneel-cijfers" role="tabpanel" aria-labelledby="tab-cijfers" hidden>
+          <section class="beheer-sectie" aria-labelledby="richtingen-kop">
+            <h2 class="sectie-kop" id="richtingen-kop">Accounts per richting</h2>
+            <div class="beheer-cijfers" id="beheer-richtingen"><p class="sub">Even laden.</p></div>
+          </section>
+          <div class="a-twee">
+            <div class="a-kolom">
+            <section class="beheer-sectie" aria-labelledby="oefenen-kop">
+              <h2 class="sectie-kop" id="oefenen-kop">Oefenen</h2>
+              <div class="beheer-cijfers" id="beheer-oefenen"></div>
+              <p class="beheer-lijst-uitleg">Top 6 vakken, laatste 30 dagen</p>
+              <div class="kaart" style="margin-top: 12px"><ul class="beheer-rijen" id="beheer-vakken"></ul></div>
+            </section>
+            <section class="beheer-sectie" aria-labelledby="abo-kop">
+              <h2 class="sectie-kop" id="abo-kop">Abonnementen</h2>
+              <div class="beheer-cijfers" id="beheer-abo"></div>
+            </section>
+            <section class="beheer-sectie" aria-labelledby="vertrek-kop">
+              <h2 class="sectie-kop" id="vertrek-kop">Waarom mensen hun account wisten</h2>
+              <div class="kaart"><ul class="beheer-rijen" id="beheer-vertrek"></ul></div>
+            </section>
+            </div>
+            <div class="a-kolom">
+            <section class="beheer-sectie" aria-labelledby="dagen-kop">
+              <h2 class="sectie-kop" id="dagen-kop">Oefenaars per dag, laatste 30 dagen</h2>
+              <div class="kaart">
+                <ul class="beheer-lijst" id="beheer-lijst"></ul>
+              </div>
+            </section>
+            <section class="beheer-sectie" aria-labelledby="nieuw-kop">
+              <h2 class="sectie-kop" id="nieuw-kop">Nieuwe accounts per dag, laatste 14 dagen</h2>
+              <div class="kaart">
+                <ul class="beheer-lijst" id="beheer-nieuw-lijst"></ul>
+              </div>
+            </section>
+            </div>
+          </div>
+          </div>
+          <div class="a-paneel" id="paneel-bekijk" role="tabpanel" aria-labelledby="tab-bekijk" hidden>
+          <section class="beheer-sectie" aria-labelledby="bekijk-kop">
+            <h2 class="sectie-kop" id="bekijk-kop">Bekijk als student</h2>
+            <p class="sub" id="bekijk-nu">Je ziet de site nu als je eigen richting.</p>
+            <div style="display:flex;flex-wrap:wrap;gap:12px;margin-top:12px">
+              <button class="knop" id="bekijk-kies-knop" type="button" aria-expanded="false" aria-controls="bekijk-kies">Richting veranderen</button>
+              <button class="knop" id="bekijk-stop" type="button" hidden>Terug naar mijn eigen richting</button>
+            </div>
+            <div class="bekijk-kies" id="bekijk-kies" hidden>
+              <input class="bekijk-kies-zoek" id="bekijk-kies-zoek" type="search" placeholder="Zoek een school of richting" autocomplete="off" aria-label="Zoek een school of richting">
+              <p class="bekijk-kies-vraag" id="bekijk-kies-vraag">Kies een school.</p>
+              <div class="bekijk-kies-lijst" id="bekijk-kies-lijst"></div>
+            </div>
+          </section>
+          </div>
         </div>
-        <div class="widgets-rooster" id="widgets"></div>
-      </section>
+      </div>
     </div>
   </main>
-  <script src="assets/admin.js?v=5"></script>
+  <script src="assets/beheer.js?v=1"></script>
+  <script src="assets/admin-tabs.js?v=1"></script>
+  <script src="assets/admin.js?v=6"></script>
   <script src="assets/admin-widgets.js?v=1"></script>
 </body>
 </html>
