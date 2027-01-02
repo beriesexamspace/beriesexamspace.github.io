@@ -15286,15 +15286,16 @@ window.BES_VAK = {
   },
   {
    "h": "hX",
-   "q": "Inflammatory Bowel Disease (IBD) is een aandoening van het spijsverteringskanaal. Welk van de volgende organen of systemen wordt volgens de examenvragen normaliter NIET aangetast door de ziekte zelf?",
+   "q": "Bij inflammatoire darmziekten (IBD) ontsteekt een deel van het spijsverteringskanaal. Welk orgaan hoort daar niet bij?",
    "o": [
-    "De dunne darm (terminale ileum).",
-    "De dikke darm (colon).",
-    "De hersenen (en/of de longen).",
-    "De endeldarm (rectum)."
+    "Het laatste stuk van de dunne darm (ileum)",
+    "De dikke darm (colon)",
+    "De hersenen",
+    "De endeldarm (rectum)"
    ],
    "a": 2,
-   "u": "Het juiste antwoord is: De hersenen (en/of de longen).."
+   "u": "IBD is een verzamelnaam voor onder meer de ziekte van Crohn en colitis ulcerosa, en die tasten de darmen aan. De hersenen horen niet bij het spijsverteringskanaal.",
+   "sleutel": "c55062b7"
   },
   {
    "h": "hX",
@@ -15442,15 +15443,16 @@ window.BES_VAK = {
   },
   {
    "h": "hX",
-   "q": "Borstkanker is de meest frequente kanker bij vrouwen. Wat wordt in de examenvragen beschouwd als een ONJUISTE of verwarrende opvatting die vaak getoetst wordt?",
+   "q": "Welke bewering over borstkanker klopt NIET?",
    "o": [
-    "Dat genetica een rol kan spelen in het ontwikkelen van borstkanker.",
-    "Dat op jonge leeftijd kinderen krijgen een vrouw helemaal niet beschermt tegen borstkanker.",
-    "Dat het risico op borstkanker toeneemt met de leeftijd, vooral vanaf 50 jaar.",
-    "Dat een bevolkingsonderzoek met mammografie tumoren in een vroeg stadium kan opsporen."
+    "Erfelijke aanleg kan een rol spelen bij het ontstaan.",
+    "Op jonge leeftijd kinderen krijgen biedt geen enkele bescherming.",
+    "Het risico stijgt met de leeftijd, vooral vanaf 50 jaar.",
+    "Mammografie kan een tumor in een vroeg stadium opsporen."
    ],
    "a": 1,
-   "u": "Het juiste antwoord is: Dat op jonge leeftijd kinderen krijgen een vrouw helemaal niet beschermt tegen borstkanker."
+   "u": "Een eerste zwangerschap op jonge leeftijd verlaagt het risico op borstkanker op lange termijn juist een beetje. Leeftijd en erfelijke aanleg verhogen het risico.",
+   "sleutel": "751e5889"
   },
   {
    "h": "hX",
@@ -15515,15 +15517,16 @@ window.BES_VAK = {
   },
   {
    "h": "hX",
-   "q": "Over borstkanker (de meest frequente kanker bij vrouwen) circuleren diverse feiten. Welke van de volgende beweringen klopt NIET volgens de statistieken in de cursus?",
+   "q": "Welke van deze beweringen over borstkanker is FOUT?",
    "o": [
-    "De meeste borstkankers treden op tussen de leeftijd van 45 en 60 jaar.",
-    "Op jonge leeftijd kinderen krijgen biedt een gedeeltelijk beschermend effect tegen borstkanker.",
-    "Een fibroadenoma is geen voorloper van invasieve borstkanker.",
-    "Een mutatie in het BRCA2 gen kan ook bij mannen leiden tot borst- of prostaatkanker."
+    "De meeste gevallen worden vastgesteld vóór de leeftijd van 45 jaar.",
+    "Een eerste kind op jonge leeftijd beschermt gedeeltelijk.",
+    "Een fibroadenoom is een goedaardig gezwel in de borst.",
+    "Een mutatie in het BRCA2-gen verhoogt ook bij mannen de kans op borst- of prostaatkanker."
    ],
    "a": 0,
-   "u": "Het juiste antwoord is: De meeste borstkankers treden op tussen de leeftijd van 45 en 60 jaar.."
+   "u": "Borstkanker komt vooral na de leeftijd van 50 jaar voor; onder de 45 is hij veel zeldzamer. De andere drie beweringen kloppen.",
+   "sleutel": "16418f17"
   },
   {
    "h": "hX",
