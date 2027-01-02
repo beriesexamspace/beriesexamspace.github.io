@@ -411,9 +411,9 @@ window.BES_VAK = {
    "h": "h3",
    "q": "Wat is de algemene somregel voor twee willekeurige gebeurtenissen A en B?",
    "o": [
-    "P(B) + P(A) - P(A en B) = P(A of B)",
+    "P(A of B) = P(A) + P(B) - P(A en B)",
     "P(A of B) = P(A) x P(B)",
-    "P(B) + P(A) + P(A en B) = P(A of B)",
+    "P(A of B) = P(A) + P(B) + P(A en B)",
     "P(A of B) = P(A) + P(B)"
    ],
    "a": 0,

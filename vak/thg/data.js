@@ -197,198 +197,213 @@ window.BES_VAK = {
   },
   {
    "h": "h1",
-   "q": "Welke uitspraak sluit het best aan bij de Newtoniaanse stijl van wetenschapsbeoefening?",
+   "q": "Een fysicus kan met een formule precies berekenen hoe voorwerpen vallen, maar zegt niets over wat de zwaartekracht ten diepste is. Hoe zou men in de Newtoniaanse stijl over dit werk oordelen?",
    "o": [
-    "Wetenschappelijke wetten beschrijven de verborgen essentie van de natuur.",
-    "Een wet is vooral een compacte samenvatting van geobserveerde regelmatigheden.",
-    "Een verklaring is pas wetenschappelijk als ze een achterliggend mechanisme specificeert.",
-    "Metafysische hypothesen zijn nodig om observaties betekenis te geven.",
-    "Een wetenschappelijke theorie moet in de eerste plaats moreel richtinggevend zijn."
-   ],
-   "a": 1,
-   "u": "De Newtoniaanse stijl beschrijft hoe verschijnselen zich gedragen, niet waarom. Newton weigerde hypothesen over de verborgen oorzaak van zwaartekracht: een wet vat regelmatigheden samen."
-  },
-  {
-   "h": "h1",
-   "q": "Welke combinatie is correct volgens het positivisme van Comte?",
-   "o": [
-    "Hypothesen, metafysica en causale mechanismen.",
-    "Descriptie, predictie en controle.",
-    "Interpretatie, historiciteit en zingeving.",
-    "Realisme, noodzakelijkheid en modale termen.",
-    "Introspectie, ethiek en teleologie."
-   ],
-   "a": 1,
-   "u": "Bij Comte dient kennis om te beschrijven, te voorspellen en te beheersen. Metafysische vragen naar de essentie vallen daarbuiten."
-  },
-  {
-   "h": "h1",
-   "q": "Een onderzoeker zegt: “Agressieve personen gedragen zich agressief omdat zij een agressieve persoonlijkheid hebben.” Wat is vanuit het D-N-model het voornaamste probleem?",
-   "o": [
-    "De uitspraak is probabilistisch.",
-    "De explanans bevat geen algemene wet.",
-    "Het explanandum is inhoudelijk al opgenomen in het explanans.",
-    "De uitspraak is niet falsifieerbaar omdat agressie niet observeerbaar is.",
-    "Er wordt een causale in plaats van een nomologische verklaring gegeven."
+    "Het is onaf, want zonder kennis van het wezen van de kracht is er nog geen wet.",
+    "Het is pas bruikbaar nadat een filosofische hypothese de oorzaak heeft vastgelegd.",
+    "Het volstaat, want een wet hoeft enkel te vatten hoe de verschijnselen regelmatig verlopen.",
+    "Het is geen wetenschap zolang het verborgen mechanisme niet is blootgelegd.",
+    "Het mist waarde omdat het niet zegt hoe mensen met die kennis horen om te gaan."
    ],
    "a": 2,
-   "u": "Dit is een circulaire verklaring: het te verklaren feit zit al in de verklaring. Agressief gedrag verklaren door een agressieve persoonlijkheid voegt niets toe."
+   "u": "In deze stijl beschrijft een wet hoe verschijnselen zich gedragen, niet waarom. Newton wilde geen hypothesen verzinnen over de verborgen oorzaak van de zwaartekracht.",
+   "sleutel": "3b87c348"
   },
   {
    "h": "h1",
-   "q": "Welke uitspraak over het D-N-model is NIET juist?",
+   "q": "Comte wil dat kennis over de samenleving iets oplevert. Welk rijtje geeft weer wat wetenschap volgens zijn positivisme moet doen?",
    "o": [
-    "Verklaren wordt opgevat als het logisch afleiden van een gebeurtenis uit algemene wetmatigheden.",
-    "Het model sluit nauw aan bij het logisch positivisme.",
-    "Volgens het model zijn verklaren en voorspellen structureel verwant.",
-    "Het model lost het inductieprobleem op doordat voldoende confirmaties een wet definitief bewijzen.",
-    "Het model stelt strikte eisen aan wetenschappelijke verklaringen."
-   ],
-   "a": 3,
-   "u": "Het D-N-model lost het inductieprobleem juist niet op. Hoeveel bevestigingen er ook zijn, een algemene wet blijft weerlegbaar. De andere uitspraken kloppen wel."
-  },
-  {
-   "h": "h1",
-   "q": "Waarom vormden dispositionele termen zoals “breekbaar” een probleem voor het oorspronkelijke verificatieprincipe?",
-   "o": [
-    "Ze zijn alleen betekenisvol in de humane wetenschappen.",
-    "Ze verwijzen naar eigenschappen die er ook zijn als niemand ze observeert.",
-    "Ze verwijzen naar eigenschappen die alleen via introspectie vast te stellen zijn.",
-    "Ze zijn per definitie causaal en niet empirisch.",
-    "Ze kunnen nooit in een theorie worden gebruikt."
-   ],
-   "a": 1,
-   "u": "Dispositionele termen verwijzen naar wat iets zou doen onder bepaalde omstandigheden. Een glas is breekbaar ook als het nu niet breekt, dus strikte verificatie schiet tekort."
-  },
-  {
-   "h": "h1",
-   "q": "Welke uitspraak illustreert het probleem van accidentele veralgemeningen het best?",
-   "o": [
-    "Alle metalen zetten uit bij verwarming.",
-    "Alle planeten bewegen volgens stabiele regelmatigheden.",
-    "Alle munten die ik nu in mijn zak heb, zijn van koper.",
-    "Alle levende organismen bevatten genetisch materiaal.",
-    "Alle proefpersonen kregen dezelfde instructie."
-   ],
-   "a": 2,
-   "u": "Dat alle munten in je zak van koper zijn, is toevallig waar. Een echte wet draagt contrafeitelijke uitspraken, een accidentele veralgemening niet."
-  },
-  {
-   "h": "h1",
-   "q": "Welke uitspraak past het best bij een functionele verklaring?",
-   "o": [
-    "Een geheugenfout ontstaat doordat neuronen in gebied X beschadigd zijn.",
-    "Het geheugen dient om informatie te bewaren en later opnieuw beschikbaar te maken.",
-    "Een persoon herinnert zich iets omdat hij een goed geheugen heeft.",
-    "Een score op een geheugentest is de operationele definitie van geheugen.",
-    "Geheugen is waar als de term correspondeert met een onafhankelijke werkelijkheid."
-   ],
-   "a": 1,
-   "u": "Een functionele verklaring zegt waartoe iets dient. Ze noemt het nut, niet het onderliggende mechanisme."
-  },
-  {
-   "h": "h1",
-   "q": "Wat maakt een geselecteerde functie anders dan een loutere causale rol?",
-   "o": [
-    "Een geselecteerde functie verwijst naar het effect waarvoor een kenmerk evolutionair behouden werd.",
-    "Een geselecteerde functie beschrijft enkel wat een onderdeel op dit moment doet, los van hoe het is ontstaan.",
-    "Een geselecteerde functie vermijdt elke verwijzing naar evolutie.",
-    "Een geselecteerde functie vereist dat het organisme bewust een doel nastreeft.",
-    "Een geselecteerde functie is alleen bruikbaar in de psychologie."
+    "Vaststellen wat gebeurt, vooruitzien wat komt en daardoor kunnen ingrijpen.",
+    "Zich inleven in betrokkenen, hun bedoelingen duiden en die eerbiedigen.",
+    "De diepste oorzaak zoeken, het wezen ervan bepalen en dat wezen verdedigen.",
+    "Het eigen innerlijk observeren, een doel aanwijzen en daar een moraal uit halen.",
+    "Aannames formuleren over onzichtbare krachten en die aanvaarden als verklaring."
    ],
    "a": 0,
-   "u": "Een geselecteerde functie is het effect waarvoor een kenmerk evolutionair behouden bleef. Een causale rol is wat het nu feitelijk doet: het hart pompt bloed en maakt ook geluid."
+   "u": "Bij Comte draait het om beschrijven, voorspellen en beheersen. Vragen naar het wezen of de laatste oorzaak van de dingen horen voor hem niet bij de positieve wetenschap.",
+   "sleutel": "fb2f5501"
   },
   {
    "h": "h1",
-   "q": "Welke bewering over teleologische verklaringen is het meest correct?",
+   "q": "Een coach legt uit: \"Zij zet altijd door omdat ze een doorzetter is.\" Waarom zou een aanhanger van het deductief-nomologische model dit geen goede verklaring vinden?",
    "o": [
-    "De evolutietheorie veronderstelt dat evolutie bewust naar een vooraf bepaald doel werkt.",
-    "Teleologische taal kan bruikbaar lijken, maar evolutie zelf hoeft geen doelgericht proces te zijn.",
-    "Teleologische verklaringen zijn identiek aan causale verklaringen, want beide wijzen de voorafgaande oorzaak aan.",
-    "Een teleologische verklaring is alleen geldig als het doel empirisch observeerbaar is.",
-    "Teleologische verklaringen spelen geen rol in de biologie."
-   ],
-   "a": 1,
-   "u": "Teleologische taal is handig, maar evolutie werkt zonder vooropgezet doel. Natuurlijke selectie streeft niets na."
-  },
-  {
-   "h": "h1",
-   "q": "Een wetenschapper behandelt intelligentie uitsluitend als “wat een IQ-test meet”. Welke positie wordt hiermee het sterkst uitgedrukt?",
-   "o": [
-    "Wetenschappelijk realisme.",
-    "Operationalisme, nauw verbonden met instrumentalisme.",
-    "Semantisch realisme.",
-    "Sociaal constructionisme.",
-    "Falsificationisme."
-   ],
-   "a": 1,
-   "u": "Operationalisme laat een begrip samenvallen met de meetprocedure. Dat sluit aan bij instrumentalisme, waarin theorieën instrumenten zijn en geen beschrijving van een verborgen werkelijkheid."
-  },
-  {
-   "h": "h1",
-   "q": "Welke combinatie van denker en positie is correct?",
-   "o": [
-    "Mach, realisme over atomen.",
-    "Mendeljev, strikt instrumentalisme over atomen.",
-    "Bohr, instrumentalistische houding tegenover de kwantumbeschrijving.",
-    "Einstein, positivistische afwijzing van onderliggende realiteit.",
-    "Ockham, sociaal constructionisme."
-   ],
-   "a": 2,
-   "u": "Bohr behandelde de kwantumbeschrijving instrumentalistisch: de formules werken, of er een onderliggende realiteit achter zit liet hij open. Mach was juist antirealist over atomen."
-  },
-  {
-   "h": "h1",
-   "q": "Wat is volgens de semantische benadering het beste beeld van een wetenschappelijke theorie?",
-   "o": [
-    "Een verzameling axioma’s waarvan alle theoretische termen volledig operationeel gedefinieerd moeten zijn voor gebruik.",
-    "Een model dat bepaalde aspecten van de werkelijkheid representeert zonder alles letterlijk te hoeven omvatten.",
-    "Een lijst observaties zonder theoretische begrippen.",
-    "Een verzameling uitspraken waarvan enkel de syntactische vorm belangrijk is.",
-    "Een consensus die binnen een onderzoeksgroep ontstaat."
-   ],
-   "a": 1,
-   "u": "De semantische benadering ziet een theorie als een model dat bepaalde aspecten representeert, niet als een axiomatisch stelsel van uitspraken."
-  },
-  {
-   "h": "h1",
-   "q": "Welke uitspraak past NIET bij Thomas Kuhns naturalistische benadering van wetenschapsverandering?",
-   "o": [
-    "Wetenschap ontwikkelt zich binnen paradigma’s.",
-    "Anomalieën kunnen bijdragen aan een wetenschappelijke crisis.",
-    "Wetenschappelijke verandering kan revoluties bevatten.",
-    "Er bestaan tijdloze regels die elke theoriewissel rationeel afdwingen.",
-    "Historische studie van hoe wetenschap feitelijk verloopt, is belangrijk."
+    "Omdat de uitspraak maar over één persoon gaat en een verklaring nooit over een individu mag gaan.",
+    "Omdat doorzetten een gedrag is dat men niet kan waarnemen en dus niet kan toetsen.",
+    "Omdat de coach een kans uitdrukt in plaats van een zekerheid over haar gedrag.",
+    "Omdat wat verklaard moet worden al verstopt zit in datgene wat de verklaring moet leveren.",
+    "Omdat de coach een oorzaak noemt, terwijl het model elk spreken over oorzaken verbiedt."
    ],
    "a": 3,
-   "u": "Kuhn ontkent juist vaste tijdloze regels. Theoriewissels verlopen via paradigma's, anomalieën, crisis en revolutie, en zijn historisch te bestuderen."
+   "u": "Een doorzetter is nu eenmaal iemand die doorzet, dus de verklaring herhaalt enkel wat al vaststond. Zo'n cirkel voegt niets toe, ook al klinkt ze als een verklaring.",
+   "sleutel": "88e3f21c"
   },
   {
    "h": "h1",
-   "q": "Wat is de centrale demarcatiegedachte bij Popper?",
+   "q": "Een student vat het deductief-nomologische model samen in vijf zinnen. Welke zin bevat de fout?",
    "o": [
-    "Een theorie is wetenschappelijk als ze vaak bevestigd is.",
-    "Een theorie is wetenschappelijk als waarnemingen haar kunnen weerleggen.",
-    "Een theorie is wetenschappelijk als ze eenvoudig is.",
-    "Een theorie is wetenschappelijk als de meerderheid van de vakgenoten haar aanvaardt.",
-    "Een theorie is wetenschappelijk als ze alleen observeerbare termen bevat."
-   ],
-   "a": 1,
-   "u": "Falsifieerbaarheid is bij Popper het demarcatiecriterium. Een theorie is wetenschappelijk als ze iets verbiedt en dus kan sneuvelen aan waarneming."
-  },
-  {
-   "h": "h1",
-   "q": "Welke uitspraak ondersteunt het best het idee dat de vraag of wetenschap “de echte realiteit” onthult een schijnprobleem kan zijn?",
-   "o": [
-    "Omdat waarneming soms fout is, kan er ook nooit een correcte waarneming bestaan.",
-    "Dat organismen overleven toont dat waarneming onfeilbaar is.",
-    "Het begrip fout veronderstelt al dat correctie binnen de wetenschap mogelijk is.",
-    "Dubbelzinnige figuren tonen dat elke interpretatie even waar is.",
-    "Realisme en antirealisme hebben exact dezelfde betekenis."
+    "Een feit verklaren is het logisch afleiden uit wetten samen met de omstandigheden.",
+    "Wat men kan verklaren, had men met dezelfde gegevens ook kunnen voorspellen.",
+    "Wie maar genoeg gevallen ziet die de wet volgen, heeft die wet onherroepelijk bewezen.",
+    "Het model past goed bij het denken van de logisch positivisten.",
+    "Niet elk antwoord op een waaromvraag haalt de lat die het model legt."
    ],
    "a": 2,
-   "u": "Dat we van een wetenschappelijke fout kunnen spreken en die kunnen corrigeren, veronderstelt al dat onderzoek zich laat bijsturen door iets buiten onszelf."
+   "u": "Ook na heel veel bevestigingen kan een volgend geval een algemene wet weerleggen. Het model heft het inductieprobleem dus niet op.",
+   "sleutel": "018f03bb"
+  },
+  {
+   "h": "h1",
+   "q": "Volgens een strenge verificatie-eis moet men een uitspraak door waarneming kunnen nagaan. Waarom zit men dan verveeld met \"dit suikerklontje is oplosbaar\" terwijl het droog op tafel ligt?",
+   "o": [
+    "Omdat oplossen een innerlijk gevoel is dat enkel door zelfwaarneming gekend kan worden.",
+    "Omdat woorden op -baar waardeoordelen zijn en dus nooit iets over feiten zeggen.",
+    "Omdat de eigenschap aan het klontje wordt toegekend, ook al valt er nu niets van te zien.",
+    "Omdat de uitspraak alleen in de menswetenschappen een betekenis kan krijgen.",
+    "Omdat een oorzaak per definitie buiten elk empirisch onderzoek valt."
+   ],
+   "a": 2,
+   "u": "Een dispositie zegt wat iets zou doen als aan bepaalde voorwaarden voldaan is. Het klontje is oplosbaar, ook zonder dat iemand het ooit in water doet, en dat kan men niet rechtstreeks verifiëren.",
+   "sleutel": "91b08786"
+  },
+  {
+   "h": "h1",
+   "q": "Welke uitspraak kan waar zijn zonder dat ze een natuurwet uitdrukt, omdat het evengoed anders had kunnen uitvallen?",
+   "o": [
+    "Koperdraad geleidt elektrische stroom.",
+    "Iedereen die nu in deze wachtzaal zit, is linkshandig.",
+    "Water dat bij normale druk wordt verhit, gaat koken.",
+    "Een voorwerp dat men loslaat, valt naar de aarde.",
+    "Metalen staven worden langer wanneer men ze opwarmt."
+   ],
+   "a": 1,
+   "u": "Dat alle wachtenden linkshandig zijn, is toeval: een nieuwe bezoeker zou niet plots linkshandig worden. Een echte wet zegt ook iets over wat er zou gebeuren in gevallen die zich niet voordeden.",
+   "sleutel": "5dbc2c14"
+  },
+  {
+   "h": "h1",
+   "q": "Vier medestudenten en jij krijgen de vraag waarom mensen pijn voelen. Welk antwoord is een functionele verklaring?",
+   "o": [
+    "Omdat prikkels via zenuwvezels in het ruggenmerg en de hersenen terechtkomen.",
+    "Omdat mensen nu eenmaal pijngevoelige wezens zijn.",
+    "Omdat pijn gelijk is aan de score die iemand op een pijnschaal aanduidt.",
+    "Omdat het woord pijn slaat op iets dat echt buiten onze taal bestaat.",
+    "Omdat het waarschuwt voor schade, zodat men het lichaam kan beschermen."
+   ],
+   "a": 4,
+   "u": "Een functionele verklaring zegt waartoe iets dient. De route langs de zenuwen beschrijft het mechanisme, niet het nut.",
+   "sleutel": "3289f55f"
+  },
+  {
+   "h": "h1",
+   "q": "De neus helpt lucht inademen en houdt ook een bril op zijn plaats. Waarom telt alleen het eerste als functie in de zin van selectie?",
+   "o": [
+    "Omdat de neus door dat effect in de evolutie behouden bleef, niet door het dragen van een bril.",
+    "Omdat het dragen van een bril op dit moment geen enkel oorzakelijk effect van de neus is.",
+    "Omdat alleen een effect dat men bewust nastreeft een functie kan heten.",
+    "Omdat functies enkel bestaan voor gedrag en niet voor lichaamsdelen.",
+    "Omdat de bril van recente datum is en men nooit over evolutie mag spreken."
+   ],
+   "a": 0,
+   "u": "Een geselecteerde functie is het effect waarvoor een kenmerk is blijven bestaan. Een bril dragen is wel iets wat de neus nu doet, een causale rol, maar daarop is niet geselecteerd.",
+   "sleutel": "0e0282a6"
+  },
+  {
+   "h": "h1",
+   "q": "Een bioloog zegt: \"Vogels hebben vleugels om te kunnen vliegen.\" Hoe leest men die zin het best als men de evolutietheorie ernstig neemt?",
+   "o": [
+    "Als bewijs dat de natuur vooraf wist wat vogels later nodig zouden hebben.",
+    "Als een onzinnige zin die in geen enkele tak van de biologie mag voorkomen.",
+    "Als een gewone oorzaak, want het vliegen ging aan het ontstaan van vleugels vooraf.",
+    "Als handige doeltaal die niet vraagt dat evolutie zelf iets beoogt.",
+    "Als een zin die pas zin krijgt wanneer men de bedoeling van de vogel kan meten."
+   ],
+   "a": 3,
+   "u": "Natuurlijke selectie heeft geen plan en streeft niets na. Toch kan men in termen van doelen spreken als kortschrift voor wat door selectie behouden bleef.",
+   "sleutel": "339e899d"
+  },
+  {
+   "h": "h1",
+   "q": "Een testontwikkelaar krijgt de vraag wat stressbestendigheid nu echt is. Zij antwoordt dat er niets achter te zoeken valt: het is de uitslag van haar vragenlijst. Bij welke houding hoort dit?",
+   "o": [
+    "Realisme: de vragenlijst onthult een eigenschap die los van elke meting bestaat.",
+    "Operationalisme, dat een begrip laat samenvallen met de manier van meten.",
+    "Falsificationisme: de vragenlijst is zo opgesteld dat ze haar theorie kan weerleggen.",
+    "Hermeneutiek: men begrijpt de uitslag pas vanuit het levensverhaal van de persoon.",
+    "Dualisme: de score verwijst naar een geest die los van het lichaam werkt."
+   ],
+   "a": 1,
+   "u": "Wie een begrip gelijkstelt aan de meetprocedure, denkt operationalistisch. Dat ligt dicht bij het instrumentalisme, dat niet vraagt naar een verborgen werkelijkheid achter het instrument.",
+   "sleutel": "776f5363"
+  },
+  {
+   "h": "h1",
+   "q": "Bij welke wetenschapper past het standpunt dat de formules van de kwantumfysica bruikbare instrumenten zijn, zonder dat men er een kwantumwereld achter hoeft te veronderstellen?",
+   "o": [
+    "Einstein",
+    "Mendeljev",
+    "Newton",
+    "Ockham",
+    "Bohr"
+   ],
+   "a": 4,
+   "u": "Bohr sprak liever over een kwantumbeschrijving dan over een kwantumwereld. Einstein hield daartegenover vast aan een werkelijkheid die de theorie hoort weer te geven.",
+   "sleutel": "e88a6141"
+  },
+  {
+   "h": "h1",
+   "q": "Een metrokaart klopt voor de volgorde van haltes, maar niet voor afstanden, en toch is ze nuttig. Met welke opvatting over wetenschappelijke theorieën komt dit het best overeen?",
+   "o": [
+    "De syntactische: een theorie is een stel formules waarvan enkel de logische vorm telt.",
+    "De operationalistische: een theorie mag pas gebruikt worden als elk woord een meetregel heeft.",
+    "De semantische: een theorie is een model dat sommige kanten van de werkelijkheid weergeeft.",
+    "De inductieve: een theorie is de optelling van alle losse waarnemingen die men deed.",
+    "De consensusgerichte: een theorie is wat een groep onderzoekers onderling afspreekt."
+   ],
+   "a": 2,
+   "u": "In de semantische benadering is een theorie een model dat bepaalde aspecten representeert. Het hoeft niet alles letterlijk te bevatten om iets juists te tonen.",
+   "sleutel": "3cc1f249"
+  },
+  {
+   "h": "h1",
+   "q": "Vier van deze uitspraken zou een aanhanger van Kuhn kunnen doen. Welke niet?",
+   "o": [
+    "Wie wil weten hoe wetenschap verandert, moet haar geschiedenis bestuderen.",
+    "Onderzoekers werken meestal binnen een gedeeld kader met eigen voorbeelden en vragen.",
+    "Resultaten die maar niet willen passen, kunnen een vakgebied in crisis brengen.",
+    "Een neutraal stappenplan bepaalt in elk tijdperk welke theorie men moet kiezen.",
+    "Soms vervangt een vakgebied zijn hele manier van kijken in een omwenteling."
+   ],
+   "a": 3,
+   "u": "Kuhn bestrijdt juist dat er tijdloze regels zijn die de keuze tussen paradigma's afdwingen. Hij kijkt naar hoe wetenschappers in de geschiedenis werkelijk te werk gingen.",
+   "sleutel": "2323aa49"
+  },
+  {
+   "h": "h1",
+   "q": "Theorie A past achteraf bij elk mogelijk gedrag. Theorie B zegt vooraf dat een bepaald gedrag niet mag voorkomen. Hoe oordeelt Popper?",
+   "o": [
+    "A is sterker, omdat geen enkele waarneming haar in verlegenheid kan brengen.",
+    "B is wetenschappelijk, omdat ze het risico loopt door waarnemingen onderuit te gaan.",
+    "Beide zijn wetenschappelijk zodra genoeg vakgenoten erin geloven.",
+    "A is wetenschappelijk, omdat ze de meeste bevestigende voorbeelden kan verzamelen.",
+    "B is pas wetenschappelijk als men haar voorgoed als waar heeft aangetoond."
+   ],
+   "a": 1,
+   "u": "Voor Popper scheidt falsifieerbaarheid wetenschap van niet-wetenschap. Een theorie die niets uitsluit, kan door niets weerlegd worden en zegt daarom weinig.",
+   "sleutel": "1870e8dc"
+  },
+  {
+   "h": "h1",
+   "q": "Iemand betoogt: \"Misschien zitten we over alles fout en raakt wetenschap de werkelijkheid nooit.\" Welk antwoord maakt van die twijfel het best een schijnprobleem?",
+   "o": [
+    "Dat wij als soort overleven, bewijst dat onze zintuigen zich nooit vergissen.",
+    "Dubbelzinnige tekeningen tonen dat elke lezing van de wereld even juist is.",
+    "Realisten en antirealisten bedoelen met hun woorden precies hetzelfde.",
+    "Wie zich eenmaal vergist heeft, kan daarna niet meer correct waarnemen.",
+    "Van een fout kunnen we pas spreken als er ook iets is waarmee we haar rechtzetten."
+   ],
+   "a": 4,
+   "u": "Het begrip vergissing heeft alleen zin naast de mogelijkheid van verbetering. Wie zegt dat we fout kunnen zitten, veronderstelt dus al dat onderzoek bijgestuurd kan worden.",
+   "sleutel": "371569f0"
   },
   {
    "h": "h2",
@@ -469,198 +484,213 @@ window.BES_VAK = {
   },
   {
    "h": "h2",
-   "q": "Wat vormt de kern van het tragikomische karakter van het menselijke bestaan in hoofdstuk 2?",
+   "q": "Iemand maakt zich vreselijk druk over zijn eigen plannen, kijkt dan naar de sterren en denkt: over honderd jaar weet niemand nog dat ik bestond. Wat maakt dit tragikomisch?",
    "o": [
-    "Dat mensen naar objectieve kennis verlangen, maar daar door hun gevoelens nooit bij kunnen.",
-    "Dat het individuele ik tegelijk als uiterst belangrijk en als vluchtig wordt ervaren.",
-    "Dat mensen uitsluitend rationeel handelen.",
-    "Dat bewustzijn enkel door taal bestaat.",
-    "Dat mensen volledig kunnen opgaan in de wereld."
-   ],
-   "a": 1,
-   "u": "Het tragikomische zit in de dubbelheid: het ik ervaart zichzelf als centrum van de wereld en beseft tegelijk hoe klein en vergankelijk het is."
-  },
-  {
-   "h": "h2",
-   "q": "Welke uitspraak wordt gekoppeld aan Keynes?",
-   "o": [
-    "God dobbelt niet met het universum.",
-    "In the long run we are all dead.",
-    "Het hart heeft zijn redenen die het verstand niet begrijpt.",
-    "Ik denk, dus ik ben.",
-    "Eenvoud is het kenmerk van de waarheid."
-   ],
-   "a": 1,
-   "u": "Van Keynes komt de uitspraak In the long run we are all dead, een spottende relativering van redeneringen op lange termijn."
-  },
-  {
-   "h": "h2",
-   "q": "Wat bedoelt Kant in deze cursuscontext met de rede tegenover het verstand?",
-   "o": [
-    "De rede beperkt zich tot zintuiglijke waarneming.",
-    "De rede stelt vragen die ons kenvermogen kunnen overstijgen.",
-    "Het verstand houdt zich alleen bezig met moraal.",
-    "De rede is hetzelfde als instrumentele rationaliteit.",
-    "Het verstand is volgens Kant volledig waardeloos voor wetenschap."
-   ],
-   "a": 1,
-   "u": "Bij Kant ordent het verstand de ervaring, terwijl de rede vragen stelt die uit onze aard voortkomen maar het kenvermogen overstijgen."
-  },
-  {
-   "h": "h2",
-   "q": "Wat deed Pascal volgens de cursus inzien dat het typisch menselijke niet enkel in het verstand ligt?",
-   "o": [
-    "Zijn ontdekking van de zwaartekracht.",
-    "Het bouwen van een rekenmachine die mentale bewerkingen uitvoert.",
-    "Een experiment met apen.",
-    "Zijn kritiek op de psychoanalyse en de rol van het onbewuste.",
-    "Zijn theorie over taalspelen."
-   ],
-   "a": 1,
-   "u": "Pascal bouwde een rekenmachine. Dat een machine bewerkingen kon overnemen die als typisch menselijk golden, verschoof het eigene van de mens weg van het pure rekenen."
-  },
-  {
-   "h": "h2",
-   "q": "Welke tegenstelling hoort bij Pascal?",
-   "o": [
-    "Correspondentie versus consensus.",
-    "Les raisons de la raison versus les raisons du coeur.",
-    "Type versus token materialisme.",
-    "Normale wetenschap versus revolutie.",
-    "Verificatie versus confirmatie."
-   ],
-   "a": 1,
-   "u": "Van Pascal komt de gedachte dat het hart zijn redenen heeft die de rede niet kent. Naast les raisons de la raison staan les raisons du coeur."
-  },
-  {
-   "h": "h2",
-   "q": "Welke vraag behoort het duidelijkst tot de Lebenswelt en niet tot een strikt empirisch wetenschappelijk probleem?",
-   "o": [
-    "Hoe vaak komt depressie voor bij studenten?",
-    "Welke hersengebieden activeren tijdens taalverwerking?",
-    "Wat maakt een leven voor iemand betekenisvol?",
-    "Is er een correlatie tussen slaapduur en concentratie?",
-    "Welke behandeling verlaagt gemiddeld de angstscore?"
+    "Hij wil de sterren objectief kennen, maar zijn gevoelens maken elke kennis onmogelijk.",
+    "Hij ontdekt dat hij geen bewustzijn heeft zolang hij er geen woorden voor vindt.",
+    "Hij kan niet anders dan zichzelf gewichtig vinden en weet toch hoe vluchtig hij is.",
+    "Hij gaat zo volledig op in de wereld dat zijn eigen ik voorgoed verdwijnt.",
+    "Hij merkt dat mensen in werkelijkheid altijd enkel op grond van de rede handelen."
    ],
    "a": 2,
-   "u": "Wat een leven betekenisvol maakt, is een zinvraag binnen de Lebenswelt. De andere vragen zijn met onderzoek te beantwoorden."
+   "u": "De spanning zit in het samengaan van twee ervaringen: voor onszelf zijn we het middelpunt, en tegelijk maar een korte flits. Geen van beide kunnen we wegdenken.",
+   "sleutel": "5aa86435"
   },
   {
    "h": "h2",
-   "q": "Wat kenmerkt de Lebenswelt het best?",
+   "q": "\"In the long run we are all dead.\" Van wie is deze nuchtere zin, die ons gevoel van eigen gewicht tegenover de vergankelijkheid plaatst?",
    "o": [
-    "Afstandelijke observatie van waardevrije feiten.",
-    "Vertrouwdheid met cultureel ingebedde betekenissen en gewoonten.",
-    "Volledige reductie van ervaring tot hersenprocessen.",
-    "Universele wetten die gelden los van elke context, cultuur of gewoonte.",
-    "Uitsluitend logische analyse van taal."
-   ],
-   "a": 1,
-   "u": "De Lebenswelt is de geleefde wereld van betekenissen, gewoonten en waarden waarin we van binnenuit staan, niet als afstandelijke waarnemer."
-  },
-  {
-   "h": "h2",
-   "q": "Welke combinatie is correct?",
-   "o": [
-    "Cognitieve rationaliteit, kennis gebruiken om een praktisch doel te bereiken.",
-    "Instrumentele rationaliteit, kennis nastreven enkel om te weten.",
-    "Cognitieve rationaliteit, kennen om te kennen.",
-    "Instrumentele rationaliteit, afwijzen van wetenschap.",
-    "Les raisons du coeur, afstandelijke objectieve analyse."
-   ],
-   "a": 2,
-   "u": "Cognitieve rationaliteit is kennen om te kennen. Instrumentele rationaliteit gebruikt kennis om een praktisch doel te bereiken."
-  },
-  {
-   "h": "h2",
-   "q": "Welke situatie past het MINST bij zingeving?",
-   "o": [
-    "Ontroerd worden door muziek.",
-    "Medelijden voelen met iemand die lijdt.",
-    "Je verbonden voelen met de sterrenhemel.",
-    "Een object afstandelijk analyseren en uitsluitend meetbare kenmerken noteren.",
-    "Een situatie ervaren als betekenisvol binnen je levensgeschiedenis."
-   ],
-   "a": 3,
-   "u": "Zingeving veronderstelt betrokkenheid. Puur afstandelijk meten is precies de tegenovergestelde houding."
-  },
-  {
-   "h": "h2",
-   "q": "Welke uitspraak over de relatie subject-object in het kennisdomein is correct?",
-   "o": [
-    "Subject en object vallen volledig samen.",
-    "De afstand tussen subject en object wordt principieel als onoverbrugbaar beschouwd.",
-    "Het object wordt afstandelijk benaderd om de afstand in kennis te overbruggen.",
-    "Alleen emoties kunnen de afstand overbruggen.",
-    "Het object is uitsluitend een sociale constructie."
-   ],
-   "a": 2,
-   "u": "In het kennisdomein neemt het subject afstand van het object, met de bedoeling die afstand via kennis te overbruggen."
-  },
-  {
-   "h": "h2",
-   "q": "Wat bedoelt Schopenhauer met de gedachte dat we geen “gevleugelde engelenhoofden zonder lijf” zijn?",
-   "o": [
-    "Onze kennis van de wereld is volledig onafhankelijk van het lichaam, dat ons alleen maar kan misleiden.",
-    "Onze ervaring van de wereld is onlosmakelijk verbonden met ons lichamelijke bestaan.",
-    "Het lichaam verhindert elke vorm van bewustzijn.",
-    "De mens kan alleen via zuivere rede tot kennis komen.",
-    "Het bewustzijn is een toevallig computerprogramma."
-   ],
-   "a": 1,
-   "u": "Schopenhauer benadrukt dat we belichaamde wezens zijn. Onze ervaring van de wereld is niet los te maken van het lichaam."
-  },
-  {
-   "h": "h2",
-   "q": "Welke uitspraak past het best bij Kierkegaards tragische visie op bewustzijn?",
-   "o": [
-    "De mens kan zichzelf volledig vergeten zodra hij slaapt.",
-    "Bewustzijn maakt het mogelijk volledig met de wereld samen te vallen.",
-    "De mens kan niet volledig opgaan in zichzelf en evenmin volledig in de wereld.",
-    "Het menselijke probleem verdwijnt door wetenschappelijke kennis.",
-    "De mens is alleen een object tussen andere objecten."
-   ],
-   "a": 2,
-   "u": "Bij Kierkegaard kan de mens niet samenvallen met zichzelf en evenmin volledig opgaan in de wereld. Die tussenpositie maakt het bestaan tragisch."
-  },
-  {
-   "h": "h2",
-   "q": "Welke uitspraak past het best bij Nietzsche in hoofdstuk 2?",
-   "o": [
-    "Het ik moet zoveel mogelijk gecultiveerd worden als hoogste morele doel.",
-    "Altruïsme is volledig tegengesteld aan egoïsme.",
-    "Het individualisme wordt kritisch bekeken en moet overschreden worden.",
-    "Bewustzijn is volgens hem het bewijs van een stabiele ziel.",
-    "De rationele mens is voor hem het hoogste eindpunt van de evolutie."
-   ],
-   "a": 2,
-   "u": "Nietzsche bekijkt het ik en het individualisme kritisch en heeft juist oog voor vormen waarin het individuele wordt overschreden."
-  },
-  {
-   "h": "h2",
-   "q": "Een onderzoeker vraagt niet “Hoe vaak ervaren mensen rouw?”, maar “Wat betekent het verlies van een ouder binnen iemands levensverhaal?” Welke verschuiving maakt hij?",
-   "o": [
-    "Van Lebenswelt naar positivisme.",
-    "Van zingeving naar louter predictie.",
-    "Van een afstandelijke kennisvraag naar een betekenisvraag binnen de Lebenswelt.",
-    "Van hermeneutiek naar reductionisme.",
-    "Van een instrumentele vraag naar een uitsluitend wiskundige vraag binnen de Verlichting."
-   ],
-   "a": 2,
-   "u": "De vraag verschuift van hoe vaak iets voorkomt naar wat het betekent in iemands levensverhaal. Dat is de stap van kennisvraag naar betekenisvraag."
-  },
-  {
-   "h": "h2",
-   "q": "Welke uitspraak onderscheidt een wetenschappelijke bestaansvraag het best van een vraag uit de Lebenswelt?",
-   "o": [
-    "Wetenschap onderzoekt een verschijnsel, maar de persoonlijke zin ervan is van een andere orde.",
-    "Elke bestaansvraag is per definitie empirisch toetsbaar.",
-    "Lebenswelt-vragen zijn fout geformuleerde wetenschappelijke hypothesen.",
-    "Wetenschap kan alle betekenisvragen oplossen, zolang er maar genoeg data over het verschijnsel zijn.",
-    "Alleen religie kan uitspraken doen over de Lebenswelt."
+    "Keynes",
+    "Pascal",
+    "Schopenhauer",
+    "Kierkegaard",
+    "Cioran"
    ],
    "a": 0,
-   "u": "Wetenschap kan het verschijnsel onderzoeken, maar de persoonlijke zin ervan ligt op een ander vlak en volgt niet uit meer data."
+   "u": "De zin komt van de econoom Keynes. Op lange termijn verdwijnt iedereen, hoe belangrijk het eigen leven nu ook aanvoelt.",
+   "sleutel": "b8d87766"
+  },
+  {
+   "h": "h2",
+   "q": "Iemand begrijpt hoe oorzaken en gevolgen in de natuur samenhangen, maar blijft zich afvragen of het geheel een eerste begin had. Hoe zou Kant dit plaatsen?",
+   "o": [
+    "Het verstand doet dit laatste, terwijl de rede niet verder reikt dan wat men kan zien.",
+    "Het is louter instrumentele rationaliteit, gericht op een praktisch voordeel.",
+    "Het toont dat het verstand nutteloos is om de natuur wetenschappelijk te kennen.",
+    "Het verstand ordent de ervaring, maar de rede stelt vragen die verder gaan dan we kunnen kennen.",
+    "Het is een morele vraag en daarom uitsluitend een zaak van het verstand."
+   ],
+   "a": 3,
+   "u": "Volgens Kant kan de rede niet anders dan zulke vragen opwerpen. Het antwoord ligt echter buiten wat ons kenvermogen op grond van ervaring kan vaststellen.",
+   "sleutel": "650fe4a2"
+  },
+  {
+   "h": "h2",
+   "q": "Pascal had zelf iets gebouwd dat liet zien dat een taak die men als denkwerk beschouwde, ook mechanisch kan gebeuren. Wat was het?",
+   "o": [
+    "Een pop die zinnen uit een boek kon voorlezen.",
+    "Een toestel dat rekenbewerkingen kon uitvoeren.",
+    "Een uurwerk dat de stemming van de drager aangaf.",
+    "Een kooi waarin apen leerden om gereedschap te gebruiken.",
+    "Een apparaat dat dromen op papier vastlegde."
+   ],
+   "a": 1,
+   "u": "Pascal ontwierp een rekenmachine. Als rekenen aan een toestel kan worden overgelaten, moet het eigene van de mens ook elders liggen dan in het verstand alleen.",
+   "sleutel": "5d16baf4"
+  },
+  {
+   "h": "h2",
+   "q": "Een vriendin kan geen sluitend argument geven waarom ze bij haar partner blijft, en weet toch zeker dat het goed is. Met welk begrippenpaar van Pascal vat men dit?",
+   "o": [
+    "Verklaren tegenover verstehen",
+    "Correspondentie tegenover consensus",
+    "Normale wetenschap tegenover revolutie",
+    "Type tegenover token",
+    "De redenen van het hart tegenover die van de rede"
+   ],
+   "a": 4,
+   "u": "Pascal stelt dat het hart eigen redenen heeft die de rede niet kent. Niet alles wat voor iemand gewettigd aanvoelt, laat zich als een logisch bewijs opbouwen.",
+   "sleutel": "47d3f286"
+  },
+  {
+   "h": "h2",
+   "q": "Een psychologe noteert vier onderzoeksvragen die ze met cijfers of metingen kan aanpakken, en een vijfde die thuishoort in de Lebenswelt. Welke is de vijfde?",
+   "o": [
+    "Daalt het aantal slaapklachten na een training van acht weken?",
+    "Reageren ouderen trager dan jongeren op een geluidssignaal?",
+    "Is het de moeite waard om voor mijn zieke moeder mijn studie uit te stellen?",
+    "Welk deel van de studenten voelt zich vaak eenzaam?",
+    "Verschilt de hartslag tijdens een examen van die in rust?"
+   ],
+   "a": 2,
+   "u": "Of iets de moeite waard is, vraagt om zin en waarden vanuit het eigen leven. De andere vragen kan men beantwoorden door te tellen of te meten.",
+   "sleutel": "4802eb2a"
+  },
+  {
+   "h": "h2",
+   "q": "Wie pas in een ander land woont, merkt plots hoeveel hij thuis zonder nadenken begreep: groeten, grapjes, wat beleefd is. Welk kenmerk van de Lebenswelt komt zo aan het licht?",
+   "o": [
+    "We zijn van binnenuit vertrouwd met betekenissen en gewoonten die uit een cultuur komen.",
+    "We bekijken onze omgeving standaard als neutrale waarnemers van waardevrije feiten.",
+    "We kunnen elk alledaags gebruik terugbrengen tot processen in de hersenen.",
+    "We volgen in het dagelijks leven wetten die in elke cultuur dezelfde zijn.",
+    "We begrijpen elkaar alleen door de logische structuur van zinnen te ontleden."
+   ],
+   "a": 0,
+   "u": "De Lebenswelt is de geleefde wereld die zo vanzelfsprekend is dat we ze pas opmerken wanneer ze wegvalt. Ze hangt aan een cultuur of subcultuur.",
+   "sleutel": "77678c5a"
+  },
+  {
+   "h": "h2",
+   "q": "Een astronome bestudeert een ver sterrenstelsel zonder dat ze er iets mee wil bereiken: ze wil gewoon weten hoe het zit. Welke term past hierbij?",
+   "o": [
+    "Instrumentele rationaliteit",
+    "Redenen van het hart",
+    "Participerend bewustzijn",
+    "Cognitieve rationaliteit",
+    "Social engineering"
+   ],
+   "a": 3,
+   "u": "Cognitieve rationaliteit is gericht op kennen om het kennen zelf. Zodra kennis vooral een middel is voor een praktisch doel, spreekt men van instrumentele rationaliteit.",
+   "sleutel": "742615bf"
+  },
+  {
+   "h": "h2",
+   "q": "Vier personen beleven iets als zinvol. Bij wie is er juist geen sprake van zingeving?",
+   "o": [
+    "Noor, die tranen krijgt bij een lied dat haar grootvader vaak zong.",
+    "Bilal, die een steen weegt, opmeet en de waarden in een tabel zet.",
+    "Lotte, die zich onder een heldere nachthemel deel van iets groters voelt.",
+    "Sander, die geraakt wordt door het verdriet van een onbekende op de trein.",
+    "Amira, die een ontslag leest als een keerpunt in haar eigen verhaal."
+   ],
+   "a": 1,
+   "u": "Wegen en meten houdt het ding op afstand en vraagt geen persoonlijke betrokkenheid. Zingeving ontstaat juist waar iets iemand raakt.",
+   "sleutel": "a448a688"
+  },
+  {
+   "h": "h2",
+   "q": "Waarom zet een onderzoeker in het domein van het kennen bewust een stap achteruit ten opzichte van wat hij bestudeert?",
+   "o": [
+    "Omdat subject en object daar volledig samenvallen en dat storend werkt.",
+    "Omdat de kloof tussen beide toch nooit te dichten is en elke poging zinloos blijft.",
+    "Omdat alleen gevoelens de weg naar het object kunnen openen.",
+    "Omdat het object niets meer is dan een afspraak binnen een groep.",
+    "Omdat hij via die afstandelijke houding het object juist kennend wil bereiken."
+   ],
+   "a": 4,
+   "u": "De afstand is een werkwijze met een doel: door nuchter te bekijken probeert het subject de kloof met het object in kennis te overbruggen. Dat is niet hetzelfde als samenvallen.",
+   "sleutel": "27d6dac3"
+  },
+  {
+   "h": "h2",
+   "q": "Wat zou Schopenhauer tegenwerpen aan iemand die de mens beschrijft als een zuivere toeschouwer die de wereld van buitenaf bekijkt?",
+   "o": [
+    "Dat wij via ons lichaam zelf in die wereld staan en haar van daaruit ondergaan.",
+    "Dat het lichaam elk bewustzijn onmogelijk maakt, zodat er niemand kan toekijken.",
+    "Dat zuiver denken de enige weg is en het lichaam er niets aan bijdraagt.",
+    "Dat de toeschouwer in feite een computerprogramma is dat toevallig draait.",
+    "Dat men de wereld alleen kent door het lichaam volledig uit te schakelen."
+   ],
+   "a": 0,
+   "u": "Met zijn beeld van engelenkopjes zonder lijf wijst Schopenhauer erop dat we belichaamde wezens zijn. We zijn niet enkel een subject tegenover objecten, maar ook een ding tussen de dingen.",
+   "sleutel": "f19a2521"
+  },
+  {
+   "h": "h2",
+   "q": "Kierkegaard merkt op dat hij van alles kan afzien, behalve van zichzelf, zelfs niet wanneer hij slaapt. Welke tragiek drukt dit mee uit?",
+   "o": [
+    "De mens kan zichzelf moeiteloos loslaten en verliest daardoor elke verantwoordelijkheid.",
+    "De mens valt dankzij zijn bewustzijn naadloos samen met alles om hem heen.",
+    "De mens kan zich niet van zichzelf bevrijden, maar vindt ook in zichzelf of in de wereld geen volledige rust.",
+    "De mens is enkel een voorwerp en heeft daarom geen verhouding tot zichzelf.",
+    "De mens zal dit ongemak kwijtraken zodra de wetenschap ver genoeg gevorderd is."
+   ],
+   "a": 2,
+   "u": "Bewustzijn maakt dat we altijd bij onszelf betrokken blijven zonder er helemaal in op te gaan. Tussen zichzelf en de wereld blijft de mens in een spanningsvolle tussenpositie.",
+   "sleutel": "5ea11693"
+  },
+  {
+   "h": "h2",
+   "q": "Een coach raadt aan om van het eigen ik het grote levensproject te maken. Hoe zou Nietzsche hierop reageren?",
+   "o": [
+    "Instemmend, want de zorg voor het eigen ik is voor hem de hoogste plicht.",
+    "Kritisch, want het ik is niet iets om te vertroetelen, maar om te overstijgen.",
+    "Instemmend, want het bewustzijn toont volgens hem dat we een vaste ziel bezitten.",
+    "Kritisch, omdat alleen de volkomen redelijke mens zijn ik mag ontwikkelen.",
+    "Onverschillig, omdat vragen over het individu voor hem buiten de filosofie vallen."
+   ],
+   "a": 1,
+   "u": "Nietzsche wantrouwt het individualisme en het gewicht dat wij aan het ik geven. Hij heeft oog voor ervaringen waarin de grenzen van het individu doorbroken worden.",
+   "sleutel": "e243e00f"
+  },
+  {
+   "h": "h2",
+   "q": "Welk paar vragen toont de overgang van afstandelijk kennen naar zoeken naar zin binnen de Lebenswelt?",
+   "o": [
+    "Hoe lang duurt een burn-out gemiddeld? En hoe vaak komt herval voor?",
+    "Wat betekent werk voor mij nu? En wat wil ik er nog van verwachten?",
+    "Welke hormonen stijgen bij stress? En welke hersenzones worden actief?",
+    "Helpt therapie A beter dan B? En hoeveel kost elk van beide per patiënt?",
+    "Hoeveel werknemers vallen uit? En wat betekent deze uitval voor mij als collega?"
+   ],
+   "a": 4,
+   "u": "De eerste vraag telt iets van buitenaf, de tweede vraagt wat het voor iemand in diens eigen leven betekent. Bij de andere paren blijven beide vragen van dezelfde orde.",
+   "sleutel": "d207c959"
+  },
+  {
+   "h": "h2",
+   "q": "Na een groot onderzoek weet men precies hoe vriendschap ontstaat en hoe lang ze gemiddeld duurt. Een deelnemer vraagt: wat is deze vriendschap mij waard? Wat geldt voor die vraag?",
+   "o": [
+    "Ze volgt vanzelf uit de cijfers zodra de steekproef maar groot genoeg is.",
+    "Ze is een slecht opgestelde hypothese die men eerst meetbaar moet maken om zinvol te zijn.",
+    "Ze kan alleen door een godsdienst beantwoord worden en door niemand anders.",
+    "Ze ligt op een ander vlak: onderzoek kan haar voeden, maar niet in iemands plaats beantwoorden.",
+    "Ze is empirisch even toetsbaar als de vraag hoe lang de vriendschap zal duren."
+   ],
+   "a": 3,
+   "u": "Wetenschap kan het verschijnsel beschrijven en verklaren. Wat iets voor iemand betekent, is een zinvraag uit de Lebenswelt die niet oplost door meer gegevens.",
+   "sleutel": "e66d4f95"
   },
   {
    "h": "h3",
@@ -762,393 +792,423 @@ window.BES_VAK = {
   },
   {
    "h": "h3",
-   "q": "Wat is een centraal kenmerk van hermeneutiek?",
+   "q": "Een historica leest een brief uit 1700 en vraagt zich af wat de woorden toen, voor die schrijver, in die omstandigheden wilden zeggen. Welke traditie werkt zo?",
    "o": [
-    "Zoeken naar contextvrije universele wetten.",
-    "Betekenis begrijpen vanuit geschiedenis, context en interpretatie.",
-    "Alle theoretische termen operationeel definiëren.",
-    "Menselijk gedrag verklaren door het te herleiden tot fysiologische processen.",
-    "Alleen observeerbaar gedrag beschrijven."
+    "Het behaviorisme, dat enkel waarneembare reacties wil beschrijven.",
+    "De hermeneutiek, die betekenis zoekt via context, geschiedenis en uitleg.",
+    "Het operationalisme, dat elk begrip aan een meetprocedure bindt.",
+    "Het reductionisme, dat gedrag terugbrengt tot lichamelijke processen.",
+    "Het positivisme, dat uit is op wetten die los van elke context gelden."
    ],
    "a": 1,
-   "u": "Hermeneutiek richt zich op het begrijpen van betekenis, en dat gebeurt altijd vanuit geschiedenis, context en interpretatie."
+   "u": "Hermeneutiek draait om het begrijpen van betekenis. Die ligt niet los van tijd en omstandigheden vast, dus moet men ze interpreteren.",
+   "sleutel": "18dba0be"
   },
   {
    "h": "h3",
-   "q": "Wat bedoelt Gadamer met kritiek op het naïeve objectivisme?",
+   "q": "Een onderzoeker zegt: \"Ik zet al mijn voorkennis opzij en neem de tekst waar zoals hij op zich is.\" Waarom zou Gadamer dit naïef noemen?",
    "o": [
-    "Dat objectiviteit eenvoudig te bereiken is als onderzoekers hun vooroordelen negeren.",
-    "Dat begrijpen altijd vanuit een historisch en vooraf gevormd perspectief gebeurt.",
-    "Dat alleen natuurwetenschappen objectief kunnen zijn.",
-    "Dat taal geen rol speelt in interpretatie.",
-    "Dat de werkelijkheid volgens hem niet bestaat."
-   ],
-   "a": 1,
-   "u": "Gadamer stelt dat er geen standpunt buiten de geschiedenis bestaat. We begrijpen altijd vanuit een voorgevormd perspectief, en dat is geen gebrek maar een voorwaarde."
-  },
-  {
-   "h": "h3",
-   "q": "Welke uitspraak over vooroordelen in de hermeneutiek is het meest correct?",
-   "o": [
-    "Wie goed getraind is in interpreteren, kan al zijn vooroordelen volledig uitschakelen.",
-    "Vooroordelen zijn altijd fouten en moeten verdwijnen.",
-    "Wie alle vooroordelen wil herkennen, veronderstelt zelf een neutraal standpunt.",
-    "Vooroordelen hebben alleen betrekking op politieke overtuigingen.",
-    "Vooroordelen zijn irrelevant omdat betekenissen vastliggen."
-   ],
-   "a": 2,
-   "u": "Wie beweert alle vooroordelen van buitenaf te kunnen aanwijzen, claimt zelf een neutraal standpunt. Precies dat bestaat volgens de hermeneutiek niet."
-  },
-  {
-   "h": "h3",
-   "q": "Wat houdt de hermeneutische cirkel in?",
-   "o": [
-    "Een theorie wordt waar door herhaalde confirmatie.",
-    "De betekenis van delen wordt begrepen vanuit het geheel en het geheel vanuit de delen.",
-    "Alle interpretaties keren uiteindelijk terug naar dezelfde objectieve betekenis.",
-    "Een explanandum wordt afgeleid uit een explanans.",
-    "Een onderzoeker wisselt inductie en deductie mechanisch af."
-   ],
-   "a": 1,
-   "u": "In de hermeneutische cirkel begrijp je de delen vanuit het geheel en het geheel vanuit de delen. Begrip beweegt heen en weer."
-  },
-  {
-   "h": "h3",
-   "q": "Welke combinatie is correct?",
-   "o": [
-    "Schleiermacher, hermeneutische cirkel met vooral methodologische betekenis.",
-    "Gadamer, hermeneutische cirkel uitsluitend als technische leesmethode.",
-    "Heidegger, afwijzing van historiciteit.",
-    "Taylor, alle wetenschappen moeten volledig hermeneutisch zijn.",
-    "Rorty, natuurwetenschappen vereisen altijd een volledig andere methode dan menswetenschappen."
+    "Omdat wie begrijpt altijd al vanuit een eigen, historisch gevormde blik kijkt.",
+    "Omdat een tekst niet in de werkelijkheid bestaat en dus niet waar te nemen valt.",
+    "Omdat alleen natuurkundigen erin slagen hun voorkennis volledig uit te schakelen.",
+    "Omdat taal niets bijdraagt en men beter het gedrag van de auteur meet.",
+    "Omdat dit enkel lukt na een lange opleiding in neutraal lezen."
    ],
    "a": 0,
-   "u": "Bij Schleiermacher heeft de cirkel vooral een methodologische betekenis. Bij Heidegger en Gadamer wordt hij existentieel."
+   "u": "Gadamer verwerpt het idee van een standpunt buiten de geschiedenis. Onze voorkennis is niet weg te denken en maakt het begrijpen juist mede mogelijk.",
+   "sleutel": "d445143d"
   },
   {
    "h": "h3",
-   "q": "Wat is volgens Taylor belangrijk bij het begrijpen van menselijk handelen?",
+   "q": "\"Eerst spoor ik al mijn vooroordelen op, daarna interpreteer ik zuiver.\" Welk hermeneutisch bezwaar treft dit plan het scherpst?",
    "o": [
-    "Handelingen hebben betekenis onafhankelijk van elke context.",
-    "Betekenis ontstaat in een veld van andere betekenissen en praktijken.",
-    "Alle redenen voor gedrag moeten tot neurale oorzaken worden gereduceerd.",
-    "Alle subjectiviteit moet worden verwijderd.",
-    "Alle handelingen zijn alleen statistische gebeurtenissen."
+    "Vooroordelen gaan alleen over politiek, dus bij andere onderwerpen speelt dit niet.",
+    "Vooroordelen doen er niet toe, want de betekenis van een uiting ligt vooraf vast.",
+    "Het plan is goed, op voorwaarde dat een tweede onderzoeker de lijst controleert.",
+    "Om de hele lijst op te maken zou men al buiten die vooroordelen moeten staan.",
+    "Het opsporen is onnodig, omdat een getrainde lezer nooit vooroordelen heeft."
    ],
-   "a": 1,
-   "u": "Bij Taylor krijgt een handeling betekenis binnen een veld van andere betekenissen en praktijken, niet los daarvan."
+   "a": 3,
+   "u": "Wie meent al zijn vooroordelen te kunnen overzien, kent zichzelf ongemerkt een neutraal uitkijkpunt toe. Men kan er wel aandacht voor hebben, maar er nooit volledig van loskomen.",
+   "sleutel": "8494db53"
   },
   {
    "h": "h3",
-   "q": "Welke uitspraak onderscheidt Dilthey en Taylor het best van Rorty en Gadamer in de cursus?",
+   "q": "Je snapt een zin in een roman pas als je weet waar het verhaal over gaat, maar het verhaal leer je alleen kennen via de zinnen. Hoe heet dit heen en weer?",
    "o": [
-    "Dilthey en Taylor scheiden verklaren (natuurwetenschappen) van verstehen (humane wetenschappen).",
-    "Rorty en Gadamer verwerpen elke vorm van interpretatie.",
-    "Dilthey en Taylor vinden natuurwetenschappen onwetenschappelijk.",
-    "Rorty en Gadamer verdedigen uitsluitend positivisme.",
-    "Dilthey en Taylor ontkennen dat de context relevant is wanneer je het gedrag van mensen wilt begrijpen."
+    "De hermeneutische cirkel",
+    "Een cirkelverklaring",
+    "Het inductieprobleem",
+    "Een deductieve afleiding",
+    "Herhaalde confirmatie"
    ],
    "a": 0,
-   "u": "Dilthey en Taylor verdedigen het onderscheid tussen verklaren in de natuurwetenschappen en verstehen in de humane wetenschappen."
+   "u": "Delen en geheel belichten elkaar, en zo groeit het begrip stap voor stap. Anders dan bij een cirkelverklaring is dat geen denkfout.",
+   "sleutel": "429de93b"
   },
   {
    "h": "h3",
-   "q": "Wat bedoelt universele hermeneutiek?",
+   "q": "Voor wie van deze denkers is de beweging tussen delen en geheel in de eerste plaats een methode om teksten juist te begrijpen?",
    "o": [
-    "Hermeneutiek is alleen geschikt voor oude religieuze teksten.",
-    "Hermeneutiek verplicht alle wetenschappen om uitsluitend kwalitatief onderzoek te doen.",
-    "Hermeneutiek is een algemene houding, niet beperkt tot de humane wetenschappen.",
-    "Alle wetenschappelijke uitspraken zijn per definitie onwaar.",
-    "Alleen psychologen mogen interpreteren."
+    "Heidegger",
+    "Gadamer",
+    "Schleiermacher",
+    "Rorty",
+    "Wittgenstein"
    ],
    "a": 2,
-   "u": "Universele hermeneutiek ziet interpretatie als een algemene intellectuele houding, dus niet als exclusief gereedschap van de menswetenschappen."
+   "u": "Bij Schleiermacher is de cirkel vooral een leidraad voor de uitlegger. Heidegger en Gadamer zien er daarentegen een trek van het menselijke bestaan zelf in.",
+   "sleutel": "742615bf"
   },
   {
    "h": "h3",
-   "q": "Welke uitspraak past het best bij Wittgensteins idee van taalspelen en levensvormen?",
+   "q": "Iemand steekt zijn hand op: om te stemmen, om te groeten of om een taxi te roepen. Wat zou Taylor hieruit halen?",
    "o": [
-    "Wetenschappelijke taal is volledig onafhankelijk van cultuur en praktijken.",
-    "De betekenis van taal hangt samen met het gebruik binnen een gedeelde levensvorm.",
-    "Elk woord heeft één onveranderlijke betekenis.",
-    "Alle taal verwijst rechtstreeks naar objecten in de werkelijkheid.",
-    "Taal is alleen een instrument om hypotheses te falsifiëren."
+    "Dat de beweging één vaste betekenis heeft die in elke situatie dezelfde blijft.",
+    "Dat men de betekenis pas kent wanneer men de betrokken neuronen in kaart brengt.",
+    "Dat men het best alle bedoelingen weglaat en enkel de armbewegingen telt.",
+    "Dat de betekenis van de beweging afhangt van de praktijken waarin ze plaatsvindt.",
+    "Dat het om drie toevallige gebeurtenissen gaat die alleen statistisch te vatten zijn."
+   ],
+   "a": 3,
+   "u": "Bij Taylor krijgt een handeling haar zin binnen een geheel van andere betekenissen en gewoonten. Dezelfde spierbeweging kan daardoor iets totaal anders zijn.",
+   "sleutel": "3323c09e"
+  },
+  {
+   "h": "h3",
+   "q": "Twee onderzoekers ruziën. De ene houdt vol dat de menswetenschappen een eigen manier van begrijpen nodig hebben, naast het verklaren van de natuurkunde. Aan wiens kant staat die?",
+   "o": [
+    "Aan die van Rorty en Gadamer, die interpretatie tot de menswetenschappen beperken.",
+    "Aan die van Dilthey en Taylor, die verklaren en verstehen uit elkaar houden.",
+    "Aan die van Rorty en Gadamer, die enkel de natuurkundige methode geldig achten.",
+    "Aan die van Dilthey en Taylor, die de natuurkunde geen wetenschap noemen.",
+    "Aan die van Comte, die elke wetenschap op inleving wil laten steunen."
    ],
    "a": 1,
-   "u": "Bij Wittgenstein is betekenis gebruik. Een taalspel hoort bij een levensvorm, dus bij gedeelde praktijken."
+   "u": "Dilthey en Taylor geven beide methoden een eigen terrein. Rorty en Gadamer trekken die grens niet zo scherp, omdat interpretatie volgens hen overal meespeelt.",
+   "sleutel": "b49b1a0c"
   },
   {
    "h": "h3",
-   "q": "Waarmee komt sociaal constructionisme het meest overeen wat betreft waarheid?",
+   "q": "Een fysicus zegt: \"Interpreteren is iets voor letterkundigen, mijn metingen spreken voor zich.\" Wat antwoordt een verdediger van de universele hermeneutiek?",
    "o": [
-    "Correspondentietheorie.",
-    "Consensustheorie.",
-    "Naïef realisme.",
-    "Zuiver falsificationisme.",
-    "Biologisch reductionisme."
-   ],
-   "a": 1,
-   "u": "Sociaal constructionisme sluit aan bij de consensustheorie: waar is wat binnen een gemeenschap als waar wordt aanvaard."
-  },
-  {
-   "h": "h3",
-   "q": "Welke uitspraak is een intern probleem voor radicaal relativisme?",
-   "o": [
-    "De bewering dat sommige kennis cultureel bepaald is, kan nooit met voorbeelden worden ondersteund.",
-    "De bewering dat alles relatief is, lijkt zelf als algemene waarheid te worden gepresenteerd.",
-    "Het gebruikt te weinig experimentele data.",
-    "Het accepteert de correspondentietheorie.",
-    "Het veronderstelt dat taal altijd letterlijk is."
-   ],
-   "a": 1,
-   "u": "Radicaal relativisme is zelfweerleggend. De uitspraak dat alles relatief is, presenteert zichzelf als algemeen geldige waarheid."
-  },
-  {
-   "h": "h3",
-   "q": "Welke uitspraak over de correspondentietheorie is correct?",
-   "o": [
-    "Een bewering is waar wanneer de groep ermee instemt.",
-    "Een bewering is waar wanneer ze praktisch nuttig is.",
-    "Een bewering is waar wanneer ze overeenstemt met een onafhankelijke werkelijkheid.",
-    "Een bewering is waar wanneer ze logisch past in om het even welk systeem.",
-    "Een bewering kan nooit waar zijn."
+    "Akkoord, want uitleggen is enkel nodig bij oude heilige geschriften.",
+    "U moet voortaan uitsluitend met interviews en open vragen werken.",
+    "Ook uw gegevens krijgen pas betekenis doordat u ze van uit een kader duidt.",
+    "Uw resultaten zijn sowieso onwaar, net als elke wetenschappelijke uitspraak.",
+    "Laat het duiden over aan psychologen, want alleen zij zijn daartoe bevoegd."
    ],
    "a": 2,
-   "u": "In de correspondentietheorie is een bewering waar wanneer ze overeenstemt met de werkelijkheid zoals die onafhankelijk van ons bestaat."
+   "u": "Universele hermeneutiek ziet interpretatie als een houding die in elk domein werkzaam is. Dat betekent niet dat elke wetenschap dezelfde onderzoekstechniek moet gebruiken.",
+   "sleutel": "e62fe859"
   },
   {
    "h": "h3",
-   "q": "Twee theorieën zijn elk intern logisch en coherent, maar spreken elkaar tegen. Welk probleem van de coherentietheorie wordt hier zichtbaar?",
+   "q": "Het woord \"mat\" betekent iets anders bij het schaken, bij het turnen en bij een foto. Welke gedachte van Wittgenstein past hierbij?",
    "o": [
-    "Samenhang alleen verklaart niet hoe de empirische data verzameld zijn.",
-    "Samenhang alleen bepaalt niet welke van beide theorieën waar is.",
-    "Ze vereist altijd consensus.",
-    "Ze veronderstelt een onafhankelijke werkelijkheid.",
-    "Ze is identiek aan pragmatisme."
+    "Elk woord heeft diep vanbinnen één kern die in alle gevallen terugkeert.",
+    "Woorden zijn etiketten die elk rechtstreeks aan één voorwerp vasthangen.",
+    "Taal dient alleen om hypothesen zo scherp te maken dat men ze kan weerleggen.",
+    "De taal van de wetenschap staat, anders dan deze, los van elk menselijk gebruik.",
+    "Wat een woord betekent, blijkt uit het gebruik binnen een gedeelde praktijk."
+   ],
+   "a": 4,
+   "u": "Wittgenstein spreekt van taalspelen die verankerd zijn in een levensvorm. De betekenis ligt in hoe mensen het woord daar samen gebruiken.",
+   "sleutel": "86320608"
+  },
+  {
+   "h": "h3",
+   "q": "Een sociaal constructionist zegt dat een stoornis \"echt\" is voor zover een gemeenschap haar als zodanig erkent. Welke waarheidsopvatting ligt daar het dichtst bij?",
+   "o": [
+    "Waar is wat overeenstemt met feiten die los van ons bestaan.",
+    "Waar is wat binnen een groep mensen als waar wordt aangenomen.",
+    "Waar is wat men tot nu toe niet door een proef kon weerleggen.",
+    "Waar is wat men kan herleiden tot biologische processen.",
+    "Waar is wat de zintuigen ons rechtstreeks en zonder vertekening tonen."
    ],
    "a": 1,
-   "u": "Coherentie alleen volstaat niet. Twee onderling strijdige systemen kunnen elk intern samenhangend zijn, en dan kies je er met samenhang alleen niet tussen."
+   "u": "Het sociaal constructionisme leunt aan bij de consensustheorie. Niet een onafhankelijke werkelijkheid, maar de instemming van de gemeenschap draagt het oordeel.",
+   "sleutel": "3c5e6062"
   },
   {
    "h": "h3",
-   "q": "Welke uitspraak past het best bij pragmatisme?",
+   "q": "\"Niets is overal en altijd waar, elke waarheid geldt alleen binnen een cultuur.\" Waarin zit de moeilijkheid van deze zin zelf?",
    "o": [
-    "Waarheid is wat rechtstreeks met de werkelijkheid correspondeert.",
-    "Waarheid is wat door alle mensen wordt aanvaard.",
-    "Waarheid wordt mede beoordeeld aan de hand van praktische gevolgen en wat werkt.",
-    "Waarheid is uitsluitend wat logisch afleidbaar is uit axioma’s.",
-    "Waarheid is onmogelijk."
+    "Er zijn nog niet genoeg experimenten gedaan om hem te staven.",
+    "Hij gaat ervan uit dat taal nooit figuurlijk gebruikt wordt.",
+    "Hij leunt ongemerkt op de gedachte dat waarheid overeenkomst met feiten is.",
+    "Hij lijkt voor zichzelf precies de algemene geldigheid te eisen die hij ontkent.",
+    "Men kan nooit een voorbeeld geven van kennis die aan een cultuur gebonden is."
    ],
-   "a": 2,
-   "u": "Pragmatisme beoordeelt waarheid mede aan de hand van praktische gevolgen: waar is wat in de praktijk werkt."
+   "a": 3,
+   "u": "Als de stelling overal geldt, is er toch iets dat niet relatief is. Geldt ze alleen binnen één cultuur, dan hoeft een ander haar niet te aanvaarden.",
+   "sleutel": "ee0db91a"
   },
   {
    "h": "h3",
-   "q": "Een psycholoog wil het gedrag van één cliënt begrijpen door diens redenen, levensgeschiedenis, taal en culturele context te reconstrueren. Welke benadering sluit daar het meest bij aan?",
+   "q": "Sara zegt dat de deur open staat. Volgens de correspondentietheorie is die bewering waar wanneer",
    "o": [
-    "Strict positivisme.",
-    "Deductief-nomologische verklaring.",
-    "Hermeneutisch verstehen.",
-    "Operationalisme.",
-    "Eliminatief materialisme."
+    "de anderen in de kamer het met haar eens zijn.",
+    "het haar helpt om vlot naar buiten te raken.",
+    "de deur in werkelijkheid ook echt open staat.",
+    "de zin niet botst met haar andere overtuigingen.",
+    "niemand erin slaagt haar van mening te doen veranderen."
    ],
    "a": 2,
-   "u": "Redenen, levensgeschiedenis, taal en culturele context reconstrueren is precies wat hermeneutisch verstehen doet."
+   "u": "Bij correspondentie beslist de stand van zaken zelf, los van wat mensen ervan vinden. Instemming, nut en samenhang horen bij andere waarheidstheorieën.",
+   "sleutel": "18147815"
   },
   {
-   "h": "h4",
-   "q": "Welke tegenstelling wordt in hoofdstuk 4 gebruikt om verschillende waarderingen van bewustzijn te tonen?",
+   "h": "h3",
+   "q": "Twee complottheorieën zijn elk waterdicht opgebouwd en sluiten elkaar uit. Wat leert dit over samenhang als enige maatstaf voor waarheid?",
    "o": [
-    "Nietzsche is vooral kritisch, Jonas ziet het ook als een hoogtepunt.",
-    "Nietzsche ziet bewustzijn als goddelijk, Hans Jonas ziet het als een ziekte.",
-    "Beiden beschouwen bewustzijn als puur artificieel.",
-    "Beiden ontkennen dat bewustzijn evolutionair ontwikkeld is.",
-    "Nietzsche en Jonas verdedigen identiek behaviorisme."
+    "Dat ze altijd instemming van een meerderheid vraagt voor ze iets kan zeggen.",
+    "Dat ze stilzwijgend rekent op een werkelijkheid buiten de theorieën.",
+    "Dat ze hetzelfde is als kijken naar wat in de praktijk werkt.",
+    "Dat men met haar niet kan uitmaken welke van de twee klopt, als een van beide al klopt.",
+    "Dat een van beide theorieën noodzakelijk een innerlijke tegenspraak moet bevatten."
+   ],
+   "a": 3,
+   "u": "Een verhaal kan van binnen perfect kloppen en toch naast de feiten zitten. Om tussen twee samenhangende systemen te kiezen is dus nog een ander criterium nodig.",
+   "sleutel": "3d09a576"
+  },
+  {
+   "h": "h3",
+   "q": "Een therapeut zegt: \"Dit idee noem ik waar genoeg, want cliënten die ermee werken raken er echt vooruit.\" Welke waarheidsopvatting klinkt hierin door?",
+   "o": [
+    "Pragmatisme",
+    "Correspondentietheorie",
+    "Coherentietheorie",
+    "Falsificationisme",
+    "Naïef realisme"
    ],
    "a": 0,
-   "u": "Nietzsche kijkt kritisch naar bewustzijn, Hans Jonas ziet het juist als een hoogtepunt van wat de mens kan. Samen tonen ze de dubbele waardering."
+   "u": "Het pragmatisme weegt waarheid mede af aan wat een idee in de praktijk teweegbrengt. Het kijkt niet alleen naar samenhang of naar een overeenkomst met de feiten.",
+   "sleutel": "8f1c043a"
   },
   {
-   "h": "h4",
-   "q": "Waarom worden witte bloedcellen in het hoofdstuk gebruikt als contrast met mensen?",
+   "h": "h3",
+   "q": "Een leerling weigert al weken naar school te gaan. Welke vraagstelling van de begeleider is het duidelijkst een vorm van verstehen?",
    "o": [
-    "Omdat ze een complex zelfbewustzijn hebben zonder taal.",
-    "Omdat ze doelgericht handelen zonder zich vragen te stellen.",
-    "Omdat ze morele keuzes maken.",
-    "Omdat ze alternatieve toekomstscenario’s plannen.",
-    "Omdat ze volgens de cursus een primitieve vorm van religie bezitten."
+    "Welke algemene wet laat dit gedrag logisch afleiden uit de omstandigheden?",
+    "Wat betekent school voor deze leerling, gezien diens verhaal en thuiscultuur?",
+    "Hoeveel dagen afwezigheid volstaan om van schoolweigering te spreken?",
+    "Bij welk percentage leeftijdsgenoten komt dit gedrag ook voor?",
+    "Welke hersentoestand is gelijk aan de angst die de leerling meldt?"
    ],
    "a": 1,
-   "u": "Witte bloedcellen handelen doelgericht zonder zich iets af te vragen. Ze tonen dat doelgericht gedrag geen reflectie vereist."
+   "u": "Verstehen zoekt de redenen en betekenissen van binnenuit, tegen de achtergrond van levensgeschiedenis en cultuur. De andere vragen meten, tellen of verklaren van buitenaf.",
+   "sleutel": "2afb7207"
   },
   {
    "h": "h4",
-   "q": "Wat illustreert het voorbeeld van termieten vooral?",
+   "q": "Bewustzijn als last of als kroon: welke verdeling van standpunten klopt?",
    "o": [
-    "Dat complexe, georganiseerde activiteit noodzakelijk bewustzijn vereist.",
-    "Dat een organisme of kolonie complex kan functioneren zonder reflectief bewustzijn.",
-    "Dat termieten counterfactuals gebruiken.",
-    "Dat individuele termieten morele regels formuleren.",
-    "Dat bewustzijn alleen uit taal ontstaat."
-   ],
-   "a": 1,
-   "u": "Een termietenkolonie bouwt bijzonder complexe structuren zonder dat er reflectief bewustzijn aan te pas komt."
-  },
-  {
-   "h": "h4",
-   "q": "Waarom is bedrog bij chimpansees volgens William Calvin relevant voor het ontstaan van bewustzijn?",
-   "o": [
-    "Bedrog vereist alleen een reflex.",
-    "Bedrog kan erop wijzen dat een dier alternatieve scenario’s bedenkt.",
-    "Bedrog bewijst dat chimpansees hetzelfde zelfbewustzijn hebben als wij.",
-    "Bedrog ontstaat alleen door menselijke training.",
-    "Bedrog is een puur fysiologische reactie zonder cognitieve betekenis."
-   ],
-   "a": 1,
-   "u": "Om te bedriegen moet je je kunnen voorstellen wat de ander zal denken. Volgens Calvin wijst dat op het vermogen alternatieve scenario's te overwegen."
-  },
-  {
-   "h": "h4",
-   "q": "Welke conclusie mag volgens de cursus NIET te snel uit experimenten over schijnbaar moreel gedrag bij apen worden getrokken?",
-   "o": [
-    "Dat dieren gedrag kunnen vertonen dat op empathie lijkt.",
-    "Dat vergelijkbaar gedrag ook bij andere dieren kan voorkomen.",
-    "Dat dergelijk gedrag automatisch bewijst dat dieren dezelfde morele reflectie hebben als mensen.",
-    "Dat interpretatie van diergedrag voorzichtig moet gebeuren.",
-    "Dat gedrag niet altijd rechtstreeks de onderliggende mentale toestand onthult."
+    "Jonas ziet vooral een ziekte, terwijl Nietzsche er het hoogste goed in ziet.",
+    "Beiden zien het als iets kunstmatigs dat men net zo goed kan missen.",
+    "Nietzsche legt de nadruk op de schaduwzijde, Jonas ziet er ook een bekroning in.",
+    "Beiden ontkennen dat het in de loop van de evolutie is ontstaan.",
+    "Beiden willen het vervangen door de studie van zichtbaar gedrag."
    ],
    "a": 2,
-   "u": "Gedrag dat op empathie lijkt, bewijst niet dat het dier dezelfde morele reflectie heeft als een mens. Voorzichtigheid bij interpretatie blijft nodig."
+   "u": "Nietzsche staat wantrouwig tegenover het zelfbewustzijn. Hans Jonas benadrukt dat het de mens in staat stelt tot kunst, moraal en cultuur.",
+   "sleutel": "7507df58"
   },
   {
    "h": "h4",
-   "q": "Welke uitspraak over de ontwikkeling van het menselijke bewustzijn past het best bij de cursus?",
+   "q": "Een witte bloedcel gaat telkens opnieuw achter bacteriën aan, ook na een zwaar gevecht. Wat moet dit beeld duidelijk maken over de mens?",
    "o": [
-    "Het moderne individuele zelfbewustzijn was vanaf het begin van Homo sapiens volledig gevormd.",
-    "Het ontwikkelde zich langzaam onder invloed van culturele en historische veranderingen.",
-    "Het ontstond plots door de uitvinding van de computer.",
-    "Het bestond pas vanaf de twintigste eeuw.",
-    "Het is volledig genetisch en onafhankelijk van cultuur."
-   ],
-   "a": 1,
-   "u": "Het moderne zelfbewustzijn is geleidelijk gegroeid, mede onder invloed van culturele en historische veranderingen."
-  },
-  {
-   "h": "h4",
-   "q": "Welke ontwikkeling wordt gekoppeld aan de hoge middeleeuwen en renaissance?",
-   "o": [
-    "Het verdwijnen van individuele identiteit.",
-    "De opkomst van biografieën, portretten en zelfreflectie.",
-    "Het einde van geschreven taal.",
-    "De afschaffing van morele verantwoordelijkheid.",
-    "De overgang van bewust gedrag naar louter reflexgedrag."
-   ],
-   "a": 1,
-   "u": "In de hoge middeleeuwen en de renaissance komen biografie, portret en zelfreflectie op. Dat wijst op een sterker individueel zelfbesef."
-  },
-  {
-   "h": "h4",
-   "q": "Wat is de betekenis van de verschuiving van Homerische helden naar Socrates en Plato in het verhaal over bewustzijn?",
-   "o": [
-    "Van persoonlijke verantwoordelijkheid naar volledige goddelijke sturing.",
-    "Van kritische rede naar puur mythisch denken.",
-    "Van een mens gestuurd door goden naar een mens die zelf denkt.",
-    "Van individualisme naar afwezigheid van het ik.",
-    "Van taal naar uitsluitend lichamelijke communicatie."
-   ],
-   "a": 2,
-   "u": "Bij Homerus worden helden nog gestuurd door goden. Bij Socrates en Plato moet de mens zelf denken en verantwoordelijkheid dragen."
-  },
-  {
-   "h": "h4",
-   "q": "Wat bedoelt Cioran met jaloezie tegenover de natuur?",
-   "o": [
-    "Dat de natuur technologisch geavanceerder is dan de mens.",
-    "Dat de natuur geen last heeft van reflectief bewustzijn.",
-    "Dat dieren meer wetenschappelijke kennis hebben.",
-    "Dat mensen geen deel uitmaken van de natuur.",
-    "Dat bewustzijn volgens hem een objectieve illusie zonder gevolgen is."
-   ],
-   "a": 1,
-   "u": "Cioran wijst erop dat de niet-bewuste natuur de last van reflectie niet draagt, en juist daarom benijdenswaardig lijkt."
-  },
-  {
-   "h": "h4",
-   "q": "Welke situatie past het best bij participerend bewustzijn?",
-   "o": [
-    "Je meet de lichtsterkte van een zonsondergang.",
-    "Je analyseert een muziekstuk uitsluitend op de frequenties en de opbouw van de maten.",
-    "Je gaat zo op in muziek of een ritueel dat de grens met de omgeving vervaagt.",
-    "Je berekent de gemiddelde duur van een concert.",
-    "Je beschrijft enkel observeerbaar gedrag van het publiek."
-   ],
-   "a": 2,
-   "u": "Bij participerend bewustzijn ga je op in de ervaring en vervaagt de grens tussen jezelf en de omgeving tijdelijk."
-  },
-  {
-   "h": "h4",
-   "q": "Wat bedoelt Nietzsche met het Dionysische in de context van verbondenheid?",
-   "o": [
-    "Een strikt rationele analyse waarin het individu zich scherp van de anderen onderscheidt.",
-    "Een extatische ervaring waarin de scheiding tussen individuen tijdelijk vervaagt.",
-    "Een wetenschappelijke methode voor causaliteit.",
-    "Een vorm van instrumentele rationaliteit.",
-    "Een afwijzing van elke gemeenschappelijkheid."
-   ],
-   "a": 1,
-   "u": "Het Dionysische staat bij Nietzsche voor roes en extase waarin de afgrenzing tussen individuen wegvalt, tegenover het Apollinische van vorm en maat."
-  },
-  {
-   "h": "h4",
-   "q": "Welke uitspraak past het MINST bij de ontwikkeling van bewustzijn zoals in het hoofdstuk beschreven?",
-   "o": [
-    "Bewustzijn hangt samen met het vermogen alternatieven te overwegen.",
-    "Culturele veranderingen droegen bij aan een sterker individueel zelfbesef.",
-    "Historische vormen van zelfbewustzijn waren identiek aan het huidige.",
-    "Morele en juridische systemen helpen spanningen tussen individu en gemeenschap regelen.",
-    "Zelfreflectie krijgt in latere cultuurvormen meer nadruk."
-   ],
-   "a": 2,
-   "u": "Vormen van zelfbewustzijn zijn historisch veranderd. Beweren dat ze altijd identiek waren, gaat juist in tegen het hoofdstuk."
-  },
-  {
-   "h": "h4",
-   "q": "Een dier vindt voedsel, maar onderdrukt zijn normale signaal zodat soortgenoten het niet merken. Welke interpretatie past het best bij de cursus?",
-   "o": [
-    "Dit kan een aanwijzing zijn voor een prille vorm van scenario-denken.",
-    "Dit bewijst zonder twijfel volledig menselijk bewustzijn.",
-    "Dit is alleen mogelijk bij mensen.",
-    "Dit toont dat bewustzijn niet met gedrag verbonden is.",
-    "Dit is een voorbeeld van het D-N-model."
+    "Dat ook wij doelgericht handelen, maar ons bovendien kunnen afvragen waarom en of het moet.",
+    "Dat wij net als de cel nooit over onze doelen kunnen nadenken voor we handelen.",
+    "Dat de cel morele keuzes maakt die verfijnder zijn dan de onze.",
+    "Dat de cel verschillende toekomsten vergelijkt en wij dat niet kunnen.",
+    "Dat doelgericht handelen alleen mogelijk is bij wezens met zelfbewustzijn."
    ],
    "a": 0,
-   "u": "Een signaal onderdrukken zodat soortgenoten het voedsel niet vinden, kan wijzen op een prille vorm van scenario-denken. Bewijs voor volledig menselijk bewustzijn is het niet."
+   "u": "De cel doet gewoon wat ze doet, zonder twijfel of aarzeling. De mens kan afstand nemen van zijn handelen en er vragen bij stellen.",
+   "sleutel": "2ba8a3e2"
   },
   {
    "h": "h4",
-   "q": "Waarom leidt sterker individueel bewustzijn volgens het hoofdstuk ook tot maatschappelijke systemen?",
+   "q": "Iemand redeneert: \"Wie zulke vernuftige nesten bouwt en herstelt, moet wel weten wat hij doet.\" Welk voorbeeld uit de natuur weerlegt die gevolgtrekking, en waarom?",
    "o": [
-    "Omdat bewustzijn alle conflicten uitschakelt.",
-    "Omdat spanningen tussen persoonlijke en gemeenschappelijke belangen geregeld moeten worden.",
-    "Omdat wetten alleen ontstaan in organismen zonder bewustzijn.",
-    "Omdat cultuur door bewustzijn overbodig wordt.",
-    "Omdat individuele belangen in de praktijk altijd gelijk blijken te zijn aan groepsbelangen."
-   ],
-   "a": 1,
-   "u": "Sterker individueel bewustzijn brengt spanning tussen eigen belang en groepsbelang. Moraal en recht zijn systemen die die spanning regelen."
-  },
-  {
-   "h": "h4",
-   "q": "Welke uitspraak vat de ambivalente visie op bewustzijn in hoofdstuk 4 het best samen?",
-   "o": [
-    "Bewustzijn is alleen een voordeel.",
-    "Bewustzijn is alleen een biologische fout.",
-    "Bewustzijn maakt cultuur en moraal mogelijk, maar brengt ook lijden mee.",
-    "Bewustzijn heeft geen echte invloed op de cultuur, de moraal of het lijden.",
-    "Bewustzijn is uitsluitend een taalverschijnsel."
+    "Witte bloedcellen, want zij bouwen zulke nesten na rijp overleg.",
+    "Chimpansees, want zij doen alles uit reflex en zonder enige voorstelling.",
+    "Termieten, want hun kolonie presteert dit zonder over zichzelf na te denken.",
+    "Termieten, want elke termiet overziet het plan en kiest vrij zijn taak.",
+    "Mensen, want ingewikkelde bouwwerken ontstaan bij hen altijd onbewust."
    ],
    "a": 2,
-   "u": "Bewustzijn maakt cultuur, moraal en reflectie mogelijk, maar brengt ook onrust, afstand en lijden mee. Die dubbelheid is de kern van het hoofdstuk."
+   "u": "In een termietenkolonie heeft elk dier een taak en samen maken ze iets heel complex. Organisatie en doelmatigheid bewijzen dus nog geen reflectie.",
+   "sleutel": "5d4954a3"
+  },
+  {
+   "h": "h4",
+   "q": "Een chimpansee houdt zich stil bij een boom met weinig vruchten en doet pas later alsof er niets aan de hand was. Wat vond William Calvin aan zulk bedrog zo veelzeggend?",
+   "o": [
+    "Het laat zien dat elk dierlijk gedrag uit vaste reflexen bestaat.",
+    "Het bewijst dat apen over zichzelf denken op dezelfde manier als wij.",
+    "Het treedt alleen op bij dieren die door mensen getraind zijn.",
+    "Het wijst erop dat het dier zich kan voorstellen wat er anders zou gebeuren.",
+    "Het toont een lichamelijke reactie waar geen enkel denkproces aan te pas komt."
+   ],
+   "a": 3,
+   "u": "Om iemand te misleiden moet men rekening houden met een mogelijk verloop dat er nog niet is. Calvin zag daarin een pril teken van bewustzijn, geen bewijs van een menselijk niveau.",
+   "sleutel": "6f80c30b"
+  },
+  {
+   "h": "h4",
+   "q": "In een experiment weigert een aap aan een hendel te trekken wanneer een soortgenoot daardoor een schok krijgt. Welke gevolgtrekking gaat te ver?",
+   "o": [
+    "De aap vertoont gedrag dat op medeleven lijkt.",
+    "De aap denkt dus na over goed en kwaad zoals een mens dat doet.",
+    "Het kan lonen na te gaan of ook andere diersoorten zo reageren.",
+    "Wat in het dier omgaat, is uit het gedrag niet zomaar af te lezen.",
+    "Men moet meerdere verklaringen voor de weigering openhouden."
+   ],
+   "a": 1,
+   "u": "Gedrag dat moreel oogt, toont nog geen morele reflectie. Men kan niet rechtstreeks van wat een dier doet naar menselijke overwegingen springen.",
+   "sleutel": "4de8e38a"
+  },
+  {
+   "h": "h4",
+   "q": "Stel dat men een pasgeboren Homo sapiens van heel lang geleden zou willen vergelijken met een volwassene van nu. Wat geldt voor het besef een uniek individu te zijn?",
+   "o": [
+    "Dat besef was al vanaf de eerste mensen even sterk uitgewerkt als vandaag.",
+    "Dat besef is pas in de twintigste eeuw voor het eerst opgedoken.",
+    "Dat besef kwam van de ene dag op de andere met de komst van de computer.",
+    "Dat besef ligt volledig in de genen en verandert niet met de samenleving.",
+    "De huidige vorm ervan is geleidelijk gegroeid met cultuur en geschiedenis."
+   ],
+   "a": 4,
+   "u": "Het moderne individuele zelfbewustzijn is niet in één keer ontstaan. Culturele en historische veranderingen hebben er lang aan mee gevormd.",
+   "sleutel": "b06e26d7"
+  },
+  {
+   "h": "h4",
+   "q": "Een museum wil met voorwerpen uit de late middeleeuwen en de renaissance tonen dat mensen zichzelf meer als individu gingen zien. Welke keuze past het best?",
+   "o": [
+    "Rituelen waarin de deelnemer anoniem in de groep verdwijnt.",
+    "Geschilderde portretten en verhalen over iemands eigen leven.",
+    "Bewijzen dat het schrift in die tijd uit gebruik raakte.",
+    "Wetten die iedereen ontsloegen van persoonlijke verantwoordelijkheid.",
+    "Voorstellingen van mensen die enkel op reflexen handelen."
+   ],
+   "a": 1,
+   "u": "Het portret, de biografie en de aandacht voor zelfonderzoek leggen de nadruk op de unieke persoon. Dat past bij een groeiend individueel zelfbesef.",
+   "sleutel": "a35a8040"
+  },
+  {
+   "h": "h4",
+   "q": "Achilles wordt bij Homerus door een godin tegengehouden; Socrates onderzoekt zelf wat hij behoort te doen. Welke verandering in het mensbeeld illustreert dit contrast?",
+   "o": [
+    "De mens legt zijn verantwoordelijkheid steeds meer bij hogere machten.",
+    "De mens ruilt kritisch nadenken in voor een mythische kijk op de wereld.",
+    "De mens verliest elk besef van een eigen ik.",
+    "De mens gaat van een speelbal van goden naar iemand die zelf oordeelt.",
+    "De mens vervangt gesproken argumenten door louter lichamelijke signalen."
+   ],
+   "a": 3,
+   "u": "In de epen sturen de goden het handelen grotendeels. Bij Socrates en Plato moet de mens zelf nadenken en voor zijn keuzes instaan.",
+   "sleutel": "f0142013"
+  },
+  {
+   "h": "h4",
+   "q": "Cioran kan met een zekere afgunst naar een slapende kat kijken. Wat benijdt hij haar?",
+   "o": [
+    "Dat ze onbekommerd bestaat, zonder de last over zichzelf na te denken.",
+    "Dat ze meer wetenschappelijk inzicht heeft dan welke geleerde ook.",
+    "Dat ze technisch veel verder ontwikkeld is dan de mens.",
+    "Dat ze, anders dan wij, echt deel uitmaakt van een goddelijke orde.",
+    "Dat ze weet dat bewustzijn een illusie zonder enig gevolg is."
+   ],
+   "a": 0,
+   "u": "Voor Cioran maakt bewustzijn het leven zwaar. Wie niet over zijn bestaan piekert, geniet een onbevangenheid die de mens kwijt is.",
+   "sleutel": "9944eed5"
+  },
+  {
+   "h": "h4",
+   "q": "Wie ervaart op dit moment participerend bewustzijn?",
+   "o": [
+    "Een geluidstechnicus die het volume van een optreden in decibel bijhoudt.",
+    "Een recensent die de opbouw van elk nummer in een schema zet.",
+    "Een danser die even niet meer voelt waar hij ophoudt en de menigte begint.",
+    "Een socioloog die noteert hoe vaak het publiek applaudisseert.",
+    "Een organisator die uitrekent hoeveel bezoekers per uur binnenkomen."
+   ],
+   "a": 2,
+   "u": "Participerend bewustzijn betekent zo opgaan in wat men meemaakt dat de scheiding met de omgeving vervaagt. De anderen houden juist afstand om te meten of te ontleden.",
+   "sleutel": "3ca16c89"
+  },
+  {
+   "h": "h4",
+   "q": "Nietzsche zet twee krachten tegenover elkaar: de ene staat voor vorm, maat en afbakening. Wat kenmerkt de andere, die naar Dionysos is genoemd?",
+   "o": [
+    "Koele ontleding waarbij ieder zich scherp van de rest onderscheidt.",
+    "Een roes waarin de grenzen tussen mensen voor even wegvallen.",
+    "Een methode om oorzaken en gevolgen nauwkeurig vast te stellen.",
+    "Doelgericht rekenen om met zo weinig mogelijk middelen te winnen.",
+    "Het bewust afwijzen van alles wat mensen met elkaar delen."
+   ],
+   "a": 1,
+   "u": "Het Dionysische staat voor extase en versmelting, tegenover het Apollinische van orde en individuele vorm.",
+   "sleutel": "0d31690a"
+  },
+  {
+   "h": "h4",
+   "q": "Een tekst over het ontstaan van bewustzijn bevat vijf stellingen. Welke hoort er niet thuis?",
+   "o": [
+    "Wie alternatieven kan bedenken, toont iets wezenlijks van bewustzijn.",
+    "Veranderingen in de cultuur hebben het besef van een eigen ik versterkt.",
+    "Mensen uit alle tijdperken beleefden hun ik precies zoals wij dat nu doen.",
+    "Recht en moraal helpen botsingen tussen eenling en groep in goede banen leiden.",
+    "In latere perioden gaan mensen meer stilstaan bij hun eigen innerlijk."
+   ],
+   "a": 2,
+   "u": "Zelfbewustzijn heeft een geschiedenis en zag er niet altijd hetzelfde uit. Wie het als onveranderd voorstelt, gaat voorbij aan die ontwikkeling.",
+   "sleutel": "2cc29a19"
+  },
+  {
+   "h": "h4",
+   "q": "Een aap vindt een struikje met maar een handvol bessen, houdt de gebruikelijke voedselroep in en eet ze alleen op. Hoe voorzichtig mag men dit duiden?",
+   "o": [
+    "Als sluitend bewijs dat het dier een volwaardig menselijk bewustzijn heeft.",
+    "Als iets wat onmogelijk is, omdat alleen mensen signalen kunnen achterhouden.",
+    "Als teken dat gedrag niets zegt over wat er in een dier omgaat.",
+    "Als een afleiding van een gebeurtenis uit een algemene wet.",
+    "Als een mogelijk pril vermogen om vooruit te denken over wat kan gebeuren."
+   ],
+   "a": 4,
+   "u": "Een gewoon signaal onderdrukken kan wijzen op het inschatten van gevolgen. Het blijft een aanwijzing en toont geen menselijk bewustzijn aan.",
+   "sleutel": "907c47ac"
+  },
+  {
+   "h": "h4",
+   "q": "In een dorp beseft ieder steeds scherper wat hij zelf wil. Waarom groeit dan ook de nood aan regels en rechtspraak?",
+   "o": [
+    "Omdat het eigen belang nu kan botsen met dat van de gemeenschap.",
+    "Omdat bewustzijn conflicten wegneemt en men die vrede wil vastleggen.",
+    "Omdat regels enkel nodig zijn voor wezens zonder enig zelfbesef.",
+    "Omdat cultuur overbodig wordt en de wet haar plaats moet innemen.",
+    "Omdat persoonlijke wensen vanzelf gelijk blijken te lopen met die van de groep."
+   ],
+   "a": 0,
+   "u": "Wie zichzelf als individu ervaart, kan iets anders willen dan de groep. Moraal en recht dienen om die spanning te regelen.",
+   "sleutel": "e3d261dc"
+  },
+  {
+   "h": "h4",
+   "q": "Welk beeld past het best bij de dubbele waardering van het menselijke bewustzijn?",
+   "o": [
+    "Een zuivere aanwinst die ons alleen sterker en gelukkiger maakt.",
+    "Een vergissing van de natuur die niets dan ellende oplevert.",
+    "Een mes dat veel mogelijk maakt, maar waaraan men zich ook snijdt.",
+    "Een versiering die voor cultuur, moraal of leed niets uitmaakt.",
+    "Een eigenaardigheid van de taal zonder gevolgen voor het leven."
+   ],
+   "a": 2,
+   "u": "Bewustzijn maakt cultuur, moraal en bezinning mogelijk. Tegelijk brengt het onrust, afstand en lijden mee.",
+   "sleutel": "aee82e2b"
   },
   {
    "h": "h5",
@@ -1277,198 +1337,213 @@ window.BES_VAK = {
   },
   {
    "h": "h5",
-   "q": "Welke positie ligt het dichtst bij Daniel Dennetts benadering van bewustzijn?",
+   "q": "Een student vraagt Dennett waar men moet zoeken om bewustzijn te begrijpen. Welk antwoord past bij diens aanpak?",
    "o": [
-    "Bewustzijn is een niet-fysieke substantie die los van het brein bestaat.",
-    "Bewustzijn is volledig afhankelijk van fysieke hersenprocessen en kan mechanistisch worden benaderd.",
-    "Bewustzijn kan alleen hermeneutisch begrepen worden en nooit wetenschappelijk onderzocht.",
-    "Bewustzijn is een onveranderlijke kosmische eigenschap.",
-    "Bewustzijn ontstaat uitsluitend uit consensus."
+    "In een onstoffelijke ziel die los van de hersenen voortbestaat.",
+    "In de werking van de hersenen, die men als een mechanisme kan ontleden.",
+    "Alleen in het duiden van levensverhalen, want onderzoek is hier uitgesloten.",
+    "In een eeuwige eigenschap van de kosmos die nooit verandert.",
+    "In de afspraken die een samenleving over het woord maakt."
    ],
    "a": 1,
-   "u": "Dennett behandelt bewustzijn als volledig afhankelijk van fysieke hersenprocessen, en dus als iets dat mechanistisch onderzocht kan worden."
+   "u": "Dennett ziet in bewustzijn niets dat boven de fysieke processen uitstijgt. Daarom vindt hij een mechanistische verklaring in principe mogelijk.",
+   "sleutel": "da321575"
   },
   {
    "h": "h5",
-   "q": "Wat bedoelt Dennett met het bewustzijn als een soort virtuele machine?",
+   "q": "Eenzelfde computer kan nu eens als rekenmachine en dan als tekstverwerker dienst doen. Wat wil Dennett met zo'n vergelijking duidelijk maken over bewustzijn?",
    "o": [
-    "Dat bewustzijn letterlijk buiten het brein draait, zoals een programma.",
-    "Dat een functioneel patroon niet van één specifiek materiaal afhangt.",
-    "Dat hersenen geen materiële basis hebben.",
-    "Dat alleen digitale computers bewust kunnen zijn.",
-    "Dat bewustzijn een religieuze constructie is."
+    "Dat het buiten de schedel wordt uitgevoerd op een toestel dat niemand ziet.",
+    "Dat de hersenen in feite niet uit materie bestaan.",
+    "Dat enkel digitale apparaten en geen mensen werkelijk bewust zijn.",
+    "Dat het een organisatiepatroon is dat niet aan één bepaalde stof vastzit.",
+    "Dat het een geloofsvoorstelling is waar geen werking achter schuilt."
    ],
-   "a": 1,
-   "u": "Zoals software op verschillende hardware draait, is bewustzijn voor Dennett een functioneel patroon dat niet aan één specifiek materiaal vastzit."
+   "a": 3,
+   "u": "Wat telt is de manier waarop de processen georganiseerd zijn, zoals software op verschillende hardware kan draaien. Bij de mens gebeurt dat in het brein.",
+   "sleutel": "3a034443"
   },
   {
    "h": "h5",
-   "q": "Welke uitspraak past het best bij functionalisme in de discussie over kunstmatige intelligentie?",
+   "q": "Een ingenieur bouwt uit siliciumchips een systeem dat dezelfde rol vervult als een geheugen. Welke stroming laat toe dit echt een geheugen te noemen?",
    "o": [
-    "Alleen biologische neuronen kunnen mentale functies realiseren.",
-    "Dezelfde mentale functie kan in principe door verschillende fysieke dragers gerealiseerd worden.",
-    "Mentale toestanden bestaan niet.",
-    "Alleen introspectie kan mentale functies vaststellen.",
-    "Een functie is hetzelfde als een anatomisch onderdeel."
+    "Dualisme, dat elke mentale functie aan een onstoffelijke geest toekent.",
+    "Eliminatief materialisme, dat ontkent dat er mentale toestanden zijn.",
+    "Functionalisme, dat kijkt naar wat iets doet en niet naar het materiaal.",
+    "Type-materialisme, dat elke mentale toestand aan één soort hersentoestand bindt.",
+    "Een introspectieve psychologie, die enkel op zelfverslag vertrouwt."
    ],
-   "a": 1,
-   "u": "Functionalisme kijkt naar de functionele rol, niet naar het materiaal. Dezelfde mentale functie kan door verschillende dragers gerealiseerd worden."
+   "a": 2,
+   "u": "Voor het functionalisme bepaalt de rol in het geheel wat een mentale toestand is. Dezelfde rol kan dan in neuronen of in chips gerealiseerd zijn.",
+   "sleutel": "caa03c62"
   },
   {
    "h": "h5",
-   "q": "Wat test de Turingtest in de klassieke betekenis vooral?",
+   "q": "Een jurylid chat met twee onzichtbare gesprekspartners, een mens en een programma. Wanneer doorstaat het programma de proef die Turing voorstelde?",
    "o": [
-    "Of de onderdelen van een computer op dezelfde manier werken als menselijke neuronen.",
-    "Of het gedrag van een machine niet van dat van een mens te onderscheiden is.",
-    "Of een computer bewustzijn biologisch kan produceren.",
-    "Of een computer kwantumprocessen gebruikt.",
-    "Of een computer emoties daadwerkelijk voelt."
+    "Wanneer zijn schakelingen op dezelfde wijze blijken te werken als zenuwcellen.",
+    "Wanneer een scan aantoont dat het werkelijk emoties voelt.",
+    "Wanneer het jurylid aan de antwoorden niet kan merken wie de machine is.",
+    "Wanneer het sneller en foutlozer rekent dan de menselijke gesprekspartner.",
+    "Wanneer het op grond van kwantumprocessen tot zijn antwoorden komt."
    ],
-   "a": 1,
-   "u": "De Turingtest kijkt naar gedrag in interactie: kan een beoordelaar de machine niet van een mens onderscheiden."
+   "a": 2,
+   "u": "De Turingtest beoordeelt enkel het gedrag in een gesprek. Over de inwendige bouw of over wat de machine beleeft, doet ze geen uitspraak.",
+   "sleutel": "9a012c69"
   },
   {
    "h": "h5",
-   "q": "Wat is het centrale punt van Searles Chinese-kamerargument?",
+   "q": "Iemand in een afgesloten ruimte schuift met een regelboek Japanse tekens zo goed door elkaar dat buitenstaanders denken dat hij de taal kent. Wat wil Searles oorspronkelijke versie van dit gedachte-experiment aantonen?",
    "o": [
-    "Een systeem dat symbolen correct verwerkt, begrijpt daardoor ook hun betekenis.",
-    "Een systeem kan regels voor symbolen volgen zonder iets te begrijpen.",
-    "Menselijke taal is volledig aangeleerd.",
-    "Computers kunnen geen syntaxis verwerken.",
-    "Bewustzijn is identiek aan een Turingmachine."
-   ],
-   "a": 1,
-   "u": "In de Chinese kamer manipuleert iemand tekens volgens regels zonder Chinees te begrijpen. Syntaxis levert dus geen semantiek op."
-  },
-  {
-   "h": "h5",
-   "q": "Welke uitspraak past het best bij Searles opvatting?",
-   "o": [
-    "Hij is een klassiek dualist die lichaam en geest volledig van elkaar scheidt.",
-    "Hij ziet bewustzijn als een biologisch verschijnsel van hogere orde.",
-    "Hij ontkent dat het lichaam een rol speelt in bewustzijn.",
-    "Hij beschouwt bewustzijn als een puur softwareprobleem.",
-    "Hij verdedigt dat symbolen alleen al begrip produceren."
-   ],
-   "a": 1,
-   "u": "Searle ziet bewustzijn als een biologisch verschijnsel van hogere orde. Het wordt door het brein veroorzaakt, maar is niet zomaar tot losse microprocessen te herleiden."
-  },
-  {
-   "h": "h5",
-   "q": "Waarom is visuele agnosie relevant in de discussie over hersenen en bewustzijn?",
-   "o": [
-    "Ze toont dat zien één ondeelbare functie is.",
-    "Ze laat zien dat verschillende aspecten van visuele verwerking van elkaar kunnen dissociëren.",
-    "Ze bewijst dat wat we waarnemen niet door de hersenen maar door de ogen alleen wordt bepaald.",
-    "Ze toont dat taal noodzakelijk is om licht waar te nemen.",
-    "Ze is een voorbeeld van sociaal constructionisme."
-   ],
-   "a": 1,
-   "u": "Bij visuele agnosie blijft zien deels intact terwijl herkennen wegvalt. Dat toont dat visuele verwerking uit deelfuncties bestaat die los van elkaar kunnen uitvallen."
-  },
-  {
-   "h": "h5",
-   "q": "Welke uitspraak wordt in de cursus aan Steven Pinker gekoppeld?",
-   "o": [
-    "Het taalvermogen is volledig het resultaat van expliciete grammatica-instructie.",
-    "Het vermogen om taal te verwerven heeft een sterke aangeboren basis.",
-    "Taal is irrelevant voor bewustzijn.",
-    "Alle talen zijn door één historische groep ontworpen.",
-    "Taal bestaat alleen uit imitatie van ouders."
-   ],
-   "a": 1,
-   "u": "Pinker verdedigt dat het taalvermogen een sterke aangeboren basis heeft en een gespecialiseerde menselijke vaardigheid is."
-  },
-  {
-   "h": "h5",
-   "q": "Een kind zegt “ik heb geloopt”, hoewel volwassenen die vorm niet gebruiken. Waarom is dit voorbeeld relevant?",
-   "o": [
-    "Het toont dat kinderen taal alleen leren door letterlijk te imiteren.",
-    "Het toont dat kinderen zelf grammaticale regels toepassen.",
-    "Het bewijst dat grammatica volledig cultureel willekeurig is.",
-    "Het toont dat taal zonder fouten wordt geleerd.",
-    "Het is bewijs voor het Chinese-kamerargument."
-   ],
-   "a": 1,
-   "u": "Ik heb geloopt is een overgeneralisatie van een regel die het kind zo nooit gehoord heeft. Het kind past dus zelf regels toe in plaats van te imiteren."
-  },
-  {
-   "h": "h5",
-   "q": "Wat bedoelt Penrose in de cursuscontext met zijn kritiek op een volledig computationele verklaring van bewustzijn?",
-   "o": [
-    "Menselijk denken is uiteindelijk volledig herleidbaar tot klassieke algoritmen.",
-    "Bij bewustzijn kunnen fysische processen spelen die geen algoritme zijn.",
-    "Bewustzijn is alleen een sociaal taalspel.",
-    "Alle intelligentie is een illusie.",
-    "De Turingtest bewijst dat computers bewust zijn."
-   ],
-   "a": 1,
-   "u": "Penrose meent dat menselijk inzicht niet volledig door algoritmen wordt uitgeput, en zoekt naar fysische processen die daarbuiten vallen."
-  },
-  {
-   "h": "h5",
-   "q": "Welke uitspraak sluit het best aan bij Penrose en Hameroff zoals in de cursus besproken?",
-   "o": [
-    "Bewustzijn is uitsluitend een gevolg van klassieke software.",
-    "Bewustzijn kan samenhangen met fundamentele fysische processen.",
-    "Bewustzijn is identiek aan observeerbaar gedrag.",
-    "Bewustzijn bestaat alleen door cultuur.",
-    "Bewustzijn is een consensusbegrip zonder enige biologische basis."
-   ],
-   "a": 1,
-   "u": "Penrose en Hameroff koppelen bewustzijn aan fundamentele fysische processen, die dus niet pas met menselijke cognitie zouden zijn ontstaan."
-  },
-  {
-   "h": "h5",
-   "q": "Wat is volgens de cursus een belangrijk verschil tussen associatie, causaliteit en counterfactuals bij AI?",
-   "o": [
-    "Associatie is samen voorkomen, causaliteit is teweegbrengen, counterfactuals gaan over wat had kunnen zijn.",
-    "Associatie is teweegbrengen, causaliteit is samen voorkomen, counterfactuals gaan over wat werkelijk gebeurd is.",
-    "Counterfactuals zijn eenvoudiger dan correlaties.",
-    "AI werkt nu uitsluitend op counterfactual niveau.",
-    "Causaliteit vereist geen informatie over veranderingen."
+    "Dat tekens juist manipuleren nog niet betekent dat men begrijpt wat ze zeggen.",
+    "Dat wie foutloos antwoordt daarmee vanzelf de betekenis heeft verworven.",
+    "Dat machines niet in staat zijn om regels voor tekens uit te voeren.",
+    "Dat mensen een taal alleen door aanleren en nooit door aanleg beheersen.",
+    "Dat elk bewustzijn neerkomt op het afwerken van een rekenschema."
    ],
    "a": 0,
-   "u": "De drie niveaus zijn associatie, wat samen voorkomt, causaliteit, wat iets teweegbrengt, en counterfactuals, wat er zou gebeuren als de situatie anders was."
+   "u": "De man volgt vormregels en snapt geen woord; in het origineel gaat het om Chinese tekens. Syntaxis alleen levert volgens Searle geen semantiek op.",
+   "sleutel": "66810ed1"
   },
   {
    "h": "h5",
-   "q": "Wat wordt in de cursus als huidig niveau van veel AI-systemen aangeduid?",
+   "q": "Searle vergelijkt bewustzijn met verschijnselen uit de biologie. Welke omschrijving geeft diens standpunt weer?",
    "o": [
-    "Volledig counterfactual redeneren.",
-    "Voornamelijk associatief of correlationeel niveau.",
-    "Menselijk zelfbewustzijn.",
-    "Biologisch causaal begrip.",
-    "Participerend bewustzijn."
+    "Een aparte geestelijke stof die volledig los van het lichaam staat.",
+    "Een programma dat op elke drager zou draaien en zo volledig verklaard is.",
+    "Iets wat niets met het lichaam te maken heeft en enkel in de taal zit.",
+    "Een eigenschap op hoger niveau die door processen in het brein ontstaat.",
+    "Het vanzelfsprekende resultaat van elke vlotte verwerking van symbolen."
+   ],
+   "a": 3,
+   "u": "Voor Searle wordt bewustzijn door de biologie van het brein voortgebracht, zonder dat men het bij de losse onderdelen kan terugvinden. Een computerprogramma alleen volstaat niet.",
+   "sleutel": "3dea3dc1"
+  },
+  {
+   "h": "h5",
+   "q": "Een patiënt met visuele agnosie kan de omtrek van een sleutel natekenen, maar weet niet dat het een sleutel is tot hij hem vastpakt. Wat leert zo'n geval?",
+   "o": [
+    "Dat zien één geheel is dat alleen in zijn geheel kan uitvallen.",
+    "Dat onderdelen van het visuele verwerken los van elkaar kunnen wegvallen.",
+    "Dat de ogen alleen bepalen wat we herkennen en de hersenen niet meetellen.",
+    "Dat men zonder taal niet eens licht of vormen kan waarnemen.",
+    "Dat herkennen een afspraak binnen een cultuur is en geen hersenfunctie."
    ],
    "a": 1,
-   "u": "Veel AI blijft op het associatieve of correlationele niveau en redeneert niet werkelijk causaal of contrafeitelijk."
+   "u": "Vormen waarnemen en weten wat men ziet blijken te kunnen dissociëren. Wat als één ervaring aanvoelt, steunt dus op verschillende deelprocessen.",
+   "sleutel": "2083c0a3"
   },
   {
    "h": "h5",
-   "q": "Welke uitspraak over type- en tokenmaterialisme is het meest correct in deze cursuscontext?",
+   "q": "Volgens Steven Pinker pikt een peuter zonder lessen een ingewikkeld taalsysteem op. Welke verklaring geeft Pinker daarvoor?",
    "o": [
-    "Type-materialisme koppelt elke mentale toestand aan één soort fysische toestand, token-materialisme niet.",
-    "Token-materialisme koppelt elke mentale toestand aan één soort fysische toestand, type-materialisme doet dat niet.",
-    "Type-materialisme is hetzelfde als dualisme.",
-    "Beide posities stellen dat bewustzijn niet fysiek kan zijn.",
-    "Token-materialisme is hetzelfde als sociaal constructionisme."
+    "Ouders onderwijzen stap voor stap alle regels zonder dat ze het merken.",
+    "De mens komt ter wereld met een sterke aanleg om taal te verwerven.",
+    "Het kind slaat elke gehoorde zin op en herhaalt die later letterlijk.",
+    "Alle talen werden ooit door één groep bedacht en zijn daarom eenvoudig.",
+    "Taal speelt voor het denken geen rol en vraagt dus nauwelijks inspanning."
    ],
-   "a": 0,
-   "u": "Type-materialisme koppelt elke mentale toestand aan precies één soort fysische toestand. Token-materialisme laat toe dat dezelfde mentale toestand verschillend gerealiseerd wordt."
+   "a": 1,
+   "u": "Pinker ziet taal als een gespecialiseerd menselijk vermogen met een aangeboren basis. Imitatie en instructie alleen verklaren de snelheid en de rijkdom niet.",
+   "sleutel": "67c5443c"
   },
   {
    "h": "h5",
-   "q": "Welke uitspraak vormt de sterkste tegenstelling tussen Dennett en Searle?",
+   "q": "Een kleuter zei eerst netjes \"ik heb gelopen\" en een half jaar later plots \"ik heb geloopt\". Wat is de beste uitleg voor die schijnbare achteruitgang?",
    "o": [
-    "Dennett verklaart de geest mechanistisch, Searle vindt dat betekenis niet tot symboolmanipulatie te herleiden is.",
-    "Beiden verdedigen klassiek dualisme.",
-    "Searle ontkent het bestaan van hersenprocessen.",
-    "Dennett stelt dat alleen menselijke biologie bewustzijn kan dragen, Searle dat elke computer met de juiste regels dat kan.",
-    "Beiden beschouwen de Turingtest als definitief bewijs van bewustzijn."
+    "Het kind is nu volwassenen gaan nabootsen die de vorm zo gebruiken.",
+    "Het kind heeft de taal vergeten en moet elke zin opnieuw van buiten leren.",
+    "De vorm toont dat grammatica pure willekeur is zonder enig patroon.",
+    "Het kind heeft een regel ontdekt en past die nu ook toe waar ze niet geldt.",
+    "Het kind verwerkt symbolen zonder er iets van te begrijpen, zoals in de Chinese kamer."
+   ],
+   "a": 3,
+   "u": "Niemand zegt \"geloopt\", dus het kind kan het niet nagebootst hebben. De fout verraadt dat het zelf actief een regel hanteert.",
+   "sleutel": "f682ebfc"
+  },
+  {
+   "h": "h5",
+   "q": "Waarom gelooft Penrose niet dat een steeds krachtigere computer vanzelf bewust zal worden?",
+   "o": [
+    "Omdat menselijk inzicht volgens hem processen vergt die geen rekenprocedure zijn.",
+    "Omdat denken volledig uit algoritmen bestaat die nog te traag worden uitgevoerd.",
+    "Omdat bewustzijn niets anders is dan een spel met woorden tussen mensen.",
+    "Omdat intelligentie bij mens en machine evengoed een illusie is.",
+    "Omdat de Turingtest al heeft uitgewezen dat machines het niet kunnen."
    ],
    "a": 0,
-   "u": "Dennett verklaart mentale functies fysisch en mechanistisch. Searle houdt vol dat betekenis en biologische hogere-orde-eigenschappen niet tot formele symboolmanipulatie te herleiden zijn."
+   "u": "Penrose meent dat algoritmen het menselijke inzicht niet uitputten. Meer rekenkracht verandert niets aan het soort proces dat een klassieke computer uitvoert.",
+   "sleutel": "51730ffa"
+  },
+  {
+   "h": "h5",
+   "q": "Penrose werkte samen met Hameroff aan een voorstel over waar men de oorsprong van bewustzijn moet zoeken. Welke richting gaan zij uit?",
+   "o": [
+    "Naar software die op een gewone computer uitgevoerd kan worden.",
+    "Naar het zichtbare gedrag, dat met bewustzijn samenvalt.",
+    "Naar cultuur en opvoeding als enige bron ervan.",
+    "Naar een onderlinge afspraak over het begrip, los van biologie.",
+    "Naar fysische gebeurtenissen op een heel fundamenteel niveau in de cellen."
+   ],
+   "a": 4,
+   "u": "Zij leggen een verband met kwantumprocessen in de microtubuli van zenuwcellen. Het is een omstreden hypothese, geen vaststaand resultaat.",
+   "sleutel": "f8e99301"
+  },
+  {
+   "h": "h5",
+   "q": "Een model weet dat paraplu's en natte straten vaak samen voorkomen. Welke drie vragen staan in de juiste volgorde: associatie, causaliteit, counterfactual?",
+   "o": [
+    "Maakt een paraplu de straat nat? Komen ze samen voor? Wat als het niet geregend had?",
+    "Komen ze samen voor? Maakt regen de straat nat? Was ze droog gebleven zonder die regen?",
+    "Was ze droog gebleven zonder regen? Maakt regen ze nat? Komen ze samen voor?",
+    "Komen ze samen voor? Was ze droog gebleven zonder regen? Maakt regen ze nat?",
+    "Maakt regen de straat nat? Was ze droog gebleven zonder regen? Komen ze samen voor?"
+   ],
+   "a": 1,
+   "u": "Associatie stelt alleen samengaan vast, causaliteit vraagt wat iets teweegbrengt. Een counterfactual gaat over hoe het gelopen zou zijn als iets niet gebeurd was.",
+   "sleutel": "59f6bbe5"
+  },
+  {
+   "h": "h5",
+   "q": "Een aanbevelingssysteem merkt dat kopers van tenten vaak ook een zaklamp nemen, zonder enig idee waarom. Waar staat dit soort AI, zoals veel huidige systemen?",
+   "o": [
+    "Op het niveau van verbanden: wat samen voorkomt.",
+    "Op het niveau van oorzaken, zoals een bioloog die ze begrijpt.",
+    "Op het niveau van verzonnen alternatieven over wat had kunnen zijn.",
+    "Op het niveau van een menselijk besef van zichzelf.",
+    "Op het niveau van versmelten met de eigen omgeving."
+   ],
+   "a": 0,
+   "u": "Patronen opsporen is associatie of correlatie. Begrijpen wat iets veroorzaakt of wat er anders was gebeurd, vraagt meer.",
+   "sleutel": "3906af5d"
+  },
+  {
+   "h": "h5",
+   "q": "Volgens een theorie kan pijn bij de ene persoon samenvallen met hersentoestand X en bij een ander met toestand Y, al is elk geval wel fysiek. Hoe heet dit standpunt?",
+   "o": [
+    "Type-materialisme",
+    "Dualisme",
+    "Token-materialisme",
+    "Sociaal constructionisme",
+    "Eliminatief materialisme"
+   ],
+   "a": 2,
+   "u": "Token-materialisme zegt dat elk afzonderlijk mentaal voorval fysiek is. Het eist niet, zoals type-materialisme, dat elke soort mentale toestand met één soort fysische toestand samenvalt.",
+   "sleutel": "bac384a8"
+  },
+  {
+   "h": "h5",
+   "q": "Een computer voert perfect het programma van begrijpend lezen uit. Hoe zouden Dennett en Searle hier uit elkaar gaan?",
+   "o": [
+    "Dennett eist een onstoffelijke ziel, Searle zegt dat er geen hersenprocessen zijn.",
+    "Dennett houdt enkel neuronen voor mogelijk, Searle vindt elk juist programma genoeg.",
+    "Beiden aanvaarden het begrip zodra de machine de Turingtest doorstaat.",
+    "Beiden wijzen het af omdat de geest los staat van alles wat stoffelijk is.",
+    "Voor Dennett kan de juiste werking volstaan, voor Searle geeft symbolen schuiven geen betekenis."
+   ],
+   "a": 4,
+   "u": "Dennett verklaart de geest uit functies en mechanismen. Searle houdt vol dat formele regels alleen geen begrip opleveren en dat de biologie ertoe doet.",
+   "sleutel": "08b0a24e"
   },
   {
    "h": "nieuw",
@@ -1921,15 +1996,16 @@ window.BES_VAK = {
   },
   {
    "h": "h2",
-   "q": "Wat noemt men in de filosofie de 'adequatio'?",
+   "q": "Je denkt: \"De fles is leeg\", en de fles is werkelijk leeg. Hoe heet in de filosofie dit kloppen van wat in het verstand zit met de buitenwereld?",
    "o": [
-    "De kloof tussen subject en object die het bewustzijn veroorzaakt",
-    "De overeenkomst tussen wat in het subject zit en de buitenwereld",
-    "Het vertrouwen dat nodig is in een relatie tussen mensen",
-    "Het onvermogen van het subject om het object te bevatten"
+    "De hermeneutische cirkel",
+    "De adequatio",
+    "Een dissociatie",
+    "Een counterfactual"
    ],
    "a": 1,
-   "u": "Bij echte kennis is er een overeenkomst tussen subject en object: in het verstand klopt iets met de buitenwereld. Die overeenkomst heet de adequatio."
+   "u": "Van echte kennis spreekt men wanneer het denken van het subject overeenstemt met het object. Die overeenstemming heet adequatio.",
+   "sleutel": "a3f196bb"
   },
   {
    "h": "h2",
