@@ -38,7 +38,7 @@
   <script src="../assets/intro.js?v=95" defer></script>
   <script src="../assets/config.js?v=89" defer></script>
   <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.45.4/dist/umd/supabase.js" defer></script>
-  <script src="../assets/auth.js?v=102" defer></script>
+  <script src="../assets/auth.js?v=104" defer></script>
   <script src="../assets/plan.js?v=90" defer></script>
   <style>
     /* Insturen, pagina 1: wie we zijn en waarom we je hulp vragen. Het formulier staat op formulier.html.
@@ -77,10 +77,10 @@
     .ins-held-knoppen { display: flex; flex-wrap: wrap; justify-content: center; gap: 12px; width: 100%; margin-top: 8px; }
     .ins-held-knoppen :is(.knop, .knop-secundair) { flex: 1 1 100%; gap: 10px; width: auto; max-width: none; min-height: 56px; margin: 0; font-weight: 600; }
     .ins-held-knoppen .knop-secundair { border-color: var(--ins-lijn); }
-    :is(.ins-held-knoppen, .ins-slot, .ins-plak) :is(.knop, .knop-secundair) svg, .ins-meer svg {
+    :is(.ins-held-knoppen, .ins-slot, .ins-plak) :is(.knop, .knop-secundair) svg {
       width: 18px; height: 18px; flex: none; fill: none; stroke: currentColor; stroke-width: 2.2; stroke-linecap: round; stroke-linejoin: round;
     }
-    /* Lees wie we zijn: het pijltje zakt een stukje naar beneden terwijl de pagina naar het verhaal schuift. */
+    /* Lees hoe het begon: het pijltje zakt een stukje naar beneden terwijl de pagina naar het verhaal schuift. */
     .ins-lees.is-tik svg { animation: lees-pijl 300ms var(--ease) both; }
     @keyframes lees-pijl { to { transform: translateY(4px); } }
     @media (prefers-reduced-motion: no-preference) {
@@ -106,28 +106,9 @@
     @media (min-width: 860px) {
       .ins-verhaal { gap: 144px; }
       .ins-hoofdstuk { grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 72px; }
-      .ins-hoofdstuk:nth-child(even) .ins-hs-tekst { order: 2; }
+      .ins-hoofdstuk:nth-child(odd) .ins-hs-tekst { order: 2; }
       .ins-hs-beeld { min-height: 340px; }
     }
-
-    /* Beeld 1: de B van Berie zegt hoi, met drie labels eronder. */
-    .ins-fig-berie { position: relative; display: grid; place-items: center; }
-    .ins-fig-b {
-      display: grid; place-items: center; width: 116px; height: 116px; border-radius: 50%;
-      background: var(--teal); color: #FFFFFF; font-size: 3.5rem; font-weight: 700; box-shadow: 0 16px 40px rgba(63, 185, 178, .35);
-    }
-    .ins-fig-hoi {
-      position: absolute; top: -12px; left: calc(100% - 10px); padding: 8px 14px; white-space: nowrap;
-      border: 1px solid var(--ins-lijn); border-radius: 16px 16px 16px 4px; background: var(--card); box-shadow: var(--shadow-soft);
-      font-size: 1rem; font-weight: 600; transform-origin: bottom left;
-    }
-    .ins-fig-chips { display: flex; flex-wrap: wrap; justify-content: center; gap: 8px; margin: 0; padding: 0; list-style: none; }
-    .ins-fig-chips li { padding: 7px 14px; border: 1px solid var(--ins-lijn); border-radius: var(--radius-pill); background: var(--surface); font-size: .875rem; font-weight: 500; }
-
-    /* Hoofdstuk 1: Lees meer gaat naar Over mij. De knop staat links onder de tekst, ook op de telefoon. */
-    .ins-hs-tekst .ins-meer { justify-self: start; gap: 10px; width: auto; max-width: none; min-height: 48px; margin: 6px 0 0; padding: 0 22px; border-color: var(--ins-lijn); font-size: 1rem; font-weight: 600; }
-    .ins-meer svg { transition: transform 180ms var(--ease); }
-    :where(html.has-hover) .ins-meer:hover svg { transform: translateX(3px); }
 
     /* Links in de verhaaltekst, zoals WhatsApp in hoofdstuk 2: blauw, zoals de andere links op de site. */
     .ins-hs-tekst p a { color: var(--ins-link); font-weight: 500; text-underline-offset: 4px; }
@@ -322,9 +303,6 @@
 
     /* De beelden spelen pas als hun hoofdstuk in beeld komt (klasse is-zichtbaar). */
     @media (prefers-reduced-motion: no-preference) {
-      .is-zichtbaar .ins-fig-b { animation: fig-pop 650ms var(--ease) 200ms both; }
-      .is-zichtbaar .ins-fig-hoi { animation: fig-pop 500ms var(--ease) 750ms both; }
-      .is-zichtbaar .ins-fig-chips li { animation: rise 500ms var(--ease) both; animation-delay: calc(1000ms + var(--n, 0) * 110ms); }
       .is-zichtbaar .ins-chat { animation: rise 550ms var(--ease) 150ms both; }
       .is-zichtbaar .ins-chat-melding { animation: appear 400ms var(--ease) 600ms both; }
       .is-zichtbaar .ins-chat-stapel i { animation: fig-pop 380ms var(--ease) both; animation-delay: calc(850ms + var(--n, 0) * 90ms); }
@@ -399,7 +377,6 @@
       <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="site-menu">Menu</button>
       <ul class="navigation-links" id="site-menu">
         <li><a href="../hub.html#hoe-werkt-het">Hoe werkt het</a></li>
-        <li><a href="../hub.html#wie-is-berie">Over mij</a></li>
         <li><a href="../whatsapp.html">WhatsApp-groep</a></li>
         <li><a href="../insturen/formulier.html">Insturen</a></li>
       </ul>
@@ -418,36 +395,13 @@
             <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
           </a>
           <a class="knop-secundair ins-lees" id="lees-knop" href="#verhaal">
-            Lees wie we zijn
+            Lees hoe het begon
             <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 5v14M6 13l6 6 6-6"/></svg>
           </a>
         </div>
       </section>
 
-      <section class="ins-verhaal" id="verhaal" aria-label="Wie we zijn">
-        <article class="ins-hoofdstuk" aria-labelledby="hs-1">
-          <div class="ins-hs-tekst">
-            <h2 id="hs-1">Hoi, ik ben Berie.</h2>
-            <p>Ik ben afgestudeerd in industriële elektrische automatisering en heb mijn diploma. Ik heb een eigen bedrijf in de bouw en in webdesign. Ernaast bouw ik Berie's Exam Space.</p>
-            <p>Van cursussen en samenvattingen maak ik oefenvragen, met uitleg bij elke vraag. Dat doe ik naast mijn werk.</p>
-            <a class="knop-secundair ins-meer" href="../over-mij.html?van=insturen">
-              Lees meer over mij
-              <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
-            </a>
-          </div>
-          <div class="ins-hs-beeld" aria-hidden="true">
-            <div class="ins-fig-berie">
-              <span class="ins-fig-b">B</span>
-              <span class="ins-fig-hoi">Hoi!</span>
-            </div>
-            <ul class="ins-fig-chips">
-              <li style="--n:0">Industriële elektrische automatisering</li>
-              <li style="--n:1">Bedrijf in bouw en webdesign</li>
-              <li style="--n:2">Bouwt Berie's Exam Space</li>
-            </ul>
-          </div>
-        </article>
-
+      <section class="ins-verhaal" id="verhaal" aria-label="Hoe het begon">
         <article class="ins-hoofdstuk" aria-labelledby="hs-2" id="begin">
           <div class="ins-hs-tekst">
             <h2 id="hs-2">Van één naar 300+.</h2>
@@ -635,7 +589,7 @@
         document.querySelectorAll('a[href="formulier.html"]').forEach(link => { link.href = 'formulier.html' + window.location.search; });
       }
 
-      // Lees wie we zijn: de pagina schuift naar het verhaal en het pijltje veert even mee.
+      // Lees hoe het begon: de pagina schuift naar het verhaal en het pijltje veert even mee.
       // Zonder #verhaal in het adres, zodat de pagina na herladen weer bovenaan begint.
       const leesKnop = element('lees-knop');
       leesKnop.addEventListener('click', event => {
@@ -646,7 +600,7 @@
         leesKnop.classList.add('is-tik');
       });
 
-      // Terug van Over mij komt binnen op #verhaal. Bij een overgang tussen pagina's springt de browser daar niet altijd zelf heen,
+      // Een link naar #verhaal komt hier binnen. Bij een overgang tussen pagina's springt de browser daar niet altijd zelf heen,
       // dus begint de pagina hier meteen bij het verhaal, zonder schuifanimatie.
       if (window.location.hash === '#verhaal') {
         const html = document.documentElement;

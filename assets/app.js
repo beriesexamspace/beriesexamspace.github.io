@@ -92,7 +92,7 @@
   });
 
   // Er is geen abonnement meer (Berat, 04-11-2026): alles staat open voor iedereen. Oude aanroepen van
-  // BES.kiesPlan (of een link met data-kies-plan) gaan naar de uitleg op abonnement.html; de Plus-reclame op de hub is weg.
+  // BES.kiesPlan (of een link met data-kies-plan) gaan naar abonnement.html, en die stuurt door naar de startpagina.
   const abonnementUrl = (() => {
     try { return new URL('../abonnement.html', document.currentScript.src).href; } catch { return 'abonnement.html'; }
   })();
