@@ -28,11 +28,13 @@
   <script src="assets/catalogus.js?v=93"></script>
   <script src="assets/config.js?v=89" defer></script>
   <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.45.4/dist/umd/supabase.js" defer></script>
-  <script src="assets/auth.js?v=104" defer></script>
+  <script src="assets/auth.js?v=105" defer></script>
   <script src="assets/plan.js?v=90" defer></script>
   <style>
     .a-kop { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 16px; }
     .a-kop h1 { margin: 0; }
+    /* Een melding zonder spaties breekt af in plaats van uit de kaart te lopen. */
+    .widget p { overflow-wrap: anywhere; }
     .a-knoppen { display: flex; flex-wrap: wrap; gap: 12px; }
     .a-live { display: inline-flex; align-items: center; gap: 6px; color: var(--teal-tekst) !important; font-weight: 600; }
     .a-live::before { content: ''; width: 8px; height: 8px; border-radius: 50%; background: var(--teal); animation: a-klop 2s ease-in-out infinite; }

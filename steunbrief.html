@@ -33,7 +33,7 @@
   <script src="assets/app.js?v=97"></script>
   <script src="assets/config.js?v=89" defer></script>
   <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.45.4/dist/umd/supabase.js" defer></script>
-  <script src="assets/auth.js?v=104" defer></script>
+  <script src="assets/auth.js?v=105" defer></script>
   <script src="assets/plan.js?v=90" defer></script>
   <script src="assets/activiteit.js?v=90" defer></script>
   <script src="assets/handtekening.js?v=1" defer></script>
@@ -44,6 +44,7 @@
     .sb-wrap > .terug { margin-bottom: 12px; }
     .sb-wrap .pagina-kop { margin-bottom: 24px; }
     .sb-wrap .pagina-kop p { max-width: 56ch; margin-top: 10px; color: var(--ink-soft); font-size: 1.0625rem; line-height: 1.6; }
+    #sb-teken-titel, #sb-brief-titel { scroll-margin-top: 96px; }
     .sb-proef { display: inline-flex; align-items: center; gap: 8px; margin: 0 0 20px; padding: 6px 14px; border-radius: var(--radius-pill); background: var(--surface); color: var(--ink-soft); font-size: .8125rem; line-height: 1.5; }
     .sb-proef::before { content: ""; width: 6px; height: 6px; border-radius: 50%; background: var(--teal); }
 
@@ -287,11 +288,12 @@
                 <p class="sb-pad-tip" aria-hidden="true">Teken hier met je vinger of je muis</p>
                 <button class="sb-wis" id="sb-wis" type="button">Opnieuw</button>
               </div>
-              <p class="sb-uitleg">Wat je hier invult gaat mee met de brief, dus docenten van de VUB kunnen het lezen. We gebruiken het nergens anders voor en wissen het uiterlijk op 1 juli 2027. Je kunt je naam hier altijd zelf weer weghalen.</p>
+              <p class="sb-uitleg">Wat je hier invult gaat mee met de brief, dus docenten van de VUB kunnen het lezen. We gebruiken het nergens anders voor en wissen het uiterlijk op 1 juli 2027. Je kunt je naam hier later altijd aanpassen of weghalen.</p>
             </div>
 
             <div class="sb-verstuur">
               <button class="knop" id="sb-knop" type="submit">Onderteken de brief →</button>
+              <button class="sb-weg" id="sb-terug" type="button" hidden>Niet aanpassen</button>
               <p class="sb-fout" id="sb-fout" role="alert"></p>
             </div>
           </form>
@@ -307,6 +309,7 @@
               <a class="knop-secundair" href="#sb-brief-titel" id="sb-naar-brief">Bekijk de brief</a>
             </div>
             <div class="sb-weg-rij">
+              <button class="sb-weg" id="sb-aanpas" type="button">Aanpassen</button>
               <button class="sb-weg" id="sb-weg" type="button">Haal mijn naam weg</button>
               <p class="sb-fout" id="sb-weg-fout" role="alert"></p>
             </div>
@@ -469,12 +472,14 @@
       let proef = false;
       let bezig = false;
       const vraag = async (functie, gegevens) => {
-        if (proef) return { aantal: functie === 'teken_brief' ? 1 : 0, mijn: functie === 'teken_brief' ? { naam: gegevens.p_naam, jaar: gegevens.p_jaar, opleiding: gegevens.p_opleiding, inkt: gegevens.p_inkt } : null };
+        if (proef) return { aantal: functie === 'teken_brief' ? 1 : 0, mijn: functie === 'teken_brief' ? { naam: gegevens.p_naam, jaar: gegevens.p_jaar, opleiding: gegevens.p_opleiding, reden: gegevens.p_reden, inkt: gegevens.p_inkt } : null };
         const { data, error } = await client.rpc(functie, gegevens);
         if (error || !data) throw error || new Error('leeg');
         return data;
       };
+      let mijn = null;
       const toonStand = stand => {
+        mijn = stand.mijn;
         zetAantal(Number(stand.aantal) || 0);
         zetOnderBrief(stand.mijn);
         if (proef) return;
@@ -500,8 +505,48 @@
             p_inkt: genoegInkt() ? window.BES.inkt.inpakken(lijnen, width / height) : null
           }));
           wissel(form, bedankt);
-        } catch { toonFout('Tekenen is niet gelukt. Controleer je internet en probeer het nog eens.'); }
+          window.setTimeout(() => zetAanpassen(false), rustig ? 0 : 260);
+        } catch { toonFout((aanpassen ? 'Bewaren' : 'Tekenen') + ' is niet gelukt. Controleer je internet en probeer het nog eens.'); }
         bezig = false; knop.disabled = false;
+      });
+
+      // Aanpassen: hetzelfde formulier, met alles wat je eerder invulde.
+      let aanpassen = false;
+      const zetAanpassen = aan => {
+        aanpassen = aan;
+        byId('sb-knop').textContent = aan ? 'Bewaar →' : 'Onderteken de brief →';
+        byId('sb-terug').hidden = !aan;
+      };
+      // Een bewaarde handtekening past altijd in het tekenvak, ook als die op een ander scherm gezet is.
+      const inktTerug = inkt => {
+        const punten = window.BES.inkt.uitpakken(inkt);
+        const vorm = Math.min(12, Math.max(.5, Number(inkt?.b) || 2.5));
+        const { width, height } = canvas.getBoundingClientRect();
+        const vak = width / height, schaal = Math.min(1, vak / vorm);
+        lijnen = punten.map(lijn => lijn.map(([x, y]) => [.5 + (x / 100 - vorm / 2) * schaal / vak, .5 + (y / 100 - .5) * schaal]));
+        pad.classList.toggle('heeft-inkt', lijnen.length > 0);
+        teken();
+      };
+      const vulIn = () => {
+        vinken.forEach(knop => knop.setAttribute('aria-checked', 'true'));
+        byId('sb-naam').value = mijn.naam;
+        const jaar = jaren.find(knop => knop.dataset.jaar === mijn.jaar);
+        if (jaar) kiesJaar(jaar);
+        kiesOpleiding(mijn.opleiding);
+        waarom.value = mijn.reden || '';
+        waarom.dispatchEvent(new Event('input'));
+        wisFout();
+      };
+      byId('sb-aanpas').addEventListener('click', () => {
+        if (bezig || !mijn) return;
+        nietZeker();
+        vulIn(); zetAanpassen(true); wissel(bedankt, form);
+        window.setTimeout(() => { inktTerug(mijn?.inkt); byId('sb-naam').focus({ preventScroll: true }); }, rustig ? 0 : 260);
+      });
+      byId('sb-terug').addEventListener('click', () => {
+        if (bezig) return;
+        wissel(form, bedankt);
+        window.setTimeout(() => zetAanpassen(false), rustig ? 0 : 260);
       });
 
       // Je naam weghalen: eerst vragen we of je het zeker weet, op dezelfde knop.
