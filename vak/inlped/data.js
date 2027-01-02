@@ -62,7 +62,7 @@ window.BES_VAK = {
     "Een politicus die het onderwijs organiseerde"
    ],
    "a": 2,
-   "u": "Paidagogos betekende eerder al 'slaaf die toezicht houdt op de kinderen en ze naar school brengt', gevormd uit pais (kind) en agogos (gids, brenger, leider)."
+   "u": "Het woord paidagogos, samengesteld uit pais (kind) en agogos (leider, gids, brenger), duidde vroeger al op een slaaf die kinderen begeleidde naar school en op hen toezag."
   },
   {
    "h": "h1",
@@ -436,7 +436,7 @@ window.BES_VAK = {
     "Maximumdoelstellingen die de overheid oplegt en die elke leerling van 12 en 18 jaar volledig moet halen"
    ],
    "a": 1,
-   "u": "Eindtermen zijn de door de overheid bepaalde minimumdoelstellingen die zij verwacht van de meerderheid van 12-jarigen en 18-jarigen."
+   "u": "De minimumdoelen die de overheid vastlegt en die volgens haar verwachting door de meeste 12- en 18-jarigen bereikt worden, heten eindtermen."
   },
   {
    "h": "h3",
@@ -572,7 +572,7 @@ window.BES_VAK = {
     "Een ervaring waarbij je een kunstwerk volgens vaste esthetische regels beoordeelt op schoonheid en vakmanschap"
    ],
    "a": 0,
-   "u": "Een esthetische ervaring is er een waarin je zintuigen op hun hoogtepunt werken en je volledig aanwezig, 'fully alive', bent. Het tegenovergestelde is de verdovingservaring."
+   "u": "Tegenover de verdovingservaring staat de esthetische ervaring: je bent dan helemaal aanwezig, 'fully alive', en je zintuigen werken op hun best."
   },
   {
    "h": "h4",
@@ -857,7 +857,7 @@ window.BES_VAK = {
     "Storage"
    ],
    "a": 2,
-   "u": "Aandacht is het mentaal selecteren van welke informatie men interessant genoeg vindt om mee te nemen; de student selecteert dus actief wat wordt verwerkt."
+   "u": "Wie aandacht geeft, kiest in het hoofd welke informatie boeiend genoeg is om op te nemen; de student bepaalt dus zelf actief wat verwerkt wordt."
   },
   {
    "h": "h6",

@@ -399,9 +399,9 @@ window.BES_VAK = {
    "h": "h5",
    "q": "Welke van de volgende vragen wordt bij een forensisch psychiatrisch deskundigenonderzoek niet aan de gerechtspsychiater voorgelegd?",
    "o": [
-    "Of de persoon op het ogenblik van de feiten leed aan een geestesstoornis die zijn oordeelsvermogen of de controle over zijn daden tenietdeed of ernstig aantastte",
+    "Of de betrokkene ten tijde van de feiten een geestesstoornis had waardoor het oordeelsvermogen of de beheersing van het eigen handelen was tenietgedaan of zwaar aangetast",
     "Of de persoon financieel in staat is de opgelegde schadevergoeding te betalen",
-    "Of er mogelijk een oorzakelijk verband bestaat tussen de geestesstoornis en de feiten",
+    "Of de feiten en de geestesstoornis mogelijk oorzakelijk met elkaar samenhangen",
     "Dat en hoe de persoon kan worden behandeld, begeleid en verzorgd met het oog op re-integratie in de maatschappij"
    ],
    "a": 1,
@@ -1565,7 +1565,7 @@ window.BES_VAK = {
     "Enkel feiten die gepleegd zijn tijdens een acute psychose"
    ],
    "a": 2,
-   "u": "Het moet gaan om een misdaad of wanbedrijf waarbij de veiligheid, gezondheid of psychische integriteit van anderen in het gedrang komt. Niet om het even welk misdrijf volstaat."
+   "u": "Niet elk misdrijf komt in aanmerking: vereist is een wanbedrijf of misdaad die de gezondheid, veiligheid of psychische integriteit van andere mensen raakt."
   },
   {
    "h": "h5",
@@ -1673,7 +1673,7 @@ window.BES_VAK = {
     "Iemand bij wie de psychose pas laat na het delict wordt vastgesteld"
    ],
    "a": 1,
-   "u": "Late starters vertonen het criminele gedrag pas na het optreden van de eerste psychotische symptomen. Vroege starters vertonen al problematisch of crimineel gedrag voor de eerste psychotische episode."
+   "u": "Bij vroege starters is er al vóór de eerste psychotische episode probleemgedrag of crimineel gedrag. Bij late starters begint het criminele gedrag pas nadat de eerste symptomen van psychose zijn opgedoken."
   },
   {
    "h": "h3",
@@ -1769,7 +1769,7 @@ window.BES_VAK = {
     "Pas jaren na de diagnose door hersenschade"
    ],
    "a": 2,
-   "u": "Vooral de postictale verwardheid, de verwarde toestand na een aanval, is belangrijk. De persoon kan dan gedesoriënteerd zijn en ongewoon gedrag vertonen zonder zich hiervan bewust te zijn."
+   "u": "Belangrijk is met name de postictale verwardheid, dus de verwarring die op een aanval volgt. Iemand kan zich dan vreemd gedragen en gedesoriënteerd zijn, zonder dat zelf te beseffen."
   },
   {
    "h": "h3",
@@ -1865,7 +1865,7 @@ window.BES_VAK = {
     "Naast herinneringen staan ook relatieproblemen en emotionele flashbacks centraal"
    ],
    "a": 3,
-   "u": "Complexe PTSS komt vaker voor na langdurige of herhaalde traumatische ervaringen. Niet alleen herinneringen aan gebeurtenissen staan centraal, maar ook problemen in relaties en intense emotionele reacties zoals emotionele flashbacks."
+   "u": "Na herhaald of langdurig trauma ziet men complexe PTSS vaker. Het gaat dan niet enkel om herinneringen aan wat gebeurde: ook relationele moeilijkheden en hevige emotionele reacties, zoals emotionele flashbacks, horen erbij."
   },
   {
    "h": "h4",
@@ -1913,7 +1913,7 @@ window.BES_VAK = {
     "Bij cognitieve begrijp je wat de ander voelt, bij affectieve voel je emotioneel mee"
    ],
    "a": 3,
-   "u": "Cognitieve empathie betekent begrijpen wat een ander voelt of denkt. Affectieve empathie gaat een stap verder: je voelt emotioneel mee met de ander."
+   "u": "Wie cognitieve empathie heeft, snapt wat de ander denkt of voelt. Bij affectieve empathie komt daar iets bij: de gevoelens van de ander raken je en je voelt ze mee."
   },
   {
    "h": "h4",
@@ -1973,7 +1973,7 @@ window.BES_VAK = {
     "Een chronisch gevoel van leegte bij borderline"
    ],
    "a": 1,
-   "u": "Alexithymie is het moeilijk kunnen herkennen, begrijpen en benoemen van emoties, bij zichzelf en bij anderen. Het wordt regelmatig gezien bij persoonlijkheidsstoornissen."
+   "u": "Mensen met alexithymie slagen er moeilijk in om emoties van zichzelf en van anderen te herkennen, te begrijpen en onder woorden te brengen. Bij persoonlijkheidsstoornissen komt dit geregeld voor."
   },
   {
    "h": "h4",
@@ -2081,7 +2081,7 @@ window.BES_VAK = {
     "Sociale isolatie die altijd aan het gebruik voorafgaat"
    ],
    "a": 0,
-   "u": "Psychische afhankelijkheid staat vaak centraal: de persoon ervaart een sterke drang om het middel te gebruiken of het gedrag te stellen. Die drang drijft de verslaving."
+   "u": "Vaak draait het om psychische afhankelijkheid: iemand voelt een hevige drang om het gedrag te stellen of het middel te nemen, en het is die drang die de verslaving voortstuwt."
   },
   {
    "h": "h10",
@@ -2172,7 +2172,7 @@ window.BES_VAK = {
    "q": "Wat wordt bij seksueel geweld bedoeld met het grey number?",
    "o": [
     "Gevallen die nooit worden aangegeven en dus nergens in de statistieken verschijnen",
-    "Gevallen waarbij een onderzoek wel wordt opgestart maar niet leidt tot een veroordeling",
+    "Zaken waarin wel een onderzoek start, maar die niet op een veroordeling uitlopen",
     "Gevallen die wel worden veroordeeld maar waarbij de straf niet wordt uitgevoerd",
     "Gevallen die enkel in slachtofferbevragingen en niet in justitiële cijfers opduiken"
    ],
@@ -2309,7 +2309,7 @@ window.BES_VAK = {
     "Zij moeten eerst hormoonremmers krijgen voor therapie kan starten"
    ],
    "a": 2,
-   "u": "Vroeger dacht men dat ontkenners niet behandelbaar waren, maar recent onderzoek toont dat ook zij baat hebben bij therapie. Men kan bijvoorbeeld werken rond emotieregulatie of sociale vaardigheden."
+   "u": "Men ging er vroeger van uit dat behandeling bij ontkenners niet kon, maar nieuwer onderzoek laat zien dat therapie ook hen helpt, bijvoorbeeld door te werken aan sociale vaardigheden of emotieregulatie."
   },
   {
    "h": "h1",
@@ -2381,7 +2381,7 @@ window.BES_VAK = {
     "Ze tonen meestal een smalle problematiek met een enkel delicttype"
    ],
    "a": 1,
-   "u": "Vrouwen beginnen doorgaans later aan hun criminele carrière, vertonen vaak een combinatie van problemen en hebben gemiddeld lagere recidivecijfers."
+   "u": "Gemiddeld recidiveren vrouwen minder, ze starten hun criminele loopbaan meestal later en bij hen gaan vaak meerdere problemen samen."
   },
   {
    "h": "h11",

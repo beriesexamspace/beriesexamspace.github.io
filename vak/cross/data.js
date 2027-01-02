@@ -679,7 +679,7 @@ window.BES_VAK = {
    "kop": "Kernpunten",
    "items": [
     "Superdiversiteit: de toenemende diversiteit binnen diversiteit in een grootstedelijke context en wat dat betekent.",
-    "Sociale desorganisatietheorie (Chicago school): verlies van sociale controle als gevolg van migratie en verstedelijking.",
+    "Sociale desorganisatietheorie (Chicago school): door migratie en verstedelijking gaat de sociale controle verloren.",
     "Multiculturalisme: promotie van tolerantie en respect voor collectieve identiteiten, waarbij de meerderheid wordt aangezet om de minderheid te laten integreren.",
     "Assimilatietheorie: proces waarbij etnische minderheden zich aanpassen aan de normen en waarden van de meerderheid, met verwerping van een dubbele etnische identiteit.",
     "Transnationaliteit: tegelijk in een land en elders leven via intensieve grensoverschrijdende contacten en het combineren van leefwerelden en culturen.",
@@ -704,7 +704,7 @@ window.BES_VAK = {
     "Kimberlé Crenshaw: grondlegger van de critical race theory, die leidt tot intersectioneel feminisme.",
     "Gender als performatief: volgens Judith Butler (gender trouble) is gender iets wat je doet ('doing gender'), niet een vaste eigenschap.",
     "Collectieven: groepen waarin mensen worden geboren, opgroeien en leven.",
-    "Cultuur: de gemeenschappelijke wereld van betekenissen en gewoonten die een sociale groep kenmerken.",
+    "Cultuur: wat een sociale groep typeert, namelijk een gedeelde wereld van gewoonten en betekenissen.",
     "Vier elementen van cultuur (zichtbaar): taal, kennis/wereldbeeld, waarden en normen, en symbolen, rituelen en helden.",
     "Enculturatie: het verwerven van cultuur door op te groeien via socialisatieprocessen (impliciet en expliciet leren).",
     "Acculturatie: een beïnvloedings- of veranderingsproces dat ontstaat door contact met verschillende groepen."
@@ -759,7 +759,7 @@ window.BES_VAK = {
     "Veilige hechting: de wereld wordt als voorspelbaar en betrouwbaar ervaren; onveilige hechting betekent onvoorspelbaar en onbetrouwbaar.",
     "Herstel van hechting: verloopt via aanklampen, mobiliseren en responsabiliseren.",
     "Classificatie NBMV op parcours: exilés, mandatés, exploités, fugueurs en errants, ingedeeld naar de aard van hun traject.",
-    "Traumatische gebeurtenis: blootstelling aan feitelijke of dreigende dood, ernstige verwonding of seksueel geweld.",
+    "Traumatische gebeurtenis: iemand wordt blootgesteld aan seksueel geweld, ernstig letsel of de dood, feitelijk of als dreiging.",
     "PTSS: stoornis die na 6 tot 12 maanden optreedt met intrusieve symptomen, vermijding, negatieve gedachten en stemming, en verhoogde arousal en reactiviteit.",
     "Veerkracht: minimal impact resilience is enkelvoudig en individueel, emergent resilience is meervoudig en omgevingsgerelateerd."
    ]

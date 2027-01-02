@@ -5824,11 +5824,11 @@ window.BES_VAK = {
    "o": [
     "Aangeleerde gewoontes die rechtstreeks in de DNA-sequentie van het kind worden ingeschreven",
     "De studie van mutaties die tijdens de replicatie ontstaan",
-    "Genexpressie wordt beïnvloed door externe (omgevings)factoren, zonder de DNAsequentie te wijzigen",
+    "Factoren van buitenaf, uit de omgeving, sturen mee welke genen tot expressie komen, terwijl de DNAsequentie zelf dezelfde blijft",
     "Het in kaart brengen van alle genen van een soort"
    ],
    "a": 2,
-   "u": "Het juiste antwoord is: Genexpressie wordt beïnvloed door externe (omgevings)factoren, zonder de DNAsequentie te wijzigen."
+   "u": "Bij epigenetica blijft de volgorde van het DNA ongewijzigd, maar hebben externe factoren uit de omgeving wel invloed op de expressie van genen."
   },
   {
    "h": "h16",
@@ -16542,7 +16542,7 @@ window.BES_VAK = {
    "kop": "Witte bloedcellen & hemostase",
    "items": [
     "Granulocyten: neutrofielen (talrijkst, reageren als eerste op infectie), eosinofielen, basofielen (histamine). Agranulocyten: lymfocyten, monocyten → macrofagen. Allen uit stamcellen.",
-    "Hemostase: vaatvernauwing → bloedplaatjesprop → bloedstolling (fibrine). Hemofilie = tekort aan stollingsfactoren. Aspirine remt de bloedstolling.",
+    "Hemostase: eerst vernauwt het bloedvat, dan vormt zich een prop van bloedplaatjes en ten slotte stolt het bloed (fibrine). Bij hemofilie zijn er te weinig stollingsfactoren. Bloedstolling wordt afgeremd door aspirine.",
     "Antilichamen worden gemaakt door plasmacellen."
    ]
   },
@@ -16552,7 +16552,7 @@ window.BES_VAK = {
    "items": [
     "Arteriën voeren bloed VAN het hart af (dikke spierlaag); venen voeren bloed NAAR het hart (kleppen, weinig gladde spier). Capillairen: uitwisseling van gassen/voedingsstoffen (poriën en spleten).",
     "Volgorde vanaf het hart: arterie → arteriole → capillair → venule → vene.",
-    "Veneuze terugkeer wordt geholpen door beenspieren, ademhaling en kleppen (NIET door een hogere hartslag). Grootste ader = vena cava inferior."
+    "De terugvoer van veneus bloed krijgt hulp van kleppen, ademhaling en de spieren in de benen (een snellere hartslag helpt dus NIET). Vena cava inferior = de grootste ader."
    ]
   },
   {
@@ -16577,7 +16577,7 @@ window.BES_VAK = {
    "h": "h8",
    "kop": "Pathogenen",
    "items": [
-    "Bacteriën (circulair chromosoom, celwand, antibiotica werken hierop); virussen (gastheercel nodig, gevoelig voor interferonen, NIET met antibiotica te behandelen); prionen (misgevouwen eiwitten, GÉÉN nucleïnezuur); wormen; schimmels.",
+    "Bacteriën (hebben een celwand en een circulair chromosoom; daar grijpen antibiotica in); virussen (hebben een gastheercel nodig, reageren op interferonen, antibiotica werken er NIET tegen); prionen (eiwitten die verkeerd gevouwen zijn, zonder enig nucleïnezuur: GÉÉN); schimmels; wormen.",
     "Antibioticaresistentie: resistente bacteriën overleven en geven hun resistentiegenen door. Normale/residente flora concurreert met schadelijke bacteriën."
    ]
   },
@@ -16667,7 +16667,7 @@ window.BES_VAK = {
    "kop": "Maag, dunne darm, lever",
    "items": [
     "Maag: HCl (activeert pepsine + doodt pathogenen), pepsine (eiwitvertering), gastrin (uitgelokt door eiwit), intrinsieke factor (nodig voor B12-opname); zorgt voor de meeste mechanische vertering.",
-    "Dunne darm: meeste vertering én opname; plooien → villi → microvilli (brush border); lacteal (lymfevat in de villus, vetopname). Pancreasenzymen: trypsine/chymotrypsine/carboxypeptidase (eiwit), lipase (vet), amylase (koolhydraat). Bicarbonaat neutraliseert het maagzuur.",
+    "Dunne darm: hier gebeurt het grootste deel van vertering en opname; het oppervlak vergroot via plooien → villi → microvilli (brush border); vet wordt in de villus opgenomen door de lacteal (een lymfevat). Uit de pancreas: lipase voor vet, amylase voor koolhydraten en voor eiwit trypsine/chymotrypsine/carboxypeptidase. Maagzuur wordt geneutraliseerd door bicarbonaat.",
     "Lever: krijgt als eerste de opgenomen voeding (poortader); maakt gal en ureum (ammoniak onschadelijk maken), slaat glycogeen op, maakt GEEN pepsine. Galblaas slaat gal op en concentreert het (gal = galzouten, emulgeert vetten).",
     "Dikke darm (colon): opname van water + rest; interne anale sluitspier = onwillekeurig (externe = willekeurig)."
    ]
@@ -16693,7 +16693,7 @@ window.BES_VAK = {
    "h": "h12",
    "kop": "Nefron & urinevorming",
    "items": [
-    "Nefron: glomerulus in de glomerulaire (Bowman-)capsule → proximale tubulus → lis van Henle → distale tubulus → verzamelbuis. Bloed in via de afferente arteriole, uit via de efferente arteriole.",
+    "Nefron: het filtraat vertrekt in het kapsel van Bowman (glomerulair kapsel) rond de glomerulus en passeert achtereenvolgens de proximale tubulus, de lis van Henle en de distale tubulus om in de verzamelbuis uit te komen. De afferente arteriole voert bloed aan, de efferente arteriole voert het af.",
     "1) Glomerulaire filtratie: drijvende kracht = bloeddruk in de glomerulus; filtraat = water + kleine opgeloste stoffen (GEEN grote eiwitten/bloedcellen → daarom normaal geen eiwit in urine).",
     "2) Tubulaire reabsorptie: actief Na⁺-transport drijft de rest aan; glucose wordt volledig gereabsorbeerd. 3) Tubulaire secretie."
    ]
@@ -16761,7 +16761,7 @@ window.BES_VAK = {
    "h": "h16",
    "kop": "DNA, replicatie & celdeling",
    "items": [
-    "DNA → RNA (transcriptie) → eiwit (translatie). DNA-replicatie gebeurt in de S-fase. Telomeren = uiteinden van chromosomen; ze worden bij elke replicatie korter (afgeknipt) → veroudering. Telomerase kan ze verlengen.",
+    "Transcriptie zet DNA om in RNA, en translatie maakt van RNA een eiwit (DNA → RNA → eiwit). Replicatie van DNA vindt plaats tijdens de S-fase. Aan de uiteinden van chromosomen zitten telomeren; bij iedere replicatie gaat er een stukje af (ze verkorten) → veroudering. Verlengen kan met telomerase.",
     "Mitose = diploïd, 2 identieke cellen (lichaamscellen). Meiose = haploïd, produceert cellen met de helft van het aantal chromosomen (gameten).",
     "Fasen: profase, metafase, anafase (chromatiden/centromeren gaan UIT ELKAAR), telofase. Bij 2n=16 → in de metafase van de mitose: 16 chromosomen en 32 chromatiden. Het spoelfiguur grijpt aan via de centromeren.",
     "Door de kernporiën gaan RNA, eiwitten en ionen. DNA blijft in de kern."
@@ -16789,7 +16789,7 @@ window.BES_VAK = {
    "kop": "Kiembladen, placenta & geboorte",
    "items": [
     "Ectoderm: epidermis, zenuwstelsel, bijniermerg. Mesoderm: spieren, bot, bloed, lymfevaten, gonaden (testes & ovaria). Endoderm: bekleding spijsvertering/ademhaling, lever. (De lever komt NIET uit het ectoderm.)",
-    "Placenta = embryonaal + maternaal weefsel; scheidt hCG, progesteron en oestrogeen af. Navelstreng = 1 ader + 2 slagaders. Chorion voedt via diffusie. Amnion + amnionvocht (breken van de vliezen = vocht). Vernix caseosa beschermt de foetushuid. hCG houdt het corpus luteum in leven (zwangerschapstest).",
+    "De placenta bestaat uit weefsel van moeder en embryo en maakt oestrogeen, progesteron en hCG aan. In de navelstreng lopen 2 slagaders en 1 ader. Het chorion zorgt via diffusie voor voeding. Dan is er het amnion met vruchtwater (vliezen breken = vocht komt vrij). De huid van de foetus wordt beschermd door vernix caseosa. Dankzij hCG blijft het corpus luteum bestaan (basis van de zwangerschapstest).",
     "Maand 3-4: lever functioneert, geslacht zichtbaar, nieren maken urine (surfactant komt pas later).",
     "Geboorte: oxytocine (weeën, positieve feedback) + prolactine (melkproductie); colostrum = eerste melk, rijk aan antilichamen. Foetale structuren sluiten af (ductus arteriosus, foramen ovale); foetale vaten worden bindweefsel."
    ]

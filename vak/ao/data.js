@@ -384,7 +384,7 @@ window.BES_VAK = {
     "De ervaren eerlijkheid van de prijzen en voorwaarden die de organisatie haar klanten oplegt"
    ],
    "a": 1,
-   "u": "Procedurele rechtvaardigheid gaat over de ervaren eerlijkheid van het proces en de procedures die men hanteert om middelen en beloningen te verdelen. Optie a is distributieve en optie c interactionele rechtvaardigheid."
+   "u": "Bij procedurele rechtvaardigheid draait het om hoe eerlijk men de werkwijze ervaart: de procedures en het proces waarmee beloningen en middelen worden verdeeld. Ze verschilt van distributieve en van interactionele rechtvaardigheid."
   },
   {
    "h": "h3",

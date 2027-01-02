@@ -109,7 +109,7 @@ window.BES_VAK = {
   },
   {
    "h": "h1",
-   "q": "Waarom is de uitspraak 'Op 11 november 1918 kwam een officieel einde aan de Eerste Wereldoorlog' problematisch voor verificatie?",
+   "q": "Iemand beweert dat de Eerste Wereldoorlog op 11 november 1918 officieel ten einde kwam. Waarom levert die uitspraak een probleem op als je ze wilt verifiëren?",
    "o": [
     "Ze is een universele uitspraak over elke oorlog",
     "Wat voorbij is en zich niet laat herhalen, is niet vatbaar voor verificatie",
@@ -117,7 +117,8 @@ window.BES_VAK = {
     "Ze is te theoretisch geladen om te toetsen"
    ],
    "a": 1,
-   "u": "Dit is een tijdsgebonden basiszin over het verleden; wat voorbij is en zich niet laat herhalen in een experiment kan niet geverifieerd worden."
+   "u": "Dit is een tijdsgebonden basiszin over het verleden; wat voorbij is en zich niet laat herhalen in een experiment kan niet geverifieerd worden.",
+   "sleutel": "bcbe2091"
   },
   {
    "h": "h1",
@@ -130,7 +131,7 @@ window.BES_VAK = {
     "De correspondentieregels"
    ],
    "a": 0,
-   "u": "Bronnenkritiek is het traditionele antwoord: we brengen onze kennis in overeenstemming met alle als waarachtig bestempelde bronnen."
+   "u": "Het klassieke antwoord luidt bronnenkritiek: wat wij weten, stemmen we af op elke bron die als betrouwbaar en waar is bestempeld."
   },
   {
    "h": "h1",
@@ -511,7 +512,7 @@ window.BES_VAK = {
     "De overgang van alchemie naar moderne scheikunde"
    ],
    "a": 1,
-   "u": "Het prototype van een wetenschappelijke revolutie is de verdringing van het geocentrische model van Aristoteles-Ptolemaeus door het heliocentrische model van Copernicus-Galilei, waarmee een einde kwam aan het ad hoc bijwerken van het oude model."
+   "u": "Als schoolvoorbeeld van een wetenschappelijke revolutie geldt dat het heliocentrisme van Copernicus en Galilei het geocentrische wereldbeeld van Aristoteles en Ptolemaeus verdrong; daarmee hoefde het oude model niet langer ad hoc te worden opgelapt."
   },
   {
    "h": "h4",

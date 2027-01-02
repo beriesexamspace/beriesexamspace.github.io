@@ -136,7 +136,7 @@ window.BES_VAK = {
     "De beslissingen worden volledig door formele regels overgenomen"
    ],
    "a": 2,
-   "u": "Naarmate de problematiek ernstiger is, worden beslissingen irrationeler en wordt de invloed van persoonlijke normen en waarden groter."
+   "u": "Hoe zwaarder de problemen, hoe minder rationeel de beslissingen en hoe sterker persoonlijke waarden en normen meespelen."
   },
   {
    "h": "h2",
@@ -311,12 +311,12 @@ window.BES_VAK = {
    "q": "Uit welke drie componenten bestaat een diagnostische hypothese volgens de brontekst?",
    "o": [
     "Een onderzoeksvraag, een toetsingscriterium en een onderzoeksmiddel",
-    "Een of meer problemen, een of meer factoren die van invloed zijn en de aard van die invloed",
+    "Minstens één probleem, minstens één beïnvloedende factor en de manier waarop die factor invloed heeft",
     "Een beginsituatie, een concreet einddoel en de tussenstappen die tot dat einddoel moeten leiden",
     "Een aanmeldingsreden, een werkafspraak en een feedbackmoment"
    ],
    "a": 1,
-   "u": "Een diagnostische hypothese omvat een of meer problemen, een of meer factoren die van invloed zijn en de aard van die invloed, namelijk veroorzakend, in stand houdend of versterkend."
+   "u": "In een diagnostische hypothese staan één of meer problemen, de factor of factoren die daarop inwerken en hoe ze dat doen: veroorzakend, versterkend of in stand houdend."
   },
   {
    "h": "h3",
@@ -397,7 +397,7 @@ window.BES_VAK = {
     "Elke stoornis wordt strikt categoriaal beschouwd als aanwezig of afwezig, waarbij overlappende symptomen als aparte stoornissen worden geteld",
     "Men verklaart elke stoornis vanuit exact een unieke onderliggende oorzaak",
     "Men beperkt de diagnose tot de waarneembare symptoomclusters uit de DSM-5",
-    "Dezelfde onderliggende genetische, neurobiologische en psychologische mechanismen kunnen leiden tot verschillende stoornissen"
+    "Verschillende stoornissen kunnen voortkomen uit eenzelfde onderliggend mechanisme, of dat nu genetisch, neurobiologisch of psychologisch is"
    ],
    "a": 3,
    "u": "De transdiagnostische visie gaat ervan uit dat dezelfde onderliggende genetische, neurobiologische en psychologische mechanismen tot verschillende stoornissen kunnen leiden en probeert zo het categoriale denken te overstijgen."
@@ -548,7 +548,7 @@ window.BES_VAK = {
   },
   {
    "h": "h5",
-   "q": "Wat betekent het woord \"best\" in de definitie \"Evidence-based practice is the integration of the best available research (...)\"?",
+   "q": "In de omschrijving van evidence-based practice als 'the integration of the best available research (...)' staat het woord \"best\". Waar slaat dat op?",
    "o": [
     "Dat er een hiërarchie in evidentie bestaat, waarbij men de sterkst beschikbare evidentie gebruikt maar soms met minder sterke moet werken",
     "Dat alleen randomized clinical trials als evidentie tellen en al het andere onderzoek verworpen wordt",
@@ -556,7 +556,8 @@ window.BES_VAK = {
     "Dat enkel het onderzoek met de grootste effectgrootte gebruikt mag worden, waardoor studies met een bescheiden effect buiten beschouwing blijven"
    ],
    "a": 0,
-   "u": "Het woord \"best\" wijst op een hiërarchie: bepaalde evidentie is sterker dan andere. Omdat sterkere evidentie niet altijd voorhanden is, spreekt men van \"best available research\" en moet men soms met minder sterke evidentie werken."
+   "u": "Het woord \"best\" wijst op een hiërarchie: bepaalde evidentie is sterker dan andere. Omdat sterkere evidentie niet altijd voorhanden is, spreekt men van \"best available research\" en moet men soms met minder sterke evidentie werken.",
+   "sleutel": "e8e5c06f"
   },
   {
    "h": "h5",
@@ -647,7 +648,7 @@ window.BES_VAK = {
    "q": "Wat is een van de Chambless-criteria (1998) waaraan een goed onderbouwde interventie (EST) moet voldoen?",
    "o": [
     "De interventie moet uitgevoerd zijn door minstens tien verschillende therapeuten in hetzelfde ziekenhuis",
-    "De effecten moeten aangetoond zijn door minstens twee verschillende onderzoekers of onderzoeksteams",
+    "Minimaal twee onderzoekers of teams van onderzoekers, los van elkaar, moeten de effecten hebben aangetoond",
     "De interventie mag niet in een handleiding beschreven zijn zodat therapeuten vrij kunnen werken",
     "Er moet minstens één casestudy met positieve uitkomst beschikbaar zijn"
    ],
@@ -713,7 +714,7 @@ window.BES_VAK = {
     "Specifiek werkzame ingrediënten dragen bij ongeacht de behandeling, algemene factoren enkel bij een bepaald protocol"
    ],
    "a": 1,
-   "u": "Algemeen (non-specifiek) werkzame factoren dragen bij aan het resultaat ongeacht de soort behandeling en doelgroep. Specifiek werkzame ingrediënten gelden alleen voor bepaalde typen interventies, in de context van bepaalde doelen en voor bepaalde doelgroepen."
+   "u": "Wat algemeen (non-specifiek) werkt, helpt het resultaat vooruit bij elke behandeling en elke doelgroep. Specifiek werkzame ingrediënten werken daarentegen enkel bij bepaalde soorten interventies, voor bepaalde doelgroepen en binnen bepaalde doelen."
   },
   {
    "h": "h6",
@@ -953,7 +954,7 @@ window.BES_VAK = {
     "De ORS meet de therapeutische relatie, terwijl de SRS de distress van de cliënt meet"
    ],
    "a": 0,
-   "u": "De ORS is een schaal die de door de cliënt waargenomen distress meet en feedback geeft over het therapieresultaat, terwijl de SRS een engagementschaal is die bedoeld is om feedback te ontlokken en zo de alliance oftewel therapeutische relatie te verbeteren."
+   "u": "Met de ORS meet men de distress zoals de cliënt die ervaart en krijgt men feedback over het resultaat van de therapie. De SRS daarentegen is een engagementschaal, gemaakt om feedback uit te lokken en op die manier de therapeutische relatie (alliance) te versterken."
   },
   {
    "h": "h8",

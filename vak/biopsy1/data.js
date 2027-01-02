@@ -1772,7 +1772,7 @@ window.BES_VAK = {
     "Tentorium cerebelli"
    ],
    "a": 1,
-   "u": "Het corpus callosum (hersenbalk) is de grote witte boog over de thalamus heen die de linker- en rechterhemisfeer verbindt en het 'dak' van de laterale ventrikels vormt. De fornix is de C-vormige vezelbundel daaronder, die over de thalamus loopt en de hippocampus met de corpora mammillaria verbindt; hij verbindt de hemisferen niet."
+   "u": "De grote witte boog die boven de thalamus ligt, het corpus callosum of de hersenbalk, verbindt de linkerhemisfeer met de rechter en is het 'dak' van de laterale ventrikels. Daaronder ligt de fornix, een C-vormige vezelbundel die over de thalamus verloopt en een verbinding legt tussen hippocampus en corpora mammillaria; de twee hemisferen verbindt hij niet."
   },
   {
    "h": "h2",

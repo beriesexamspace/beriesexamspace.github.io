@@ -659,7 +659,7 @@ window.BES_VAK = {
     "Het aantal jaren dat iemand doorbrengt zonder enige aandoening of lichamelijke beperking",
     "De hoeveelheid gezondheidsbudget die een patiënt gebruikt",
     "De objectieve meting van lichamelijke gezondheid via medische tests",
-    "De subjectieve ervaring van het functioneren op fysiek, psychisch en sociaal gebied"
+    "Hoe iemand het eigen fysieke, psychische en sociale functioneren subjectief beleeft"
    ],
    "a": 3,
    "u": "Kwaliteit van leven is volgens de les de subjectieve beleving van het functioneren op fysiek, psychisch en sociaal vlak, niet een louter objectieve maat."
@@ -1119,7 +1119,7 @@ window.BES_VAK = {
    "h": "h6",
    "kop": "Kernpunten",
    "items": [
-    "Kwaliteit van leven (QoL): de subjectieve ervaring van het functioneren op fysiek, psychisch en sociaal gebied.",
+    "Kwaliteit van leven (QoL): de manier waarop iemand zelf het functioneren op lichamelijk, psychisch en sociaal vlak ervaart.",
     "WHO-definitie van QoL: de perceptie van iemand over zijn positie in het leven binnen de eigen culturele context, waarden, doelen en verwachtingen.",
     "Bepalende factoren van QoL: demografische factoren, de aandoening, de behandeling en psychosociale factoren.",
     "Cumulatieve problemen: opeenstapeling van moeilijkheden, bijvoorbeeld bij kinderen die gepest of afgewezen worden.",

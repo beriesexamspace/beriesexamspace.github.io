@@ -396,7 +396,7 @@ window.BES_VAK = {
     "Omdat verlegenheid enkel via zelfrapportage bestaat en nooit fysiologisch"
    ],
    "a": 1,
-   "u": "De verhoogde hartslag is een fysieke indicator van de angstrespons die situatie en persoonlijkheid samen uitlokken. Het is niet omdat je een verhoogde hartslag hebt dat je een verlegen persoon bent, dus er is geen causale conclusie."
+   "u": "Situatie en persoonlijkheid roepen samen een angstrespons op, en de versnelde hartslag is daar een lichamelijk teken van. Een snellere hartslag maakt niet dat je verlegen bent, zodat je hieruit geen oorzakelijk besluit kunt trekken."
   },
   {
    "h": "h4",
@@ -1009,7 +1009,7 @@ window.BES_VAK = {
     "Een stereotype overtuiging over hoe mannen en vrouwen zich zouden gedragen"
    ],
    "a": 2,
-   "u": "Een geslachtsverschil wordt gedefinieerd als het gemiddelde verschil tussen mannen en vrouwen op het vlak van een bepaald kenmerk, bijvoorbeeld dat mannen gemiddeld een bal verder gooien."
+   "u": "Met een geslachtsverschil bedoelt men het verschil tussen het gemiddelde van mannen en dat van vrouwen voor een bepaalde eigenschap; zo gooien mannen een bal gemiddeld verder."
   },
   {
    "h": "h9",
@@ -1081,7 +1081,7 @@ window.BES_VAK = {
     "Op alle persoonlijkheidsdomeinen in gelijke mate, omdat elke persoonlijkheidstrek volgens Buss een evolutionaire adaptatie is"
    ],
    "a": 0,
-   "u": "Volgens Buss worden geslachtsverschillen enkel verwacht op die domeinen waar mannen en vrouwen andere adaptieve problemen en uitdagingen tegenkomen. Onderzoek vindt hiervoor evidentie op vlakken zoals seksualiteit, partnerselectie en agressie."
+   "u": "Buss verwacht geslachtsverschillen alleen daar waar beide geslachten voor verschillende adaptieve uitdagingen en problemen staan. Voor onder meer agressie, partnerkeuze en seksualiteit levert onderzoek daar evidentie voor."
   },
   {
    "h": "h9",
@@ -1367,7 +1367,7 @@ window.BES_VAK = {
    "items": [
     "Natuurlijke selectie: eigenschappen met overlevingswaarde krijgen een grotere kans om overgeërfd te worden.",
     "Seksuele selectie: eigenschappen met voortplantingswaarde krijgen een grotere kans om overgeërfd te worden, ook als ze de overleving niet dienen.",
-    "Adaptatie: een betrouwbaar ontwikkelende, overgeërfde structuur die een oplossing vormt voor een adaptief probleem door interactie met de terugkerende structuur van de wereld.",
+    "Adaptatie: een overgeërfde structuur die zich betrouwbaar ontwikkelt en, via wisselwerking met de steeds terugkerende structuur van de wereld, een adaptief probleem oplost.",
     "Adaptief probleem: alles wat overleving of reproductie belemmert, zoals natuurgeweld, rivalen, voedseltekort en ziekten.",
     "Intraseksuele competitie: leden van hetzelfde geslacht wedijveren onderling om seksuele toegang tot het andere geslacht.",
     "Interseksuele competitie: leden van een sekse kiezen hun partner op basis van diens eigenschappen, zoals gezondheid of status.",
@@ -1446,7 +1446,7 @@ window.BES_VAK = {
    "kop": "Kernpunten",
    "items": [
     "Geslachtsverschil: het gemiddelde verschil tussen mannen en vrouwen op een bepaald kenmerk.",
-    "Gender: een sociale interpretatie van wat het betekent om man of vrouw te zijn.",
+    "Gender: de sociale invulling die men geeft aan wat man zijn of vrouw zijn betekent.",
     "Cohen's d: maat voor effectgrootte die het verschil tussen groepen uitdrukt in standaarddeviaties, los van de steekproefgrootte (.20 klein, .50 medium, .80 groot).",
     "Minimalisten versus maximalisten: minimalisten benadrukken de overlap en kleine gevolgen, maximalisten stellen dat zelfs kleine effecten belangrijke gevolgen kunnen hebben.",
     "Socialisatietheorie: jongens en meisjes verschillen omdat ze anders opgevoed en bekrachtigd worden, mede via observatie van seksegenoten (sociale leertheorie van Bandura).",

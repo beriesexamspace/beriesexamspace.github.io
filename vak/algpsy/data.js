@@ -2438,7 +2438,7 @@ window.BES_VAK = {
    "h": "h9",
    "kop": "Kernpunten",
    "items": [
-    "Analytische intelligentie: het geheel van verstandelijke vermogens om abstract, logisch en consistent te redeneren, belangrijk voor schoolse en professionele prestaties.",
+    "Analytische intelligentie: alle verstandelijke capaciteiten samen die nodig zijn om op een abstracte, logische en consistente manier te redeneren; ze doen ertoe voor prestaties op school en in het beroep.",
     "Mentale leeftijd: het prestatieniveau van een kind uitgedrukt in de leeftijd waarop dat niveau gemiddeld hoort, zoals bij de test van Binet en Simon.",
     "Intelligentiequotiënt (Stern): een score berekend als mentale leeftijd gedeeld door chronologische leeftijd maal 100, die goed werkt bij kinderen maar niet bij volwassenen.",
     "Verbale versus performale subtests (Wechsler): verbaal meet klassieke schoolse intelligentie, performaal meet niet-taalgebonden, praktische en motorische vaardigheden.",

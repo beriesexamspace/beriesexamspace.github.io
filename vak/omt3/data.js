@@ -54,7 +54,7 @@ window.BES_VAK = {
     "Kwalitatief onderzoek is gebaseerd op statistiek, terwijl kwantitatief onderzoek subjectieve ervaringen bestudeert.",
     "Kwalitatief onderzoek is objectief omdat de onderzoeker enkel noteert wat hij hoort, terwijl kwantitatief onderzoek subjectief is omdat de onderzoeker zelf de vragenlijst en de schalen kiest.",
     "Kwalitatief onderzoek is natuurwetenschappelijk, terwijl kwantitatief onderzoek sociologisch is.",
-    "Kwalitatief onderzoek richt zich op het begrijpen van complexe fenomenen en individuele perspectieven, terwijl kwantitatief onderzoek harde cijfers en generalisaties verzamelt."
+    "Bij kwalitatief onderzoek wil men ingewikkelde fenomenen en de kijk van individuen begrijpen; kwantitatief onderzoek daarentegen verzamelt harde cijfers en doet veralgemeningen."
    ],
    "a": 3,
    "u": "Kwalitatief onderzoek wil complexe fenomenen en individuele perspectieven begrijpen, terwijl kwantitatief onderzoek harde cijfers verzamelt om te generaliseren."

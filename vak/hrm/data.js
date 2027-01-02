@@ -392,7 +392,7 @@ window.BES_VAK = {
     "Werknemers uitsluitend beoordelen op harde output en metrics"
    ],
    "a": 1,
-   "u": "Sustainable HRM heeft twee delen: de menselijke kant, waar je mensen ziet als personen met emoties en noden, en de human resource als bron die belangrijk is voor de strategie. Er is meer aandacht voor welzijn, autonomie en positieve psychologie."
+   "u": "Duurzame HRM kent een dubbele kijk: mensen als personen met noden en emoties (de menselijke kant) en mensen als human resource, een bron die ertoe doet voor de strategie. Welzijn, positieve psychologie en autonomie krijgen meer aandacht."
   },
   {
    "h": "h4",
@@ -472,7 +472,7 @@ window.BES_VAK = {
    "sleutel": "fcd22fa1",
    "o": [
     "Gedrag hangt uitsluitend af van compensatie",
-    "Context is voor een groot deel verantwoordelijk voor hoe een persoon zich gedraagt",
+    "Hoe iemand zich gedraagt, komt in grote mate voort uit de context",
     "Context speelt enkel een rol bij nieuwe werknemers en verdwijnt zodra iemand is ingewerkt",
     "Alleen persoonlijkheid bepaalt gedrag volledig"
    ],
@@ -517,7 +517,7 @@ window.BES_VAK = {
   },
   {
    "h": "h4",
-   "q": "Welke generieke strategie van Porter probeert voordeel te behalen door iets aan te bieden dat niemand anders biedt, zodat een premium prijs gevraagd kan worden (bijvoorbeeld Apple, Tesla)?",
+   "q": "Porter onderscheidt generieke strategieën. Bij welke zoekt een bedrijf voordeel door iets te bieden dat geen ander heeft, waardoor het een premium prijs kan vragen (denk aan Tesla of Apple)?",
    "o": [
     "Differentiatie",
     "Kostenleiderschap",
@@ -525,7 +525,8 @@ window.BES_VAK = {
     "Klant-/marktstructuur"
    ],
    "a": 0,
-   "u": "Differentiatie draait niet zozeer om prijs maar om het product: je biedt iets uniek aan (extra functies, kwaliteit, imago) waardoor je een premium prijs kunt vragen. Voorbeelden zijn Apple en Tesla."
+   "u": "Differentiatie draait niet zozeer om prijs maar om het product: je biedt iets uniek aan (extra functies, kwaliteit, imago) waardoor je een premium prijs kunt vragen. Voorbeelden zijn Apple en Tesla.",
+   "sleutel": "22a60f78"
   },
   {
    "h": "h4",
@@ -701,7 +702,7 @@ window.BES_VAK = {
    "o": [
     "Externe kandidaten zijn altijd beter gekwalificeerd dan interne",
     "Werknemers verlaten de organisatie zodra ze gepromoveerd zijn, omdat een hogere functie hen op de externe arbeidsmarkt aantrekkelijker maakt",
-    "Mensen worden gepromoveerd tot ze niet meer effectief zijn, bijvoorbeeld een goede ingenieur wordt geen goede manager",
+    "Men blijft iemand promoveren tot die persoon niet langer goed functioneert: wie uitblinkt als ingenieur, is daarom nog geen goede manager",
     "Interne recruitment kost meer dan een extern bedrijf inhuren"
    ],
    "a": 2,

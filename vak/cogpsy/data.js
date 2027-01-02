@@ -371,7 +371,7 @@ window.BES_VAK = {
     "Het automatisch verwerken van prikkels zonder dat er ooit een keuze wordt gemaakt"
    ],
    "a": 0,
-   "u": "Selectieve aandacht is de capaciteit om aandacht te richten op bepaalde stimuli ten koste van andere, oftewel de onkunde om alles tegelijk te verwerken."
+   "u": "Omdat we niet alles tegelijk kunnen verwerken, richten we onze aandacht op sommige stimuli en gaat dat ten koste van andere: dat vermogen heet selectieve aandacht."
   },
   {
    "h": "h4",
@@ -810,7 +810,7 @@ window.BES_VAK = {
     "Self-serving bias"
    ],
    "a": 2,
-   "u": "Belief bias houdt in dat de gedegenheid van een redenering wordt afgeleid uit de mate waarin men de conclusie gelooft, in plaats van uit de logische geldigheid."
+   "u": "Men spreekt van belief bias wanneer iemand de sterkte van een redenering beoordeelt op basis van hoe geloofwaardig de conclusie lijkt, en niet op basis van de logische geldigheid."
   },
   {
    "h": "h7",
@@ -1032,7 +1032,7 @@ window.BES_VAK = {
   },
   {
    "h": "h9",
-   "q": "Je leest 'Because he always jogs a mile seems like a short distance to him' en moet even terug omdat je 'seems' eerst aan 'a mile' koppelde. Welk parseerprincipe verklaart dit?",
+   "q": "Een Engelse zin begint met 'Because he always jogs a mile' en loopt zonder komma door met 'seems like a short distance to him'. Daarin koppelde je 'seems' eerst aan 'a mile', waardoor je terug moest lezen. Welk principe van parseren verklaart dat?",
    "o": [
     "Late sluiting",
     "Minimale hechting",
@@ -1040,7 +1040,8 @@ window.BES_VAK = {
     "Coarticulatie"
    ],
    "a": 0,
-   "u": "Late sluiting houdt in dat een nieuw element gehecht wordt aan het meest recent verwerkte zinsdeel. Daardoor koppel je 'seems' aan 'a mile', terwijl daar eigenlijk een komma hoort."
+   "u": "Late sluiting houdt in dat een nieuw element gehecht wordt aan het meest recent verwerkte zinsdeel. Daardoor koppel je 'seems' aan 'a mile', terwijl daar eigenlijk een komma hoort.",
+   "sleutel": "3b3d9241"
   },
   {
    "h": "h9",

@@ -1054,7 +1054,7 @@ window.BES_VAK = {
     "Een kortdurende volledige verlamming bij het inslapen of ontwaken, waarbij de persoon niet kan bewegen of spreken"
    ],
    "a": 1,
-   "u": "Kataplexie zijn korte episodes van plotseling bilateraal tonusverlies van de spieren, meestal gepaard aan intense emotie. Het is een kernkenmerk van narcolepsie."
+   "u": "Narcolepsie heeft als kernkenmerk kataplexie: de spieren verliezen kort en onverwacht aan beide kanten van het lichaam hun spanning, doorgaans samen met een hevige emotie."
   },
   {
    "h": "h8",
@@ -1194,7 +1194,7 @@ window.BES_VAK = {
     "Ze blijven volstrekt onveranderlijk gedurende het hele volwassen leven"
    ],
    "a": 1,
-   "u": "Bij het ouder worden verliezen pathologische persoonlijkheidstrekken over het algemeen aan scherpte, onder andere door neurobiologische veranderingen en toegenomen maturiteit van de persoonlijkheid, al verschilt het natuurlijk beloop per stoornis."
+   "u": "Pathologische trekken van de persoonlijkheid worden met de leeftijd meestal minder scherp, mede doordat de persoonlijkheid matuurder wordt en er neurobiologisch een en ander verandert, al loopt dat niet bij elke stoornis hetzelfde."
   },
   {
    "h": "h1",
