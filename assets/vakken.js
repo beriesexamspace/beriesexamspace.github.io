@@ -34,7 +34,7 @@
     { id: 'cross', jaar: '2ba', naam: 'Cross-cultural psychology', tekst: '50 oefenvragen over 5 hoofdstukken, met uitleg.', v2: true },
     { id: 'stat3', jaar: '2ba', naam: 'Statistiek III: univariate data-analyse', tekst: '152 oefenvragen over 7 hoofdstukken, met uitleg.', v2: true },
     { id: 'ao', jaar: '2ba', naam: 'Arbeids- en organisatiepsychologie', tekst: '100 oefenvragen over 4 hoofdstukken, met uitleg.', v2: true },
-    { id: 'ortho', jaar: '2ba', naam: 'Inleiding tot de orthopedagogiek', tekst: '118 examenvragen, met antwoorden.', v2: true },
+    { id: 'ortho', jaar: '2ba', naam: 'Inleiding tot de orthopedagogiek', tekst: '118 oefenvragen, met uitleg.', v2: true },
     { id: 'biologische2', jaar: '2ba', naam: 'Biologische psychologie II: functies', tekst: '102 oefenvragen over 6 hoofdstukken, met uitleg.', v2: true },
     { id: 'cogpsy', jaar: '2ba', naam: 'Cognitieve psychologie', tekst: '115 oefenvragen over 9 hoofdstukken, met uitleg.', v2: true },
     { id: 'kpsy', jaar: '2ba', naam: 'Klinische psychiatrie', tekst: '117 oefenvragen over 10 hoofdstukken, met uitleg.', v2: true },

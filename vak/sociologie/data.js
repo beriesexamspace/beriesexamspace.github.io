@@ -69,7 +69,7 @@ window.BES_VAK = {
     },
     {
       "id": "h18",
-      "naam": "Oude examenvragen"
+      "naam": "Extra oefenvragen"
     },
     {
       "id": "h19",
