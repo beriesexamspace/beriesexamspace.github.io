@@ -98,7 +98,7 @@
     bezoek: { naam: 'Vandaag op de site', uitleg: 'Hoeveel studenten er vandaag langs kwamen.', bouw: kaart => liveKaart(kaart, 'vandaag', 'studenten', 'Ook wie al ingelogd was.') },
     accounts: {
       naam: 'Accounts', uitleg: 'Hoeveel accounts er zijn en hoeveel erbij kwamen.',
-      bouw(kaart, c) { groot(kaart, c.o.accounts.totaal, 'accounts', `${c.o.accounts.vandaag} nieuw vandaag, ${c.o.accounts.week} deze week.`); hulp.voet(kaart, 'Alle accounts', 'beheer.html#nieuwste-kop'); }
+      bouw(kaart, c) { groot(kaart, c.o.accounts.totaal, 'accounts', `${c.o.accounts.vandaag} nieuw vandaag, ${c.o.accounts.week} deze week.`); hulp.voet(kaart, 'Alle accounts', '#accounts'); }
     },
     ingelogd: {
       naam: 'Vandaag ingelogd', uitleg: 'Hoeveel studenten vandaag opnieuw inlogden.',
@@ -146,14 +146,14 @@
     },
     insturen: {
       naam: 'Ingestuurd', uitleg: 'Materiaal van studenten dat nog op jou wacht.',
-      bouw(kaart, c) { groot(kaart, c.insturen ?? '–', 'wachten op jou', c.insturen === 0 ? 'Je bent helemaal bij.' : ''); hulp.voet(kaart, 'Bekijken', 'beheer.html#inst-kop'); }
+      bouw(kaart, c) { groot(kaart, c.insturen ?? '–', 'wachten op jou', c.insturen === 0 ? 'Je bent helemaal bij.' : ''); hulp.voet(kaart, 'Bekijken', '#ingestuurd'); }
     },
     feedback: {
       naam: 'Feedback', uitleg: 'Meldingen die je nog niet hebt weggezet.',
       bouw(kaart, c) {
         const open = (c.feedback || []).filter(f => !f.afgehandeld_op);
         groot(kaart, open.length, open.length === 1 ? 'open melding' : 'open meldingen', open[0] ? 'Laatste: ' + String(open[0].tekst).slice(0, 70) + (String(open[0].tekst).length > 70 ? '…' : '') : 'Je bent helemaal bij.');
-        hulp.voet(kaart, 'Lezen', 'beheer.html#feedback-kop');
+        hulp.voet(kaart, 'Lezen', '#feedback');
       }
     },
     handtekeningen: {
@@ -170,7 +170,7 @@
     },
     boeken: {
       naam: 'Boeken', uitleg: 'Hoeveel boeken te koop staan en verkocht zijn.',
-      bouw(kaart, c) { const m = (c.o.boeken.meldingen || []).length; groot(kaart, c.o.boeken.te_koop, 'te koop', `${c.o.boeken.verkocht} verkocht. ${m === 1 ? '1 melding' : m + ' meldingen'}.`); hulp.voet(kaart, 'Bekijken', 'beheer.html#boeken-kop'); }
+      bouw(kaart, c) { const m = (c.o.boeken.meldingen || []).length; groot(kaart, c.o.boeken.te_koop, 'te koop', `${c.o.boeken.verkocht} verkocht. ${m === 1 ? '1 melding' : m + ' meldingen'}.`); hulp.voet(kaart, 'Bekijken', '#boeken'); }
     }
   };
 
@@ -191,6 +191,12 @@
         comit: { vandaag: 18, week: 96, mensen_week: 23 }, boeken: { te_koop: 12, verkocht: 5, meldingen: [] }
       }
     };
+  };
+
+  const openTabs = c => {
+    bes.adminTabs.tel('ingestuurd', c.insturen);
+    bes.adminTabs.tel('feedback', c.feedback.filter(f => !f.afgehandeld_op).length);
+    bes.adminTabs.open();
   };
 
   const haalLive = async (client, eerste = false) => {
@@ -223,7 +229,7 @@
       const inhoud = document.getElementById('admin-inhoud');
       if (!user && lokaal) {
         const c = voorbeeld();
-        meld(''); inhoud.hidden = false;
+        meld(''); inhoud.hidden = false; openTabs(c);
         // Een klein beetje leven in het voorbeeld, zodat je de teller ziet lopen.
         window.setInterval(() => { live.online = Math.max(3, Math.min(14, live.online + (Math.random() < .5 ? -1 : 1))); live.leren = Math.min(live.online, Math.max(1, live.leren + (Math.random() < .5 ? -1 : 1))); toonLive(); }, 4000);
         return c;
@@ -246,7 +252,9 @@
         window.setInterval(() => haalLive(client), 15000);
         document.addEventListener('visibilitychange', () => haalLive(client));
       }
-      return { wie: user.id, nu: Date.now(), o: o.data, accounts: o.data.accounts.nieuwste || [], dagen: dagen.error ? null : dagen.data || [], richtingen: richtingen.data || [], feedback: Array.isArray(feedback.data) ? feedback.data : o.data.feedback.nieuwste || [], insturen: insturen.error ? null : insturen.count, handtekeningen: Array.isArray(handtekeningen.data) ? handtekeningen.data : null };
+      const c = { wie: user.id, nu: Date.now(), o: o.data, accounts: o.data.accounts.nieuwste || [], dagen: dagen.error ? null : dagen.data || [], richtingen: richtingen.data || [], feedback: Array.isArray(feedback.data) ? feedback.data : o.data.feedback.nieuwste || [], insturen: insturen.error ? null : insturen.count, handtekeningen: Array.isArray(handtekeningen.data) ? handtekeningen.data : null };
+      openTabs(c);
+      return c;
     }
   };
 })();
