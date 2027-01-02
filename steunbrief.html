@@ -7,8 +7,8 @@
   <link rel="manifest" href="/manifest.webmanifest">
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="Berie's Exam Space">
-  <meta property="og:title" content="Een vraag aan je opleiding | Berie's Exam Space">
-  <meta property="og:description" content="Studenten vragen hun opleiding om hulp, zodat ze de juiste leerstof oefenen.">
+  <meta property="og:title" content="Een vraag aan de VUB | Berie's Exam Space">
+  <meta property="og:description" content="Studenten vragen de VUB om hulp, zodat ze voor elk vak de juiste leerstof kunnen oefenen.">
   <meta property="og:image" content="https://beriesexamspace.com/assets/deel.png">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
@@ -25,7 +25,7 @@
     })();
   </script>
   <meta name="robots" content="noindex">
-  <title>Een vraag aan je opleiding | Berie's Exam Space</title>
+  <title>Een vraag aan de VUB | Berie's Exam Space</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
@@ -37,6 +37,8 @@
   <script src="assets/plan.js?v=90" defer></script>
   <script src="assets/activiteit.js?v=90" defer></script>
   <script src="assets/handtekening.js?v=1" defer></script>
+  <script src="assets/catalogus.js?v=93" defer></script>
+  <script src="assets/keuzelijst.js?v=1" defer></script>
   <style>
     .sb-wrap { max-width: 880px; }
     .sb-wrap > .terug { margin-bottom: 12px; }
@@ -91,6 +93,27 @@
     :where(html.has-hover) .sb-vink:not([aria-checked="true"]):hover { background: var(--surface); }
     .sb-vink:active { transform: scale(.985); }
     .sb-vink:focus-visible, .sb-keuze:focus-visible, .sb-wis:focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; }
+
+    /* Eigen keuzelijst (keuzelijst.js), zelfde regels als in boeken.css. */
+    .keuze { position: relative; }
+    .keuze-echt { position: absolute; left: 0; bottom: 0; width: 100%; height: 1px; opacity: 0; pointer-events: none; }
+    .keuze-knop { display: flex; align-items: center; justify-content: space-between; gap: 12px; text-align: left; cursor: pointer; transition: border-color .2s ease, transform .15s ease; }
+    .keuze-knop:hover { border-color: var(--accent); }
+    .keuze-knop:active { transform: scale(.995); }
+    .keuze-knop.is-leeg .keuze-tekst { color: var(--muted); }
+    .keuze-knop.is-fout { border-color: var(--fout); }
+    .keuze-knop:disabled { cursor: default; opacity: .6; }
+    .keuze-tekst { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+    .keuze-pijl { flex: 0 0 18px; width: 18px; height: 18px; fill: none; stroke: currentColor; stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; color: var(--muted); transition: transform .2s ease; }
+    .keuze.is-open .keuze-pijl { transform: rotate(180deg); }
+    .keuze-lijst { position: absolute; z-index: 30; top: calc(100% + 8px); left: 0; right: 0; max-height: min(320px, 50vh); margin: 0; padding: 6px; overflow-y: auto; list-style: none; border: 1px solid var(--line); border-radius: 16px; background: var(--card); box-shadow: 0 18px 44px rgba(0,0,0,.22); overscroll-behavior: contain; }
+    .keuze-lijst[hidden] { display: none; }
+    .keuze-groep { padding: 12px 12px 6px; color: var(--muted); font-size: .75rem; font-weight: 600; letter-spacing: .02em; }
+    .keuze-optie { position: relative; padding: 10px 36px 10px 12px; border-radius: 10px; color: var(--ink); font-size: .9375rem; line-height: 1.35; cursor: pointer; transition: background-color .12s ease; }
+    .keuze-optie.is-actief { background: var(--surface); }
+    .keuze-optie[aria-selected="true"] { color: var(--accent); font-weight: 600; }
+    .keuze-optie[aria-selected="true"]::after { content: ""; position: absolute; right: 14px; top: 50%; width: 6px; height: 11px; margin-top: -7px; border: solid var(--accent); border-width: 0 2px 2px 0; transform: rotate(45deg); }
+    .keuze-knop:focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; }
 
     .sb-keuzes { display: flex; flex-wrap: wrap; gap: 10px; }
     .sb-keuze { display: inline-flex; align-items: center; min-height: 44px; padding: 0 20px; border: 1px solid var(--line); border-radius: var(--radius-pill); background: var(--card); color: var(--ink); font: inherit; font-size: .9375rem; font-weight: 500; cursor: pointer; transition: background-color 150ms var(--ease), border-color 150ms var(--ease), color 150ms var(--ease), transform 150ms var(--ease); }
@@ -174,8 +197,8 @@
       <section aria-labelledby="sb-titel">
         <p class="sb-proef" id="sb-proef" hidden>Voorbeeld op je eigen computer. Er wordt niets bewaard.</p>
         <header class="pagina-kop">
-          <h1 id="sb-titel">Een vraag aan je opleiding</h1>
-          <p>We vragen je opleiding of onze hoofdstukken nog kloppen, en of we met hun leerstof oefenvragen mogen maken. Lees de brief en zet je naam eronder als je het ermee eens bent. Dat duurt een halve minuut.</p>
+          <h1 id="sb-titel">Een vraag aan de VUB</h1>
+          <p>We willen dat elk vak van de VUB op de site komt. Daarvoor hebben we de leerstof van de docenten nodig. Lees de brief en zet je naam eronder als je het ermee eens bent. Dat duurt een halve minuut.</p>
         </header>
         <dl class="sb-cijfers" aria-label="De site in cijfers">
           <div class="kaart sb-cijfer"><dt>studenten met een account</dt><dd data-tel="300" data-na="+">300+</dd></div>
@@ -188,16 +211,15 @@
       <section class="sectie" aria-labelledby="sb-brief-titel">
         <h2 class="sectie-kop" id="sb-brief-titel">De brief</h2>
         <article class="kaart sb-brief">
-          <p class="sb-brief-aan">Aan de opleiding Psychologie van de VUB</p>
+          <p class="sb-brief-aan">Aan de opleidingen van de VUB</p>
           <h3>Helpt u ons om de juiste leerstof te oefenen?</h3>
-          <p>Beste opleiding,</p>
-          <p>Wij zijn studenten Psychologie. Naast de lessen en de cursus oefenen we met Berie's Exam Space, een website met oefenvragen per hoofdstuk en uitleg bij elk antwoord. Zo testen we of we de stof echt begrijpen.</p>
-          <p>De leerstof verandert soms, en dat is op de site niet altijd meteen te zien. Dit jaar meldde een student dat een hoofdstuk van Algemene psychologie niet meer bij de leerstof hoorde. Het is weggehaald, maar zoiets weten we liever vóór we ermee oefenen.</p>
-          <p>Daarom hebben we twee vragen:</p>
-          <p class="sb-vraag">1. Wilt u één keer per jaar, per vak, kijken of onze lijst met hoofdstukken nog klopt?</p>
-          <p>Wij sturen de lijst. Een kort antwoord met wat eraf of erbij moet is genoeg.</p>
-          <p class="sb-vraag">2. Wilt u de leerstof van uw vak met ons delen, zoals slides of een samenvatting, en mogen we daar oefenvragen en uitleg van maken?</p>
-          <p>We zetten uw materiaal niet zelf online. We schrijven alles in eigen woorden, en u mag het eerst nakijken. Wilt u alleen de eerste vraag doen? Dan helpt u ons ook al.</p>
+          <p>Beste docenten en opleidingen,</p>
+          <p>Wij zijn studenten aan de VUB. Veel van ons oefenen naast de lessen met Berie's Exam Space, een website met oefenvragen per hoofdstuk en uitleg bij elk antwoord. Zo testen we of we de stof echt begrijpen.</p>
+          <p>Nu staan er vooral vakken van Psychologie en Criminologie op. We willen dat elke student van de VUB zo kan oefenen, voor elk vak. Daarom hebben we twee vragen:</p>
+          <p class="sb-vraag">1. Wilt u de leerstof van uw vak met ons delen, zoals slides of een samenvatting, en mogen we daar oefenvragen en uitleg van maken?</p>
+          <p>We zetten uw materiaal niet zelf online. We schrijven alles in eigen woorden, en u mag het eerst nakijken.</p>
+          <p class="sb-vraag">2. Wilt u één keer per jaar kijken of de lijst met hoofdstukken van uw vak nog klopt?</p>
+          <p>De leerstof verandert soms, en dat is op de site niet altijd meteen te zien. Wij sturen de lijst, en een kort antwoord met wat eraf of erbij moet is genoeg. Wilt u maar één van de twee doen? Dan helpt u ons ook al.</p>
           <p>Nog iets wat u moet weten: Berie, de maker van de site, is geen student aan de VUB en heeft er geen band mee. Uw antwoord is dus geen goedkeuring van de site. Studeren blijft altijd open. Later komen er misschien betaalde extra's bij, maar die zijn nooit nodig om te oefenen.</p>
           <p>Alvast bedankt voor uw tijd.</p>
           <p class="sb-groet">Met vriendelijke groet,</p>
@@ -226,7 +248,7 @@
             <div class="sb-veld">
               <span class="sb-label" id="sb-vinken-label">Klopt dit voor jou?</span>
               <div class="sb-vinken" role="group" aria-labelledby="sb-vinken-label">
-                <button class="sb-vink" type="button" role="checkbox" aria-checked="false" data-vink="akkoord"><span class="sb-vink-vak" aria-hidden="true"><svg viewBox="0 0 16 16"><path pathLength="1" d="m3 8.5 3.2 3.2L13 4.8"/></svg></span><span>Ik studeer Psychologie aan de VUB en sta achter deze brief</span></button>
+                <button class="sb-vink" type="button" role="checkbox" aria-checked="false" data-vink="akkoord"><span class="sb-vink-vak" aria-hidden="true"><svg viewBox="0 0 16 16"><path pathLength="1" d="m3 8.5 3.2 3.2L13 4.8"/></svg></span><span>Ik studeer aan de VUB en sta achter deze brief</span></button>
               </div>
             </div>
 
@@ -247,8 +269,13 @@
             </div>
 
             <div class="sb-veld">
+              <label for="sb-opleiding">Je opleiding</label>
+              <select class="auth-input" data-mooi id="sb-opleiding"><option value="">Kies je opleiding</option></select>
+            </div>
+
+            <div class="sb-veld">
               <label for="sb-waarom">Waarom teken je? <span class="sb-optie">(mag je overslaan)</span></label>
-              <textarea class="auth-input" id="sb-waarom" maxlength="400" placeholder="Bijvoorbeeld: ik oefen elke week, maar soms zit er stof tussen die we niet gezien hebben."></textarea>
+              <textarea class="auth-input" id="sb-waarom" maxlength="400" placeholder="Bijvoorbeeld: ik wil voor al mijn vakken kunnen oefenen met de juiste leerstof."></textarea>
               <p class="sb-teller" id="sb-teller">0 / 400</p>
             </div>
 
@@ -260,7 +287,7 @@
                 <p class="sb-pad-tip" aria-hidden="true">Teken hier met je vinger of je muis</p>
                 <button class="sb-wis" id="sb-wis" type="button">Opnieuw</button>
               </div>
-              <p class="sb-uitleg">Wat je hier invult gaat mee met de brief, dus je docenten kunnen het lezen. We gebruiken het nergens anders voor en wissen het uiterlijk op 1 juli 2027. Je kunt je naam hier altijd zelf weer weghalen.</p>
+              <p class="sb-uitleg">Wat je hier invult gaat mee met de brief, dus docenten van de VUB kunnen het lezen. We gebruiken het nergens anders voor en wissen het uiterlijk op 1 juli 2027. Je kunt je naam hier altijd zelf weer weghalen.</p>
             </div>
 
             <div class="sb-verstuur">
@@ -274,7 +301,7 @@
               <svg class="vinkje" width="32" height="32" viewBox="0 0 32 32" aria-hidden="true"><circle cx="16" cy="16" r="15"/><path d="m9.5 16.5 4.5 4.5 8.5-9"/></svg>
               <h3>Bedankt, je staat eronder</h3>
             </div>
-            <p>Je naam staat nu onder de brief. Ken je iemand uit je jaar die ook wil tekenen? Stuur de link gerust door.</p>
+            <p>Je naam staat nu onder de brief. Ken je iemand aan de VUB die ook wil tekenen? Stuur de link gerust door.</p>
             <div class="sb-bedankt-acties">
               <button class="knop" id="sb-deel" type="button">Kopieer de link →</button>
               <a class="knop-secundair" href="#sb-brief-titel" id="sb-naar-brief">Bekijk de brief</a>
@@ -343,6 +370,12 @@
           kiesJaar(volgende); volgende.focus();
         });
       });
+
+      // Opleiding kiezen: alle bachelors van de VUB uit catalogus.js.
+      const opleiding = byId('sb-opleiding');
+      const opleidingKnop = () => opleiding.parentNode.querySelector('.keuze-knop') || opleiding;
+      const kiesOpleiding = naam => { opleiding.value = naam; if (opleiding.value) opleiding.dispatchEvent(new Event('change')); };
+      opleiding.addEventListener('change', () => wisFout());
 
       // Teller onder de reden.
       const waarom = byId('sb-waarom');
@@ -425,7 +458,7 @@
         const blok = byId('sb-jouw');
         if (!mijn) { blok.classList.remove('is-zichtbaar'); blok.hidden = true; return; }
         byId('sb-jouw-svg').toggleAttribute('hidden', !window.BES.inkt.vul(byId('sb-jouw-svg'), mijn.inkt));
-        byId('sb-jouw-naam').textContent = mijn.naam + ', ' + mijn.jaar;
+        byId('sb-jouw-naam').textContent = mijn.naam + ', ' + mijn.opleiding + ', ' + mijn.jaar;
         blok.hidden = false;
         requestAnimationFrame(() => requestAnimationFrame(() => blok.classList.add('is-zichtbaar')));
       };
@@ -436,7 +469,7 @@
       let proef = false;
       let bezig = false;
       const vraag = async (functie, gegevens) => {
-        if (proef) return { aantal: functie === 'teken_brief' ? 1 : 0, mijn: functie === 'teken_brief' ? { naam: gegevens.p_naam, jaar: gegevens.p_jaar, inkt: gegevens.p_inkt } : null };
+        if (proef) return { aantal: functie === 'teken_brief' ? 1 : 0, mijn: functie === 'teken_brief' ? { naam: gegevens.p_naam, jaar: gegevens.p_jaar, opleiding: gegevens.p_opleiding, inkt: gegevens.p_inkt } : null };
         const { data, error } = await client.rpc(functie, gegevens);
         if (error || !data) throw error || new Error('leeg');
         return data;
@@ -456,13 +489,14 @@
         if (!vinken.some(knop => knop.getAttribute('aria-checked') === 'true')) { toonFout('Vink eerst aan dat je achter de brief staat.'); vinken[0].focus(); return; }
         if (naam.length < 2) { byId('sb-naam').setAttribute('aria-invalid', 'true'); toonFout('Vul je naam in.'); byId('sb-naam').focus(); return; }
         if (!jaar) { toonFout('Kies je jaar.'); jaren[0].focus(); return; }
+        if (!opleiding.value) { opleidingKnop().classList.add('is-fout'); toonFout('Kies je opleiding.'); opleidingKnop().focus(); return; }
         wisFout();
         const knop = byId('sb-knop');
         const { width, height } = canvas.getBoundingClientRect();
         bezig = true; knop.disabled = true;
         try {
           toonStand(await vraag('teken_brief', {
-            p_naam: naam, p_jaar: jaar.dataset.jaar, p_reden: waarom.value.trim() || null,
+            p_naam: naam, p_jaar: jaar.dataset.jaar, p_opleiding: opleiding.value, p_reden: waarom.value.trim() || null,
             p_inkt: genoegInkt() ? window.BES.inkt.inpakken(lijnen, width / height) : null
           }));
           wissel(form, bedankt);
@@ -492,6 +526,9 @@
       // Welke kaart je ziet: inloggen, tekenen of bedankt.
       document.addEventListener('DOMContentLoaded', async () => {
         const toon = blok => { [byId('sb-login'), form, bedankt].forEach(deel => { deel.hidden = deel !== blok; }); blok.classList.remove('is-weg'); };
+        const catalogus = window.BES_CATALOGUS;
+        const namen = (catalogus?.richtingenVan('vub') || []).map(r => r.naam).sort((a, b) => a.localeCompare(b, 'nl'));
+        [...namen, 'Andere opleiding'].forEach(naam => opleiding.append(new Option(naam, naam)));
         const auth = window.BES?.auth;
         const gebruiker = await auth?.gebruiker?.().catch(() => null);
         client = gebruiker ? auth.client : null;
@@ -503,8 +540,11 @@
         }
         const naam = auth.naamGegevens?.(gebruiker)?.volledig;
         if (naam && !byId('sb-naam').value) byId('sb-naam').value = naam;
-        const mijnJaar = { '1ba': 0, '2ba': 1, '3ba': 2 }[lees('bes_jaar')];
-        if (mijnJaar !== undefined) kiesJaar(jaren[mijnJaar]);
+        const mijnJaar = /^(crim)?([123])(ba)?$/.exec(lees('bes_jaar') || '');
+        if (mijnJaar) kiesJaar(jaren[mijnJaar[2] - 1]);
+        const mijnRichting = await auth.richting?.().catch(() => null);
+        const gekozen = mijnRichting ? catalogus?.richting(mijnRichting) : mijnJaar && { school: 'vub', naam: mijnJaar[1] ? 'Criminologische Wetenschappen' : 'Psychologie' };
+        if (gekozen?.school === 'vub') kiesOpleiding(gekozen.naam);
         try { const stand = await vraag('brief_stand'); toonStand(stand); toon(stand.mijn ? bedankt : form); }
         catch { toon(form); }
       });

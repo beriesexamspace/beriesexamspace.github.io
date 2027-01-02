@@ -1,4 +1,4 @@
-// De lijst met handtekeningen (handtekeningen.html), alleen voor de beheerder, en de brief als pdf voor de opleiding.
+// De lijst met handtekeningen (handtekeningen.html), alleen voor de beheerder, en de brief als pdf voor de VUB.
 (() => {
   'use strict';
   const MAP = new URL('pdf/', document.currentScript.src).href;
@@ -19,6 +19,11 @@
       blok.append(el('dt', '', woord), el('dd', '', n.toLocaleString('nl-BE')));
       return blok;
     }));
+    const per = {};
+    telt.forEach(h => { per[h.opleiding] = (per[h.opleiding] || 0) + 1; });
+    const rijen = Object.entries(per).sort((a, b) => b[1] - a[1] || a[0].localeCompare(b[0], 'nl'));
+    byId('h-opleidingen').hidden = !rijen.length;
+    byId('h-opleidingen-lijst').replaceChildren(...rijen.map(([naam, n]) => { const li = el('li'); li.append(el('span', '', naam), el('b', '', n.toLocaleString('nl-BE'))); return li; }));
     byId('h-pdf').hidden = false;
     byId('h-pdf').disabled = !telt.length;
     meld(lijst.length ? 'In de pdf staan de brief, alle namen met hun handtekening en de redenen. Een grapnaam laat je weg met de knop ernaast.' : 'Nog niemand heeft getekend. Wie tekent, komt hier vanzelf te staan.');
@@ -35,7 +40,7 @@
     knop.type = 'button';
     const toon = () => {
       li.classList.toggle('is-weg', h.weggelaten || h.test);
-      onder.textContent = `${h.jaar} · ${dag(h.gemaakt)}` + (h.test ? ' · jouw test, telt niet mee' : h.weggelaten ? ' · niet in de brief' : '');
+      onder.textContent = `${h.opleiding} · ${h.jaar} · ${dag(h.gemaakt)}` + (h.test ? ' · jouw test, telt niet mee' : h.weggelaten ? ' · niet in de brief' : '');
       knop.textContent = h.weggelaten ? 'Zet terug' : 'Laat weg';
       knop.setAttribute('aria-label', (h.weggelaten ? 'Zet terug: ' : 'Laat weg: ') + h.naam);
     };
@@ -80,7 +85,7 @@
     const pdf = new window.jspdf.jsPDF({ unit: 'mm', format: 'a4', compress: true });
     pdf.addFileToVFS('inter-400.ttf', gewoon); pdf.addFont('inter-400.ttf', 'Inter', 'normal');
     pdf.addFileToVFS('inter-600.ttf', vet); pdf.addFont('inter-600.ttf', 'Inter', 'bold');
-    pdf.setProperties({ title: 'Een vraag aan de opleiding Psychologie', creator: "Berie's Exam Space" });
+    pdf.setProperties({ title: 'Een vraag aan de opleidingen van de VUB', creator: "Berie's Exam Space" });
     const LINKS = 22, RECHTS = 188, BOVEN = 24, ONDER = 272, PT = .3528;
     let y = BOVEN;
     const nieuw = () => { pdf.addPage(); y = BOVEN; };
@@ -115,8 +120,9 @@
         y += hoogte + 4.5;
       } else schrijf(tekst);
     });
-    const namen = inBrief().slice().sort((a, b) => a.naam.localeCompare(b.naam, 'nl'));
-    schrijf(namen.length === 1 ? '1 student Psychologie' : `${namen.length.toLocaleString('nl-BE')} studenten Psychologie`, { dik: true, na: 0 });
+    const namen = inBrief().slice().sort((a, b) => a.opleiding.localeCompare(b.opleiding, 'nl') || a.naam.localeCompare(b.naam, 'nl'));
+    const soorten = new Set(namen.map(h => h.opleiding)).size;
+    schrijf((namen.length === 1 ? '1 student' : `${namen.length.toLocaleString('nl-BE')} studenten`) + ' van de VUB' + (soorten > 1 ? `, uit ${soorten} opleidingen` : ''), { dik: true, na: 0 });
     schrijf('De namen staan op de volgende bladzijde. Vragen over de site? berie007yldrm@gmail.com', { kleur: 105, grootte: 9.5 });
 
     // Daarna: alle namen, twee naast elkaar
@@ -144,7 +150,10 @@
       while (grootte > 6.5 && pdf.getTextWidth(naam) > KOLOM) letter(grootte -= .5, true);
       while (naam.length > 2 && pdf.getTextWidth(naam) > KOLOM) naam = naam.replace(/.…?$/u, '') + '…';
       pdf.text(naam, x, y + 21.3);
-      letter(8.5, false, 105); pdf.text(h.jaar, x, y + 25.3);
+      const onder = `${h.opleiding}, ${h.jaar}`;
+      letter(grootte = 8.5, false, 105);
+      while (grootte > 6 && pdf.getTextWidth(onder) > KOLOM) letter(grootte -= .5, false, 105);
+      pdf.text(onder, x, y + 25.3);
     });
     y += HOOG;
 
@@ -170,7 +179,7 @@
   byId('h-pdf').addEventListener('click', async () => {
     const knop = byId('h-pdf'), tekst = knop.textContent;
     knop.disabled = true; knop.textContent = 'Even maken';
-    try { (await maakPdf()).save('Brief aan de opleiding Psychologie.pdf'); knop.textContent = 'Gedownload'; }
+    try { (await maakPdf()).save('Brief aan de VUB.pdf'); knop.textContent = 'Gedownload'; }
     catch { knop.textContent = tekst; meld('De pdf maken is niet gelukt. Probeer het nog eens.'); }
     window.setTimeout(() => { knop.textContent = tekst; knop.disabled = !inBrief().length; }, 1600);
   });
@@ -179,8 +188,8 @@
   const voorbeeld = () => {
     const krul = (s, n) => ({ b: 3.4, l: [Array.from({ length: n }, (_, i) => [.08 + .8 * i / n, .5 + .3 * Math.sin(i * (.5 + s * .07)) * Math.cos(i * .11 + s)])] });
     return ['Yıldız Şahin', 'Łukasz Žižek', 'Renée van der Böhm', 'Çağla Öztürk', 'Student met een bijzonder lange achternaam van den Abeele', 'Student F', 'Student G'].map((naam, i) => ({
-      id: String(i), naam, jaar: JAREN[i % 4], gemaakt: new Date(Date.now() - i * 9e7).toISOString(), weggelaten: i === 5, test: i === 6,
-      inkt: i === 3 ? null : krul(i, 60), reden: i % 3 ? null : 'Ik oefen elke week, maar soms zit er stof tussen die we niet gezien hebben.'
+      id: String(i), naam, jaar: JAREN[i % 4], opleiding: ['Psychologie', 'Criminologische Wetenschappen', 'Industriële Wetenschappen (industrieel ingenieur)'][i % 3], gemaakt: new Date(Date.now() - i * 9e7).toISOString(), weggelaten: i === 5, test: i === 6,
+      inkt: i === 3 ? null : krul(i, 60), reden: i % 3 ? null : 'Ik wil voor al mijn vakken kunnen oefenen met de juiste leerstof.'
     }));
   };
 

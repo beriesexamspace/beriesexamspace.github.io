@@ -157,13 +157,13 @@
       }
     },
     handtekeningen: {
-      naam: 'Handtekeningen', uitleg: 'Wie de brief aan de opleiding tekende.', maat: 'b',
+      naam: 'Handtekeningen', uitleg: 'Wie de brief aan de VUB tekende.', maat: 'b',
       bouw(kaart, c) {
         const lijst = c.handtekeningen;
         if (!lijst) { hulp.leeg(kaart, 'De handtekeningen konden niet laden. Vernieuw de pagina.'); return; }
         const telt = lijst.filter(h => !h.test && !h.weggelaten);
         groot(kaart, telt.length, telt.length === 1 ? 'handtekening' : 'handtekeningen');
-        if (telt.length) regels(kaart, telt.slice(0, 3).map(h => [h.naam, h.jaar, geleden(Date.parse(h.gemaakt))]), '');
+        if (telt.length) regels(kaart, telt.slice(0, 3).map(h => [h.naam, h.opleiding, geleden(Date.parse(h.gemaakt))]), '');
         else kaart.append(hulp.el('p', 'w-tekst', 'Nog niemand heeft getekend.'));
         hulp.voet(kaart, 'Bekijk iedereen', 'handtekeningen.html');
       }
@@ -181,7 +181,7 @@
     Object.assign(live, { online: 7, leren: 4, vandaag: 31 });
     return {
       voorbeeld: true, wie: 'admin_voorbeeld', nu, richtingen: [{ richting: 'Psychologie', aantal: 118 }, { richting: 'Criminologie', aantal: 17 }, { richting: 'Rechten', aantal: 9 }], insturen: 2,
-      handtekeningen: [['Student A', '1ste bachelor', 12], ['Student B', '2de bachelor', 190], ['Student C', '1ste bachelor', 1600]].map(([naam, jaar, min]) => ({ naam, jaar, gemaakt: iso(nu - min * MINUUT) })),
+      handtekeningen: [['Student A', 'Psychologie', 12], ['Student B', 'Rechten', 190], ['Student C', 'Psychologie', 1600]].map(([naam, opleiding, min]) => ({ naam, opleiding, gemaakt: iso(nu - min * MINUUT) })),
       feedback: [{ tekst: 'Bij vraag 12 staat een typfout.' }, { tekst: 'Mooi vak.' }, { tekst: 'Oud', afgehandeld_op: iso(nu) }],
       dagen: rij.map((n, i) => ({ dag: dag(13 - i), oefenaars: n })),
       accounts: [3, 14, 38, 95, 260, 700, 1500, 1800, 2900, 4100, 5000, 7000].map((min, i) => ({ naam: 'Student ' + 'ABCDEFGHIJKL'[i], laatst_ingelogd: iso(nu - min * MINUUT), gemaakt: iso(nu - (min + 200 * i) * MINUUT), vragen: [320, 45, 0, 810, 120, 60, 15, 240, 0, 95, 500, 30][i], score: [78, 64, null, 85, 71, 55, 60, 80, null, 69, 74, 62][i], bevestigd: true })),

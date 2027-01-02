@@ -28,7 +28,7 @@
   <script src="assets/auth.js?v=104" defer></script>
   <script src="assets/plan.js?v=90" defer></script>
   <script src="assets/handtekening.js?v=1" defer></script>
-  <script src="assets/handtekeningen.js?v=1" defer></script>
+  <script src="assets/handtekeningen.js?v=2" defer></script>
   <style>
     .h-wrap { max-width: 880px; }
     .h-kop { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 16px; }
@@ -38,6 +38,13 @@
     .h-cijfers > div { display: flex; flex-direction: column; gap: 6px; padding: 20px; }
     .h-cijfers dt { order: 1; color: var(--ink-soft); font-size: .8125rem; line-height: 1.5; }
     .h-cijfers dd { margin: 0; font-size: 1.75rem; font-weight: 600; line-height: 1.2; font-variant-numeric: tabular-nums; }
+    .h-opleidingen { margin: 0 0 32px; padding: 20px; }
+    .h-opleidingen h2 { margin: 0 0 8px; font-size: 1rem; font-weight: 600; }
+    .h-opleidingen ul { margin: 0; padding: 0; list-style: none; }
+    .h-opleidingen li { display: flex; justify-content: space-between; gap: 16px; padding: 10px 0; border-top: 1px solid var(--line); font-size: .9375rem; line-height: 1.5; }
+    .h-opleidingen li:first-child { border-top: 0; }
+    .h-opleidingen li:last-child { padding-bottom: 0; }
+    .h-opleidingen b { font-weight: 600; font-variant-numeric: tabular-nums; }
     .h-lijst { display: grid; gap: 12px; margin: 0; padding: 0; list-style: none; }
     .h-rij { display: grid; grid-template-columns: 148px minmax(0, 1fr) auto; align-items: center; gap: 12px 24px; padding: 18px 20px; }
     .h-inkt { display: grid; place-items: center; height: 64px; color: var(--ink-soft); font-size: .8125rem; text-align: center; transition: opacity 200ms var(--ease); }
@@ -93,6 +100,10 @@
       <p class="h-status" id="h-status" role="status">Even laden.</p>
       <div id="h-inhoud" hidden>
         <dl class="h-cijfers" id="h-cijfers"></dl>
+        <section class="kaart h-opleidingen" id="h-opleidingen" aria-labelledby="h-opleidingen-kop" hidden>
+          <h2 id="h-opleidingen-kop">Per opleiding</h2>
+          <ul id="h-opleidingen-lijst"></ul>
+        </section>
         <ul class="h-lijst" id="h-lijst"></ul>
       </div>
     </div>
