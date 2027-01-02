@@ -38,7 +38,7 @@
   <script src="../assets/intro.js?v=95" defer></script>
   <script src="../assets/config.js?v=89" defer></script>
   <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.45.4/dist/umd/supabase.js" defer></script>
-  <script src="../assets/auth.js?v=102" defer></script>
+  <script src="../assets/auth.js?v=104" defer></script>
   <script src="../assets/plan.js?v=90" defer></script>
   <style>
     /* Insturen, pagina 1: wie we zijn en waarom we je hulp vragen. Het formulier staat op formulier.html.
@@ -77,7 +77,7 @@
     .ins-held-knoppen { display: flex; flex-wrap: wrap; justify-content: center; gap: 12px; width: 100%; margin-top: 8px; }
     .ins-held-knoppen :is(.knop, .knop-secundair) { flex: 1 1 100%; gap: 10px; width: auto; max-width: none; min-height: 56px; margin: 0; font-weight: 600; }
     .ins-held-knoppen .knop-secundair { border-color: var(--ins-lijn); }
-    :is(.ins-held-knoppen, .ins-slot, .ins-plak) :is(.knop, .knop-secundair) svg, .ins-meer svg {
+    :is(.ins-held-knoppen, .ins-slot, .ins-plak) :is(.knop, .knop-secundair) svg {
       width: 18px; height: 18px; flex: none; fill: none; stroke: currentColor; stroke-width: 2.2; stroke-linecap: round; stroke-linejoin: round;
     }
     /* Lees wie we zijn: het pijltje zakt een stukje naar beneden terwijl de pagina naar het verhaal schuift. */
@@ -123,11 +123,6 @@
     }
     .ins-fig-chips { display: flex; flex-wrap: wrap; justify-content: center; gap: 8px; margin: 0; padding: 0; list-style: none; }
     .ins-fig-chips li { padding: 7px 14px; border: 1px solid var(--ins-lijn); border-radius: var(--radius-pill); background: var(--surface); font-size: .875rem; font-weight: 500; }
-
-    /* Hoofdstuk 1: Lees meer gaat naar Over mij. De knop staat links onder de tekst, ook op de telefoon. */
-    .ins-hs-tekst .ins-meer { justify-self: start; gap: 10px; width: auto; max-width: none; min-height: 48px; margin: 6px 0 0; padding: 0 22px; border-color: var(--ins-lijn); font-size: 1rem; font-weight: 600; }
-    .ins-meer svg { transition: transform 180ms var(--ease); }
-    :where(html.has-hover) .ins-meer:hover svg { transform: translateX(3px); }
 
     /* Links in de verhaaltekst, zoals WhatsApp in hoofdstuk 2: blauw, zoals de andere links op de site. */
     .ins-hs-tekst p a { color: var(--ins-link); font-weight: 500; text-underline-offset: 4px; }
@@ -399,7 +394,6 @@
       <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="site-menu">Menu</button>
       <ul class="navigation-links" id="site-menu">
         <li><a href="../hub.html#hoe-werkt-het">Hoe werkt het</a></li>
-        <li><a href="../hub.html#wie-is-berie">Over mij</a></li>
         <li><a href="../whatsapp.html">WhatsApp-groep</a></li>
         <li><a href="../insturen/formulier.html">Insturen</a></li>
       </ul>
@@ -430,10 +424,6 @@
             <h2 id="hs-1">Hoi, ik ben Berie.</h2>
             <p>Ik ben afgestudeerd in industriële elektrische automatisering en heb mijn diploma. Ik heb een eigen bedrijf in de bouw en in webdesign. Ernaast bouw ik Berie's Exam Space.</p>
             <p>Van cursussen en samenvattingen maak ik oefenvragen, met uitleg bij elke vraag. Dat doe ik naast mijn werk.</p>
-            <a class="knop-secundair ins-meer" href="../over-mij.html?van=insturen">
-              Lees meer over mij
-              <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
-            </a>
           </div>
           <div class="ins-hs-beeld" aria-hidden="true">
             <div class="ins-fig-berie">
@@ -646,7 +636,7 @@
         leesKnop.classList.add('is-tik');
       });
 
-      // Terug van Over mij komt binnen op #verhaal. Bij een overgang tussen pagina's springt de browser daar niet altijd zelf heen,
+      // Een link naar #verhaal komt hier binnen. Bij een overgang tussen pagina's springt de browser daar niet altijd zelf heen,
       // dus begint de pagina hier meteen bij het verhaal, zonder schuifanimatie.
       if (window.location.hash === '#verhaal') {
         const html = document.documentElement;

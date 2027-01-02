@@ -13,7 +13,7 @@
   const schrijf = lijst => { try { lijst ? window.localStorage.setItem(SLEUTEL, JSON.stringify(lijst)) : window.localStorage.removeItem(SLEUTEL); } catch {} };
   const el = (tag, klasse, tekst) => { const n = document.createElement(tag); if (klasse) n.className = klasse; if (tekst !== undefined) n.textContent = tekst; return n; };
   const naamVan = blok => blok.id || blok.getAttribute('aria-labelledby');
-  const NAMEN = { 'ga-verder': 'Ga verder', 'kies-je-jaar': 'Kies je jaar', 'widgets-kop': 'Widgets', 'tools-kop': 'Tools', 'hoe-werkt-het': 'Hoe werkt het', 'wie-is-berie': 'Over mij', nieuw: 'Wat is nieuw' };
+  const NAMEN = { 'ga-verder': 'Ga verder', 'kies-je-jaar': 'Kies je jaar', 'widgets-kop': 'Widgets', 'tools-kop': 'Tools', 'hoe-werkt-het': 'Hoe werkt het', nieuw: 'Wat is nieuw' };
   const blokken = () => [...start.children].filter(b => b.tagName === 'SECTION');
   const begin = blokken().map(naamVan);
   const schaal = () => (start.offsetWidth ? start.getBoundingClientRect().width / start.offsetWidth : 1) || 1;

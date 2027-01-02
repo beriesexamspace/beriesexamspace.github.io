@@ -36,7 +36,7 @@
   <script src="assets/app.js?v=97" defer></script>
   <script src="assets/config.js?v=89" defer></script>
   <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.45.4/dist/umd/supabase.js" defer></script>
-  <script src="assets/auth.js?v=102" defer></script>
+  <script src="assets/auth.js?v=104" defer></script>
   <script src="assets/over-jezelf.js?v=89" defer></script>
   <script src="assets/plan.js?v=90" defer></script>
   <script src="assets/activiteit.js?v=90" defer></script>
@@ -219,7 +219,6 @@
       <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="site-menu">Menu</button>
       <ul class="navigation-links" id="site-menu">
         <li><a href="hub.html#hoe-werkt-het">Hoe werkt het</a></li>
-        <li><a href="hub.html#wie-is-berie">Over mij</a></li>
         <li><a href="whatsapp.html">WhatsApp-groep</a></li>
         <li><a href="insturen/formulier.html">Insturen</a></li>
       </ul>
@@ -343,7 +342,7 @@
           <div>
             <p class="abo-label">Je plan</p>
             <p class="abo-naam"><span data-abo-plan>Free</span><span class="label" data-abo-status hidden></span></p>
-            <p class="abo-sub" data-abo-sub>Alles staat open: alle vakken, onbeperkt simulaties, Hard mode, je foutenlijst, je overzicht, je examenplan en alle hulp van Comit.</p>
+            <p class="abo-sub" data-abo-sub>Alles staat open: alle vakken, onbeperkt simulaties, Hard mode, je foutenlijst, je overzicht en je examenplan.</p>
             <p class="abo-melding" data-abo-melding role="status" aria-live="polite" tabindex="-1"></p>
           </div>
           <div class="abo-knoppen">
@@ -924,8 +923,8 @@
       if (!blok || !BES.plan) return;
       const $ = (naam) => blok.querySelector('[data-abo-' + naam + ']');
       const inhoud = {
-        free: 'Alles staat open: alle vakken, onbeperkt simulaties, Hard mode, je foutenlijst, je overzicht, je examenplan en alle hulp van Comit.',
-        plus: 'Alles van Free, plus onbeperkt simulaties, 60 vragen per dag aan Comit, uitleg bij je foute antwoorden, ezelsbruggetjes voor je zwakke hoofdstukken en nieuwe onderdelen een week eerder.',
+        free: 'Alles staat open: alle vakken, onbeperkt simulaties, Hard mode, je foutenlijst, je overzicht en je examenplan.',
+        plus: 'Alles van Free, plus onbeperkt simulaties en nieuwe onderdelen een week eerder.',
       };
       // Een oud plan Pro telt als Plus (plan.js zet dat normaal al om).
       const alsPlus = (plan) => (plan === 'pro' ? 'plus' : plan);
