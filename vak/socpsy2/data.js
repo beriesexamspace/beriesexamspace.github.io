@@ -541,13 +541,13 @@ window.BES_VAK = {
    "h": "h5",
    "q": "Iemand geeft bloed en zegt erbij dat het hem vooral een goed gevoel over zichzelf geeft. Onder welk soort motief valt dit volgens de waardenstudie van Van den Vliert?",
    "o": [
-    "Een egoistisch motief",
+    "Een egoïstisch motief",
     "Een altruistisch motief",
     "Empathie-altruisme",
     "Inclusieve fitness"
    ],
    "a": 0,
-   "u": "Bij egoistische motieven help je zodat jij jezelf goed voelt, denk aan van dienst willen zijn of nieuwe mensen leren kennen."
+   "u": "Bij egoïstische motieven help je zodat jij jezelf goed voelt, denk aan van dienst willen zijn of nieuwe mensen leren kennen."
   },
   {
    "h": "h5",
@@ -676,12 +676,12 @@ window.BES_VAK = {
    "q": "Uit welke twee factoren bestaat de prosociale persoonlijkheid volgens Penner?",
    "o": [
     "Directe fitness en indirecte fitness",
-    "Ander-orientatie en hulpvaardigheid",
+    "Ander-oriëntatie en hulpvaardigheid",
     "Kosten en baten",
     "Empathie en boosaardig plezier"
    ],
    "a": 1,
-   "u": "De prosociale persoonlijkheid volgens Penner bestaat uit ander-orientatie (other-orientation) en hulpvaardigheid (helpfulness)."
+   "u": "De prosociale persoonlijkheid volgens Penner bestaat uit ander-oriëntatie (other-orientation) en hulpvaardigheid (helpfulness)."
   },
   {
    "h": "h6",
@@ -693,7 +693,7 @@ window.BES_VAK = {
     "Fysieke aantrekkelijkheid leidt vooral tot jaloezie en afwijzing"
    ],
    "a": 0,
-   "u": "Het principe 'wat mooi is, is goed' betekent dat fysieke aantrekkelijkheid een positief stereotype over de persoon creeert."
+   "u": "Het principe 'wat mooi is, is goed' betekent dat fysieke aantrekkelijkheid een positief stereotype over de persoon creëert."
   },
   {
    "h": "h6",
@@ -907,7 +907,7 @@ window.BES_VAK = {
    "o": [
     "Door aan te tonen dat blinde en niet-blinde mensen sterk verschillen in hun emotionele expressie",
     "Door aan te tonen dat stammen westerse gezichtsuitdrukkingen herkenden en dezelfde uitdrukkingen konden nabootsen bij voorgestelde gebeurtenissen",
-    "Door aan te tonen dat westerlingen de uitdrukkingen van geisoleerde stammen pas correct benoemden nadat de betekenis ervan hen was aangeleerd",
+    "Door aan te tonen dat westerlingen de uitdrukkingen van geïsoleerde stammen pas correct benoemden nadat de betekenis ervan hen was aangeleerd",
     "Door aan te tonen dat de stem bij boosheid luid en hard en bij angst hoog en dun klinkt"
    ],
    "a": 1,
@@ -1063,8 +1063,8 @@ window.BES_VAK = {
     "Helpgedrag: helpen in de meest brede zin van het woord.",
     "Prosociaal gedrag: de intentie om anderen en de maatschappij als geheel te verbeteren.",
     "Altruisme: hulp die voortkomt uit empathie, gericht op het welzijn van de ander.",
-    "Empathie-altruisme hypothese (Batson): empathie voelen creeert een altruistische motivatie om te helpen, getest in het Elaine-experiment.",
-    "Negative-state-relief model (Cialdini): een egoistisch motief waarbij je helpt om je eigen negatieve gevoel te verlichten.",
+    "Empathie-altruisme hypothese (Batson): empathie voelen creëert een altruistische motivatie om te helpen, getest in het Elaine-experiment.",
+    "Negative-state-relief model (Cialdini): een egoïstisch motief waarbij je helpt om je eigen negatieve gevoel te verlichten.",
     "Bijstanderseffect: hoe minder bijstanders aanwezig zijn, hoe eerder iemand geneigd is in te grijpen.",
     "Pluralistische onwetendheid: niet weten wat te doen in een ongebruikelijke situatie, opgelost door een model om naar te handelen.",
     "Diffusie van verantwoordelijkheid: gedeelde verantwoordelijkheid waarbij niemand zich persoonlijk aangesproken voelt om te helpen.",
@@ -1073,7 +1073,7 @@ window.BES_VAK = {
     "We-ness: bijstanderkenmerk dat aangeeft in welke mate het slachtoffer tot de groep van de bijstander behoort.",
     "Gedeelde identiteit: gemeenschappelijke kenmerken laten ons het lijden van de ander beter inbeelden, wat meer empathie en hulp oproept.",
     "Inclusieve fitness (Burnstein): dichtere familie helpt je eerder, met directe fitness (eigen voordeel) en indirecte fitness (voordeel van verwanten).",
-    "Prosociale persoonlijkheid (Penner): stabiele neiging om aan het welzijn van anderen te denken, met de factoren ander-orientatie en hulpvaardigheid."
+    "Prosociale persoonlijkheid (Penner): stabiele neiging om aan het welzijn van anderen te denken, met de factoren ander-oriëntatie en hulpvaardigheid."
    ]
   },
   {

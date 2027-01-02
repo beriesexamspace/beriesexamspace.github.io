@@ -228,7 +228,7 @@ window.BES_VAK = {
    "h": "h1",
    "q": "Wat betekent het dat een eigenschap 'polygenetisch' bepaald is?",
    "o": [
-    "Dat een enkel gen meerdere afzonderlijke eigenschappen beinvloedt",
+    "Dat een enkel gen meerdere afzonderlijke eigenschappen beïnvloedt",
     "Dat een fenotypische eigenschap door meerdere, mogelijk honderden genen wordt bepaald",
     "Dat meerdere kopieën van hetzelfde gen samen bepalen hoe sterk een eigenschap tot uiting komt",
     "Dat de eigenschap volledig door de omgeving wordt bepaald"
@@ -1975,7 +1975,7 @@ window.BES_VAK = {
     "Het geheel van de geslachtschromosomen"
    ],
    "a": 1,
-   "u": "Het epigenoom bestaat uit chemische markeringen op het DNA die bepalen welke genen actief zijn. Ze kunnen door ervaringen worden beinvloed, wat het DNA flexibel maakt."
+   "u": "Het epigenoom bestaat uit chemische markeringen op het DNA die bepalen welke genen actief zijn. Ze kunnen door ervaringen worden beïnvloed, wat het DNA flexibel maakt."
   },
   {
    "h": "h1",
@@ -2099,7 +2099,7 @@ window.BES_VAK = {
   },
   {
    "h": "h2",
-   "q": "Welke hersenstructuur coordineert bewegingen en het evenwicht?",
+   "q": "Welke hersenstructuur coördineert bewegingen en het evenwicht?",
    "o": [
     "Cerebellum",
     "Pons",
@@ -2107,7 +2107,8 @@ window.BES_VAK = {
     "Frontale kwab"
    ],
    "a": 0,
-   "u": "Het cerebellum (kleine hersenen) coordineert bewegingen en evenwicht."
+   "u": "Het cerebellum (kleine hersenen) coördineert bewegingen en evenwicht.",
+   "sleutel": "42bf1a38"
   },
   {
    "h": "h2",
@@ -2390,7 +2391,7 @@ window.BES_VAK = {
     "Concordantie: de mate waarin tweelingen dezelfde eigenschap vertonen, zowel voor categorische als continue kenmerken.",
     "Formule van Falconer: heritabiliteit geschat als het verschil in concordantie tussen MZ en DZ maal twee.",
     "Genotype en fenotype: de genetische code van een individu tegenover de observeerbare eigenschappen die uit het samenspel van genen en omgeving voortkomen.",
-    "Pleiotropie: het verschijnsel waarbij een enkel gen meerdere afzonderlijke fenotypische eigenschappen beinvloedt."
+    "Pleiotropie: het verschijnsel waarbij een enkel gen meerdere afzonderlijke fenotypische eigenschappen beïnvloedt."
    ]
   },
   {

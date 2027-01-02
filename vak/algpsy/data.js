@@ -369,12 +369,12 @@ window.BES_VAK = {
    "q": "Wat voorspelt de facial feedback hypothese?",
    "o": [
     "Dat gelaatsuitdrukkingen bij complexe emoties volledig aangeboren zijn",
-    "Dat je gezichtsuitdrukking je emotionele beleving beinvloedt",
+    "Dat je gezichtsuitdrukking je emotionele beleving beïnvloedt",
     "Dat de leugendetector emoties feilloos kan aflezen",
     "Dat arousal een curvilineair verband heeft met prestatie"
    ],
    "a": 1,
-   "u": "De facial feedback hypothese stelt dat de gezichtsuitdrukking zelf de emotionele beleving beinvloedt. In het experiment met de stift ervaren mensen cartoons als grappiger wanneer hun gezichtsspieren in een lachstand staan."
+   "u": "De facial feedback hypothese stelt dat de gezichtsuitdrukking zelf de emotionele beleving beïnvloedt. In het experiment met de stift ervaren mensen cartoons als grappiger wanneer hun gezichtsspieren in een lachstand staan."
   },
   {
    "h": "h3",
@@ -1970,7 +1970,7 @@ window.BES_VAK = {
     "0,05"
    ],
    "a": 2,
-   "u": "De sterkte van een verband hangt af van de absolute waarde van de correlatiecoefficient. Een correlatie van -0,7 is het sterkst."
+   "u": "De sterkte van een verband hangt af van de absolute waarde van de correlatiecoëfficiënt. Een correlatie van -0,7 is het sterkst."
   },
   {
    "h": "h1",
@@ -2162,7 +2162,7 @@ window.BES_VAK = {
     "Door priming"
    ],
    "a": 3,
-   "u": "Priming is het verschijnsel waarbij een eerdere prikkel het terughalen van een verwante herinnering beinvloedt zonder dat je het verband bewust opmerkt. Hier zorgen de rijmende woorden ervoor dat 'stoppen' sneller bij je opkomt."
+   "u": "Priming is het verschijnsel waarbij een eerdere prikkel het terughalen van een verwante herinnering beïnvloedt zonder dat je het verband bewust opmerkt. Hier zorgen de rijmende woorden ervoor dat 'stoppen' sneller bij je opkomt."
   },
   {
    "h": "h8",
@@ -2324,7 +2324,7 @@ window.BES_VAK = {
     "Valentie: de dimensie van emotie die aangeeft hoe aangenaam of onaangenaam iets is.",
     "Arousal: de dimensie van emotie die de intensiteit en mate van fysiologische activatie weergeeft.",
     "Fight-flight-or-freeze respons: automatische reactie op dreiging via aanvallen, vluchten of stilstaan.",
-    "Facial feedback hypothese: je gezichtsuitdrukking beinvloedt je emotionele beleving, dus een vrolijk gezicht versterkt positieve gevoelens.",
+    "Facial feedback hypothese: je gezichtsuitdrukking beïnvloedt je emotionele beleving, dus een vrolijk gezicht versterkt positieve gevoelens.",
     "Culturele uitingsregels: sociale normen die bepalen hoe sterk je een basisemotie in je gelaat mag tonen.",
     "Homeostase: het streven naar een stabiele interne toestand, geregeld door de hypothalamus, dat gedrag in een bepaalde richting duwt.",
     "Drifttheorie: een interne behoefte duwt het lichaam tot gedrag dat de drift vermindert en het evenwicht herstelt.",

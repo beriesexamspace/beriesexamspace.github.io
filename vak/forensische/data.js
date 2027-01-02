@@ -141,7 +141,7 @@ window.BES_VAK = {
     "Dat de man aan een psychotische stoornis lijdt"
    ],
    "a": 0,
-   "u": "Het bezit van omvangrijk materiaal dat aansluit bij een afwijkende seksuele voorkeur wijst op een parafiele interesse. Uitspraken over seksuele orientatie, psychose of toerekeningsvatbaarheid kunnen hier niet uit worden afgeleid."
+   "u": "Het bezit van omvangrijk materiaal dat aansluit bij een afwijkende seksuele voorkeur wijst op een parafiele interesse. Uitspraken over seksuele oriëntatie, psychose of toerekeningsvatbaarheid kunnen hier niet uit worden afgeleid."
   },
   {
    "h": "h2",
@@ -405,7 +405,7 @@ window.BES_VAK = {
     "Dat en hoe de persoon kan worden behandeld, begeleid en verzorgd met het oog op re-integratie in de maatschappij"
    ],
    "a": 1,
-   "u": "De wettelijke opdracht aan de deskundige betreft de geestesstoornis op het moment van feiten en onderzoek, het oorzakelijk verband, het recidivegevaar en de behandelbaarheid. De financiele draagkracht van de dader hoort daar niet bij."
+   "u": "De wettelijke opdracht aan de deskundige betreft de geestesstoornis op het moment van feiten en onderzoek, het oorzakelijk verband, het recidivegevaar en de behandelbaarheid. De financiële draagkracht van de dader hoort daar niet bij."
   },
   {
    "h": "h5",
@@ -2479,7 +2479,7 @@ window.BES_VAK = {
     "Veiligheid garanderen door strengere regels en meer controle",
     "Patiënten volledig vrijlaten zonder afspraken",
     "Samen met de patiënt zoeken naar manieren om veiligheid te waarborgen",
-    "De veiligheid overlaten aan medepatienten op de afdeling"
+    "De veiligheid overlaten aan medepatiënten op de afdeling"
    ],
    "a": 2,
    "u": "Statische veiligheid steunt op regels, beperkingen en controle. Bij relationele veiligheid zoeken behandelaars samen met de patiënt naar manieren om veiligheid te waarborgen."
@@ -2741,7 +2741,7 @@ window.BES_VAK = {
     "Incompetente stalker: heeft geen partner en probeert aantrekking op te wekken, maar mist de sociale vaardigheden, wat leidt tot irritatie, woede en angst bij het slachtoffer.",
     "Wraaklustige (rancuneuze) stalker: ervaart zichzelf als slachtoffer van onrecht of vernedering en stalkt vanuit een motief van wraak, controle en macht.",
     "Roofzuchtige stalker: minst prevalent maar moeilijkste casussen, gekenmerkt door sadistische seksualiteit, informatie verzamelen, voyeurisme en anticiperende fantasieen.",
-    "Escalerend stalkingsgedrag: hierarchische opbouw van intimiteit zoeken, nabijheid zoeken, binnendringen, intimidatie tot geweld, dat niet altijd wordt bereikt.",
+    "Escalerend stalkingsgedrag: hiërarchische opbouw van intimiteit zoeken, nabijheid zoeken, binnendringen, intimidatie tot geweld, dat niet altijd wordt bereikt.",
     "Relational goal pursuit theory: stalkers koppelen een lager doel aan een hoger relationeel doel dat disproportioneel belangrijk wordt, wat via ruminatie en emotionele flooding tot volharding leidt.",
     "Prevalentie: levensloopprevalentie van slachtofferschap ongeveer 25 procent, gemiddelde duur circa 22 maanden, en in ongeveer 79 procent van de gevallen kent het slachtoffer de dader.",
     "Stalking Risk Profile: gestructureerd instrument dat risico's inschat op geweld, volharding, herhaling na interventie en psychosociale schade voor de stalker zelf.",

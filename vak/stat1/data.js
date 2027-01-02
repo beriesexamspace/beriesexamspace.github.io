@@ -48,12 +48,12 @@ window.BES_VAK = {
    "q": "Een onderzoeker wil intelligentie meten bij studenten. Waarom is dat geen rechtstreeks meetbare variabele?",
    "o": [
     "Omdat de scores in de praktijk altijd worden afgerond op gehele getallen",
-    "Omdat de variabele wordt ingedeeld in niet-numerieke categorieen",
+    "Omdat de variabele wordt ingedeeld in niet-numerieke categorieën",
     "Omdat het een abstract construct is dat een operationele definitie vereist",
     "Omdat er voor deze variabele geen absoluut nulpunt bestaat"
    ],
    "a": 2,
-   "u": "Intelligentie kan je niet direct observeren, je hebt eerst een operationele definitie nodig om er een construct van te maken. Afronden, het soort categorieen en het nulpunt zeggen niets over het onderscheid rechtstreeks versus niet rechtstreeks meetbaar."
+   "u": "Intelligentie kan je niet direct observeren, je hebt eerst een operationele definitie nodig om er een construct van te maken. Afronden, het soort categorieën en het nulpunt zeggen niets over het onderscheid rechtstreeks versus niet rechtstreeks meetbaar."
   },
   {
    "h": "h1",
@@ -62,7 +62,7 @@ window.BES_VAK = {
     "Dichotomiseren, en het meetniveau blijft nominaal",
     "Dichotomiseren, en de variabele wordt daardoor een intervalvariabele",
     "Operationaliseren, waardoor de variabele continu wordt",
-    "Partitioneren, waardoor er een volgorde tussen de categorieen ontstaat"
+    "Partitioneren, waardoor er een volgorde tussen de categorieën ontstaat"
    ],
    "a": 0,
    "u": "Dichotomiseren is het toekennen van numerieke scores aan een categorische variabele, de cijfers zijn hier enkel labels. De variabele blijft dus nominaal: er komt geen orde, geen vaste meeteenheid en zeker geen verhouding bij."
@@ -109,7 +109,7 @@ window.BES_VAK = {
    "o": [
     "Omdat verhoudingen enkel mogen bij variabelen in gehele getallen",
     "Omdat temperatuur eigenlijk een categorische variabele is",
-    "Omdat de categorieen van deze schaal geen vaste volgorde hebben",
+    "Omdat de categorieën van deze schaal geen vaste volgorde hebben",
     "Omdat het nulpunt arbitrair is en geen afwezigheid aanduidt"
    ],
    "a": 3,
@@ -153,15 +153,16 @@ window.BES_VAK = {
   },
   {
    "h": "h1",
-   "q": "Waarom moeten de categorieen van een nominale variabele exhaustief en mutueel exclusief zijn?",
+   "q": "Waarom moeten de categorieën van een nominale variabele exhaustief en mutueel exclusief zijn?",
    "o": [
-    "Zodat je de categorieen achteraf kunt ordenen van klein naar groot",
-    "Zodat de afstanden tussen de categorieen even groot worden",
+    "Zodat je de categorieën achteraf kunt ordenen van klein naar groot",
+    "Zodat de afstanden tussen de categorieën even groot worden",
     "Zodat er in de codering een absoluut nulpunt ontstaat",
     "Zodat elke case in precies een categorie valt"
    ],
    "a": 3,
-   "u": "Dat is precies wat een partitie doet: de verzameling wordt opgedeeld in niet-overlappende klassen waarbij elk object tot een en slechts een groep behoort. Orde, gelijke afstanden en een absoluut nulpunt horen bij hogere meetniveaus en spelen op nominaal niveau geen rol."
+   "u": "Dat is precies wat een partitie doet: de verzameling wordt opgedeeld in niet-overlappende klassen waarbij elk object tot een en slechts een groep behoort. Orde, gelijke afstanden en een absoluut nulpunt horen bij hogere meetniveaus en spelen op nominaal niveau geen rol.",
+   "sleutel": "73a85a70"
   },
   {
    "h": "h2",
@@ -1190,8 +1191,8 @@ window.BES_VAK = {
     "Indicator: een variabel begrip, dus een geoperationaliseerd kenmerk van een individu, waaraan meerdere variabelen gekoppeld kunnen zijn.",
     "Rechtstreeks meetbare variabele: een kenmerk dat je direct kunt observeren zonder operationele definitie, zoals reactietijd of de frequentie van een gedrag.",
     "Niet rechtstreeks meetbare variabele: een abstract kenmerk dat pas meetbaar wordt via een operationele definitie, zoals intelligentie of persoonlijkheid.",
-    "Categorische variabele: een variabele die indeelt in niet-numerieke, afzonderlijke categorieen, bijvoorbeeld geslacht of opleidingsniveau.",
-    "Numerieke variabele: een variabele die indeelt in numerieke categorieen, bijvoorbeeld leeftijd of inkomen.",
+    "Categorische variabele: een variabele die indeelt in niet-numerieke, afzonderlijke categorieën, bijvoorbeeld geslacht of opleidingsniveau.",
+    "Numerieke variabele: een variabele die indeelt in numerieke categorieën, bijvoorbeeld leeftijd of inkomen.",
     "Case: het individu, de groep of het object dat beschreven wordt door de meetwaarden van de variabelen.",
     "Dichotomiseren: numerieke scores toekennen aan een categorische variabele, bijvoorbeeld man = 0 en vrouw = 1.",
     "Continue versus discrete variabele: continue variabelen kunnen elke waarde binnen een interval aannemen, discrete variabelen enkel gehele getallen.",

@@ -366,7 +366,7 @@ window.BES_VAK = {
    "q": "Wat verstaat men onder de pedagogische functie van onderwijs?",
    "sleutel": "b898cbb1",
    "o": [
-    "Uitsluitend het aanleren van taal en rekenen op een efficiente manier",
+    "Uitsluitend het aanleren van taal en rekenen op een efficiënte manier",
     "De combinatie van aandacht voor waardenontwikkeling, vaardigheden voor waardecommunicatie en participatie in de schoolcultuur",
     "Het voorbereiden van leerlingen op het behalen van vakspecifieke eindtermen",
     "Het overdragen van vaste kerkelijke conventies en gedragsregels, zoals dat in de 12de eeuw de taak van het onderwijs was"
@@ -418,7 +418,7 @@ window.BES_VAK = {
    "sleutel": "53310b0d",
    "o": [
     "De jaren '50, aanpassing aan heersende waarden",
-    "De jaren '90, zelfstandigheid om een eigen waardenorientatie te ontwikkelen",
+    "De jaren '90, zelfstandigheid om een eigen waardenoriëntatie te ontwikkelen",
     "De jaren '60, kritiek op de maatschappij vanuit een collectief ideaal",
     "De 12de eeuw, normatieve taak van het onderwijs"
    ],
@@ -477,7 +477,7 @@ window.BES_VAK = {
   },
   {
    "h": "h3",
-   "q": "Procee pleit voor pluralisme als een ideeenstelsel van de interactieve verscheidenheid. Wat is hiervan het kernidee?",
+   "q": "Procee pleit voor pluralisme als een ideeënstelsel van de interactieve verscheidenheid. Wat is hiervan het kernidee?",
    "sleutel": "4a2d47fc",
    "o": [
     "Dat elke waarde even geldig is en niet mag worden bevraagd",
@@ -1006,7 +1006,7 @@ window.BES_VAK = {
     "Leren kan zich niet voordoen zonder de technologische verrijking van netwerken."
    ],
    "a": 1,
-   "u": "Siemens spreekt over het verbinden van knooppunten of entiteiten in een netwerk, niet over schema's. Schema's die informatie structureren horen bij het cognitivisme. De drie andere uitspraken zijn wel basisideeen van het connectivisme."
+   "u": "Siemens spreekt over het verbinden van knooppunten of entiteiten in een netwerk, niet over schema's. Schema's die informatie structureren horen bij het cognitivisme. De drie andere uitspraken zijn wel basisideeën van het connectivisme."
   },
   {
    "h": "h8",
@@ -1197,7 +1197,7 @@ window.BES_VAK = {
    "q": "In 'Changing Educational Paradigms' van Ken Robinson, welke uitspraak is FOUT?",
    "o": [
     "Er is in het onderwijs te weinig aandacht voor lineair en convergent denken.",
-    "Het huidige onderwijssysteem is ontworpen naar het beeld van de industriele revolutie en de Verlichting.",
+    "Het huidige onderwijssysteem is ontworpen naar het beeld van de industriële revolutie en de Verlichting.",
     "De capaciteit tot divergent denken neemt bij de meeste kinderen af naarmate ze langer school lopen.",
     "Er wordt te weinig ingezet op samenwerken, terwijl de beste lessen net in groep geleerd worden."
    ],
@@ -1518,7 +1518,7 @@ window.BES_VAK = {
     "Popularisering"
    ],
    "a": 2,
-   "u": "Technologisering betekent dat de school benaderd wordt als een machine die zo efficient mogelijk output moet leveren, met meting, kwaliteitscontrole en inspectie. Bij politisering wordt de school ingezet voor een politiek project en bij naturalisering wordt schools leren voorgesteld als iets vanzelfsprekends of natuurlijks."
+   "u": "Technologisering betekent dat de school benaderd wordt als een machine die zo efficiënt mogelijk output moet leveren, met meting, kwaliteitscontrole en inspectie. Bij politisering wordt de school ingezet voor een politiek project en bij naturalisering wordt schools leren voorgesteld als iets vanzelfsprekends of natuurlijks."
   },
   {
    "h": "h8",
@@ -1543,7 +1543,7 @@ window.BES_VAK = {
     "Lerenden worden beoordeeld op observeerbaar gedrag"
    ],
    "a": 3,
-   "u": "Beoordelen op observeerbaar gedrag is een behavioristisch uitgangspunt: daar staat het meetbare eindgedrag centraal. Constructivisten vertrekken net van authentieke contexten en van de persoonlijke interpretatie van elke lerende, en toetsing zit bij hen geintegreerd in het hele proces."
+   "u": "Beoordelen op observeerbaar gedrag is een behavioristisch uitgangspunt: daar staat het meetbare eindgedrag centraal. Constructivisten vertrekken net van authentieke contexten en van de persoonlijke interpretatie van elke lerende, en toetsing zit bij hen geïntegreerd in het hele proces."
   },
   {
    "h": "h8",
@@ -1599,7 +1599,7 @@ window.BES_VAK = {
    "o": [
     "Een systeem waarin posities verdeeld worden op basis van afkomst en sociale klasse",
     "Een systeem waarin niemand geevalueerd wordt, zodat iedereen dezelfde positie krijgt",
-    "Een hierarchie waarin de meest verdienstelijken de posities bezetten, dus waarin inzet beloond wordt met resultaten en een diploma",
+    "Een hiërarchie waarin de meest verdienstelijken de posities bezetten, dus waarin inzet beloond wordt met resultaten en een diploma",
     "Een systeem waarin posities verdeeld worden op basis van het aantal dienstjaren, dus waarin wie het langst meedraait de hoogste plaats krijgt"
    ],
    "a": 2,
@@ -1923,7 +1923,7 @@ window.BES_VAK = {
     "Schoolwerkplan (Van der Werf): plan waarin enkel controleerbare en evalueerbare doelen worden weerhouden, dus procesdoelen wel en normatieve doelen niet.",
     "Procesdoelen: doelen gericht op leren en sociale redzaamheid, zoals motivatie, luisteren en een positieve leerattitude.",
     "Waarderelativisme: houding die tolerantie boven alles stelt en daarom als gevaarlijk wordt beschouwd.",
-    "Waardepluralisme (Procee): ideeenstelsel van interactieve verscheidenheid waarbij uit botsende standpunten een nieuw perspectief kan groeien.",
+    "Waardepluralisme (Procee): ideeënstelsel van interactieve verscheidenheid waarbij uit botsende standpunten een nieuw perspectief kan groeien.",
     "Schoolcultuur: het geheel van orde, discipline en gedeelde omgangsvormen waaraan leerlingen zich aanpassen en dat ze mee vormgeven (community of learners).",
     "Zorgzame leergemeenschap: een veilige, sociale schoolomgeving waarin actieve participatie en betrokkenheid van leerlingen centraal staan (bv. brede school).",
     "Knelpunten pedagogische functie: problemen zoals legitimatie, omgaan met diverse opvattingen, overladen programma's, onvoldoende vaardige leraren en te grote groepen."

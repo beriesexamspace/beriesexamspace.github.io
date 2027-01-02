@@ -94,7 +94,7 @@ window.BES_VAK = {
   },
   {
    "h": "h1",
-   "q": "Welke drie kernelementen vormen samen de zijnshouding die als voedingsbodem voor een veranderingsproces bij de client geldt?",
+   "q": "Welke drie kernelementen vormen samen de zijnshouding die als voedingsbodem voor een veranderingsproces bij de cliënt geldt?",
    "o": [
     "Transparantie, spontaniteit en afstand",
     "Echtheid, empathie en onvoorwaardelijk respect",
@@ -102,31 +102,32 @@ window.BES_VAK = {
     "Sturing, advies en confrontatie"
    ],
    "a": 1,
-   "u": "De zijnshouding steunt op echtheid, empathie en onvoorwaardelijk respect. Deze vormen een noodzakelijke voedingsbodem en tegelijk het cruciale medium waardoor verandering bij de client mogelijk wordt."
+   "u": "De zijnshouding steunt op echtheid, empathie en onvoorwaardelijk respect. Deze vormen een noodzakelijke voedingsbodem en tegelijk het cruciale medium waardoor verandering bij de cliënt mogelijk wordt.",
+   "sleutel": "fc468e94"
   },
   {
    "h": "h1",
    "q": "In de dubbele gelaagdheid van echtheid wordt onderscheid gemaakt tussen onderstroom en bovenstroom. Waar verwijst de bovenstroom naar?",
    "o": [
-    "Naar de hier-en-nu gedachten en gevoelens die de client bij de psycholoog oproept",
-    "Naar de feitelijke inhoud van wat de client vertelt",
+    "Naar de hier-en-nu gedachten en gevoelens die de cliënt bij de psycholoog oproept",
+    "Naar de feitelijke inhoud van wat de cliënt vertelt",
     "Naar de vaste persoonlijke uitstraling die de psycholoog altijd meebrengt",
     "Naar de gedragsregels die de psycholoog vooraf heeft afgesproken"
    ],
    "a": 0,
-   "u": "De bovenstroom betreft de aandacht voor de hier-en-nu gedachten en gevoelens die deze client bij de psycholoog opwekt, met betrekking tot de interactie tussen therapeut en client. De onderstroom is de blijvende persoonlijke uitstraling die als bodem fungeert."
+   "u": "De bovenstroom betreft de aandacht voor de hier-en-nu gedachten en gevoelens die deze cliënt bij de psycholoog opwekt, met betrekking tot de interactie tussen therapeut en cliënt. De onderstroom is de blijvende persoonlijke uitstraling die als bodem fungeert."
   },
   {
    "h": "h1",
    "q": "Wat wordt bedoeld met de gedisciplineerde spontaniteit van de psycholoog wanneer die transparant is?",
    "o": [
-    "Dat de psycholoog uitdrukt wat er in zichzelf leeft, maar enkel wanneer dit relevant is voor het proces en de client kan helpen",
-    "Dat de psycholoog altijd en over alles volledig open moet zijn tegenover de client",
+    "Dat de psycholoog uitdrukt wat er in zichzelf leeft, maar enkel wanneer dit relevant is voor het proces en de cliënt kan helpen",
+    "Dat de psycholoog altijd en over alles volledig open moet zijn tegenover de cliënt",
     "Dat de psycholoog zijn eigen gevoelens volledig moet onderdrukken om neutraal te blijven",
     "Dat de psycholoog zich strikt aan een vooraf ingeoefend gespreksschema houdt en enkel de feitelijke inhoud van het gesprek benoemt"
    ],
    "a": 0,
-   "u": "Transparantie betekent uitdrukken wat er in zichzelf leeft, maar met gedisciplineerde spontaniteit. Het is niet de bedoeling om in alles transparant te zijn; de eigen inbreng wordt beperkt tenzij ze het proces van de client kan helpen."
+   "u": "Transparantie betekent uitdrukken wat er in zichzelf leeft, maar met gedisciplineerde spontaniteit. Het is niet de bedoeling om in alles transparant te zijn; de eigen inbreng wordt beperkt tenzij ze het proces van de cliënt kan helpen."
   },
   {
    "h": "h2",
@@ -289,9 +290,9 @@ window.BES_VAK = {
    "q": "Wat wordt bedoeld met de 'juiste verhouding' die een therapeut nastreeft ten opzichte van emoties?",
    "o": [
     "Contact maken met de emotie zonder ermee samen te vallen",
-    "Volledig samenvallen met de emotie van de client",
+    "Volledig samenvallen met de emotie van de cliënt",
     "De emotie zo snel mogelijk laten verdwijnen",
-    "De emotie negeren tot de client er zelf over begint"
+    "De emotie negeren tot de cliënt er zelf over begint"
    ],
    "a": 0,
    "u": "De juiste verhouding is contact maken maar niet samenvallen. Wordt dit contact niet gemaakt, dan ontstaan er inadequate reacties."
@@ -312,17 +313,17 @@ window.BES_VAK = {
    "h": "h3",
    "q": "Wat is het doel van het 'symboliseren' of 'objectiveren' van angst, bijvoorbeeld door de angst voor te stellen als een voorwerp op afstand?",
    "o": [
-    "De client zich laten verhouden tot de angst zonder erin meegesleept te worden",
+    "De cliënt zich laten verhouden tot de angst zonder erin meegesleept te worden",
     "Met logische tegenargumenten aantonen dat de angst nergens op gebaseerd is",
-    "De client afleiden van zijn probleem",
+    "De cliënt afleiden van zijn probleem",
     "De angst volledig laten verdwijnen"
    ],
    "a": 0,
-   "u": "Symbolisering of dis-identificatie geeft de client het vermogen om zich tot de angst te verhouden zonder erin meegesleept te worden of ermee samen te vallen, doordat de emotie loskoppelbaar wordt."
+   "u": "Symbolisering of dis-identificatie geeft de cliënt het vermogen om zich tot de angst te verhouden zonder erin meegesleept te worden of ermee samen te vallen, doordat de emotie loskoppelbaar wordt."
   },
   {
    "h": "h3",
-   "q": "Een client raakt tijdens de sessie overspoeld door angst: hij bibbert en zit in elkaar gedoken. Welke techniek past hier het best?",
+   "q": "Een cliënt raakt tijdens de sessie overspoeld door angst: hij bibbert en zit in elkaar gedoken. Welke techniek past hier het best?",
    "o": [
     "De sessie onmiddellijk beeindigen",
     "Dieper exploreren van de angst",
@@ -330,43 +331,46 @@ window.BES_VAK = {
     "Ankeren door aanraking en de naam te zeggen"
    ],
    "a": 3,
-   "u": "Bij overspoeling wordt geankerd, bijvoorbeeld door aanraking en het zeggen van de naam, om de client terug in het hier en nu te brengen en de veilige ruimte te behouden."
+   "u": "Bij overspoeling wordt geankerd, bijvoorbeeld door aanraking en het zeggen van de naam, om de cliënt terug in het hier en nu te brengen en de veilige ruimte te behouden.",
+   "sleutel": "043c9629"
   },
   {
    "h": "h3",
-   "q": "Waarom laat een therapeut bij een client met veel kwaadheid bewust de 'exit vrij' en houdt hij vast aan regels en grenzen?",
+   "q": "Waarom laat een therapeut bij een cliënt met veel kwaadheid bewust de 'exit vrij' en houdt hij vast aan regels en grenzen?",
    "o": [
-    "Uit beveiliging voor zichzelf, omdat deze clienten vaak grenzeloos zijn",
-    "Om de client te straffen voor zijn gedrag",
+    "Uit beveiliging voor zichzelf, omdat deze cliënten vaak grenzeloos zijn",
+    "Om de cliënt te straffen voor zijn gedrag",
     "Om de sessie strak binnen de voorziene tijd te houden zodat de agenda niet uitloopt",
-    "Om de client sneller kwijt te raken"
+    "Om de cliënt sneller kwijt te raken"
    ],
    "a": 0,
-   "u": "Bij kwaadheid laat de therapeut de exit vrij als beveiliging voor zichzelf en houdt hij vast aan regels en grenzen, omdat deze clienten vaak grenzeloos zijn, zoals uitlopen in tijd of te vroeg komen."
+   "u": "Bij kwaadheid laat de therapeut de exit vrij als beveiliging voor zichzelf en houdt hij vast aan regels en grenzen, omdat deze cliënten vaak grenzeloos zijn, zoals uitlopen in tijd of te vroeg komen.",
+   "sleutel": "bb3ccc1b"
   },
   {
    "h": "h3",
-   "q": "Wat is de eerste stap in het omgaan met een client die kwaadheid uit?",
+   "q": "Wat is de eerste stap in het omgaan met een cliënt die kwaadheid uit?",
    "o": [
     "Eerst de kwaadheid begrenzen zodat het gesprek werkbaar blijft",
     "Eerst laten ventileren zodat de ruwe brok emoties geuit kan worden",
-    "De client confronteren met zijn foute gedrag",
+    "De cliënt confronteren met zijn foute gedrag",
     "Meteen de dieperliggende kwetsuur benoemen"
    ],
    "a": 1,
-   "u": "Bij kwaadheid laat de therapeut de client eerst ventileren, waarbij de ruwe brok emoties wordt geuit, en erkent hij de gevoelens. Pas daarna komt men in de dieperliggende laag."
+   "u": "Bij kwaadheid laat de therapeut de cliënt eerst ventileren, waarbij de ruwe brok emoties wordt geuit, en erkent hij de gevoelens. Pas daarna komt men in de dieperliggende laag.",
+   "sleutel": "83268359"
   },
   {
    "h": "h3",
    "q": "Bij negatieve overdrachtsgevoelens wordt een therapeut plots verweten 'je maakt nooit tijd voor mij'. Wat is een passende therapeutische reactie?",
    "o": [
-    "De uitspraak meteen als overdracht duiden en terugvoeren op de ouders van de client",
-    "De client gelijk geven om de rust te bewaren",
-    "De aandacht verleggen naar wat de client op dat moment beleeft en gewaarwordt",
+    "De uitspraak meteen als overdracht duiden en terugvoeren op de ouders van de cliënt",
+    "De cliënt gelijk geven om de rust te bewaren",
+    "De aandacht verleggen naar wat de cliënt op dat moment beleeft en gewaarwordt",
     "Zich uitgebreid verdedigen en de agenda uitleggen"
    ],
    "a": 2,
-   "u": "De therapeut blijft aanwezig zonder aangetast te worden en verlegt de aandacht naar wat de client beleeft, bijvoorbeeld door te benoemen dat de client zich in de steek gelaten voelt. Zo helpt hij inzien dat de gevoelens vaak oorsprong vinden in andere tijden en mensen."
+   "u": "De therapeut blijft aanwezig zonder aangetast te worden en verlegt de aandacht naar wat de cliënt beleeft, bijvoorbeeld door te benoemen dat de cliënt zich in de steek gelaten voelt. Zo helpt hij inzien dat de gevoelens vaak oorsprong vinden in andere tijden en mensen."
   },
   {
    "h": "h3",
@@ -375,26 +379,27 @@ window.BES_VAK = {
     "Ze vereist onmiddellijke confrontatie zonder werkrelatie",
     "Ze komt voort uit een tekort aan sociale vaardigheden en staat los van eerdere kwetsuren",
     "Onder de kwaadheid ligt een diepere kwetsuur, zoals het gevoel zichzelf niet waard te zijn",
-    "Ze verdwijnt zodra de client feiten hoort"
+    "Ze verdwijnt zodra de cliënt feiten hoort"
    ],
    "a": 2,
-   "u": "Bij inauthentieke kwaadheid haalt de therapeut de angel eruit, waardoor de kwaadheid zakt en men bij een dieper thema komt, zoals het gevoel dat de client zichzelf niet waard is. Dit vereist wel een sterke werkrelatie."
+   "u": "Bij inauthentieke kwaadheid haalt de therapeut de angel eruit, waardoor de kwaadheid zakt en men bij een dieper thema komt, zoals het gevoel dat de cliënt zichzelf niet waard is. Dit vereist wel een sterke werkrelatie."
   },
   {
    "h": "h3",
-   "q": "Hoe kan een therapeut het best omgaan met ontevredenheid of kritiek van een client?",
+   "q": "Hoe kan een therapeut het best omgaan met ontevredenheid of kritiek van een cliënt?",
    "o": [
     "Luisteren, vage verwijten concretiseren en het eigen aandeel opnemen",
     "De kritiek doorverwijzen naar supervisie en er zelf niet op ingaan",
     "De feedback negeren om de relatie te beschermen",
-    "De client overtuigen dat de kritiek onterecht is"
+    "De cliënt overtuigen dat de kritiek onterecht is"
    ],
    "a": 0,
-   "u": "Bij ontevredenheid luistert de therapeut, tracht zich niet te verantwoorden en concretiseert vage verwijten. Het opnemen van je aandeel is niet hetzelfde als fouten toegeven, en de client wordt bedankt voor de feedback."
+   "u": "Bij ontevredenheid luistert de therapeut, tracht zich niet te verantwoorden en concretiseert vage verwijten. Het opnemen van je aandeel is niet hetzelfde als fouten toegeven, en de cliënt wordt bedankt voor de feedback.",
+   "sleutel": "abf38ec6"
   },
   {
    "h": "h3",
-   "q": "Een client is bang om te overspoelen bij verdriet. Wat heeft hij op dat moment vooral nodig?",
+   "q": "Een cliënt is bang om te overspoelen bij verdriet. Wat heeft hij op dat moment vooral nodig?",
    "o": [
     "Dieper exploreren van de oorzaak",
     "Steun, begrip en acceptatie met respect voor het tempo",
@@ -402,31 +407,34 @@ window.BES_VAK = {
     "Aanmoediging om het verdriet snel los te laten"
    ],
    "a": 1,
-   "u": "Bij verdriet vraagt de client om steun, begrip en acceptatie, niet om dieper te exploreren. Men respecteert het tempo en past op om niet door te slaan in moederlijke gevoelens, wat afhankelijkheid vergroot."
+   "u": "Bij verdriet vraagt de cliënt om steun, begrip en acceptatie, niet om dieper te exploreren. Men respecteert het tempo en past op om niet door te slaan in moederlijke gevoelens, wat afhankelijkheid vergroot.",
+   "sleutel": "34a0c30b"
   },
   {
    "h": "h3",
-   "q": "Wat kenmerkt een client die een 'afwezigheid van emoties' (alexithymie) vertoont?",
+   "q": "Wat kenmerkt een cliënt die een 'afwezigheid van emoties' (alexithymie) vertoont?",
    "o": [
-    "Intense en overspoelende emoties die de client tijdens de sessie niet kan begrenzen",
+    "Intense en overspoelende emoties die de cliënt tijdens de sessie niet kan begrenzen",
     "Gericht op oppervlakkige gevoelens en feiten, veel stiltes en geen woorden vinden",
     "Een sterke focus op de eigen innerlijke beleving",
     "Voortdurend wisselende stemmingen"
    ],
    "a": 1,
-   "u": "Bij afwezigheid van emoties is de client gericht op oppervlakkige gevoelens en feiten, vooral bezig met dingen buiten zichzelf, met veel stiltes en geen woorden of uitdrukking. De aanpak begint met verbondenheid opbouwen."
+   "u": "Bij afwezigheid van emoties is de cliënt gericht op oppervlakkige gevoelens en feiten, vooral bezig met dingen buiten zichzelf, met veel stiltes en geen woorden of uitdrukking. De aanpak begint met verbondenheid opbouwen.",
+   "sleutel": "85fff9d3"
   },
   {
    "h": "h3",
-   "q": "Wat is het doel van de techniek van het 'imaginaire kind' bij een client met een ernstige gebeurtenis in de vroege kindertijd?",
+   "q": "Wat is het doel van de techniek van het 'imaginaire kind' bij een cliënt met een ernstige gebeurtenis in de vroege kindertijd?",
    "o": [
     "Zelfcompassie teweegbrengen en milder naar zichzelf leren kijken",
-    "De herinnering volledig uitwissen zodat ze de client niet langer belast",
+    "De herinnering volledig uitwissen zodat ze de cliënt niet langer belast",
     "De therapeut als goede moeder laten fungeren",
-    "De client laten inzien dat hij het verdiend heeft"
+    "De cliënt laten inzien dat hij het verdiend heeft"
    ],
    "a": 0,
-   "u": "Bij het imaginaire kind vraagt men wat het kind nodig had, om zelfcompassie teweeg te brengen en mild naar zichzelf te leren kijken. De valkuil is dat de therapeut zelf geen goede moeder mag gaan spelen."
+   "u": "Bij het imaginaire kind vraagt men wat het kind nodig had, om zelfcompassie teweeg te brengen en mild naar zichzelf te leren kijken. De valkuil is dat de therapeut zelf geen goede moeder mag gaan spelen.",
+   "sleutel": "88de6ff4"
   },
   {
    "h": "h4",
@@ -620,7 +628,7 @@ window.BES_VAK = {
     "Empathie, echtheid en onvoorwaardelijk respect"
    ],
    "a": 2,
-   "u": "Bij een gezonde ontwikkeling is de client in staat om een lichamelijk gevoelde betekenis te ontvangen, deze vorm te geven via symbolisering en een richtinggevoel te ontwikkelen, telkens afhankelijk van de interactie met anderen in de levensloop."
+   "u": "Bij een gezonde ontwikkeling is de cliënt in staat om een lichamelijk gevoelde betekenis te ontvangen, deze vorm te geven via symbolisering en een richtinggevoel te ontwikkelen, telkens afhankelijk van de interactie met anderen in de levensloop."
   },
   {
    "h": "h5",
@@ -640,13 +648,13 @@ window.BES_VAK = {
    "q": "Waarom mag het wijzen op lichamelijke signalen NIET gebeuren in een stijl van ontmaskeren of betrappen?",
    "sleutel": "6e264f1f",
    "o": [
-    "Omdat de client dan te snel tot symboliseren zou overgaan",
-    "Omdat de therapeut anders de rol van wijze vader opneemt en de client zijn eigen richtinggevoel uit handen geeft",
-    "Omdat dit past bij een goede bemoedering waarbij de client tijd en ruimte krijgt om te voelen",
+    "Omdat de cliënt dan te snel tot symboliseren zou overgaan",
+    "Omdat de therapeut anders de rol van wijze vader opneemt en de cliënt zijn eigen richtinggevoel uit handen geeft",
+    "Omdat dit past bij een goede bemoedering waarbij de cliënt tijd en ruimte krijgt om te voelen",
     "Omdat de therapeut anders de regels van het gesprek overtreedt"
    ],
    "a": 2,
-   "u": "Een goede bemoedering vraagt tijd en ruimte om te voelen, zonder de client te betrappen of te ontmaskeren. Zo krijgt de gevoelde betekenis plaats en trekt het overspoelende karakter weg."
+   "u": "Een goede bemoedering vraagt tijd en ruimte om te voelen, zonder de cliënt te betrappen of te ontmaskeren. Zo krijgt de gevoelde betekenis plaats en trekt het overspoelende karakter weg."
   },
   {
    "h": "h5",
@@ -663,12 +671,12 @@ window.BES_VAK = {
   },
   {
    "h": "h5",
-   "q": "Een therapeut gaat eindeloos in op de gevoelens en noden van de client zonder hem te stimuleren tot het conceptualiseren van zijn ervaringsproces. Wat illustreert dit?",
+   "q": "Een therapeut gaat eindeloos in op de gevoelens en noden van de cliënt zonder hem te stimuleren tot het conceptualiseren van zijn ervaringsproces. Wat illustreert dit?",
    "sleutel": "27c4833c",
    "o": [
     "Een goede bevadering die de autonomie bevordert",
     "Slechte bevadering, omdat de therapeut geen grenzen stelt",
-    "Een geslaagde focusingbeweging waarin de client volledig ontvangt",
+    "Een geslaagde focusingbeweging waarin de cliënt volledig ontvangt",
     "Een correcte toepassing van het richtinggevoel"
    ],
    "a": 1,
@@ -676,13 +684,13 @@ window.BES_VAK = {
   },
   {
    "h": "h5",
-   "q": "Hoe bevordert de therapeut het richtinggevoel en de autonomie van de client?",
+   "q": "Hoe bevordert de therapeut het richtinggevoel en de autonomie van de cliënt?",
    "sleutel": "e90f8359",
    "o": [
     "Door duidelijke adviezen en meningen te geven over de juiste richting",
-    "Door ruimte te laten zodat de client zijn eigen richting vindt, zonder interferentie vanuit eigen noden",
-    "Door te moraliseren over goed en fout, zodat de client zijn keuzes leert toetsen aan duidelijke normen",
-    "Door verantwoordelijkheid voor het leven van de client over te nemen"
+    "Door ruimte te laten zodat de cliënt zijn eigen richting vindt, zonder interferentie vanuit eigen noden",
+    "Door te moraliseren over goed en fout, zodat de cliënt zijn keuzes leert toetsen aan duidelijke normen",
+    "Door verantwoordelijkheid voor het leven van de cliënt over te nemen"
    ],
    "a": 1,
    "u": "De therapeut bevordert autonomie door ruimte te laten om een eigen richting te vinden, zonder in de weg te staan met meningen en adviezen en zonder te moraliseren of de verantwoordelijkheid over te nemen."
@@ -701,15 +709,16 @@ window.BES_VAK = {
   },
   {
    "h": "h5",
-   "q": "Een client praat veel, twijfelt aan zijn gevoelens, rationaliseert weg en verwijst naar externe autoriteiten. Wat wijst dit aan en wat is een gepaste stap?",
+   "q": "Een cliënt praat veel, twijfelt aan zijn gevoelens, rationaliseert weg en verwijst naar externe autoriteiten. Wat wijst dit aan en wat is een gepaste stap?",
    "o": [
-    "De client heeft een verschuiving bereikt, er is geen verdere stap nodig",
-    "De client resoneert al volledig met zijn gevoelde betekenis, de therapeut kan meteen afronden met een appreciatie",
-    "De client zit te dichtbij, de therapeut moet het probleem een plaats buiten hem geven",
-    "De client zit te ver, iets lichaamsgericht introduceren om hem in contact te brengen met de eigen innerlijke autoriteit"
+    "De cliënt heeft een verschuiving bereikt, er is geen verdere stap nodig",
+    "De cliënt resoneert al volledig met zijn gevoelde betekenis, de therapeut kan meteen afronden met een appreciatie",
+    "De cliënt zit te dichtbij, de therapeut moet het probleem een plaats buiten hem geven",
+    "De cliënt zit te ver, iets lichaamsgericht introduceren om hem in contact te brengen met de eigen innerlijke autoriteit"
    ],
    "a": 3,
-   "u": "Wie te ver zit, weet niet waarover te praten, rationaliseert weg of benoemt externe autoriteiten. De noodzakelijke stap is iets lichaamsgericht introduceren, bijvoorbeeld met aandacht in het lichaam gaan, om contact te maken met de eigen innerlijke autoriteit."
+   "u": "Wie te ver zit, weet niet waarover te praten, rationaliseert weg of benoemt externe autoriteiten. De noodzakelijke stap is iets lichaamsgericht introduceren, bijvoorbeeld met aandacht in het lichaam gaan, om contact te maken met de eigen innerlijke autoriteit.",
+   "sleutel": "1fae1259"
   },
   {
    "h": "h5",
@@ -725,29 +734,29 @@ window.BES_VAK = {
   },
   {
    "h": "h5",
-   "q": "Een client raakt overspoeld door een ervaring die te intens wordt en waarin hij verzinkt. Met welke werkwijze vind je weer de juiste afstand?",
+   "q": "Een cliënt raakt overspoeld door een ervaring die te intens wordt en waarin hij verzinkt. Met welke werkwijze vind je weer de juiste afstand?",
    "sleutel": "8baed4c0",
    "o": [
-    "De client aansporen om de ervaring zo diep mogelijk te doorleven zonder onderbreking",
-    "De client vragen om de gevoelens stap voor stap weg te redeneren tot ze verdwijnen, zodat hij de situatie opnieuw zakelijk bekijkt",
+    "De cliënt aansporen om de ervaring zo diep mogelijk te doorleven zonder onderbreking",
+    "De cliënt vragen om de gevoelens stap voor stap weg te redeneren tot ze verdwijnen, zodat hij de situatie opnieuw zakelijk bekijkt",
     "Het probleem een plaats buiten zichzelf geven met behulp van verbeelding en metaforen, bijvoorbeeld door het verder weg te laten gaan",
     "Meteen overgaan tot de afronding van de sessie om verdere overspoeling te vermijden"
    ],
    "a": 2,
-   "u": "Wie te dichtbij zit, is overspoeld of ervaart aversie. De therapeut gebruikt verbeelding en metaforen en geeft het probleem een plaats buiten de client, bijvoorbeeld door te vragen of het wat verder weg kan gaan. Afstand nemen is niet hetzelfde als het probleem wegzetten."
+   "u": "Wie te dichtbij zit, is overspoeld of ervaart aversie. De therapeut gebruikt verbeelding en metaforen en geeft het probleem een plaats buiten de cliënt, bijvoorbeeld door te vragen of het wat verder weg kan gaan. Afstand nemen is niet hetzelfde als het probleem wegzetten."
   },
   {
    "h": "h5",
    "q": "Wat zijn interfererende karakters en waarom vragen ze om aandacht?",
    "sleutel": "cc7d0a3b",
    "o": [
-    "Reactiewijzen die ooit helpend waren maar nu te pas en te onpas opduiken en de client vasthouden in oude gedragspatronen",
-    "Grondhoudingen van de therapeut, zoals empathie en onvoorwaardelijk respect, die de client helpen zijn oude patronen los te laten",
+    "Reactiewijzen die ooit helpend waren maar nu te pas en te onpas opduiken en de cliënt vasthouden in oude gedragspatronen",
+    "Grondhoudingen van de therapeut, zoals empathie en onvoorwaardelijk respect, die de cliënt helpen zijn oude patronen los te laten",
     "Lichamelijke sensaties die het begin van een verschuiving of shift aankondigen",
-    "Nieuwe symboliseringen die de client zelf ontwikkelt om zijn beleving vorm te geven"
+    "Nieuwe symboliseringen die de cliënt zelf ontwikkelt om zijn beleving vorm te geven"
    ],
    "a": 0,
-   "u": "Interfererende karakters zijn structuurgebonden reactiewijzen die ooit helpend waren, maar nu ongeacht de omstandigheden opduiken en de client in oude gedragspatronen vasthouden. Ze vragen extra aandacht omdat ze de client op een onproductief zijspoor zetten."
+   "u": "Interfererende karakters zijn structuurgebonden reactiewijzen die ooit helpend waren, maar nu ongeacht de omstandigheden opduiken en de cliënt in oude gedragspatronen vasthouden. Ze vragen extra aandacht omdat ze de cliënt op een onproductief zijspoor zetten."
   },
   {
    "h": "h5",
@@ -755,8 +764,8 @@ window.BES_VAK = {
    "sleutel": "3de32d4b",
    "o": [
     "Een betekenisvolle uitdrukking markeren en appreciatie uitspreken, ook als het maar een klein stapje was",
-    "De client confronteren met de momenten waarop hij tijdens de sessie afhaakte, zodat hij het de volgende keer beter aanpakt",
-    "Het probleem definitief wegzetten zodat de client er niet meer aan denkt",
+    "De cliënt confronteren met de momenten waarop hij tijdens de sessie afhaakte, zodat hij het de volgende keer beter aanpakt",
+    "Het probleem definitief wegzetten zodat de cliënt er niet meer aan denkt",
     "De therapeut neemt de verantwoordelijkheid voor de volgende stappen over"
    ],
    "a": 0,
@@ -921,7 +930,7 @@ window.BES_VAK = {
   {
    "h": "algemeen",
    "kop": "AC bij kwaadheid: Ventileren, Erkennen, Zoeken",
-   "t": "Onthoud de volgorde bij kwaadheid als 'V-E-Z': eerst Ventileren (de ruwe brok laten uiten), dan Erkennen en accepteren van de gevoelens, en pas dan Zoeken naar de onderliggende kwetsuur. Zo val je pas op het einde in de dieperliggende laag en jaag je de client niet meteen hoger in zijn boosheid."
+   "t": "Onthoud de volgorde bij kwaadheid als 'V-E-Z': eerst Ventileren (de ruwe brok laten uiten), dan Erkennen en accepteren van de gevoelens, en pas dan Zoeken naar de onderliggende kwetsuur. Zo val je pas op het einde in de dieperliggende laag en jaag je de cliënt niet meteen hoger in zijn boosheid."
   },
   {
    "h": "algemeen",
@@ -935,8 +944,8 @@ window.BES_VAK = {
   },
   {
    "h": "algemeen",
-   "kop": "CER-volgorde: Klinisch Relateren Aan Client Zorgt Nooit Echt Professioneel",
-   "t": "De acht CER-categorieën van meest naar minst belangrijk: Klinische vaardigheden, Relationele orientatie, Alliantie, Cognitieve complexiteit, Zelfkennis, Nederigheid, Ervaring, Professionele ontwikkeling. Onthoud dat 'klinische vaardigheden' altijd bovenaan staat en 'professionele ontwikkeling' onderaan."
+   "kop": "CER-volgorde: Klinisch Relateren Aan Cliënt Zorgt Nooit Echt Professioneel",
+   "t": "De acht CER-categorieën van meest naar minst belangrijk: Klinische vaardigheden, Relationele oriëntatie, Alliantie, Cognitieve complexiteit, Zelfkennis, Nederigheid, Ervaring, Professionele ontwikkeling. Onthoud dat 'klinische vaardigheden' altijd bovenaan staat en 'professionele ontwikkeling' onderaan."
   }
  ],
  "theorie": [
@@ -987,16 +996,16 @@ window.BES_VAK = {
     "Juiste verhouding: contact maken met een emotie maar er niet mee samenvallen, anders ontstaan inadequate reacties.",
     "Inadequate reacties: reacties die onbegrijpelijk, intens, niet in verhouding of onbereikbaar zijn omdat emoties geblokkeerd of vervormd zijn.",
     "Focusing therapy: benadering die de aandacht richt op de lichamelijke gewaarwording die aan de emotie voorafgaat, met zes stappen volgens Gendlin.",
-    "Symbolisering / dis-identificatie: een emotie zoals angst objectiveren of op afstand plaatsen zodat de client zich ertoe kan verhouden zonder ermee samen te vallen.",
-    "Ankeren: bij overspoeling de client via aanraking en het zeggen van de naam terugbrengen in het hier en nu.",
+    "Symbolisering / dis-identificatie: een emotie zoals angst objectiveren of op afstand plaatsen zodat de cliënt zich ertoe kan verhouden zonder ermee samen te vallen.",
+    "Ankeren: bij overspoeling de cliënt via aanraking en het zeggen van de naam terugbrengen in het hier en nu.",
     "Couperen: een te overweldigende emotie of stroom van nieuwe beelden afremmen om de veilige ruimte te bewaren.",
     "Metaforen: beeldspraak, zoals een put zonder bodem, gebruiken om afstand te creeren en op imaginair niveau verandering en steun mogelijk te maken.",
     "Kwaadheid: een emotie die beschermt en kracht geeft; men laat eerst ventileren, erkent gevoelens en zoekt de onderliggende kwetsuur.",
     "Tegenoverdracht: kwaadheid op de therapeut door vervormingen, waarbij gevoelens eigenlijk naar significant anderen verwijzen.",
     "Inauthentieke kwaadheid: oppervlakkige woede waaronder een diepere kwetsuur schuilt, zoals het gevoel zichzelf niet waard te zijn.",
-    "Attunement: afstemmen op de client via stemvolume en tempo om rust te brengen.",
+    "Attunement: afstemmen op de cliënt via stemvolume en tempo om rust te brengen.",
     "Alexithymie / afwezigheid van emoties: gericht zijn op oppervlakkige feiten met veel stiltes en geen woorden voor gevoelens; men bouwt eerst verbondenheid op.",
-    "Imaginaire kind: de client zich laten voorstellen wat het kind nodig had, om zelfcompassie op te wekken zonder zelf de goede moeder te spelen.",
+    "Imaginaire kind: de cliënt zich laten voorstellen wat het kind nodig had, om zelfcompassie op te wekken zonder zelf de goede moeder te spelen.",
     "Overspoeling bij verdriet: paniek, eisen of extreem destructief gedrag, waarbij men afbakent en in behapbare porties werkt in plaats van te exploreren."
    ]
   },
@@ -1035,7 +1044,7 @@ window.BES_VAK = {
     "Juiste afstand vinden: verhoudelijk werken, dicht genoeg om te voelen maar met afstand om niet in de beleving te verzinken.",
     "Verschuiving of shift: een groeistap met lichamelijke ontspanning, teken dat de gevoelde betekenis zich volledig heeft geuit.",
     "Vier componenten: lichamelijke sensatie, emoties, situatie in de buitenwereld en symboliseringen of beelden.",
-    "Interfererende karakters: ooit helpende reactiewijzen die nu structuurgebonden te pas en te onpas opduiken en de client vasthouden in oude patronen.",
+    "Interfererende karakters: ooit helpende reactiewijzen die nu structuurgebonden te pas en te onpas opduiken en de cliënt vasthouden in oude patronen.",
     "Dis-identificatie: het interfererend deel als iets waar men niet mee samenvalt herkennen en er zeggenschap over verwerven.",
     "Afronding: focusingattitude, markering, internaliseren, metafoor, een goede plaats geven en appreciatie uitspreken."
    ]

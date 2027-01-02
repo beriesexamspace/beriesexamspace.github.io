@@ -2904,7 +2904,7 @@ window.BES_VAK = {
     },
     {
       "h": "algemeen",
-      "kop": "🔑 Sleuteldenkers (kort)",
+      "kop": "Sleuteldenkers (kort)",
       "items": [
         "Durkheim: sociale feiten, collectivistische visie, relatieve autonomie van het sociale.",
         "Weber: bureaucratie, gezag, Verstehen.",
@@ -2912,8 +2912,8 @@ window.BES_VAK = {
         "Goffman: dramaturgie, impression management, roldistantie, totale instelling.",
         "Foucault: macht als definitie van de werkelijkheid.",
         "Bourdieu: habitus, smaak & sociale positie.",
-        "Tönnies: Gemeinschaft/Gesellschaft. &nbsp; Mauss: de gift & reciprociteit. &nbsp; Olson: collectieve actie & free-rider.",
-        "Esping-Andersen: types welvaartsstaat. &nbsp; Zelizer: sacralisering van het kind. &nbsp; Michels: ijzeren wet van de oligarchie."
+        "Tönnies: Gemeinschaft/Gesellschaft. Mauss: de gift & reciprociteit. Olson: collectieve actie & free-rider.",
+        "Esping-Andersen: types welvaartsstaat. Zelizer: sacralisering van het kind. Michels: ijzeren wet van de oligarchie."
       ]
     }
   ],

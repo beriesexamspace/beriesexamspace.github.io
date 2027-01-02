@@ -113,7 +113,7 @@ window.BES_VAK = {
    "o": [
     "Ze is een universele uitspraak over elke oorlog",
     "Wat voorbij is en zich niet laat herhalen, is niet vatbaar voor verificatie",
-    "Ze bevat een dispositioneel begrip waarvoor de testcondities eerst kunstmatig moeten worden gecreeerd",
+    "Ze bevat een dispositioneel begrip waarvoor de testcondities eerst kunstmatig moeten worden gecreëerd",
     "Ze is te theoretisch geladen om te toetsen"
    ],
    "a": 1,

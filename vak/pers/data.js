@@ -46,7 +46,7 @@ window.BES_VAK = {
     "Een patroon van relatief blijvende karaktertrekken en unieke kenmerken dat zorgt voor zowel consistentie als individualiteit in iemands gedrag",
     "Een tijdelijke stemming die per situatie sterk wisselt en losstaat van hoe iemand info verwerkt",
     "Een verzameling testbare hypotheses die via logisch deductief redeneren is opgebouwd en die het gedrag van mensen in elke situatie exact voorspelt",
-    "Een neutrale beschrijving die mensen enkel in categorieen indeelt zonder verklaring"
+    "Een neutrale beschrijving die mensen enkel in categorieën indeelt zonder verklaring"
    ],
    "a": 0,
    "u": "Persoonlijkheid is een patroon van relatief permanente traits en unieke kenmerken die zowel consistentie als individualiteit in het gedrag geven."
@@ -73,7 +73,7 @@ window.BES_VAK = {
     "Omdat elke theorie maar op een enkele leeftijdsgroep van toepassing is, waardoor er voor elke levensfase een aparte theorie nodig blijft"
    ],
    "a": 2,
-   "u": "Theorieen ontstaan vaak uit de persoonlijkheid van de theoreticus zelf, uit de data die men kiest te observeren en uit verschillende filosofische orientaties."
+   "u": "Theorieen ontstaan vaak uit de persoonlijkheid van de theoreticus zelf, uit de data die men kiest te observeren en uit verschillende filosofische oriëntaties."
   },
   {
    "h": "h1",
@@ -101,7 +101,7 @@ window.BES_VAK = {
   },
   {
    "h": "h1",
-   "q": "Onder welke klassieke theoretische orientatie plaatst de cursus Allport samen met McCrae en Costa?",
+   "q": "Onder welke klassieke theoretische oriëntatie plaatst de cursus Allport samen met McCrae en Costa?",
    "o": [
     "Bij de dispositionele theorieen",
     "Bij de psychodynamische theorieen",
@@ -109,7 +109,8 @@ window.BES_VAK = {
     "Bij de biologische theorieen"
    ],
    "a": 0,
-   "u": "In het overzicht van klassieke orientaties vallen Allport en McCrae en Costa onder de dispositionele theorieen."
+   "u": "In het overzicht van klassieke oriëntaties vallen Allport en McCrae en Costa onder de dispositionele theorieen.",
+   "sleutel": "37dab4d2"
   },
   {
    "h": "h2",
@@ -795,7 +796,7 @@ window.BES_VAK = {
    "h": "h7",
    "q": "Iemand scoort laag op psychoticisme. Welke omschrijving past daar volgens Eysenck bij?",
    "o": [
-    "Egoistisch, koud en agressief, met weinig invoelingsvermogen voor anderen",
+    "Egoïstisch, koud en agressief, met weinig invoelingsvermogen voor anderen",
     "Altruistisch, sociaal empathisch en samenwerkend, met een goed superego",
     "Sociaal teruggetrokken, bedaard en voorzichtig",
     "Emotioneel instabiel met veel lichamelijke klachten"
@@ -817,7 +818,7 @@ window.BES_VAK = {
   },
   {
    "h": "h7",
-   "q": "In Eysencks hierarchie van gedragsorganisatie staan de types of superfactoren bovenaan. Wat wordt daar precies mee bedoeld?",
+   "q": "In Eysencks hiërarchie van gedragsorganisatie staan de types of superfactoren bovenaan. Wat wordt daar precies mee bedoeld?",
    "o": [
     "Losse, eenmalige handelingen of gedachten van een persoon",
     "Gewoontes die iemand bij bepaalde handelingen vertoont",
@@ -825,7 +826,8 @@ window.BES_VAK = {
     "Trekken die worden afgeleid uit steeds terugkerende gewoontes, zoals impulsiviteit"
    ],
    "a": 2,
-   "u": "Types of superfactoren staan bovenaan de hierarchie en bestaan uit trekken die met elkaar geassocieerd zijn, bijvoorbeeld introversie, dat sociaal teruggetrokken en volhardend zijn combineert."
+   "u": "Types of superfactoren staan bovenaan de hiërarchie en bestaan uit trekken die met elkaar geassocieerd zijn, bijvoorbeeld introversie, dat sociaal teruggetrokken en volhardend zijn combineert.",
+   "sleutel": "613ea570"
   },
   {
    "h": "h8",
@@ -1053,7 +1055,7 @@ window.BES_VAK = {
     "Hechting, biologie, veiligheid, zelfactualisatie, zelfachting"
    ],
    "a": 0,
-   "u": "Maslows behoeftehierarchie loopt van biologische behoeften tot zelfactualisatie; de hogere behoeften ontwikkelen zich pas als de lagere vervuld zijn."
+   "u": "Maslows behoeftehiërarchie loopt van biologische behoeften tot zelfactualisatie; de hogere behoeften ontwikkelen zich pas als de lagere vervuld zijn."
   },
   {
    "h": "h4",
@@ -1062,7 +1064,7 @@ window.BES_VAK = {
     "Onvoorwaardelijke positieve waardering",
     "Voorwaardelijke waardering",
     "Fenomenaal veld",
-    "Behoeftehierarchie"
+    "Behoeftehiërarchie"
    ],
    "a": 0,
    "u": "Onvoorwaardelijke positieve waardering is nodig om een positief en congruent zelfconcept te ontwikkelen."
@@ -1234,7 +1236,7 @@ window.BES_VAK = {
   {
    "h": "algemeen",
    "kop": "PEN onthouden: de 3 superfactoren van Eysenck",
-   "t": "Denk aan de PEN waarmee je je persoonlijkheid tekent. P = Psychoticisme (koud, agressief, egoistisch · laag testosteron-remmer MAO), E = Extraversie (sociaal, zoekt prikkels want lage corticale opwinding), N = Neuroticisme (emotioneel overreageren via limbisch systeem/amygdala). Drie letters, drie bipolaire dimensies met een genetische basis."
+   "t": "Denk aan de PEN waarmee je je persoonlijkheid tekent. P = Psychoticisme (koud, agressief, egoïstisch · laag testosteron-remmer MAO), E = Extraversie (sociaal, zoekt prikkels want lage corticale opwinding), N = Neuroticisme (emotioneel overreageren via limbisch systeem/amygdala). Drie letters, drie bipolaire dimensies met een genetische basis."
   },
   {
    "h": "algemeen",
@@ -1250,7 +1252,7 @@ window.BES_VAK = {
     "Persoonlijkheid: een patroon van relatief permanente karaktertrekken en unieke kenmerken dat zorgt voor zowel consistentie als individualiteit in iemands gedrag.",
     "Trait (karaktertrek): een relatief blijvend kenmerk dat mee bepaalt hoe iemand zich consistent gedraagt.",
     "Theorie: een set gerelateerde veronderstellingen waarmee je via logisch deductief redeneren testbare hypotheses kunt formuleren, dus geen speculatie of losse beschrijving.",
-    "Waarom meerdere theorieen: ze ontstaan uit de persoonlijkheid van de theoreticus, uit welke data men kiest te observeren en uit uiteenlopende filosofische orientaties.",
+    "Waarom meerdere theorieen: ze ontstaan uit de persoonlijkheid van de theoreticus, uit welke data men kiest te observeren en uit uiteenlopende filosofische oriëntaties.",
     "Zinvolle theorie: een theorie die onderzoek genereert, data ordent en zichzelf kan blijven uitbreiden volgens verschillende criteria.",
     "Falsifieerbaar: de eigenschap dat een theorie te verifieren en controleerbaar is, dus in principe weerlegbaar.",
     "Spaarzaam: de eis dat een theorie niet complexer mag zijn dan strikt noodzakelijk.",
@@ -1307,7 +1309,7 @@ window.BES_VAK = {
    "h": "h4",
    "kop": "Kernpunten",
    "items": [
-    "Persoonsgeoriënteerde theorie: benadering die ontstond uit Rogers' praktijk als psychotherapeut en die zijn client-centered therapie wil verklaren en voorspellen.",
+    "Persoonsgeoriënteerde theorie: benadering die ontstond uit Rogers' praktijk als psychotherapeut en die zijn cliënt-centered therapie wil verklaren en voorspellen.",
     "Formatieve tendens: de neiging van alles om te evolueren van iets eenvoudigs naar iets complex.",
     "Actualiserende tendens: de drang van alle levende wezens om naar vervolmaking te bewegen en hun volledige potentieel te benutten.",
     "Zelfconcept: je identiteit, het beeld dat je van jezelf hebt en dat moeilijk te veranderen is eens gevormd.",
@@ -1368,8 +1370,8 @@ window.BES_VAK = {
    "kop": "Kernpunten",
    "items": [
     "PEN: de drie superfactoren van Eysenck, namelijk Psychoticisme, Extraversie en Neuroticisme, elk een bipolair persoonlijkheidstype met een genetische component.",
-    "Superfactor (type): het hoogste niveau in de gedragshierarchie, een bundel van samenhangende trekken zoals introversie die uit teruggetrokken en volhardend zijn bestaat.",
-    "Hierarchie van gedragsorganisatie: opbouw van specifieke handelingen, naar gewoontes, naar trekken, naar types of superfactoren.",
+    "Superfactor (type): het hoogste niveau in de gedragshiërarchie, een bundel van samenhangende trekken zoals introversie die uit teruggetrokken en volhardend zijn bestaat.",
+    "Hiërarchie van gedragsorganisatie: opbouw van specifieke handelingen, naar gewoontes, naar trekken, naar types of superfactoren.",
     "Extraversie: sociaal, impulsief, vrolijk en optimistisch zijn, met een lage corticale opwindbaarheid waardoor men extra prikkels opzoekt.",
     "Introversie: teruggetrokken, rustig en voorzichtig zijn, met een hoge corticale opwindbaarheid waardoor men te veel stimulatie vermijdt.",
     "Corticale opwinding: het niveau van activatie in de hersenschors dat volgens Eysenck het verschil tussen introvert en extravert verklaart.",

@@ -1617,7 +1617,7 @@ window.BES_VAK = {
     "Separatie: aparte instituten en speciale instellingen worden voorzien, historisch de meest voorkomende oplossing.",
     "Integratie of normalisatie: mensen maken op sommige aspecten deel uit van de maatschappij en krijgen een zo normaal mogelijk leven.",
     "Inclusie: een proces dat start met het waarderen van diversiteit en steunt op gelijke mensenrechten, waardoor iedereen volledig kan deelnemen.",
-    "Dubbele opdracht bij integratie: een mentaliteitsverandering en technische of materiele veranderingen zodat iedereen zich welkom voelt.",
+    "Dubbele opdracht bij integratie: een mentaliteitsverandering en technische of materiële veranderingen zodat iedereen zich welkom voelt.",
     "Systematische fout op klasniveau: de leerkracht past de verwachtingen aan op basis van mythes over de leerling.",
     "Sociale cohesie: inzetten op verbondenheid in de klas om discriminatie en racisme aan te pakken.",
     "Onderwijskundig leiderschap: de mate van inclusiviteit hangt sterk af van de directeur.",

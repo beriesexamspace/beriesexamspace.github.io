@@ -304,7 +304,7 @@ window.BES_VAK = {
   },
   {
    "h": "h3",
-   "q": "Uit onderzoek naar de behoeftehierarchie bleek iets anders dan oorspronkelijk werd aangenomen. Wat kwam daaruit naar voren?",
+   "q": "Uit onderzoek naar de behoeftehiërarchie bleek iets anders dan oorspronkelijk werd aangenomen. Wat kwam daaruit naar voren?",
    "o": [
     "Zodra een behoefte bevredigd is, verdwijnt ze volledig en keert ze nooit meer terug",
     "Hoe meer tijd en aandacht je aan een behoefte besteedt, hoe belangrijker die wordt, dus je stapt niet meteen door naar de volgende",
@@ -312,19 +312,21 @@ window.BES_VAK = {
     "Basisbehoeften spelen geen enkele rol zolang de groeibehoeften niet vervuld zijn"
    ],
    "a": 1,
-   "u": "Volgens het onderzoek stap je niet meteen door naar de volgende behoefte: hoe meer tijd en aandacht je eraan besteedt, hoe belangrijker die wordt. Dat wijkt af van de oorspronkelijke aanname."
+   "u": "Volgens het onderzoek stap je niet meteen door naar de volgende behoefte: hoe meer tijd en aandacht je eraan besteedt, hoe belangrijker die wordt. Dat wijkt af van de oorspronkelijke aanname.",
+   "sleutel": "4fb4c3bf"
   },
   {
    "h": "h3",
-   "q": "Wat is een belangrijk verschil tussen de ERG-theorie van Alderfer en de klassieke behoeftehierarchie?",
+   "q": "Wat is een belangrijk verschil tussen de ERG-theorie van Alderfer en de klassieke behoeftehiërarchie?",
    "o": [
     "ERG kent slechts een enkele universele behoefte die bij iedereen even sterk speelt",
     "ERG stelt dat behoeften enkel via straf en beloning ontstaan",
-    "ERG voegt een vierde, financiele behoeftecategorie toe",
+    "ERG voegt een vierde, financiële behoeftecategorie toe",
     "ERG stelt dat de drie behoeften zich ook tegelijkertijd kunnen voordoen"
    ],
    "a": 3,
-   "u": "Een groot verschil met de klassieke hierarchie is dat Alderfer stelt dat de drie behoeften (existence, relatedness, growth) zich ook gelijktijdig kunnen manifesteren."
+   "u": "Een groot verschil met de klassieke hiërarchie is dat Alderfer stelt dat de drie behoeften (existence, relatedness, growth) zich ook gelijktijdig kunnen manifesteren.",
+   "sleutel": "4d50b00d"
   },
   {
    "h": "h3",
@@ -421,7 +423,7 @@ window.BES_VAK = {
     "Omdat de sociale context volgens de ZDT geen enkele rol speelt en motivatie volledig in de persoon zelf ligt"
    ],
    "a": 1,
-   "u": "De ZDT betwist de additiviteitstheorie omdat intrinsieke en extrinsieke beloningen niet louter optellen: ze kunnen elkaar positief en negatief beinvloeden. Ook de sociale context speelt mee."
+   "u": "De ZDT betwist de additiviteitstheorie omdat intrinsieke en extrinsieke beloningen niet louter optellen: ze kunnen elkaar positief en negatief beïnvloeden. Ook de sociale context speelt mee."
   },
   {
    "h": "h3",
@@ -1318,7 +1320,7 @@ window.BES_VAK = {
     "Managerial grid: matrix opgebouwd uit twee dimensies, namelijk concern for production (aandacht voor productie) en concern for people (aandacht voor mensen).",
     "Contingentiebenadering: idee dat effectiviteit van gedrag afhangt van de situatie, dus 'het hangt ervan af'.",
     "Contingentietheorie (Fiedler): leiderschap is effectief als de gehanteerde stijl goed matcht met de mate van controle die de leider over de situatie heeft.",
-    "Pad-doeltheorie: theorie die mens- en taakgericht loslaat als hoofddimensies en vier stijlen gebruikt om de verwachtingen van medewerkers te beinvloeden.",
+    "Pad-doeltheorie: theorie die mens- en taakgericht loslaat als hoofddimensies en vier stijlen gebruikt om de verwachtingen van medewerkers te beïnvloeden.",
     "Directieve stijl (pad-doel): instructie gevend en planmatig leiden met strikte opvolging.",
     "Ondersteunende stijl (pad-doel): mensgericht coachen en begeleiden met aandacht voor de behoeften en het welzijn van medewerkers.",
     "Achievement-stijl (pad-doel): prestatiegericht aanmoedigen tot maximale prestatie, waarbij de leider doelen stelt en gepaste prestatie beloont.",

@@ -412,7 +412,7 @@ window.BES_VAK = {
     "De onderzoeksvraag bepaalt het onderzoeksmiddel, en niet omgekeerd"
    ],
    "a": 3,
-   "u": "De brontekst benadrukt dat de onderzoeksvraag het onderzoeksmiddel bepaalt en niet andersom; de context van de individuele client is bepalend voor de instrumentkeuze, niet het aantal voldoendes."
+   "u": "De brontekst benadrukt dat de onderzoeksvraag het onderzoeksmiddel bepaalt en niet andersom; de context van de individuele cliënt is bepalend voor de instrumentkeuze, niet het aantal voldoendes."
   },
   {
    "h": "h4",
@@ -428,7 +428,7 @@ window.BES_VAK = {
   },
   {
    "h": "h4",
-   "q": "Een diagnosticus wil weten welke factoren van de client en zijn omgeving de problemen in stand houden. Om welk type vraagstelling gaat het?",
+   "q": "Een diagnosticus wil weten welke factoren van de cliënt en zijn omgeving de problemen in stand houden. Om welk type vraagstelling gaat het?",
    "o": [
     "Normerende vraagstelling",
     "Onderkennende vraagstelling",
@@ -436,7 +436,8 @@ window.BES_VAK = {
     "Verklarende vraagstelling"
    ],
    "a": 3,
-   "u": "Bij een verklarende vraagstelling gaat men na waarom de problemen er zijn en welke factoren van de client en zijn sociale omgeving ze in stand houden."
+   "u": "Bij een verklarende vraagstelling gaat men na waarom de problemen er zijn en welke factoren van de cliënt en zijn sociale omgeving ze in stand houden.",
+   "sleutel": "58d1684a"
   },
   {
    "h": "h4",
@@ -520,7 +521,7 @@ window.BES_VAK = {
     "De verhouding tussen de baten en de kosten van de afname"
    ],
    "a": 0,
-   "u": "Fairness verwijst naar de onpartijdigheid van een instrument: of het een zuiver beeld van de client geeft ongeacht diens leeftijd, sekse, taal of cultuur. De COTAN ontwikkelde hiervoor een fairnessmatrijs."
+   "u": "Fairness verwijst naar de onpartijdigheid van een instrument: of het een zuiver beeld van de cliënt geeft ongeacht diens leeftijd, sekse, taal of cultuur. De COTAN ontwikkelde hiervoor een fairnessmatrijs."
   },
   {
    "h": "h4",
@@ -1104,7 +1105,7 @@ window.BES_VAK = {
     "Drie vraagstellingen: onderkennend (wat is er aan de hand), verklarend (waarom en welke instandhoudende factoren) en adviserend (welke begeleiding of behandeling is gewenst).",
     "Kennen, kiezen en gebruiken: de drie fasen waarin je bepaalt welke info je nodig hebt, welk testmateriaal je kiest en hoe je het onderzoek plant en uitvoert.",
     "Relevantie: het instrument is pas gepast als aannemelijk is dat het bijdraagt aan het toetsen van de hypothese en het beantwoorden van de onderzoeksvraag.",
-    "Betrouwbaarheid: de mate waarin geobserveerde scores consistent zijn met true scores, uitgedrukt in een correlatiecoefficient (testscore X = ware score T + meetfout E).",
+    "Betrouwbaarheid: de mate waarin geobserveerde scores consistent zijn met true scores, uitgedrukt in een correlatiecoëfficiënt (testscore X = ware score T + meetfout E).",
     "Betrouwbaarheidsvormen: interbeoordelaars-, test-hertest-, paralleltest- en interne consistentie (split-half, Cronbachs alfa, Kuder-Richardson 20).",
     "Validiteit: meet een test wat hij beoogt te meten; een test kan alleen valide zijn als hij ook betrouwbaar is, maar het omgekeerde geldt niet.",
     "Validiteitsvormen: inhouds-, begrips- of constructvaliditeit (convergent en divergent), criteriumvaliditeit en predictieve validiteit.",

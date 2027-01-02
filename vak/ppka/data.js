@@ -105,7 +105,7 @@ window.BES_VAK = {
   },
   {
    "h": "h1",
-   "q": "In het bio-ecologische systeemmodel van Bronfenbrenner, welke laag omvat maatschappelijke systemen die het kind indirect beinvloeden via de microsystemen, terwijl het kind zelf er geen deel van uitmaakt?",
+   "q": "In het bio-ecologische systeemmodel van Bronfenbrenner, welke laag omvat maatschappelijke systemen die het kind indirect beïnvloeden via de microsystemen, terwijl het kind zelf er geen deel van uitmaakt?",
    "o": [
     "Het chronosysteem",
     "Het microsysteem",
@@ -113,7 +113,8 @@ window.BES_VAK = {
     "Het exosysteem"
    ],
    "a": 3,
-   "u": "Het exosysteem omvat maatschappelijke systemen die het kind indirect beinvloeden via de microsystemen, waarbij het kind zelf geen onderdeel van dit systeem is. Een voorbeeld is dat leraren beslissen strenger op te treden, waarna een leerkracht een kind bestraffend toespreekt."
+   "u": "Het exosysteem omvat maatschappelijke systemen die het kind indirect beïnvloeden via de microsystemen, waarbij het kind zelf geen onderdeel van dit systeem is. Een voorbeeld is dat leraren beslissen strenger op te treden, waarna een leerkracht een kind bestraffend toespreekt.",
+   "sleutel": "c1231301"
   },
   {
    "h": "h1",
@@ -563,7 +564,7 @@ window.BES_VAK = {
    "h": "h5",
    "q": "Het cognitieve model van Salkovskis (1985) verklaart de obsessieve compulsieve stoornis. Welk kernbegrip staat in dit model centraal?",
    "o": [
-    "Thought-action fusion, waarbij gedachten gebeurtenissen kunnen beinvloeden",
+    "Thought-action fusion, waarbij gedachten gebeurtenissen kunnen beïnvloeden",
     "Een opgeblazen verantwoordelijkheidsgevoel voor mogelijke schade",
     "Het metacognitieve denken over de betekenis van eigen gedachten",
     "Aandachtsbias voor bedreigende prikkels"
@@ -1521,7 +1522,7 @@ window.BES_VAK = {
     "Suicidale intentie: het verschil tussen ZVG en een suicidepoging ligt in de aanwezigheid van de wens om zichzelf van het leven te benemen.",
     "Vijf-dagen-criterium: voor de classificatie van ZVG is opzettelijk letsel op vijf of meer dagen in het afgelopen jaar vereist.",
     "Verwachte functies van ZVG: het afnemen van negatieve gevoelens, het oplossen van een interpersoonlijk conflict of het opwekken van positieve gevoelens.",
-    "Identiteitsdiffusie: transdiagnostische factor waarbij men niet tot een geintegreerd concept van zelf en anderen komt.",
+    "Identiteitsdiffusie: transdiagnostische factor waarbij men niet tot een geïntegreerd concept van zelf en anderen komt.",
     "Emotieregulatie: bij ZVG bestaat een bi-directioneel effect tussen emotieregulatie en het gedrag.",
     "ZVG als predictor: jongeren die zichzelf verwonden hebben drie tot vijf maal meer kans op suicidaal gedrag in de tijd.",
     "Gemeenschappelijke risicofactoren: neuroticisme, perfectionisme, depressie en impulsiviteit, met verhoogd risico bij borderline, verslaving en eetstoornissen.",
@@ -1569,7 +1570,7 @@ window.BES_VAK = {
     "Exposure: gedragsmatige aanpak waarbij vermijding wordt afgeleerd, gebaseerd op de Inhibitory Learning Theory met herhaald oefenen tot de angst daalt.",
     "Obsessies: dwanggedachten die als opdringerig en ongewenst worden ervaren en angst en spanning doen toenemen.",
     "Compulsies: dwanghandelingen die worden uitgevoerd om de angst en spanning die door obsessies ontstaan te verminderen.",
-    "Thought-action fusion (Rachman): de overtuiging dat eigen gedachten de gebeurtenissen in de wereld kunnen beinvloeden.",
+    "Thought-action fusion (Rachman): de overtuiging dat eigen gedachten de gebeurtenissen in de wereld kunnen beïnvloeden.",
     "Opgeblazen verantwoordelijkheidsgevoel (Salkovskis): het interpreteren van gedachten alsof men zelf verantwoordelijk is voor mogelijke schade aan zichzelf of anderen.",
     "Coping Cat: het werkboek van Kendall voor angstbehandeling over 16 weken, met opbouwen en toepassen van vaardigheden volgens het FEAR-plan."
    ]

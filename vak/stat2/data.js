@@ -261,7 +261,7 @@ window.BES_VAK = {
     "Als de pogingen onderling onafhankelijk zijn"
    ],
    "a": 3,
-   "u": "De uitkomst van een nieuwe poging mag niet beinvloed worden door het resultaat van de vorige. Zonder die onafhankelijkheid gaat de redenering niet op."
+   "u": "De uitkomst van een nieuwe poging mag niet beïnvloed worden door het resultaat van de vorige. Zonder die onafhankelijkheid gaat de redenering niet op."
   },
   {
    "h": "h2",
@@ -680,7 +680,7 @@ window.BES_VAK = {
     "Een variabele met getalwaarden die de uitkomsten van een toevalsproces beschrijven",
     "Elke variabele die in een steekproef gemeten wordt",
     "Een variabele waarvan de waarde vooraf vastligt",
-    "Een variabele die enkel nominale categorieen aanneemt en dus niet berekend kan worden"
+    "Een variabele die enkel nominale categorieën aanneemt en dus niet berekend kan worden"
    ],
    "a": 0,
    "u": "Een stochastische variabele koppelt getallen aan de uitkomsten van een toevalsproces. De kansverdeling geeft daarbij welke waarden mogelijk zijn en met welke kans."
@@ -1442,11 +1442,11 @@ window.BES_VAK = {
     "Normaal, symmetrisch en robuust"
    ],
    "a": 2,
-   "u": "Zuiver: gemiddeld gelijk aan de parameter. Efficient: zo klein mogelijke standaardfout. Consistent: bij grotere n komt de schatter dichter bij de echte waarde. Consequent is geen statistische eigenschap."
+   "u": "Zuiver: gemiddeld gelijk aan de parameter. Efficiënt: zo klein mogelijke standaardfout. Consistent: bij grotere n komt de schatter dichter bij de echte waarde. Consequent is geen statistische eigenschap."
   },
   {
    "h": "h8",
-   "q": "Welke schatter is efficienter wanneer twee schatters allebei zuiver zijn?",
+   "q": "Welke schatter is efficiënter wanneer twee schatters allebei zuiver zijn?",
    "o": [
     "Die met de grootste verwachting",
     "Die op de mediaan is gebaseerd",
@@ -1454,7 +1454,8 @@ window.BES_VAK = {
     "Die met de kleinste standaardfout"
    ],
    "a": 3,
-   "u": "Bij gelijke zuiverheid kijk je naar de spreiding: hoe kleiner de standaardfout, hoe minder de schatting van steekproef tot steekproef zwalkt."
+   "u": "Bij gelijke zuiverheid kijk je naar de spreiding: hoe kleiner de standaardfout, hoe minder de schatting van steekproef tot steekproef zwalkt.",
+   "sleutel": "1ac92980"
   },
   {
    "h": "h8",
@@ -3175,7 +3176,7 @@ window.BES_VAK = {
    ],
    "a": 1,
    "u": "CDF geeft altijd de oppervlakte links van de grens, dus de kans op hoogstens x.",
-      "sleutel": "a3279423"
+   "sleutel": "a3279423"
   },
   {
    "h": "h10",

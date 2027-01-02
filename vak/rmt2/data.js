@@ -748,12 +748,12 @@ window.BES_VAK = {
    "q": "Waarom kan het meermaals afnemen van dezelfde test een probleem opleveren (testeffect)?",
    "o": [
     "Omdat het meetinstrument zelf verandert tussen pre- en posttest",
-    "Omdat vermoeidheid of oefening door het herhaalde testen het gedrag beinvloedt",
+    "Omdat vermoeidheid of oefening door het herhaalde testen het gedrag beïnvloedt",
     "Omdat een gebeurtenis buiten de studie tussen beide metingen alle deelnemers tegelijk raakt",
     "Omdat de scores toevallig richting het gemiddelde neigen"
    ],
    "a": 1,
-   "u": "Een testeffect ontstaat doordat herhaalde tests het gedrag beinvloeden, bijvoorbeeld via vermoeidheid of oefening op de test zelf."
+   "u": "Een testeffect ontstaat doordat herhaalde tests het gedrag beïnvloeden, bijvoorbeeld via vermoeidheid of oefening op de test zelf."
   },
   {
    "h": "h6",
@@ -1030,7 +1030,7 @@ window.BES_VAK = {
     "Controlevariabele: een variabele die je bewust constant houdt zodat groepen enkel op de IV verschillen, bijvoorbeeld de kleur van het bord.",
     "Confounder: een derde variabele die het effect vertroebelt doordat groepen op meer dan de IV verschillen.",
     "Potential outcomes framework: het idee dat elke deelnemer twee mogelijke uitkomsten heeft, Y(0) in de controlegroep en Y(1) in de experimentele groep.",
-    "Fundamenteel probleem van causale inferentie: je kan per deelnemer maar een van beide potentiele uitkomsten waarnemen, nooit allebei.",
+    "Fundamenteel probleem van causale inferentie: je kan per deelnemer maar een van beide potentiële uitkomsten waarnemen, nooit allebei.",
     "Average treatment effect (ATE): het gemiddelde effect van de behandeling, berekend als het gemiddelde verschil Y(1) - Y(0) over alle deelnemers.",
     "Voorwaarden voor causaliteit: covariantie, juiste tijdvolgorde en het uitsluiten van alternatieve verklaringen.",
     "Design confound: een derde variabele die systematisch meevariert met de gemanipuleerde IV, waardoor je effect en confounder niet uit elkaar kan halen.",
@@ -1038,7 +1038,7 @@ window.BES_VAK = {
     "Between-subjects design: elke deelnemer krijgt slechts een conditie (posttest-only of pretest-posttest).",
     "Within-subjects design: elke deelnemer ondergaat alle condities (repeated measures of concurrent measures).",
     "Demand characteristics: signalen waardoor een deelnemer het doel van de studie doorheeft en zijn gedrag aanpast.",
-    "Order-effect: de volgorde van de condities beinvloedt de deelnemer (bijvoorbeeld oefen- of carry-over-effecten), op te lossen met counterbalancing."
+    "Order-effect: de volgorde van de condities beïnvloedt de deelnemer (bijvoorbeeld oefen- of carry-over-effecten), op te lossen met counterbalancing."
    ]
   },
   {
@@ -1046,7 +1046,7 @@ window.BES_VAK = {
    "kop": "Kernpunten",
    "items": [
     "Maturatie: deelnemers veranderen vanzelf over tijd, los van de interventie",
-    "History threat: een externe gebeurtenis buiten de studie beinvloedt de resultaten",
+    "History threat: een externe gebeurtenis buiten de studie beïnvloedt de resultaten",
     "Regression to the mean: toevallig extreme pretest-scores neigen in de posttest weer naar het gemiddelde",
     "Uitval (attrition): systematische, niet-willekeurige uitval van deelnemers verstoort de resultaten",
     "Testeffect: herhaald testen verandert het gedrag door vermoeidheid of oefening",

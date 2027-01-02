@@ -408,7 +408,7 @@ window.BES_VAK = {
     "Het zuurstofgehalte in het bloed, aangestuurd door het parasympathische zenuwstelsel"
    ],
    "a": 1,
-   "u": "Bij arousal produceren de zweetklieren zweet, wat de elektrische geleiding tussen twee punten verhoogt. De zweetklieren worden beinvloed door het sympathische deel van het autonoom zenuwstelsel dat het lichaam voorbereidt op actie."
+   "u": "Bij arousal produceren de zweetklieren zweet, wat de elektrische geleiding tussen twee punten verhoogt. De zweetklieren worden beïnvloed door het sympathische deel van het autonoom zenuwstelsel dat het lichaam voorbereidt op actie."
   },
   {
    "h": "h4",
@@ -641,7 +641,7 @@ window.BES_VAK = {
   },
   {
    "h": "h6",
-   "q": "Welk van de volgende kenmerken hoort NIET bij de top zes essentiele componenten van intelligentie?",
+   "q": "Welk van de volgende kenmerken hoort NIET bij de top zes essentiële componenten van intelligentie?",
    "o": [
     "Abstract redeneren",
     "Emotionele stabiliteit",
@@ -649,7 +649,8 @@ window.BES_VAK = {
     "Aanpassing aan de omgeving"
    ],
    "a": 1,
-   "u": "De zes essentiele componenten zijn abstract redeneren, probleemoplossend vermogen, capaciteit tot verwerven van kennis, geheugen, aanpassing aan de omgeving en mentale snelheid. Emotionele stabiliteit hoort daar niet bij."
+   "u": "De zes essentiële componenten zijn abstract redeneren, probleemoplossend vermogen, capaciteit tot verwerven van kennis, geheugen, aanpassing aan de omgeving en mentale snelheid. Emotionele stabiliteit hoort daar niet bij.",
+   "sleutel": "721eaa61"
   },
   {
    "h": "h6",
@@ -750,7 +751,7 @@ window.BES_VAK = {
   },
   {
    "h": "h6",
-   "q": "Wat houdt het principe van neurale efficientie in als biologische benadering van intelligentie?",
+   "q": "Wat houdt het principe van neurale efficiëntie in als biologische benadering van intelligentie?",
    "o": [
     "Intelligentie hangt uitsluitend af van het totale hersenvolume, zodat grotere hersenen altijd tot hogere testscores leiden",
     "Meer intelligente personen verbruiken minder glucose en tonen sterkere gelokaliseerde hersenactivatie tijdens taken",
@@ -758,7 +759,8 @@ window.BES_VAK = {
     "Meer intelligente personen verbruiken meer glucose en tonen diffuse activatie over de hele cortex"
    ],
    "a": 1,
-   "u": "Volgens de neurale efficientiebenadering verbruiken intelligentere individuen minder glucose en vertonen ze een sterkere gelokaliseerde hersenactivatie tijdens taken. Dit effect is vooral zichtbaar bij taken van lage tot gemiddelde moeilijkheid."
+   "u": "Volgens de neurale efficientiebenadering verbruiken intelligentere individuen minder glucose en vertonen ze een sterkere gelokaliseerde hersenactivatie tijdens taken. Dit effect is vooral zichtbaar bij taken van lage tot gemiddelde moeilijkheid.",
+   "sleutel": "794b8641"
   },
   {
    "h": "h6",
@@ -897,12 +899,12 @@ window.BES_VAK = {
    "q": "Volgens de verklaring rond het delen van voedsel zullen groepen elkaars opbrengsten vooral verdelen wanneer:",
    "o": [
     "de groepsleden dezelfde religieuze overtuiging delen",
-    "de cultuur sterk hierarchisch is met grote economische ongelijkheid",
+    "de cultuur sterk hiërarchisch is met grote economische ongelijkheid",
     "de opbrengst vooral van de eigen inspanning afhangt, zoals bij gekweekte gewassen",
     "de voedselvoorraad van dag tot dag sterk wisselt, zoals bij het jagen op wild"
    ],
    "a": 3,
-   "u": "Bij hoge variatie in de voedselvoorraad, bijvoorbeeld jagers die de ene dag geluk hebben en de andere niet, is dagelijks delen een verstandig besluit. Dit gaat samen met meer gelijkheid, terwijl lage variatie tot egoistischer en hierarchischer gedrag leidt."
+   "u": "Bij hoge variatie in de voedselvoorraad, bijvoorbeeld jagers die de ene dag geluk hebben en de andere niet, is dagelijks delen een verstandig besluit. Dit gaat samen met meer gelijkheid, terwijl lage variatie tot egoïstischer en hiërarchischer gedrag leidt."
   },
   {
    "h": "h8",
@@ -959,10 +961,10 @@ window.BES_VAK = {
     "Rekening houden met wat anderen denken om niet bespot te worden",
     "Je zelfbeeld volledig baseren op hoe ouders en anderen je zien",
     "Je inzetten voor de groep en je verbondenheid met familie en cultuurgenoten benadrukken",
-    "Jezelf differentieren van de grotere groep en je eigen ideeen en vaardigheden nastreven"
+    "Jezelf differentieren van de grotere groep en je eigen ideeën en vaardigheden nastreven"
    ],
    "a": 3,
-   "u": "Onafhankelijkheid of agency verwijst naar hoe iemand zich onderscheidt van de grotere groep, eigen ideeen nastreeft en eigen vaardigheden inzet, wat samenhangt met individualiteit. Inter-afhankelijkheid of communion draait daarentegen om verbondenheid met de groep."
+   "u": "Onafhankelijkheid of agency verwijst naar hoe iemand zich onderscheidt van de grotere groep, eigen ideeën nastreeft en eigen vaardigheden inzet, wat samenhangt met individualiteit. Inter-afhankelijkheid of communion draait daarentegen om verbondenheid met de groep."
   },
   {
    "h": "h8",
@@ -1130,7 +1132,7 @@ window.BES_VAK = {
     "Het indirecte model geldt enkel voor extraverten en het directe model enkel voor neurotici"
    ],
    "a": 2,
-   "u": "In het indirecte model bepaalt persoonlijkheid de levensstijl die vervolgens emoties oproept, bijvoorbeeld extraversie leidt tot socialer gedrag en zo tot meer positieve ervaringen. In het directe model beinvloedt persoonlijkheid de emotionele reactie meteen, zoals hoog neuroticisme dat leidt tot sterkere negatieve emoties op dezelfde gebeurtenis."
+   "u": "In het indirecte model bepaalt persoonlijkheid de levensstijl die vervolgens emoties oproept, bijvoorbeeld extraversie leidt tot socialer gedrag en zo tot meer positieve ervaringen. In het directe model beïnvloedt persoonlijkheid de emotionele reactie meteen, zoals hoog neuroticisme dat leidt tot sterkere negatieve emoties op dezelfde gebeurtenis."
   },
   {
    "h": "h10",
@@ -1166,7 +1168,7 @@ window.BES_VAK = {
     "Selectie, imitatie en bekrachtiging"
    ],
    "a": 2,
-   "u": "Persoonlijkheid staat in continue interactie met de sociale omgeving via selectie (situaties kiezen), evocatie (reacties uit de omgeving oproepen) en manipulatie (de omgeving intentioneel vormgeven en beinvloeden)."
+   "u": "Persoonlijkheid staat in continue interactie met de sociale omgeving via selectie (situaties kiezen), evocatie (reacties uit de omgeving oproepen) en manipulatie (de omgeving intentioneel vormgeven en beïnvloeden)."
   },
   {
    "h": "h10",
@@ -1214,7 +1216,7 @@ window.BES_VAK = {
     "Het accuraat voorspellen van je eigen toekomstige emoties in een bepaalde situatie"
    ],
    "a": 0,
-   "u": "Bij verwachtingsbevestiging beinvloedt het beeld dat men van iemands persoonlijkheid heeft de manier waarop men met die persoon omgaat, zodat die zich gedraagt conform het beeld. Dit lijkt sterk op een self fulfilling prophecy, zoals aangetoond in het onderzoek van Snyder en Swann waarin proefpersonen agressiever werden behandeld en zelf agressiever reageerden."
+   "u": "Bij verwachtingsbevestiging beïnvloedt het beeld dat men van iemands persoonlijkheid heeft de manier waarop men met die persoon omgaat, zodat die zich gedraagt conform het beeld. Dit lijkt sterk op een self fulfilling prophecy, zoals aangetoond in het onderzoek van Snyder en Swann waarin proefpersonen agressiever werden behandeld en zelf agressiever reageerden."
   },
   {
    "h": "h10",
@@ -1297,7 +1299,7 @@ window.BES_VAK = {
     "Biologisch domein: beschouwt mensen als verzamelingen biologische systemen en bestudeert de genetische, fysiologische en evolutionaire basis van persoonlijkheid.",
     "Intrapsychiatrisch domein: bestudeert vaak onbewuste mentale mechanismen, zoals afweermechanismen (onderdrukking, ontkenning, projectie) en motieven voor power, achievement en intimacy.",
     "Cognitief en ervaringsdomein: richt zich op bewuste gedachten, gevoelens en overtuigingen, waaronder zelfconcept, streefdoelen, emotionele ervaringen en intelligentie.",
-    "Sociaal en cultureel domein: onderzoekt hoe persoonlijkheid cultuur en sociale context beinvloedt en er zelf door beinvloed wordt, bv. culturele verschillen in agressie.",
+    "Sociaal en cultureel domein: onderzoekt hoe persoonlijkheid cultuur en sociale context beïnvloedt en er zelf door beïnvloed wordt, bv. culturele verschillen in agressie.",
     "Domein van aanpassing: bekijkt de sleutelrol van persoonlijkheid bij coping en aanpassing, en de band met gezondheid en persoonlijkheidsstoornissen.",
     "TAT: projectieve methode die binnen het intrapsychiatrische domein motieven zoals power, achievement en intimacy in kaart brengt."
    ]
@@ -1394,11 +1396,11 @@ window.BES_VAK = {
     "Specifieke vaardigheden (s): unieke vaardigheden die de prestatie op een bepaalde taak mee bepalen naast de g-factor.",
     "Gekristalliseerde intelligentie (gc): verworven feitenkennis zoals woordenschat, die toeneemt tijdens de levensloop.",
     "Vloeiende intelligentie (gf): het vermogen verbanden te zien zonder voorkennis, dat afneemt met de leeftijd.",
-    "CHC model: hierarchisch model met een algemene g, brede cognitieve factoren en specifieke vaardigheden, sterk empirisch ondersteund.",
+    "CHC model: hiërarchisch model met een algemene g, brede cognitieve factoren en specifieke vaardigheden, sterk empirisch ondersteund.",
     "Triarchische intelligentietheorie: Sternbergs onderscheid tussen analytische, creatieve en praktische intelligentie.",
     "Meervoudige intelligenties: Gardners theorie van zeven of meer onafhankelijke intelligenties, populair maar weinig empirisch ondersteund.",
     "Deviatie IQ: IQ-maat waarbij de actuele testscore vergeleken wordt met de verwachte score, met gemiddelde 100 en standaardafwijking 15.",
-    "Neurale efficientie: intelligentere personen verbruiken minder glucose en tonen sterkere gelokaliseerde hersenactivatie tijdens taken.",
+    "Neurale efficiëntie: intelligentere personen verbruiken minder glucose en tonen sterkere gelokaliseerde hersenactivatie tijdens taken.",
     "Flynn-effect: de generatie na generatie stijgende IQ-scores, vooral in vloeiende intelligentie."
    ]
   },
@@ -1432,9 +1434,9 @@ window.BES_VAK = {
     "Overgedragen cultuur (transmitted culture): overtuigingen, waarden en attituden die via observatie en interactie van lid op lid worden doorgegeven.",
     "Culturele universaliteit: trekken en eigenschappen die in bijna alle culturen aanwezig zijn, aansluitend bij evolutionaire psychologie.",
     "Cultuur van eer: culturen waarin een belediging als ernstige provocatie geldt waarop directe agressie de gepaste reactie is, samenhangend met de economische wijze van onderhoud.",
-    "Zelfconcept: hoe we onszelf zien en definieren, wat mede door cultuur wordt beinvloed.",
+    "Zelfconcept: hoe we onszelf zien en definieren, wat mede door cultuur wordt beïnvloed.",
     "Inter-afhankelijkheid (communion): verbondenheid met de groep, jezelf inzetten voor familie, omgeving en cultuurgenoten.",
-    "Onafhankelijkheid (agency): jezelf differentieren van de groep en eigen ideeen en vaardigheden nastreven.",
+    "Onafhankelijkheid (agency): jezelf differentieren van de groep en eigen ideeën en vaardigheden nastreven.",
     "Collectivisme versus individualisme (Triandis): het zelf als deel van de groep tegenover het zelf als autonoom met voorrang voor persoonlijke doelen.",
     "Self-enhancement: neiging om zichzelf in positieve en sociaal wenselijke termen te beschrijven, sterker in individualistische culturen.",
     "Acculturatie: proces waarbij iemand de waarden, attituden en gedragingen van een nieuwe cultuur overneemt.",
@@ -1471,7 +1473,7 @@ window.BES_VAK = {
     "Wederzijdse causaliteit: geluk leidt tot positieve levensuitkomsten, maar die uitkomsten voeden op hun beurt ook het geluk (Lyubomirsky et al.).",
     "Selectie: op basis van je persoonlijkheid zoek je bepaalde situaties, omgevingen en mensen op of vermijd je ze.",
     "Evocatie: je persoonlijkheid lokt reacties uit bij anderen, en hun kenmerken lokken op hun beurt reacties bij jou uit (continue wisselwerking).",
-    "Manipulatie: de manieren waarop je intentioneel het gedrag, de gevoelens en het denken van anderen probeert te beinvloeden of te veranderen.",
+    "Manipulatie: de manieren waarop je intentioneel het gedrag, de gevoelens en het denken van anderen probeert te beïnvloeden of te veranderen.",
     "Assortative mating: selectief koppelen waarbij partners op elkaar lijken op kenmerken zoals persoonlijkheid, achtergrond en intelligentie (similariteitshypothese).",
     "Violation of desire theorie: scheiding komt vaker voor wanneer de partner de gewenste kenmerken zoals betrouwbaarheid en emotionele stabiliteit mist (Buss).",
     "Verlegenheid: neiging tot spanning en angst bij (anticipatie van) sociale interactie, met vermijding van sociale situaties en risico op isolatie.",

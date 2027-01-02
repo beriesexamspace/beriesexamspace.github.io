@@ -35,7 +35,7 @@ window.BES_VAK = {
    "h": "h1",
    "q": "Wat wordt in de brontekst verstaan onder 'hulpverlening'?",
    "o": [
-    "Enkel de financiele tegemoetkomingen die de overheid uitkeert aan burgers die onder de armoedegrens leven, waarbij zorg en welzijnswerk buiten deze omschrijving vallen omdat ze niet publiek gefinancierd worden",
+    "Enkel de financiële tegemoetkomingen die de overheid uitkeert aan burgers die onder de armoedegrens leven, waarbij zorg en welzijnswerk buiten deze omschrijving vallen omdat ze niet publiek gefinancierd worden",
     "Alle inspanningen in de samenleving, publiek of privaat en georganiseerd of niet, waarmee men het welzijn of de gezondheid van burgers probeert te garanderen of te bevorderen",
     "Uitsluitend de curatieve zorg die binnen ziekenhuizen wordt aangeboden aan zieke burgers",
     "De wettelijke verplichting van elke burger om solidair bij te dragen aan het sociale zekerheidssysteem"
@@ -70,7 +70,7 @@ window.BES_VAK = {
   },
   {
    "h": "h1",
-   "q": "In welk type verzorgingsstaat staat individuele verantwoordelijkheid centraal en blijft sociale solidariteit beperkt tot bepaalde situaties en selectief ten aanzien van bepaalde bevolkingscategorieen?",
+   "q": "In welk type verzorgingsstaat staat individuele verantwoordelijkheid centraal en blijft sociale solidariteit beperkt tot bepaalde situaties en selectief ten aanzien van bepaalde bevolkingscategorieën?",
    "o": [
     "Sociaal democratische verzorgingsstaat",
     "Residuele verzorgingsstaat",
@@ -78,7 +78,8 @@ window.BES_VAK = {
     "Institutionele verzorgingsstaat"
    ],
    "a": 1,
-   "u": "In de residuele verzorgingsstaat staat individuele verantwoordelijkheid centraal en is de sociale solidariteit beperkt tot bepaalde situaties en selectief voor bepaalde bevolkingscategorieen, waarbij de visie op burgerschap een rol speelt."
+   "u": "In de residuele verzorgingsstaat staat individuele verantwoordelijkheid centraal en is de sociale solidariteit beperkt tot bepaalde situaties en selectief voor bepaalde bevolkingscategorieën, waarbij de visie op burgerschap een rol speelt.",
+   "sleutel": "ff95264b"
   },
   {
    "h": "h1",
@@ -192,13 +193,13 @@ window.BES_VAK = {
    "h": "h2",
    "q": "Waar streeft het Vlaams Agentschap voor Personen met een Handicap (VAPH) naar?",
    "o": [
-    "Als klantgerichte en efficiente partner mensen met een handicap zoveel mogelijk autonomie en kwaliteit van leven bieden",
+    "Als klantgerichte en efficiënte partner mensen met een handicap zoveel mogelijk autonomie en kwaliteit van leven bieden",
     "De afstemming van het hulpverleningsaanbod op het niveau van de lokale overheid",
     "Het subsidieren van infrastructuurwerken die het beleidsdomein WVG verbeteren",
     "Het innen en beheren van de sociale bijdragen van werkgevers, om daarmee de uitkeringen bij arbeidsongeschiktheid te financieren"
    ],
    "a": 0,
-   "u": "Voor personen met een handicap wil het VAPH een maximale levenskwaliteit en zelfstandigheid (autonomie), en voor hen en de organisaties die ondersteuning bieden is het een efficiente en klantgerichte partner."
+   "u": "Voor personen met een handicap wil het VAPH een maximale levenskwaliteit en zelfstandigheid (autonomie), en voor hen en de organisaties die ondersteuning bieden is het een efficiënte en klantgerichte partner."
   },
   {
    "h": "h2",
@@ -216,7 +217,7 @@ window.BES_VAK = {
    "h": "h2",
    "q": "Welke taak vervult het Vlaams Infrastructuurfonds voor Persoonsgebonden Aangelegenheden (VIPA)?",
    "o": [
-    "Het geven van advies en het laten horen van de stem van de clienten in de adviesraad",
+    "Het geven van advies en het laten horen van de stem van de cliënten in de adviesraad",
     "Het innen van de sociale bijdragen bij de werkgevers",
     "Het subsidieren van infrastructuurwerken die het beleidsdomein WVG verbeteren",
     "Het ondersteunen van de werking van zorgverleners, voorzieningen en ziektefondsen"
@@ -226,7 +227,7 @@ window.BES_VAK = {
   },
   {
    "h": "h2",
-   "q": "Welk beleidsdomein sluit akkoorden, geeft advies en laat de stem van de clienten horen in de adviesraad?",
+   "q": "Welk beleidsdomein sluit akkoorden, geeft advies en laat de stem van de cliënten horen in de adviesraad?",
    "o": [
     "Vereniging voor Geneeskunde, Verzorging en Uitkering (VGVU)",
     "Welzijn, Volksgezondheid en Gezin (WVG)",
@@ -234,7 +235,8 @@ window.BES_VAK = {
     "Rijksdienst voor Ziekte- en Invaliditeitsverzekering (RIZIV)"
    ],
    "a": 1,
-   "u": "Welzijn, Volksgezondheid en Gezin (WVG) is het beleidsdomein dat akkoorden sluit, advies geeft en de stem van de clienten laat horen in de adviesraad."
+   "u": "Welzijn, Volksgezondheid en Gezin (WVG) is het beleidsdomein dat akkoorden sluit, advies geeft en de stem van de cliënten laat horen in de adviesraad.",
+   "sleutel": "e6da114c"
   },
   {
    "h": "h2",
@@ -277,7 +279,7 @@ window.BES_VAK = {
    "h": "h3",
    "q": "Waarvoor staat de afkorting MaNo en wat betekent dit begrip?",
    "o": [
-    "Maatschappelijke Nood, de kwalificatie die vastlegt dat een gezin recht heeft op financiele steun van het OCMW",
+    "Maatschappelijke Nood, de kwalificatie die vastlegt dat een gezin recht heeft op financiële steun van het OCMW",
     "Maatschappelijke Noodzaak, de kwalificatie die de noodzaak vastlegt om jeugdhulpverlening in te schakelen",
     "Maatschappelijk Onderzoek, dat een consulent uitvoert bij de jeugdrechtbank",
     "Maatschappelijk Netwerk, de samenwerking tussen sectoren in de jeugdhulp"
@@ -654,7 +656,7 @@ window.BES_VAK = {
     "Centrum voor Gerontologie en Geriatrie",
     "Centrum voor Geestelijke Gezondheidszorg",
     "Centrum voor Gedwongen Geestelijke opname",
-    "Coordinatiecel Gezinszorg en Gemeenschap"
+    "Coördinatiecel Gezinszorg en Gemeenschap"
    ],
    "a": 1,
    "u": "Wie psychische problemen heeft, kan voor hulp naar een Centrum voor Geestelijke Gezondheidszorg (CGG), waar afzonderlijke teams werken voor kinderen en jongeren, volwassenen en ouderen."
@@ -677,7 +679,7 @@ window.BES_VAK = {
    "o": [
     "Het biedt een vervangende woonvorm aan personen van wie de psychische toestand gestabiliseerd is maar die niet zelfstandig kunnen leven",
     "Het geeft kortdurende interventie bij acute problemen via de spoed",
-    "Het begeleidt clienten met een acute zorgnood in hun eigen woning via een mobiel team dat dagelijks langskomt zolang de crisis duurt",
+    "Het begeleidt cliënten met een acute zorgnood in hun eigen woning via een mobiel team dat dagelijks langskomt zolang de crisis duurt",
     "Het vangt uithandengegeven jongeren op die een delict pleegden"
    ],
    "a": 0,
@@ -697,7 +699,7 @@ window.BES_VAK = {
   },
   {
    "h": "h6",
-   "q": "Welk mobiel team richt zich op clienten met een acute zorgnood?",
+   "q": "Welk mobiel team richt zich op cliënten met een acute zorgnood?",
    "o": [
     "Mobiel Behandelteam (MBT)",
     "Psychiatrisch Expertise Team (PET)",
@@ -705,7 +707,8 @@ window.BES_VAK = {
     "Psychiatrisch Zorgteam in Thuissituatie (PZT)"
    ],
    "a": 2,
-   "u": "Het Mobiel Crisisteam (MCT) pakt clienten met een acute zorgnood aan; het Mobiel Behandelteam (MBT) richt zich daarentegen op clienten met een chronische zorgnood."
+   "u": "Het Mobiel Crisisteam (MCT) pakt cliënten met een acute zorgnood aan; het Mobiel Behandelteam (MBT) richt zich daarentegen op cliënten met een chronische zorgnood.",
+   "sleutel": "19c7d44d"
   },
   {
    "h": "h6",
@@ -722,7 +725,7 @@ window.BES_VAK = {
   },
   {
    "h": "h6",
-   "q": "Welk team pakt clienten aan bij wie er een vermoeden van een GGZ-problematiek is?",
+   "q": "Welk team pakt cliënten aan bij wie er een vermoeden van een GGZ-problematiek is?",
    "o": [
     "Psychiatrisch Expertise Team (PET)",
     "Mobiel Behandelteam (MBT)",
@@ -730,7 +733,8 @@ window.BES_VAK = {
     "Mobiel Crisisteam (MCT)"
    ],
    "a": 0,
-   "u": "Psychiatrische Expertise Teams (PET) pakken clienten aan bij wie er een vermoeden van een GGZ-problematiek is."
+   "u": "Psychiatrische Expertise Teams (PET) pakken cliënten aan bij wie er een vermoeden van een GGZ-problematiek is.",
+   "sleutel": "4cc6697b"
   },
   {
    "h": "h6",
@@ -758,7 +762,7 @@ window.BES_VAK = {
   },
   {
    "h": "h6",
-   "q": "Welke drie organisaties werken samen in het Geintegreerd Breed Onthaal (GBO)?",
+   "q": "Welke drie organisaties werken samen in het Geïntegreerd Breed Onthaal (GBO)?",
    "o": [
     "CAW, OCMW en de diensten maatschappelijk werk van de ziekenfondsen",
     "CGG, CLB en de diensten maatschappelijk werk van het gemeentebestuur",
@@ -766,7 +770,8 @@ window.BES_VAK = {
     "MCT, MBT en PET"
    ],
    "a": 0,
-   "u": "Burgers kunnen met om het even welke vraag aankloppen bij het Geintegreerd Breed Onthaal (GBO), waarin drie organisaties samenwerken: het OCMW, het CAW en de diensten maatschappelijk werk van de ziekenfondsen."
+   "u": "Burgers kunnen met om het even welke vraag aankloppen bij het Geïntegreerd Breed Onthaal (GBO), waarin drie organisaties samenwerken: het OCMW, het CAW en de diensten maatschappelijk werk van de ziekenfondsen.",
+   "sleutel": "d3a86376"
   },
   {
    "h": "h6",
@@ -890,8 +895,8 @@ window.BES_VAK = {
     "Sociale zekerheid: een publiek stelsel dat verzorging en/of inkomen waarborgt voor gezinnen of individuen wanneer zij daar, tijdelijk of voorgoed, zelf niet genoeg in kunnen voorzien.",
     "Sociale bijstand: het laatste, aanvullende (residuele) vangnet voor mensen die tussen de mazen van de sociale zekerheid terechtkomen.",
     "Rijksdienst voor Sociale Zekerheid (RSZ): federale instelling van openbare aard in België die bij werkgevers de sociale bijdragen ophaalt en ze beheert.",
-    "Welzijn, Volksgezondheid en Gezin (WVG): beleidsdomein dat akkoorden sluit, advies geeft en de stem van de clienten laat horen in de adviesraad.",
-    "Vlaams Agentschap voor Personen met een Handicap (VAPH): streeft naar maximale autonomie en levenskwaliteit van personen met een handicap en is hun klantgerichte, efficiente partner.",
+    "Welzijn, Volksgezondheid en Gezin (WVG): beleidsdomein dat akkoorden sluit, advies geeft en de stem van de cliënten laat horen in de adviesraad.",
+    "Vlaams Agentschap voor Personen met een Handicap (VAPH): streeft naar maximale autonomie en levenskwaliteit van personen met een handicap en is hun klantgerichte, efficiënte partner.",
     "Vereniging voor Geneeskunde, Verzorging en Uitkering (VGVU): ondersteunt de werking van zorgverleners, voorzieningen en ziektefondsen.",
     "Lokaal Overleg Platform (LOP): zorgt voor afstemming van het hulpverleningsaanbod vanuit de verschillende beleidsvelden op het niveau van de lokale overheid.",
     "Vlaams Infrastructuurfonds voor Persoonsgebonden Aangelegenheden (VIPA): subsidieert infrastructuurwerken die het beleidsdomein WVG verbeteren."
@@ -947,11 +952,11 @@ window.BES_VAK = {
     "Vrijetijdszorg (VTZ): het ontwikkelen, begeleiden en bevorderen van vrijetijdsbesteding voor personen met een handicap.",
     "Observatie, Diagnose en Behandelunits (ODB-units): units voor observatie, diagnose en behandeling binnen het (N)RTH-aanbod van andere aanbieders.",
     "Kennis en Ondersteuningscentrum (KOC): centrum dat kennis geeft over het ondersteuningsaanbod voor PmH.",
-    "Inkomensvervangende tegemoetkoming: financiele steun voor personen die niet kunnen werken omwille van hun handicap.",
+    "Inkomensvervangende tegemoetkoming: financiële steun voor personen die niet kunnen werken omwille van hun handicap.",
     "Vlaamse Ondersteuningspremie (VOP): compensatie voor werkgevers of zelfstandigen die een werknemer met een erkende arbeidshandicap tewerkstellen.",
     "Gespecialiseerd Team Bemiddeling (GTB): ondersteunt wie een gezondheidsprobleem of beperking heeft bij het zoeken en behouden van passend werk.",
     "Gespecialiseerde Opleidings-, Begeleidings- en Bemiddelingsdienst (GOB): is al jaren deskundig in opleiding en arbeid voor mensen met een handicap.",
-    "Integratietegemoetkoming: financiele steun die PmH helpt om extra kosten door hun handicap te dragen.",
+    "Integratietegemoetkoming: financiële steun die PmH helpt om extra kosten door hun handicap te dragen.",
     "RTH en (N)RTH: rechtstreeks (en niet-rechtstreeks) toegankelijke hulp, aanbod dat onder meer GIO en VTZ omvat en ook door andere aanbieders wordt aangeboden."
    ]
   },
@@ -963,11 +968,11 @@ window.BES_VAK = {
     "IBW (Initiatief voor Beschut Wonen): begeleidt mensen met psychische problemen zonder nood aan permanent verblijf in een psychiatrisch ziekenhuis en biedt hen een begeleide woonvorm.",
     "PVT (Psychiatrisch Verzorgingstehuis): biedt een vervangende woonvorm voor personen van wie de psychische toestand gestabiliseerd is maar die niet zelfstandig kunnen leven.",
     "PAAZ (Psychiatrische Afdeling Algemeen Ziekenhuis): kortdurende interventie voor mensen met acute problemen, die meestal via de spoed toekomen en erna kunnen worden doorverwezen.",
-    "MCT (Mobiel Crisisteam): pakt clienten met een acute zorgnood aan, terwijl het MBT (Mobiel Behandelteam) clienten met chronische zorgnood aanpakt.",
-    "PET (Psychiatrisch Expertise Team): pakt clienten aan bij wie er een vermoeden van een GGZ-problematiek is.",
+    "MCT (Mobiel Crisisteam): pakt cliënten met een acute zorgnood aan, terwijl het MBT (Mobiel Behandelteam) cliënten met chronische zorgnood aanpakt.",
+    "PET (Psychiatrisch Expertise Team): pakt cliënten aan bij wie er een vermoeden van een GGZ-problematiek is.",
     "Ageism: uitgesloten worden in de maatschappij louter op basis van ouderdom.",
     "ROB (rustoord voor bejaarden): bestemd voor ouderen die minder zorg nodig hebben en uit eigen keuze daar wonen; RVT (Rust en Verzorgingstehuis) is bestemd voor ouderen met een zware, blijvende zorgnood.",
-    "GBO (Geintegreerd Breed Onthaal): het OCMW, het CAW en de ziekenfondsdiensten voor maatschappelijk werk bundelen hier hun krachten en staan klaar voor om het even welke vraag van een burger.",
+    "GBO (Geïntegreerd Breed Onthaal): het OCMW, het CAW en de ziekenfondsdiensten voor maatschappelijk werk bundelen hier hun krachten en staan klaar voor om het even welke vraag van een burger.",
     "FPC (Forensisch Psychiatrisch Centrum): vangt mensen op die een link met justitie hebben en psychiatrische begeleiding nodig hebben.",
     "Drop outs versus push outs: drop outs verlaten de jeugdhulp tegen advies in, push outs verlaten ze gedwongen op initiatief van de hulpverleners.",
     "Cherry picking: de hulpverlening richt zich enkel op rendabele zorgvragen, waardoor de prijs stijgt en zware gevallen minder behandeld worden.",

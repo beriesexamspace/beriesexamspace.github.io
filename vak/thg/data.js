@@ -771,7 +771,7 @@ window.BES_VAK = {
    "sleutel": "18f46778",
    "o": [
     "Dat er waardevrije beschrijvingen bestaan die losstaan van de samenleving",
-    "Dat wetenschappelijke termen de werkelijkheid reeel en exact weergeven",
+    "Dat wetenschappelijke termen de werkelijkheid reëel en exact weergeven",
     "Dat kennis de werkelijkheid passief representeert",
     "Dat alle kennis sociaal geconstrueerd is en daardoor onderhandelbaar wordt"
    ],

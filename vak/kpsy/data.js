@@ -179,7 +179,7 @@ window.BES_VAK = {
     "In de psychiatrie is er bijna nooit sprake van causaliteit, wel van risico- of protectieve factoren (correlatie)",
     "Correlatie en causaliteit zijn in de psychiatrie identiek",
     "Elke psychiatrische stoornis heeft een duidelijke wetmatige oorzaak-gevolgrelatie",
-    "Causaliteit staat vast zodra een risicofactor bij de grote meerderheid van de patienten met die stoornis aanwezig blijkt"
+    "Causaliteit staat vast zodra een risicofactor bij de grote meerderheid van de patiënten met die stoornis aanwezig blijkt"
    ],
    "a": 0,
    "u": "In de psychiatrie is bijna nooit sprake van echte causaliteit. Men spreekt over risico- of protectieve factoren, dus over samenhang of correlatie, want correlatie is niet gelijk aan causaliteit."
@@ -695,7 +695,7 @@ window.BES_VAK = {
    "q": "Wat onderscheidt pathologische angst (angststoornis) van normale angst?",
    "sleutel": "870fa494",
    "o": [
-    "Pathologische angst treedt alleen op bij een reeel gevaar en verdwijnt snel",
+    "Pathologische angst treedt alleen op bij een reëel gevaar en verdwijnt snel",
     "Pathologische angst is buiten proporties intens of langdurig, of komt zonder angstopwekkende prikkel voor",
     "Pathologische angst gaat nooit gepaard met lichamelijke verschijnselen en speelt zich enkel in de gedachten af",
     "Pathologische angst komt uitsluitend bij kinderen voor"
@@ -720,12 +720,12 @@ window.BES_VAK = {
    "q": "Een therapeut rangschikt samen met de patient diverse angstklachten op intensiteit om niet meteen met de heftigste angst te beginnen. Welke techniek is dit?",
    "o": [
     "Responspreventie",
-    "Angsthierarchie of angstthermometer",
+    "Angsthiërarchie of angstthermometer",
     "EMDR met begeleide ritmische oogbewegingen",
     "Assertiviteitstraining"
    ],
    "a": 1,
-   "u": "Bij de angsthierarchie of angstthermometer worden angstklachten op intensiteit gerangschikt, zodat men in therapie niet direct met de meest intense angst hoeft te starten."
+   "u": "Bij de angsthiërarchie of angstthermometer worden angstklachten op intensiteit gerangschikt, zodat men in therapie niet direct met de meest intense angst hoeft te starten."
   },
   {
    "h": "h6",
@@ -839,7 +839,7 @@ window.BES_VAK = {
     "Responspreventie"
    ],
    "a": 1,
-   "u": "Bij PTSS wordt naast cognitieve gedragstherapie ook EMDR ingezet, waarbij ritmische oogbewegingen het informatieverwerkingsproces beinvloeden en helpen bij een afgelijnd trauma."
+   "u": "Bij PTSS wordt naast cognitieve gedragstherapie ook EMDR ingezet, waarbij ritmische oogbewegingen het informatieverwerkingsproces beïnvloeden en helpen bij een afgelijnd trauma."
   },
   {
    "h": "h6",
@@ -887,7 +887,7 @@ window.BES_VAK = {
     "Perfectionisme, negatief zelfbeeld en zwart-wit-denken",
     "Klassieke conditionering van vermijdingsgedrag",
     "Hyperreactief noradrenaline-systeem",
-    "Ritmische oogbewegingen om informatieverwerking te beinvloeden"
+    "Ritmische oogbewegingen om informatieverwerking te beïnvloeden"
    ],
    "a": 0,
    "u": "De cognitieve theorieen bij eetstoornissen wijzen op disfunctionele cognities zoals hoge eisen aan zichzelf (perfectionisme), een uitgesproken negatieve zelfevaluatie na mislukking en dichotomiserend of zwart-wit-denken."
@@ -1318,7 +1318,7 @@ window.BES_VAK = {
   },
   {
    "h": "nieuw",
-   "q": "Wat is het centrale idee van client-centered therapie?",
+   "q": "Wat is het centrale idee van cliënt-centered therapie?",
    "o": [
     "Gezonde groei door zelfactualisatie, met gevoelsreflectie en een ondersteunende omgeving",
     "Het aanleren van gedrag via beloning en straf",
@@ -1326,7 +1326,8 @@ window.BES_VAK = {
     "Het aanpassen van de hersenchemie met medicatie"
    ],
    "a": 0,
-   "u": "Client-centered therapie benadrukt zelfactualisatie en gebruikt reflectief luisteren en gevoelsreflectie in een ondersteunende omgeving."
+   "u": "Cliënt-centered therapie benadrukt zelfactualisatie en gebruikt reflectief luisteren en gevoelsreflectie in een ondersteunende omgeving.",
+   "sleutel": "4ef6cb45"
   },
   {
    "h": "nieuw",
@@ -1369,7 +1370,7 @@ window.BES_VAK = {
    "q": "Bij welke therapie worden patiënten beloond met tokens die later ingewisseld kunnen worden voor privileges, en wordt die vooral op groepen toegepast?",
    "o": [
     "Token economy",
-    "Client-centered therapie",
+    "Cliënt-centered therapie",
     "Rationeel-emotieve therapie",
     "Exposure therapie"
    ],
@@ -1601,7 +1602,7 @@ window.BES_VAK = {
     "Psychoactieve stoffen: middelen die een bewustzijnsverandering veroorzaken, ingedeeld in psycholeptica (dempend), psychoanaleptica (stimulerend) en psychodysleptica (waarnemingsverstorend).",
     "CAGE: een korte screeningslijst waarbij al een bevestigend antwoord wijst op verhoogd risico dat verder verkend moet worden.",
     "Biopsychosociaal model: verklaringsmodel dat verslaving koppelt aan biologische factoren (o.a. limbisch systeem en prefrontale cortex), leerprocessen en de sociale context.",
-    "Stepped care: geintegreerde behandelaanpak die start met een ambulant traject voor er residentieel wordt behandeld, bij voorkeur holistisch.",
+    "Stepped care: geïntegreerde behandelaanpak die start met een ambulant traject voor er residentieel wordt behandeld, bij voorkeur holistisch.",
     "Motivering: het eerst motiveren van de patient voordat je gedrag probeert te veranderen, cruciaal omdat ziektebesef vaak nog ontbreekt."
    ]
   },
@@ -1631,7 +1632,7 @@ window.BES_VAK = {
    "items": [
     "Depressieve episode: toestand met 5 of meer symptomen gedurende minstens twee weken, verdeeld over affectieve, lichamelijke en cognitieve clusters.",
     "Anhedonie: de afwezigheid van het vermogen om plezier of genot te beleven, een kernsymptoom van depressie.",
-    "Manische episode: periode van minstens een week met verhoogde, expansieve of prikkelbare stemming plus bijkomende symptomen zoals grootheidsideeen en verminderde slaapbehoefte.",
+    "Manische episode: periode van minstens een week met verhoogde, expansieve of prikkelbare stemming plus bijkomende symptomen zoals grootheidsideeën en verminderde slaapbehoefte.",
     "Hypomane episode: mildere verhoogde stemming van minstens vier dagen, zonder duidelijke beperkingen in functioneren en zonder psychotische verschijnselen.",
     "Gemengde episode: toestand waarbij tegelijk aan de criteria van een manische en een depressieve episode wordt voldaan.",
     "Dysthyme stoornis: mildere, meer chronische unipolaire depressie die minstens twee jaar aanhoudt, met een depressieve stemming het grootste deel van de dag.",
@@ -1650,7 +1651,7 @@ window.BES_VAK = {
    "kop": "Kernpunten",
    "items": [
     "Pathologische angst: angst die ongewoon intens of langdurig en buiten proporties is, of optreedt zonder een echte angstopwekkende prikkel.",
-    "Angsthierarchie: het rangschikken van angstklachten op intensiteit, zodat men in therapie niet meteen met de heftigste angst begint.",
+    "Angsthiërarchie: het rangschikken van angstklachten op intensiteit, zodat men in therapie niet meteen met de heftigste angst begint.",
     "Exposure: blootstelling aan de angst om na verloop van tijd gewenning (habituatie of extinctie) te creeren.",
     "Specifieke fobie: een afgelijnde, aanhoudende en irrationele angst voor een bepaald object of situatie die de persoon zelf als ongegrond erkent.",
     "Paniekaanval: een begrensde periode van intense angst waarbij vier of meer symptomen plotseling ontstaan en binnen ongeveer 10 minuten pieken.",
@@ -1660,7 +1661,7 @@ window.BES_VAK = {
     "Obsessie: een angst- en spanninggevende dwanggedachte die voorafgaat aan een dwanghandeling.",
     "Compulsie: een angst- en spanningsreducerende dwanghandeling die volgt op een obsessie.",
     "Gegeneraliseerde angststoornis: buitensporige, moeilijk te beheersen bezorgdheid over meerdere gebeurtenissen gedurende zes maanden vaker wel dan niet.",
-    "EMDR: behandeling van trauma met imaginaire exposure plus ritmische oogbewegingen om het informatieverwerkingsproces te beinvloeden.",
+    "EMDR: behandeling van trauma met imaginaire exposure plus ritmische oogbewegingen om het informatieverwerkingsproces te beïnvloeden.",
     "Anorexia nervosa: weigering een minimaal normaal gewicht te handhaven, met intense angst om dik te worden en een verstoorde lichaamsbeleving.",
     "Bulimia nervosa: herhaalde vreetbuien met controleverlies, gevolgd door compenserend gedrag om gewichtsstijging te voorkomen."
    ]

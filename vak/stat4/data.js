@@ -173,7 +173,7 @@ window.BES_VAK = {
     "Kolmogorov-Smirnov test"
    ],
    "a": 0,
-   "u": "Logistische regressie herleidt de AV naar een nominale of ordinale schaal. Met twee categorieen is dit binaire logistische regressie."
+   "u": "Logistische regressie herleidt de AV naar een nominale of ordinale schaal. Met twee categorieën is dit binaire logistische regressie."
   },
   {
    "h": "h2",
@@ -213,7 +213,7 @@ window.BES_VAK = {
   },
   {
    "h": "h2",
-   "q": "Hoe interpreteer je een gestandaardiseerde coefficient (beta) in de SPSS-output van een meervoudige regressie?",
+   "q": "Hoe interpreteer je een gestandaardiseerde coëfficiënt (beta) in de SPSS-output van een meervoudige regressie?",
    "o": [
     "Als de OV met een eenheid stijgt, verdubbelt de odds op succes",
     "Als de OV met een eenheid stijgt, neemt de AV met beta ruwe meeteenheden toe, ongeacht de spreiding",
@@ -221,14 +221,15 @@ window.BES_VAK = {
     "Als de OV met een standaardafwijking stijgt, neemt de AV met beta standaardafwijkingen toe"
    ],
    "a": 3,
-   "u": "De gestandaardiseerde beta drukt uit hoeveel standaardafwijkingen de AV verandert wanneer de OV met een standaardafwijking stijgt."
+   "u": "De gestandaardiseerde beta drukt uit hoeveel standaardafwijkingen de AV verandert wanneer de OV met een standaardafwijking stijgt.",
+   "sleutel": "3acd75e8"
   },
   {
    "h": "h2",
    "q": "Bij een logistische regressie wil je nagaan of het volledige model goed past bij de data. Welke maten of test gebruik je daarvoor?",
    "o": [
     "De Variance Inflation Factor (VIF)",
-    "De gestandaardiseerde beta-coefficient",
+    "De gestandaardiseerde beta-coëfficiënt",
     "Pseudo R2 maten zoals Cox & Snell en Nagelkerke, en de Hosmer test",
     "De aangepaste R2 en de tolerantiewaarden uit de Model Summary tabel"
    ],
@@ -413,7 +414,7 @@ window.BES_VAK = {
     "De correlatie van elke variabele met de factor"
    ],
    "a": 3,
-   "u": "Een factorlading is de correlatie van elke variabele met de factor, oftewel de coefficient die de samenhang tussen de oorspronkelijke variabele en de factor meet."
+   "u": "Een factorlading is de correlatie van elke variabele met de factor, oftewel de coëfficiënt die de samenhang tussen de oorspronkelijke variabele en de factor meet."
   },
   {
    "h": "h4",
@@ -713,7 +714,7 @@ window.BES_VAK = {
   {
    "h": "algemeen",
    "kop": "Continu of hokjes?",
-   "t": "Kies de techniek op basis van de AV. Is de AV een continue meetwaarde, dan lineaire of meervoudige regressie. Valt de AV in hokjes (categorieen), dan logistische regressie, binair bij twee hokjes en multinomiaal bij meer."
+   "t": "Kies de techniek op basis van de AV. Is de AV een continue meetwaarde, dan lineaire of meervoudige regressie. Valt de AV in hokjes (categorieën), dan logistische regressie, binair bij twee hokjes en multinomiaal bij meer."
   },
   {
    "h": "algemeen",
@@ -769,7 +770,7 @@ window.BES_VAK = {
     "Multicollineariteit: de onderlinge verbanden tussen OV, wat de errors, betrouwbaarheidsintervallen en p-waarden vergroot.",
     "Tolerantie: maat voor multicollineariteit, het percentage variantie van een OV dat niet door de andere OV verklaard wordt, moet minstens 50% zijn.",
     "Variance Inflation Factor (VIF): een andere manier om tolerantie uit te drukken via 1 gedeeld door de tolerantie.",
-    "Logistische regressie: herleidt de AV naar een nominale of ordinale schaal, binair bij twee categorieen en multinomiaal bij meer dan twee.",
+    "Logistische regressie: herleidt de AV naar een nominale of ordinale schaal, binair bij twee categorieën en multinomiaal bij meer dan twee.",
     "Odds: de kans op succes ten opzichte van de kans op mislukking, lopend van 0 tot plus oneindig.",
     "Logit (log odd unit): de odds herleid naar een eindeloze schaal zodat dichotome variabelen op een continue wijze voorspeld kunnen worden.",
     "Pseudo R2 maten: geven de model of fit aan bij dichotome variabelen, met Cox & Snell en Nagelkerke als voorbeelden.",

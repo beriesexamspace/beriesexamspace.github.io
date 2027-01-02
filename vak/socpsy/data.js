@@ -442,7 +442,7 @@ window.BES_VAK = {
     "Ze kunnen wel gecodeerd maar niet gedecodeerd worden"
    ],
    "a": 0,
-   "u": "Ekman en Friesen toonden dat blijheid, woede, verdriet, angst, verbazing en walging universeel zijn, ook bij geisoleerde stammen en blinde kinderen; het vermogen is dus aangeboren."
+   "u": "Ekman en Friesen toonden dat blijheid, woede, verdriet, angst, verbazing en walging universeel zijn, ook bij geïsoleerde stammen en blinde kinderen; het vermogen is dus aangeboren."
   },
   {
    "h": "h4",
