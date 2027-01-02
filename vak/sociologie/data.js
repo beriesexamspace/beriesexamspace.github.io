@@ -116,51 +116,54 @@ window.BES_VAK = {
     },
     {
       "h": "h1",
-      "q": "Welke inzichten en bijdragen leverde Comte aan het ontstaan en de ontwikkeling van de sociologie als wetenschap?",
+      "q": "Stel dat Auguste Comte een onderzoeksvoorstel moet beoordelen. Welke twee uitgangspunten zou hij toejuichen?",
       "o": [
-        "Dat vooroordelen en belangen een realistische en nuchtere kijk op sociale fenomenen versluieren.",
-        "Dat de sociologie zich moet bezighouden met het zoeken naar regelmaten in het handelen van mensen en geen metafysische vragen moet stellen over de oorsprong van de mens.",
-        "Dat sociologen een zekere afstandelijkheid aan de dag moeten leggen ten aanzien van hun onderzoeksobject.",
-        "Het idee dat het sociale van natuurlijke oorsprong is.",
-        "Een positivistische benadering van de sociale werkelijkheid: een zakelijke, op wetenschappelijke observatie en logica steunende onderzoekswijze van de samenleving."
+        "De onderzoeker vertrouwt vooral op zijn persoonlijke overtuigingen om verschijnselen te duiden.",
+        "Uitspraken over de maatschappij steunen op waarneming en logisch redeneren.",
+        "Het sociale is volledig door de natuur gegeven en vraagt dus geen eigen wetenschap.",
+        "Men gaat na welke patronen telkens terugkeren in wat mensen doen, en laat vragen naar de uiteindelijke oorsprong rusten.",
+        "Wie de samenleving wil kennen, moet eerst langs wijsgerige weg achterhalen met welk doel de mens op aarde is gekomen."
       ],
       "a": [
         1,
-        4
-      ],
-      "u": "Comte is de grondlegger van het positivisme: je bestudeert de samenleving met observatie en logica en zoekt naar regelmaten. Metafysische vragen over de oorsprong van de mens horen daar niet bij."
-    },
-    {
-      "h": "h1",
-      "q": "Een belangrijke sociologische les is dat alles contingent is maar daarom nog niet arbitrair. Welke twee uitspraken zijn in overeenstemming met die les?",
-      "o": [
-        "Onze instituties hadden ook een totaal andere vorm kunnen aannemen.",
-        "Er is geen goede reden voor de vorm die instituties bij ons hebben aangenomen.",
-        "Iets is noch noodzakelijk, noch onmogelijk.",
-        "De samenleving en de geschiedenis zijn totaal beheersbaar.",
-        "Wetten, reglementen en gewoonten berusten op natuurwetten."
-      ],
-      "a": [
-        0,
-        2
-      ],
-      "u": "Contingent betekent: het had ook anders gekund, dus niet noodzakelijk en ook niet onmogelijk. Arbitrair zou betekenen dat er geen goede reden is voor de huidige vorm, en dat klopt niet."
-    },
-    {
-      "h": "h1",
-      "q": "Wat bedoelen sociologen als ze het hebben over '(het probleem van de) orde'?",
-      "o": [
-        "Het behoud van de mogelijkheid om tot nageleefde regels te komen.",
-        "Het behoud van de bestaande machtsverhoudingen, wetten, gewoontes, verwachtingen, enzovoort.",
-        "Het besef dat bij te hoge criminaliteit het samenleven sterk bemoeilijkt wordt.",
-        "Het geheel van regels, verwachtingen, normen, enzovoort, die het leven een zekere voorspelbaarheid en berekenbaarheid geven.",
-        "Het besef dat over de tijd gewoontes, instellingen en wetten variabel zijn."
-      ],
-      "a": [
-        0,
         3
       ],
-      "u": "Orde gaat in de sociologie over voorspelbaarheid: regels en verwachtingen die worden nageleefd. Het betekent niet dat de bestaande machtsverhoudingen of wetten bewaard moeten blijven."
+      "u": "Comte staat voor het positivisme: kennis over de samenleving komt uit observatie en logica en richt zich op regelmaten. Metafysische vragen over de oorsprong of bestemming van de mens horen daar niet bij.",
+      "sleutel": "e259906c"
+    },
+    {
+      "h": "h1",
+      "q": "In een land rijdt men rechts. Een socioloog noemt die regel contingent maar niet arbitrair. Welke twee uitspraken passen daarbij?",
+      "o": [
+        "Omdat mensen de regel maakten, kan één persoon hem naar believen sturen.",
+        "Rechts rijden is niet onvermijdelijk, maar het is evenmin iets dat niet kan bestaan.",
+        "De regel volgt uit een natuurwet en geldt daarom in elk land.",
+        "Links rijden was ook een mogelijkheid geweest.",
+        "Er valt geen enkele zinnige reden te bedenken om de regel, nu hij eenmaal bestaat, nog langer in stand te houden."
+      ],
+      "a": [
+        1,
+        3
+      ],
+      "u": "Contingent wil zeggen dat het ook anders had gekund: niet noodzakelijk en niet onmogelijk. Toch is de regel niet arbitrair, want er zijn goede redenen om je eraan te houden zodra hij bestaat.",
+      "sleutel": "d95fd2f8"
+    },
+    {
+      "h": "h1",
+      "q": "Een socioloog onderzoekt hoe 'orde' mogelijk blijft in een nieuwe wijk vol onbekenden. Welke twee zaken bestudeert die dan?",
+      "o": [
+        "Of de huidige machthebbers hun positie kunnen behouden.",
+        "Welke verwachtingen en normen maken dat bewoners elkaars gedrag kunnen inschatten.",
+        "Of bewoners nog in staat zijn om tot afspraken te komen die ook worden nageleefd.",
+        "Of alle oude wetten en gewoonten ongewijzigd blijven bestaan.",
+        "Hoeveel inbraken en andere misdrijven bewoners van de wijk per jaar bij de plaatselijke politie aangeven."
+      ],
+      "a": [
+        1,
+        2
+      ],
+      "u": "Orde slaat op voorspelbaarheid: er zijn regels en verwachtingen, en het blijft mogelijk om er samen te maken en na te leven. Dat is iets anders dan het bewaren van de bestaande machtsverhoudingen.",
+      "sleutel": "bb1a9480"
     },
     {
       "h": "h1",
@@ -218,19 +221,20 @@ window.BES_VAK = {
     },
     {
       "h": "h2",
-      "q": "Men kan Marx en Freud beschouwen als inspiratiebronnen van de kritische sociologie omdat zij…",
+      "q": "Wat hebben de klassenanalyse van Marx en de psychoanalyse van Freud gemeen dat de kritische sociologie heeft geïnspireerd? Kies twee antwoorden.",
       "o": [
-        "…het oneens waren met de bestaande maatschappijorganisatie en deze wilden veranderen.",
-        "…gekant waren tegen de bestaande, heersende klassen.",
-        "…betrokken waren bij revolutionaire bewegingen.",
-        "…van oordeel waren dat er achter de schijnbare werkelijkheid een diepere, meer betekenisvolle werkelijkheid schuilgaat.",
-        "…meenden dat kennis kan leiden tot bevrijding en emancipatie van mensen."
+        "Beide stellen dat men zich moet beperken tot wat rechtstreeks waarneembaar is.",
+        "Beide verdedigen de bestaande maatschappelijke verhoudingen als natuurlijk, onvermijdelijk en dus niet te veranderen.",
+        "Beide zien achter het zichtbare gedrag een verborgen laag die het eigenlijk verklaart.",
+        "Beide beschouwen gewapende revolutie als de enige weg naar kennis.",
+        "Beide verwachten dat inzicht in wat ons stuurt mensen vrijer kan maken."
       ],
       "a": [
-        3,
+        2,
         4
       ],
-      "u": "Marx en Freud zoeken allebei een diepere werkelijkheid achter wat we zien: klassenbelangen bij Marx, het onbewuste bij Freud. Wie die laag leert kennen, kan zich ervan bevrijden. Dat is de kern van de kritische sociologie."
+      "u": "Bij Marx gaat het om klassenbelangen, bij Freud om het onbewuste: telkens schuilt er iets achter de schijn. Wie dat doorziet, krijgt de kans zich ervan te bevrijden.",
+      "sleutel": "d46f71e0"
     },
     {
       "h": "h2",
@@ -250,19 +254,20 @@ window.BES_VAK = {
     },
     {
       "h": "h2",
-      "q": "Welke regels of principes onderbouwen het geven van geschenken (Marcel Mauss)?",
+      "q": "Lotte kreeg van haar buurvrouw een klein potje zelfgemaakte jam. Welke twee principes van de gift (Marcel Mauss) verklaren dat Lotte iets terugdoet, maar geen dure reis aanbiedt?",
       "o": [
-        "Functionaliteit",
-        "Proportionaliteit",
-        "Normativiteit",
         "Reciprociteit",
-        "Vermogendheid"
+        "Proportionaliteit",
+        "Vermogendheid",
+        "Functionaliteit",
+        "Normativiteit"
       ],
       "a": [
-        1,
-        3
+        0,
+        1
       ],
-      "u": "Reciprociteit: wie iets krijgt, moet iets teruggeven. Proportionaliteit: wat je teruggeeft, moet in verhouding staan tot wat je kreeg."
+      "u": "Reciprociteit vraagt dat je op een gift reageert met een wedergift. Proportionaliteit vraagt dat die wedergift in verhouding staat tot wat je ontving, zodat een reis voor een potje jam ongepast is.",
+      "sleutel": "edc05c06"
     },
     {
       "h": "h2",
@@ -283,19 +288,20 @@ window.BES_VAK = {
     },
     {
       "h": "h2",
-      "q": "Beck en Giddens verdedigen dat zich een proces van individualisering voordoet. Wat bedoelen ze hiermee?",
+      "q": "Welke twee vaststellingen zou je aanhalen om de individualiseringsthese van Beck en Giddens te illustreren?",
       "o": [
-        "Mensen hebben geen oog meer voor de problemen van anderen en handelen steeds meer uit louter eigenbelang.",
-        "Jonge mensen geven in toenemende mate hun eigen levensloop vorm en bepalen zelf wat/wanneer ze studeren, met wie ze huwen, waar ze wonen enz.",
-        "Steeds meer mensen vinden dat ze hun bezit mogen verdedigen met wapens.",
-        "Kenmerken als sociale klasse of geslacht bieden weinig tot geen voorspellingskracht voor de opvattingen of smaken van individuen.",
-        "Mensen informeren zich steeds minder bij experts en maken steeds meer op intuïtieve, haast instinctieve wijze keuzes."
+        "Iemands sociale afkomst zegt steeds minder over welke muziek die graag hoort.",
+        "Steeds meer mensen nemen het recht in eigen handen om hun bezit te beschermen.",
+        "Mensen raadplegen geen deskundigen meer en volgen enkel hun instinct.",
+        "Burgers geven bijna niets meer om het leed van vreemden.",
+        "Jongvolwassenen stellen hun eigen traject samen, van studiekeuze tot woonvorm."
       ],
       "a": [
-        1,
-        3
+        0,
+        4
       ],
-      "u": "Individualisering betekent dat mensen hun levensloop zelf vormgeven en dat klasse of geslacht minder voorspelt wat ze denken of mooi vinden. Het is dus iets anders dan egoïsme."
+      "u": "Individualisering houdt in dat mensen hun levensloop zelf vormgeven en dat klasse of geslacht hun smaak en opvattingen minder voorspelt. Het is geen synoniem voor egoïsme.",
+      "sleutel": "b21d6333"
     },
     {
       "h": "h2",
@@ -351,51 +357,54 @@ window.BES_VAK = {
     },
     {
       "h": "h3",
-      "q": "Wat is het Mattheus-effect?",
+      "q": "Welke twee uitspraken over het Mattheus-effect kloppen?",
       "o": [
-        "Merton wees met het Mattheus-effect op het cumulatieve karakter van wetenschappelijke erkenning: gereputeerde wetenschappers krijgen meer aandacht en middelen voor hun onderzoek.",
-        "Het stelt dat welgestelde mensen, mits ze rationeel handelen, intelligenter en zorgvuldiger met hun geld omspringen dan minder welgestelden.",
-        "Het toont aan dat individueel redelijk gedrag steeds tot redelijke uitkomsten leidt.",
-        "Het wijst op de onbedoelde herverdelende invloed van veel sociaal beleid ('aan wie weinig heeft, zal gegeven worden, van wie veel heeft, zal genomen worden').",
-        "Het Mattheus-effect is een voorbeeld van een onbedoeld, soms zelfs pervers effect."
+        "Het is een gevolg dat niemand nastreefde en dat zelfs averechts kan uitpakken.",
+        "Het bewijst dat rijke mensen van nature slimmer met geld omgaan.",
+        "Merton gebruikte het om te tonen hoe al bekende onderzoekers makkelijker nog meer erkenning en middelen krijgen.",
+        "Het laat zien dat wanneer iedereen voor zichzelf verstandig handelt, dit samen altijd een redelijk en rechtvaardig resultaat voortbrengt.",
+        "Het beschrijft hoe beleid systematisch bezit overdraagt van rijken naar armen."
       ],
       "a": [
         0,
-        4
+        2
       ],
-      "u": "Het Mattheus-effect betekent: wie al heeft, krijgt nog meer, en wie weinig heeft, verliest nog meer. Merton zag dat bij wetenschappelijke erkenning. Ook in sociaal beleid speelt het: voorzieningen die je zelf moet aanvragen, zoals studiebeurzen, worden vaak meer gebruikt door de beter gestelden. Het is dus een onbedoeld, soms pervers effect. De uitspraak over herverdeling draait het citaat om: geven aan wie weinig heeft en nemen van wie veel heeft is net het omgekeerde van het Mattheus-effect."
+      "u": "Wie al heeft, krijgt er nog bij: Merton zag dat bij wetenschappelijke erkenning. Niemand plant dat zo, het is dus een onbedoeld en soms pervers effect, het omgekeerde van herverdeling naar wie weinig heeft.",
+      "sleutel": "e533d39a"
     },
     {
       "h": "h3",
-      "q": "Welke uitspraken horen eerder thuis bij de Rational Choice-theorie dan bij Durkheims opvattingen over het sociale?",
+      "q": "Een aanhanger van de rationele keuzetheorie en een volgeling van Durkheim bekijken een verkeersfile. Welke twee duidingen komen eerder van de eerstgenoemde?",
       "o": [
-        "Wat individuen doen verschijnt als gevolg van regels, rollen en verwachtingen; het sociale schuilt in dergelijke verwachtingen.",
-        "De eigensoortigheid van het sociale wordt aangetoond door de relatieve autonomie van het sociale t.o.v. andere werkelijkheidsniveaus.",
-        "Het sociale is een onbedoeld, vaak ongewenst gevolg van het feit dat verschillende individuen tegelijkertijd rationeel en geïnteresseerd handelen.",
-        "Het is de ontwikkeling van het sociale zelf die mensen ertoe brengt op weloverwogen, rationele wijze uit eigenbelang te handelen.",
-        "Het eigensoortige van het sociale kan aangetoond worden door het bestaan van effecten die aan de individuele bedoelingen ontsnappen."
+        "Het sociale vormt een werkelijkheid met eigen wetten, los van het psychologische niveau.",
+        "Rationeel eigenbelang nastreven is zelf pas door de samenleving aan mensen aangeleerd.",
+        "De file ontstaat doordat talloze bestuurders elk voor zich de snelste weg kiezen.",
+        "Het gedrag van de bestuurders vloeit voort uit rollen en verwachtingen die al vóór hun rit bestonden.",
+        "Dat niemand de file wilde en ze er toch is, toont dat het geheel iets eigens heeft tegenover de bedoelingen."
       ],
       "a": [
         2,
         4
       ],
-      "u": "De rational choice-theorie ziet het sociale als een onbedoeld gevolg van veel individuen die tegelijk rationeel handelen. Het sociale blijkt dan uit effecten die niemand zo bedoeld heeft. Durkheim legt juist de nadruk op regels, rollen en verwachtingen."
+      "u": "De rationele keuzetheorie ziet het sociale als onbedoelde uitkomst van veel doelgerichte individuen. Durkheim vertrekt juist van regels en verwachtingen die aan het individu voorafgaan.",
+      "sleutel": "bdd0800e"
     },
     {
       "h": "h3",
-      "q": "Als mensen een gemeenschappelijk belang hebben dat via wetgeving kan worden opgelost, zullen zij volgens Olsons theorie van de collectieve actie…",
+      "q": "Alle huurders in een stad zouden baat hebben bij een huurwet. Hoe zullen rationele huurders zich volgens Olsons theorie tegenover een huurdersbond gedragen? Kies twee antwoorden.",
       "o": [
-        "Verenigingen oprichten om dat belang te behartigen.",
-        "Zich verzetten tegen verenigingen die dat belang behartigen.",
-        "Niet uit eigen beweging aansluiten bij organisaties die dat belang behartigen.",
-        "Slechts onder druk bij dergelijke acties aansluiten.",
-        "De belangen van anderen dienen."
+        "Ze worden pas lid als iets hen daartoe verplicht.",
+        "Ze zetten zich vooral in uit oprechte bezorgdheid om het lot van de andere huurders in de stad.",
+        "Ze blijven spontaan afzijdig en hopen mee te profiteren van andermans inzet.",
+        "Ze sluiten massaal aan omdat hun belang gemeenschappelijk is.",
+        "Ze richten elk een concurrerende vereniging op."
       ],
       "a": [
-        2,
-        3
+        0,
+        2
       ],
-      "u": "Volgens Olson liften rationele mensen liever mee op de inzet van anderen. Ze sluiten daarom niet uit zichzelf aan, maar pas onder druk of als er een persoonlijk voordeel is."
+      "u": "De wet komt ook wie niets doet ten goede, dus meeliften is voor het individu voordeliger. Alleen dwang of een persoonlijk voordeel haalt mensen over de streep.",
+      "sleutel": "696de832"
     },
     {
       "h": "h3",
@@ -416,19 +425,20 @@ window.BES_VAK = {
     },
     {
       "h": "h3",
-      "q": "Slechts twee van onderstaande uitspraken zijn juist. Welke?",
+      "q": "Welke twee uitspraken over onbedoelde en perverse effecten houden steek?",
       "o": [
-        "Perverse effecten zijn tegennatuurlijk.",
-        "Alle perverse effecten zijn onbedoelde effecten.",
-        "Alle onbedoelde effecten zijn perverse effecten.",
-        "Een zelf-bevestigende voorspelling is een voorbeeld van een onbedoeld effect.",
-        "Het Mattheus-effect is een vorm van zelf-bevestigende voorspelling."
+        "Wie van een pervers effect spreekt, heeft het sowieso over iets dat niet de bedoeling was.",
+        "Het woord pervers verwijst hier naar iets dat tegen de natuur ingaat.",
+        "Elk gevolg dat niemand voorzag, is meteen ook een pervers gevolg.",
+        "Het Mattheus-effect is een bijzonder geval van de zichzelf vervullende voorspelling.",
+        "Wanneer een voorspelling zichzelf waarmaakt, komt er iets tot stand dat de betrokkenen niet beoogden."
       ],
       "a": [
-        1,
-        3
+        0,
+        4
       ],
-      "u": "Een pervers effect is een onbedoeld effect dat ook ongewenst is. Daarom is elk pervers effect onbedoeld, maar niet omgekeerd. Een zelfbevestigende voorspelling is ook een onbedoeld effect."
+      "u": "Perverse effecten zijn onbedoelde effecten die bovendien ongewenst zijn, dus niet elk onbedoeld effect is pervers. Ook de zelfbevestigende voorspelling levert een uitkomst op die men niet nastreefde.",
+      "sleutel": "eeaad3e4"
     },
     {
       "h": "h4",
@@ -484,51 +494,54 @@ window.BES_VAK = {
     },
     {
       "h": "h4",
-      "q": "Welke argumenten hanteren de tegenstanders van de rational choice-theorieën?",
+      "q": "Een student wil de rationele keuzetheorie onderuithalen. Welke twee bezwaren zijn daarvoor bruikbaar?",
       "o": [
-        "Het is slechts een veronderstelling dat mensen steevast uit eigenbelang handelen.",
-        "De verdedigers van de rational choice-theorie hebben enkel oog voor de sociale context waarbinnen preferenties tot stand komen.",
-        "De aanhangers ontkennen dat collectieve actie door dwang of geweld tot stand kan komen.",
-        "De rational choice-theorieën zijn gericht op een status quo van de bestaande machtsverhoudingen.",
-        "De aanhangers stellen zich niet de vraag vanwaar de preferenties van mensen komen."
-      ],
-      "a": [
-        0,
-        4
-      ],
-      "u": "Critici zeggen dat het een veronderstelling is dat mensen altijd uit eigenbelang handelen. Ook legt de theorie niet uit waar voorkeuren vandaan komen, want ze neemt die gewoon als gegeven."
-    },
-    {
-      "h": "h4",
-      "q": "Het voorbeeld van de 'ziekterol' maakt duidelijk dat…",
-      "o": [
-        "…rollen en gedragsverwachtingen vaak fundamenteler zijn dan individuele belangen en preferenties.",
-        "…sociale verschijnselen uiteindelijk ook herleidbaar zijn tot objectieve, natuurlijke fenomenen.",
-        "…gedragsverwachtingen uiteindelijk ook beschouwd kunnen worden als onbedoelde gevolgen van intentionele handelingen.",
-        "…individuele belangen en preferenties aan de basis liggen van rollen en gedragsverwachtingen.",
-        "…het sociale meer is dan een onbedoeld gevolg van intentionele handelingen."
-      ],
-      "a": [
-        0,
-        4
-      ],
-      "u": "De ziekterol bestaat uit verwachtingen die al klaarliggen voordat iemand ziek wordt. Dat toont dat rollen dieper gaan dan persoonlijke belangen en dat het sociale meer is dan een onbedoeld gevolg."
-    },
-    {
-      "h": "h4",
-      "q": "Het verschil tussen de verschijnselen ziekte en ziekterol blijkt onder meer uit het feit dat:",
-      "o": [
-        "de gezondheid kan worden omschreven als een toestand van volledig fysiek welzijn.",
-        "er tegen de uitbreiding van de ziekterol al heel wat reacties zijn gekomen.",
-        "de hedendaagse ziekterol onvoldoende betekenis kan geven aan de verschijnselen 'lijden' en 'dood'.",
-        "de uitbreiding van de ziekterol niet aan ontwikkelingen in de medische wetenschap kan worden toegeschreven.",
-        "het gebruik van de ziekterol niet tot de kennis van de natuur kan worden gereduceerd."
+        "Ze weigert te erkennen dat dwang tot gezamenlijk optreden kan leiden.",
+        "Ze schenkt veel te veel aandacht aan de manier waarop de sociale omgeving iemands wensen en smaken vormt.",
+        "Ze gaat ervan uit dat niemand ooit een kosten-batenafweging maakt.",
+        "Ze laat in het midden hoe mensen aan hun voorkeuren komen.",
+        "Dat mensen altijd eigenbelang nastreven, wordt aangenomen in plaats van aangetoond."
       ],
       "a": [
         3,
         4
       ],
-      "u": "Ziekte is een lichamelijke toestand, de ziekterol is een geheel van verwachtingen. De ziekterol breidt zich uit om sociale redenen en is niet te herleiden tot medische kennis of tot de natuur."
+      "u": "De theorie neemt voorkeuren als gegeven en veronderstelt eigenbelang als drijfveer. Dwang als oplossing voor collectieve actie erkent ze juist wel.",
+      "sleutel": "799c4870"
+    },
+    {
+      "h": "h4",
+      "q": "Wie de griep heeft, mag thuisblijven maar moet ook proberen te genezen. Wat leert dit over de ziekterol? Kies twee antwoorden.",
+      "o": [
+        "Verwachtingen bestaan vaak los van en vóór wat een individu zelf verkiest.",
+        "Het sociale is niet te herleiden tot onbedoelde uitkomsten van doelgericht handelen.",
+        "De regels voor zieken zijn rechtstreeks af te lezen uit de biologie van het virus.",
+        "Elke zieke onderhandelt vanuit eigenbelang telkens opnieuw over wat mag.",
+        "Zulke regels zijn louter het toevallige bijproduct van mensen die hun eigen doelen najagen."
+      ],
+      "a": [
+        0,
+        1
+      ],
+      "u": "De ziekterol ligt klaar voor iemand ziek wordt en legt rechten en plichten op. Dat maakt rollen vaak fundamenteler dan persoonlijke belangen en toont dat het sociale een eigen werkelijkheid heeft.",
+      "sleutel": "ee903f73"
+    },
+    {
+      "h": "h4",
+      "q": "Steeds meer gedragingen die vroeger als 'lastig' golden, geven nu recht op de status van zieke. Welke twee uitspraken passen bij het onderscheid tussen ziekte en ziekterol?",
+      "o": [
+        "Deze verruiming is volledig te verklaren door medische ontdekkingen.",
+        "Ziekte en ziekterol zijn twee namen voor dezelfde lichamelijke toestand.",
+        "Dat de rol zich verbreedt, heeft ook maatschappelijke oorzaken buiten de vooruitgang van de geneeskunde.",
+        "Kennis van het lichaam alleen volstaat niet om te weten hoe de ziekterol wordt toegekend.",
+        "Zodra artsen het menselijk lichaam volledig doorgronden, verdwijnen vanzelf alle sociale verwachtingen rond zieke mensen."
+      ],
+      "a": [
+        2,
+        3
+      ],
+      "u": "Ziekte is een toestand van het organisme, de ziekterol een geheel van verwachtingen. Gebruik en uitbreiding van die rol kunnen daarom niet tot natuurkennis worden herleid.",
+      "sleutel": "044771a9"
     },
     {
       "h": "h4",
@@ -548,35 +561,37 @@ window.BES_VAK = {
     },
     {
       "h": "h5",
-      "q": "Onder 'geïnternaliseerde' regels verstaan we de regels die:",
+      "q": "Samir staat in de bus automatisch recht voor een oudere reiziger, zonder erover na te denken. Wat zegt dit over de regel die hij volgt?",
       "o": [
-        "als het ware 'tweede natuur' zijn geworden.",
-        "deel zijn geworden van de groep of organisatie.",
-        "die een cultuur zich eigen heeft gemaakt.",
-        "die men niet kan overtreden zonder geïnterneerd te worden in een psychiatrische instelling.",
-        "die eerst in etiquetteboeken werden geformuleerd en dan vanzelfsprekend zijn geworden.",
-        "men aanleert wanneer men in een psychiatrische instelling geïnterneerd wordt.",
-        "het scenario vormen voor het vlot spelen van onze rollen.",
-        "de interne structuur van organisaties vastleggen.",
-        "men gemakkelijk kan overtreden."
+        "De regel is hem zo eigen geworden dat naleven vanzelf gaat.",
+        "De regel is iets dat hij alleen uit angst voor opsluiting volgt.",
+        "De regel geldt alleen zolang iemand van het personeel toekijkt.",
+        "De regel is vrijblijvend en wordt daarom vlot overtreden.",
+        "De regel is een uitdrukkelijke afspraak die hij telkens opnieuw afweegt.",
+        "De regel bestaat enkel omdat ze in een etiquetteboek staat.",
+        "De regel is eigendom van de groep, maar staat los van Samir zelf.",
+        "De regel is door de vervoersmaatschappij in haar structuur vastgelegd.",
+        "De regel is iets dat een hele cultuur heeft uitgevonden op die busrit."
       ],
       "a": [
         0
       ],
-      "u": "Een geïnternaliseerde regel heb je zo goed aangeleerd dat je hem vanzelf volgt, als een tweede natuur. Het gaat dus om de persoon en niet om de groep of de organisatie."
+      "u": "Internaliseren betekent dat een regel van buiten naar binnen is verhuisd en als een tweede natuur werkt. Het gaat om wat de persoon zich eigen heeft gemaakt, niet om de structuur van een organisatie.",
+      "sleutel": "71321b84"
     },
     {
       "h": "h5",
-      "q": "Wat wordt bedoeld met roldistantie?",
+      "q": "Welke situatie is het beste voorbeeld van roldistantie?",
       "o": [
-        "Als we rollen spelen identificeren we ons vaak met de andere personen in de interactie (bv. de lesgever die zich identificeert met de student).",
-        "Roldistantie doet zich voor wanneer iemand een rol speelt die hij/zij eigenlijk niet kan of mag spelen (bv. de portier die professor speelt).",
-        "Roldistantie treedt op wanneer mensen hun 'maskers' afleggen en uit hun rollen treden, of in Goffmans termen: als men 'backstage' is.",
-        "Roldistantie is een begrip uit de dramaturgische roltheorie; het verwijst naar situaties waarbij bewust een rol wordt gespeeld ('impression management') zonder dat het echte 'zelf' erbij betrokken is.",
-        "Roldistantie treedt op wanneer aan de verwachtingen die met een bepaalde rol verbonden zijn niet langer voldaan wordt."
+        "Een vader op een draaimolen knipoogt: dit ben ik niet echt.",
+        "Een kassierster vergeet haar taken en wordt daarop aangesproken.",
+        "Een portier geeft zich uit voor professor en staat te doceren.",
+        "Een leerkracht leeft zich zo in dat hij zichzelf weer student voelt.",
+        "Een ober zucht pas over zijn klanten wanneer hij alleen in de keuken staat."
       ],
-      "a": 3,
-      "u": "Roldistantie betekent dat je afstand neemt van je rol: je speelt de rol bewust, maar je laat zien dat je zelf meer bent dan die rol. Denk aan een ouder die op de speeltuin met zijn kind speelt en laat merken dat hij gewoon even meespeelt. Het hoort bij Goffmans dramaturgische theorie. Backstage (je masker afleggen) is iets anders, en je vereenzelvigen met de ander is rolidentificatie."
+      "a": 0,
+      "u": "Bij roldistantie speel je de rol, maar laat je merken dat jijzelf er niet mee samenvalt. Stoom afblazen in de keuken is backstagegedrag en onbevoegd een rol spelen is iets anders.",
+      "sleutel": "f0ac4b47"
     },
     {
       "h": "h5",
@@ -596,51 +611,54 @@ window.BES_VAK = {
     },
     {
       "h": "h5",
-      "q": "Welke verschillen kunnen we onderscheiden tussen de conflictsociologie en de functionalistische sociologie?",
+      "q": "Een functionalist en een conflictsocioloog bespreken het bestaan van loonverschillen. Welke twee uitspraken typeren hun verschil correct?",
       "o": [
-        "Functionalisten maken volgens conflictsociologen te vaak gebruik van samenhang als legitimerend verhaal.",
-        "Conflictsociologen hebben doorgaans meer oog voor de rol van dwang in het sturen van het menselijk gedrag dan functionalisten.",
-        "Functionalisten zullen meer dan conflictsociologen veel aandacht hebben voor sociale ongelijkheid.",
-        "Conflictsociologen zijn meer geneigd de verklaring van menselijk gedrag te zoeken in de socialisatie en internalisatie van opvattingen en houdingen.",
-        "Conflictsociologen hebben geen aandacht voor het belang van rollen in de samenleving."
-      ],
-      "a": [
-        0,
-        1
-      ],
-      "u": "Conflictsociologen verwijten functionalisten dat ze te snel naar de samenhang van het geheel grijpen om te verklaren waarom iets bestaat, waardoor de bestaande orde gelegitimeerd wordt. Zelf leggen ze de nadruk op macht en dwang. Het zijn net de functionalisten die gedrag verklaren via socialisatie en verinnerlijkte verwachtingen, niet de conflictsociologen. De aandacht voor sociale ongelijkheid ligt eerder bij de conflictsociologie, en dat conflictsociologen geen aandacht hebben voor rollen is te absoluut."
-    },
-    {
-      "h": "h5",
-      "q": "Wat is een 'sociale rol'?",
-      "o": [
-        "Het geheel van normen en regels die mensen wel weten te gebruiken, doch niet uitdrukkelijk kunnen formuleren.",
-        "Een mechanisme dat het handelen van anderen een mate van voorspelbaarheid geeft.",
-        "Het geheel van verwachtingen ten opzichte van iemand in een bepaalde, zich herhalende situatie.",
-        "Het geheel van geïnternaliseerde gedragsverwachtingen die bepalen hoe ego moet reageren op alter in contacten tussen vreemde culturen.",
-        "Het sociale leven kan beschouwd worden als een reeds geschreven stuk waarin iedereen de rol speelt die voor hem/haar is weggelegd."
+        "De functionalist zal sneller dan de ander de ongelijkheid zelf aanklagen.",
+        "De conflictsocioloog kijkt eerder naar wie anderen iets kan opleggen.",
+        "De conflictsocioloog vindt dat rollen in een samenleving zonder betekenis zijn.",
+        "De conflictsocioloog verklaart gedrag bij voorkeur uit verinnerlijkte waarden.",
+        "De conflictsocioloog vindt dat een beroep op 'het nut voor het geheel' al te makkelijk de bestaande toestand goedpraat."
       ],
       "a": [
         1,
-        2
+        4
       ],
-      "u": "Een sociale rol is het geheel van verwachtingen tegenover iemand in een situatie die steeds terugkomt. Daardoor kun je redelijk voorspellen wat anderen zullen doen."
+      "u": "Conflictsociologen benadrukken macht en dwang en wantrouwen samenhang als rechtvaardiging van wat bestaat. Verklaren via verinnerlijking is eerder functionalistisch.",
+      "sleutel": "22ce4e8d"
     },
     {
       "h": "h5",
-      "q": "Welke verschillen kunnen we maken tussen de conflictsociologie en de functionalistische sociologie?",
+      "q": "Bij de tandarts weet je vooraf min of meer wat die zal doen en wat van jou verwacht wordt. Welke twee omschrijvingen van een sociale rol verklaren dat?",
       "o": [
-        "Conflictsociologen maken volgens de functionalisten te veel gebruik van samenhang als legitimerende derde.",
-        "Conflictsociologen hebben doorgaans meer oog voor de rol van dwang in het sturen van het menselijke gedrag dan functionalisten.",
-        "Functionalisten zullen meer dan de hedendaagse conflictsociologen aandacht hebben voor sociale ongelijkheid.",
-        "Functionalisten zijn meer geneigd de verklaring van menselijk gedrag te zoeken in de socialisatie en internalisatie van opvattingen en houdingen.",
-        "Conflictsociologen hebben geen aandacht voor het belang van rollen in de samenleving."
+        "De persoonlijke voorkeuren die iemand los van elke situatie heeft.",
+        "Een bundel verwachtingen tegenover wie een bepaalde positie inneemt in een terugkerend soort situatie.",
+        "Een volledig uitgeschreven draaiboek dat niemand ook maar iets kan aanpassen.",
+        "Iets dat maakt dat je het gedrag van de ander in zekere mate kunt voorzien.",
+        "Regels die uitsluitend gelden wanneer leden van vreemde culturen elkaar ontmoeten."
       ],
       "a": [
         1,
         3
       ],
-      "u": "Let op wie wat zegt. Het zijn de conflictsociologen die functionalisten verwijten dat ze samenhang gebruiken om de bestaande orde te verklaren, niet andersom. Conflictsociologen leggen de nadruk op macht en dwang. Functionalisten verklaren gedrag via socialisatie en verinnerlijkte verwachtingen."
+      "u": "Een rol bundelt verwachtingen rond een situatie die zich herhaalt, en daardoor wordt gedrag voorspelbaar. Het is geen vast script zonder enige speelruimte.",
+      "sleutel": "6d4be399"
+    },
+    {
+      "h": "h5",
+      "q": "Twee onderzoekers bestuderen waarom werknemers een baas gehoorzamen. Welke twee uitspraken over hun aanpak zijn juist?",
+      "o": [
+        "De conflictsocioloog wordt door functionalisten verweten dat die alles met de samenhang van het geheel goedpraat.",
+        "De conflictsocioloog let sterker op de druk en sancties waarover de baas beschikt.",
+        "De conflictsocioloog acht rollen op de werkvloer volkomen onbelangrijk.",
+        "De hedendaagse functionalist maakt van ongelijkheid een groter thema dan de conflictsocioloog.",
+        "De functionalist zoekt de verklaring eerder in houdingen die mensen via hun opvoeding hebben opgenomen."
+      ],
+      "a": [
+        1,
+        4
+      ],
+      "u": "Functionalisten wijzen op socialisatie en internalisering, conflictsociologen op macht en dwang. Het verwijt over samenhang als rechtvaardiging gaat van conflictsociologen naar functionalisten, niet omgekeerd.",
+      "sleutel": "1ae18c82"
     },
     {
       "h": "h5",
@@ -680,51 +698,54 @@ window.BES_VAK = {
     },
     {
       "h": "h6",
-      "q": "Welke kritieken geeft de hermeneutische benadering van Wilhelm Dilthey op de 'Verstehende methode' van Max Weber?",
+      "q": "Welke twee bedenkingen zou een aanhanger van Diltheys hermeneutiek hebben bij Webers verstehende aanpak?",
       "o": [
-        "Webers benadering is te collectivistisch door de klemtoon op de gedetermineerdheid van handelen.",
-        "Weber spiegelt zijn benadering te veel aan de natuurwetenschappen.",
-        "De Verstehende methode houdt geen rekening met motieven die mensen hebben om bepaalde handelingen te stellen.",
-        "Weber gaat er te veel vanuit dat alle individuen op eenzelfde manier reageren in sociale situaties.",
-        "Dilthey vestigt, in tegenstelling tot Weber, de aandacht op het belang van culturele verschillen in het begrijpen van handelingen."
+        "Handelen wordt erin voorgesteld als iets dat volledig door collectieve structuren van bovenaf is vastgelegd.",
+        "Ze onderschat hoezeer cultuur en traditie bepalen wat een handeling betekent.",
+        "Ze weigert elke vergelijking tussen mensen en eist laboratoriumproeven.",
+        "Ze laat de beweegredenen van mensen volledig buiten beschouwing.",
+        "Ze veronderstelt te gemakkelijk dat mensen in eenzelfde toestand op dezelfde wijze reageren."
       ],
       "a": [
-        3,
+        1,
         4
       ],
-      "u": "Weber veronderstelt dat mensen in dezelfde situatie ongeveer hetzelfde reageren, zodat je je in hen kunt verplaatsen. Dilthey wijst erop dat je eerst de culturele verschillen moet begrijpen."
+      "u": "Dilthey wijst erop dat reacties cultureel gevormd zijn, zodat je je niet zomaar in een ander kunt verplaatsen. Weber houdt juist wel rekening met motieven.",
+      "sleutel": "00c967e5"
     },
     {
       "h": "h6",
-      "q": "De situationele aspecten van de handeling omvatten:",
+      "q": "Noor wil een feest geven. Welke twee gegevens behoren tot de situationele aspecten van haar handelen?",
       "o": [
-        "een definitie van de situatie.",
-        "symbolen via dewelke de handeling kan worden voorgesteld.",
-        "de middelen die ter beschikking van de actor staan.",
-        "de condities waaraan de actor onderhevig is.",
-        "de doelen waarop de handeling gericht is."
+        "De uitnodiging waarmee ze haar plan kenbaar maakt.",
+        "Haar wens om nieuwe vrienden te maken.",
+        "Het gemeentelijke geluidsverbod na tien uur, waar ze niet onderuit kan.",
+        "Het spaargeld dat ze eraan kan besteden.",
+        "Haar opvatting dat een goede gastvrouw gul hoort te zijn."
       ],
       "a": [
         2,
         3
       ],
-      "u": "Situationele aspecten zijn wat de actor in de situatie aantreft: middelen die hij kan inzetten en condities die hij niet kan veranderen. Doelen en normen zijn intentioneel, symbolen en de definitie van de situatie zijn communicatief."
+      "u": "Situationele aspecten zijn de middelen waarover de actor beschikt en de voorwaarden die hij niet zelf kan wijzigen. Wensen en normen zijn intentioneel, een uitnodiging met haar symbolen is communicatief.",
+      "sleutel": "30339b0f"
     },
     {
       "h": "h6",
-      "q": "Welke van onderstaande uitspraken over de sociale handeling zijn juist?",
+      "q": "Welke twee beweringen over de analyse van een sociale handeling zijn juist?",
       "o": [
-        "Symbolen en hun betekenissen zijn communicatieve aspecten van de handeling.",
-        "Een hermeneutische benadering zal vooral het kennen en begrijpen van de intentionele aspecten (doelen, normen) als een wetenschappelijk probleem formuleren.",
-        "Aanhangers van het Utilitarisme menen dat de intentionele aspecten van de handeling in alle culturen dezelfde zijn.",
-        "De definitie van de situatie biedt een inventaris van middelen en condities.",
-        "De kennis die de middel-doelrelaties onderbouwt, is universeel en objectief."
+        "Voor het utilitarisme streven mensen in alle culturen in wezen hetzelfde na.",
+        "Wie de situatie definieert, doet niets anders dan de beschikbare middelen oplijsten.",
+        "Een hermeneuticus maakt vooral van de middelen en condities een probleem en neemt doelen als vanzelfsprekend aan.",
+        "Kennis over welk middel tot welk doel leidt, is overal en altijd dezelfde en zuiver objectief.",
+        "De betekenis van een gebaar hoort bij de communicatieve kant van het handelen."
       ],
       "a": [
         0,
-        2
+        4
       ],
-      "u": "Symbolen en hun betekenissen horen bij het communicatieve deel van de handeling. Het utilitarisme gaat ervan uit dat mensen overal dezelfde soort doelen hebben, zodat cultuur daar geen wezenlijk verschil maakt."
+      "u": "Symbolen en betekenissen vormen het communicatieve aspect. Het utilitarisme neemt de doelen als cultuuroverschrijdend aan, terwijl de hermeneutiek juist die doelen en normen wil leren begrijpen.",
+      "sleutel": "84660ca6"
     },
     {
       "h": "h6",
@@ -745,19 +766,20 @@ window.BES_VAK = {
     },
     {
       "h": "h6",
-      "q": "Welke bedenkingen kunnen worden geformuleerd bij de Verstehende-methode van Weber?",
+      "q": "Een Vlaamse onderzoeker wil met Webers Verstehen de rituelen van een middeleeuwse gilde duiden. Voor welke twee problemen waarschuw je?",
       "o": [
-        "De aanhangers focussen in hun studie van de sociale werkelijkheid overmatig op causaliteit.",
-        "Deze methode biedt weinig mogelijkheden om de interpretatie van de onderzoeker te toetsen; ze blijft erg subjectief.",
-        "Het volstaat niet om statistische regelmaten te observeren.",
-        "Deze methode werkt beter dicht bij huis en voor de eigen groep dan voor groepen of culturen die geografisch of in de tijd ver verwijderd zijn.",
-        "Deze methode verliest de praktische taak van de socioloog uit het oog."
+        "Inleven lukt moeilijker naarmate mensen in tijd en cultuur verder van je af staan.",
+        "De methode eist dat men enkel cijfers over oorzaak en gevolg verzamelt.",
+        "De methode houdt geen enkele rekening met de bedoelingen van mensen.",
+        "Of de toegeschreven motieven kloppen, valt nauwelijks te controleren.",
+        "De methode verbiedt om verder te gaan dan statistische patronen."
       ],
       "a": [
-        1,
+        0,
         3
       ],
-      "u": "Bij Verstehen verplaats je je in de ander. Of je interpretatie klopt, is moeilijk te toetsen. En het lukt beter bij mensen die op je lijken dan bij een verre cultuur of een andere tijd."
+      "u": "Verstehen steunt op inleving: dat is moeilijk toetsbaar en blijft daardoor subjectief. Bovendien werkt het beter voor mensen die dicht bij de onderzoeker staan.",
+      "sleutel": "e88e1a13"
     },
     {
       "h": "h6",
@@ -797,19 +819,20 @@ window.BES_VAK = {
     },
     {
       "h": "h7",
-      "q": "Welke twee uitspraken over sanctioneren zijn juist?",
+      "q": "Welke twee beweringen over manieren van sanctioneren kloppen?",
       "o": [
-        "Beïnvloeden veronderstelt solidariteit.",
-        "Bij het activeren van waardengetrouwheid zal men de verbondenheid bevestigen.",
-        "Geld is het symbolische medium voor bestraffen.",
-        "Schuldgevoelens zijn het gevolg van beïnvloeding.",
-        "Bij positieve sancties wordt de belofte ten uitvoer gebracht als de verwachting wordt ingelost."
+        "Bij een positieve sanctie komt men de belofte na zodra de ander doet wat verwacht werd.",
+        "Iemand kunnen beïnvloeden vraagt dat er een zekere solidariteit bestaat.",
+        "Beïnvloeding wekt bij de ander vooral schuldgevoel op.",
+        "Wanneer men straft, is geld het symbolische medium dat rondgaat.",
+        "Wie iemands trouw aan waarden aanspreekt, bevestigt daarmee uitdrukkelijk dat de onderlinge band intact blijft."
       ],
       "a": [
         0,
-        4
+        1
       ],
-      "u": "Volgens het sanctieschema veronderstelt beïnvloeden (een positieve sanctie die inspeelt op overtuigingen, via het medium invloed) solidariteit, en het resultaat is verbondenheid. Bij een positieve sanctie wordt de belofte uitgevoerd als de verwachting wordt ingelost. Schuldgevoelens horen niet bij beïnvloeding maar bij het activeren van waardengetrouwheid (een negatieve sanctie op overtuigingen, via veralgemeende waarden); daar bevestigt men dus geen verbondenheid. Geld is het medium van belonen, niet van bestraffen: dat is reguliere macht."
+      "u": "Beïnvloeden steunt op solidariteit en positief sanctioneren betekent een belofte inlossen bij naleving. Schuld hoort bij het activeren van waardengetrouwheid, en bij straffen is reguliere macht het medium, niet geld.",
+      "sleutel": "74ddbe8c"
     },
     {
       "h": "h7",
@@ -842,19 +865,20 @@ window.BES_VAK = {
     },
     {
       "h": "h7",
-      "q": "Welke zijn de centrale doelstellingen van de 'blauwdruk-theorie' van de sociale orde?",
+      "q": "Een antropoloog ziet sociale orde als een soort bouwplan. Welke twee ideeën passen bij die 'blauwdruk'-visie?",
       "o": [
-        "De meeste mensen kennen en respecteren de regels van het sociale leven; aldus ontstaat een grote mate van voorspelbaarheid in de samenleving.",
-        "Discursieve regels dienen omgezet te worden tot praktische regels om het begrip van het alledaagse leven te vergroten.",
-        "Het is quasi onmogelijk om alle praktische betekenissen, regels en normen van het alledaagse sociale leven te verwoorden.",
-        "De regels die het gedrag van mensen sturen, worden op jonge leeftijd geïnternaliseerd en onveranderd van generatie op generatie doorgegeven.",
-        "Via observatie kan men de regels die het sociale leven beheersen, ontdekken."
+        "Doordat de meesten de regels kennen en naleven, kun je gedrag goed voorzien.",
+        "Onuitgesproken kennis moet eerst uitgesproken worden voor men het leven kan begrijpen.",
+        "Regels liggen zo vast dat ze van eeuw tot eeuw ongewijzigd worden doorgegeven.",
+        "Wie lang genoeg toekijkt, kan de regels achter het dagelijks leven in kaart brengen.",
+        "Alledaagse regels laten zich nauwelijks in woorden vatten."
       ],
       "a": [
         0,
-        4
+        3
       ],
-      "u": "De blauwdruk-theorie ziet regels als een plan dat de meeste mensen kennen en volgen. Daardoor is de samenleving voorspelbaar, en een onderzoeker kan die regels ontdekken door te observeren."
+      "u": "In deze visie bestaan er kenbare regels die de meeste mensen volgen, wat voorspelbaarheid geeft en waarneming mogelijk maakt. Dat ze nooit veranderen, hoort er niet noodzakelijk bij.",
+      "sleutel": "31e48de9"
     },
     {
       "h": "h7",
@@ -890,83 +914,88 @@ window.BES_VAK = {
     },
     {
       "h": "h8",
-      "q": "Wanneer we iemand een negatieve sanctie willen opleggen door in te spelen op overtuigingen:",
+      "q": "Een vader zegt tegen zijn dochter: 'Jij vond eerlijkheid toch zo belangrijk? En nu lieg je.' Wat doet hij hier, in termen van sanctietypen?",
       "o": [
-        "is de voorwaarde solidariteit.",
-        "noemen we dat bestraffen.",
-        "kan deze sanctie circuleren via het symbolische medium invloed.",
-        "activeren we de waardengetrouwheid.",
-        "krijgt de gesanctioneerde schuldgevoelens en bevestigen wij zijn verbondenheid.",
-        "is de voorwaarde voor de sanctionering veralgemeende waarden.",
-        "gebruiken we beïnvloeding als sanctionering.",
-        "is het gevolg waardengetrouwheid.",
-        "gebruiken we reguliere macht.",
-        "is de basis de controle over nuttige middelen."
+        "Hij biedt haar geld als ruilmiddel.",
+        "Hij isoleert haar fysiek van anderen.",
+        "Hij koopt gewenst gedrag af met een beloning.",
+        "Hij overtuigt haar dat hij haar belang dient.",
+        "Hij bestraft haar via haar materiële omstandigheden.",
+        "Hij stelt haar een gunst in het vooruitzicht op voorwaarde van solidariteit.",
+        "Hij past reguliere macht toe.",
+        "Hij gebruikt het medium invloed om haar te belonen.",
+        "Hij doet een beroep op haar trouw aan eigen waarden.",
+        "Hij controleert nuttige middelen die zij nodig heeft."
       ],
       "a": [
-        3
+        8
       ],
-      "u": "Bij waardengetrouwheid speel je in op de overtuigingen van de ander: wie ertegenin gaat, is ontrouw aan zijn eigen waarden. Straffen, belonen en beïnvloeden werken langs een andere weg."
+      "u": "Dit is activeren van waardengetrouwheid: negatief sanctioneren door in te spelen op overtuigingen, wat schuldgevoel oproept. Beïnvloeden werkt ook op overtuigingen maar is positief.",
+      "sleutel": "8aed53c6"
     },
     {
       "h": "h8",
-      "q": "Wat verstaan sociologen onder 'sociale controle'?",
+      "q": "Welke twee beschrijvingen vatten wat sociale controle inhoudt?",
       "o": [
-        "Het geheel van handelingen om het gedrag van anderen te beïnvloeden.",
-        "Het geheel van handelingen die afwijking begrijpelijk en aanvaardbaar maken.",
-        "Het geheel van handelingen die gesteld worden om afwijking of krenking van verwachtingen te voorkomen.",
-        "Het geheel van sanctionerende handelingen die ingrijpen op de basisbehoeftes van de mens, namelijk veiligheid en fysiek welzijn.",
-        "Het geheel van handelingen die specifieke verboden en geboden overbodig maken."
+        "Alles wat gedaan wordt om te verhinderen dat verwachtingen worden geschonden.",
+        "Pogingen om normovertreding als normaal en aanvaardbaar voor te stellen.",
+        "De inspanningen waarmee mensen elkaars gedrag proberen te sturen.",
+        "Uitsluitend ingrepen die iemands lichaam of veiligheid treffen.",
+        "Handelingen die ervoor zorgen dat uitdrukkelijke geboden en verboden niet langer nodig zijn."
       ],
       "a": [
         0,
         2
       ],
-      "u": "Sociale controle is alles wat mensen doen om het gedrag van anderen te sturen en afwijking te voorkomen. Dat is dus breder dan straffen en omvat ook kleine alledaagse reacties."
+      "u": "Sociale controle is breed: elke poging om gedrag te sturen en afwijking te voorkomen. Een opgetrokken wenkbrauw telt evengoed mee als een zware straf.",
+      "sleutel": "872b9c4c"
     },
     {
       "h": "h8",
-      "q": "Welke twee dichotomieën worden gekruist om de vier fundamentele typen van sancties te onderscheiden?",
+      "q": "Je wilt een boete, een bonus, een goede raad en een moreel verwijt in één schema met vier vakken ordenen. Welke twee assen gebruik je?",
       "o": [
-        "Cognitieve versus emotionele sancties.",
-        "Inspelen op de materiële omstandigheden vs. inspelen op overtuigingen en gevoelens.",
-        "Primaire versus secundaire sancties.",
-        "Belonen versus bestraffen.",
-        "Positief versus negatief sanctioneren."
+        "Of de sanctie iets aangenaams of iets onaangenaams in het vooruitzicht stelt.",
+        "Of de sanctie vooral het denken of vooral het gevoel treft.",
+        "Of de sanctie aangrijpt op iemands situatie dan wel op wat die gelooft en voelt.",
+        "Of de sanctie van een primaire of van een secundaire groep uitgaat.",
+        "Of men belooft te belonen dan wel dreigt te straffen met geld."
       ],
       "a": [
-        1,
+        0,
+        2
+      ],
+      "u": "Positief tegenover negatief, gekruist met materiële omstandigheden tegenover overtuigingen, levert belonen, bestraffen, beïnvloeden en activeren van waardengetrouwheid op. Belonen en straffen zijn twee van die vakken, geen as.",
+      "sleutel": "60f32ec8"
+    },
+    {
+      "h": "h8",
+      "q": "Waar vroeger een dief publiek werd gegeseld, probeert men later zijn geweten te vormen. Welke twee verschuivingen die Foucault sinds de 18e eeuw ziet, illustreert dit?",
+      "o": [
+        "Ongeschreven gewoonten en normen worden stap voor stap volledig door geschreven wetten verdrongen.",
+        "Zelfbeheersing wordt vervangen door steeds meer openbare lijfstraffen.",
+        "Het onaangename verdwijnt en alleen nog beloningen worden uitgedeeld.",
+        "Lijfelijke bestraffing wijkt voor het aanspreken van iemands trouw aan normen.",
+        "Wat van buitenaf werd opgelegd, maakt plaats voor toezicht dat van binnenuit komt."
+      ],
+      "a": [
+        3,
         4
       ],
-      "u": "De vier typen ontstaan door twee tegenstellingen te kruisen: inspelen op de materiële omstandigheden versus inspelen op overtuigingen en gevoelens, en positief versus negatief sanctioneren. Zo krijg je belonen (materieel, positief), bestraffen (materieel, negatief), beïnvloeden (overtuigingen, positief) en het activeren van waardengetrouwheid (overtuigingen, negatief). Belonen versus bestraffen is geen indelende tegenstelling: dat zijn twee van de vier typen, allebei aan de materiële kant. Cognitieve versus emotionele sancties komt in dit schema niet voor."
+      "u": "Foucault beschrijft hoe zichtbare, externe straf plaatsmaakt voor disciplinering waarbij mensen zichzelf controleren. Dat betekent niet dat negatieve sancties plaats ruimen voor beloningen.",
+      "sleutel": "0a1f72af"
     },
     {
       "h": "h8",
-      "q": "Welke verschuiving in sanctioneringswijzen signaleert Foucault sedert de 18e eeuw?",
+      "q": "Een coach wil een speler 'beïnvloeden' in de strikte zin van het sanctieschema. Wat doet die dan?",
       "o": [
-        "Van negatieve naar positieve sancties.",
-        "Van wetten naar normen.",
-        "Van externe naar interne sancties.",
-        "Van bestraffen naar activeren van waardengetrouwheid.",
-        "Van straffen naar belonen."
-      ],
-      "a": [
-        2,
-        3
-      ],
-      "u": "Foucault beschrijft hoe de zichtbare straf van buitenaf plaatsmaakt voor controle van binnenuit. Mensen nemen de normen over en sturen zichzelf, waardoor hun waardengetrouwheid het werk doet."
-    },
-    {
-      "h": "h8",
-      "q": "Als in het kader van de sanctioneringswijzen wordt gesproken van 'beïnvloeden', dan wordt daarmee bedoeld:",
-      "o": [
-        "Het beroep doen op een machtspositie waardoor de ander de opgelegde gedragsregel wel moet aanvaarden.",
-        "Het in het vooruitzicht stellen van een beloning.",
-        "Het steunen op de veronderstelling dat men in het beste belang van iemand handelt.",
-        "Het rekenen op een overeenstemming van overtuigingen en waarden."
+        "Een premie beloven voor elk doelpunt.",
+        "De speler verwijten dat die zijn eigen sportieve idealen verraadt.",
+        "De speler overtuigen dat de raad in diens eigen voordeel is.",
+        "Dreigen met een plaats op de bank wanneer de speler niet luistert."
       ],
       "a": 2,
-      "u": "Beïnvloeden steunt op vertrouwen: de ander volgt je raad omdat die aanneemt dat je het goed met hem of haar voorhebt. Een beroep op macht, beloning of gedeelde waarden is een andere sanctioneringswijze."
+      "u": "Beïnvloeden is positief inspelen op overtuigingen: de ander volgt omdat die erop vertrouwt dat het zijn belang dient. Dreigen is bestraffen, een premie is belonen en het verwijt activeert waardengetrouwheid.",
+      "sleutel": "e13786b3"
     },
     {
       "h": "h8",
@@ -1023,19 +1052,20 @@ window.BES_VAK = {
     },
     {
       "h": "h9",
-      "q": "Welke uitspraken over de versymbolisering en schaalvergroting van de sanctioneringswijzen zijn juist?",
+      "q": "Welke twee uitspraken over sancties op grote schaal zijn juist?",
       "o": [
-        "De eerbied voor reguliere macht is afhankelijk van het geloof in de omzetbaarheid ervan in een daadwerkelijke straf.",
-        "De waarde van geld ligt besloten in zijn directe gebruiksmogelijkheden.",
-        "De schaalvergroting van de sanctioneringswijzen gaat de versymbolisering vooraf.",
-        "Om herkozen te worden zal een politicus vooral een beroep doen op de eerbied die we hebben voor reguliere macht.",
-        "Een afname van vertrouwen in symbolen leidt tot een terugkeer naar meer kleinschalige netwerken."
+        "Wanneer niemand gelooft dat er ooit echt gestraft wordt, verliest een ambtelijk bevel zijn gewicht.",
+        "Een biljet ontleent zijn waarde aan wat je er rechtstreeks mee kunt doen.",
+        "Brokkelt het geloof in symbolen af, dan zoeken mensen hun toevlucht weer in kringen van bekenden.",
+        "Eerst werken sancties wereldwijd en pas daarna krijgen ze een symbolische vorm.",
+        "Een kandidaat wint stemmen vooral door te steunen op het ontzag voor zijn strafbevoegdheid."
       ],
       "a": [
         0,
-        4
+        2
       ],
-      "u": "Reguliere macht werkt zolang mensen geloven dat er echt een straf kan volgen. Verdwijnt het vertrouwen in symbolen zoals geld of gezag, dan vallen mensen terug op kleine netwerken waarin ze elkaar kennen."
+      "u": "Gesymboliseerde macht werkt op vertrouwen in haar omzetbaarheid. Valt dat vertrouwen weg, dan keert men terug naar kleinschalige netwerken. De schaalvergroting volgt op de versymbolisering en niet omgekeerd.",
+      "sleutel": "89362fb3"
     },
     {
       "h": "h9",
@@ -1056,35 +1086,37 @@ window.BES_VAK = {
     },
     {
       "h": "h9",
-      "q": "Welke processen signaleert Talcott Parsons in verband met de sanctioneringswijzen?",
+      "q": "Van ruilen in natura op het dorp naar betalen met een bankkaart over de hele wereld: welke twee processen van Talcott Parsons zie je hier?",
       "o": [
-        "Versymbolisering",
-        "Activering",
         "Schaalvergroting",
+        "Activering",
         "Informalisering",
-        "Regularisering"
+        "Regularisering",
+        "Versymbolisering"
       ],
       "a": [
         0,
-        2
+        4
       ],
-      "u": "Parsons ziet twee processen. Sancties worden steeds meer door symbolen vervangen, zoals geld, en daardoor kunnen ze op een veel grotere schaal werken."
+      "u": "Bij versymbolisering treedt een teken in de plaats van het concrete goed of de concrete straf. Daardoor kunnen sancties over veel grotere afstanden werken, dat is de schaalvergroting.",
+      "sleutel": "07402635"
     },
     {
       "h": "h9",
-      "q": "Welke twee uitspraken over 'geld' zijn juist?",
+      "q": "Tijdens een muntcrisis weigeren winkeliers plots de bankbiljetten. Welke twee inzichten over geld verklaren dit?",
       "o": [
-        "Geld is op zich waardeloos maar krijgt waarde door zijn onmiddellijke gebruikswaarde.",
-        "In periodes van economische recessie verliest geld zijn rol in het verlenen van sociale status.",
-        "Geld is een voorstelling van de belofte dat iemand anders het zal aanvaarden in ruil voor intrinsiek waardevolle goederen.",
-        "Geld symboliseert de mogelijkheid een ander te kunnen straffen.",
-        "Het gebruik van geld is afhankelijk van het vertrouwen in zijn ruilwaarde."
+        "Geld ontleent zijn waarde aan de mogelijkheid om er iemand mee te straffen.",
+        "Wie het geloof in de ruilwaarde verliest, houdt op het te gebruiken.",
+        "Geld verliest in slechte tijden elke band met status, en daarom wordt het geweigerd.",
+        "Een biljet is nuttig op zichzelf, los van wat anderen ervan denken.",
+        "Geld berust op de verwachting dat een volgende persoon het ook zal aannemen."
       ],
       "a": [
-        2,
+        1,
         4
       ],
-      "u": "Geld is zelf een belofte: je neemt het aan omdat je erop vertrouwt dat een ander het ook aanneemt. Valt dat vertrouwen in de ruilwaarde weg, dan is geld niets waard."
+      "u": "Geld is een symbool van een belofte: het is bruikbaar zolang men erop vertrouwt dat anderen het in ruil voor echte goederen aanvaarden.",
+      "sleutel": "b14dde9f"
     },
     {
       "h": "h9",
@@ -1104,19 +1136,20 @@ window.BES_VAK = {
     },
     {
       "h": "h9",
-      "q": "In welke zin is het uniform van de agent een 'versymbolisering' van de reguliere macht?",
+      "q": "Automobilisten remmen al wanneer ze in de verte een politie-uniform zien. Welke twee uitspraken verklaren dit uniform als versymboliseerde reguliere macht?",
       "o": [
-        "Omdat in onze maatschappij het uniform een maat van status en orde is geworden.",
-        "Omdat het uniform de macht voorstelt om te beboeten en te bestraffen.",
-        "Omdat het uniform in onze samenleving een groot symbolisch belang heeft.",
-        "Omdat men door het dragen van het uniform iemand symbolisch kan bestraffen.",
-        "Omdat in onze maatschappij alle mensen het uniform van de agent erkennen als een teken van reguliere macht."
+        "Het kledingstuk is vooral bedoeld om de persoonlijke smaak van de drager te tonen.",
+        "Het uniform zelf is het werktuig waarmee de agent iemand fysiek bestraft.",
+        "Het is in onze samenleving een herkenbare maatstaf voor status en orde geworden.",
+        "Het werkt alleen bij wie de agent persoonlijk kent.",
+        "Vrijwel iedereen leest het als teken dat hier wettelijk gezag staat."
       ],
       "a": [
-        0,
+        2,
         4
       ],
-      "u": "Een symbool werkt pas als iedereen het herkent. Het uniform is in onze samenleving een algemeen aanvaard teken van orde en van reguliere macht, ook zonder dat de agent iets doet."
+      "u": "Een symbool kan op afstand werken omdat het algemeen herkend wordt. De agent hoeft niets te doen: het teken roept de mogelijkheid van een sanctie al op.",
+      "sleutel": "d84dab77"
     },
     {
       "h": "h10",
@@ -1140,20 +1173,21 @@ window.BES_VAK = {
     },
     {
       "h": "h10",
-      "q": "Welke twee stellingen over criminaliteit zijn FOUT?",
+      "q": "Welke twee van deze beweringen over misdaad zijn ONJUIST?",
       "o": [
-        "Volgens de rationele keuzetheorie zal iemand een misdaad plegen als de verwachte baten opwegen tegen het risico gepakt en gestraft te worden.",
-        "Alle overtredingen van normen en regels worden in de maatschappij gezien als crimineel gedrag.",
-        "Anomie maakt het waarschijnlijker dat mensen criminele middelen gaan gebruiken om hun doelen te bereiken.",
-        "Criminaliteit is een contingent begrip.",
-        "Gerechtelijke statistieken zullen een hoger aantal overtredingen bevatten dan politiestatistieken."
+        "Wat als misdrijf geldt, had in een andere tijd of plaats anders kunnen zijn.",
+        "De rechtbanken registreren meer feiten dan de politie.",
+        "Wie met een vork in de verkeerde hand eet, wordt maatschappelijk als crimineel beschouwd.",
+        "In een rationele-keuzebenadering weegt een dader de buit af tegen de pakkans en de straf.",
+        "Wanneer doelen niet langs aanvaarde wegen haalbaar zijn, wordt een illegale weg aantrekkelijker."
       ],
       "a": [
         1,
-        4
+        2
       ],
-      "u": "Twee stellingen kloppen niet. Ten eerste geldt niet elke overtreding van een norm als criminaliteit: pas wat strafbaar is gesteld telt mee, en dat verschilt per tijd en plaats. Ten tweede bevatten politiestatistieken juist meer feiten dan gerechtelijke statistieken, want onderweg vallen zaken af door seponering, gebrek aan bewijs of een minnelijke schikking.",
-      "kies": "fout"
+      "u": "Niet elke normovertreding is criminaliteit, alleen wat strafbaar is gesteld. En onderweg naar de rechtbank vallen zaken weg, zodat politiecijfers hoger liggen dan gerechtelijke.",
+      "kies": "fout",
+      "sleutel": "a91530e5"
     },
     {
       "h": "h10",
@@ -1258,52 +1292,55 @@ window.BES_VAK = {
     },
     {
       "h": "h11",
-      "q": "Welke inzichten leverde Pierre Bourdieu over de relatie tussen smaakpatronen/vrijetijdsbesteding en sociale positie?",
+      "q": "Twee gezinnen verdienen evenveel, maar het ene bezoekt opera's en het andere pretparken. Welke twee inzichten van Bourdieu helpen dit begrijpen?",
       "o": [
-        "Volgens Bourdieu kenmerken innovatie en creativiteit, bij gebrek aan financiële middelen, het smaakpatroon van de lage sociale klassen.",
-        "Bourdieu meent dat spilzucht en opzichtigheid het smaakpatroon van de elite kenmerken.",
-        "Bourdieu bekritiseert het idee dat het louter de financiële middelen zijn die het smaakpatroon van een sociale klasse bepalen.",
-        "Bourdieu introduceert het concept 'habitus' dat later door Norbert Elias gepopulariseerd werd.",
-        "Via het opgroeien in een bepaald sociaal milieu verwerft men vaardigheden, middelen en sociale contacten die een specifiek smaakpatroon mogelijk en voorspelbaar maken."
+        "Alleen de grootte van het banksaldo bepaalt wat iemand mooi vindt, dus dit verschil berust op louter toeval.",
+        "Wat je van huis uit meekrijgt aan kunde, middelen en relaties stuurt je voorkeuren.",
+        "Kenmerkend voor de elite is vooral verkwisting en opschepperij.",
+        "Inkomen op zich volstaat niet om smaakverschillen te verklaren.",
+        "Wie weinig geld heeft, is daardoor vanzelf de meest vernieuwende in smaak."
+      ],
+      "a": [
+        1,
+        3
+      ],
+      "u": "Bourdieu verzet zich tegen een louter economische verklaring. Het milieu van herkomst geeft mensen bagage die een bepaalde smaak mogelijk en voorspelbaar maakt.",
+      "sleutel": "ca4bcd34"
+    },
+    {
+      "h": "h11",
+      "q": "Iemand vergelijkt het kastenstelsel met de klassenmaatschappij. Welke twee beweringen zijn FOUT?",
+      "o": [
+        "De overgang naar klassen bracht gelijke rechten, terwijl feitelijke verschillen bleven.",
+        "De woorden klasse en kaste zijn inwisselbaar omdat ze hetzelfde betekenen.",
+        "In een kastenstelsel zegt je plaats niets over je eigen verdienste.",
+        "Het klassieke kastenstelsel rechtvaardigde zichzelf sterk zonder iemand persoonlijk te veroordelen.",
+        "Bij klassen schrijft de wet voor dat kinderen de positie van hun ouders krijgen."
+      ],
+      "a": [
+        1,
+        4
+      ],
+      "u": "In een klassenmaatschappij ligt je positie formeel niet bij de geboorte vast. Kaste is erfelijk en gesloten, klasse hangt samen met je economische positie, het zijn dus geen synoniemen.",
+      "kies": "fout",
+      "sleutel": "5bee8cdc"
+    },
+    {
+      "h": "h11",
+      "q": "Welke twee kenmerken typeren een samenleving die sociologen 'egalitair' noemen?",
+      "o": [
+        "Iedereen verdient volgens de grondwet hetzelfde bedrag.",
+        "Alle merkbare verschillen in welstand tussen burgers zijn door de sociale zekerheid zo goed als weggewerkt.",
+        "Verschillen kunnen niet meer worden goedgepraat met Gods wil of de kosmische orde.",
+        "Wie arm is, wordt door niemand daarvoor verantwoordelijk gehouden.",
+        "Wie hoog of laag eindigt, wordt in de eerste plaats daarop zelf aangesproken."
       ],
       "a": [
         2,
         4
       ],
-      "u": "Volgens Bourdieu bepaalt niet alleen geld wat je mooi vindt. Je leert je smaak, vaardigheden en contacten in het milieu waarin je opgroeit, en die maken je smaak voorspelbaar."
-    },
-    {
-      "h": "h11",
-      "q": "Geef de twee FOUTE uitspraken in verband met klasse en kasten.",
-      "o": [
-        "Het lidmaatschap van een kaste heeft niets met persoonlijke verdienste te maken.",
-        "Het kastensysteem, in zijn klassieke vorm, hield geen oordeel over personen in en droeg een sterke legitimering in zich.",
-        "In een maatschappij met een klassenkarakter wordt de plaats die men op de maatschappelijke ladder inneemt, formeel door de geboorte bepaald.",
-        "Met de overstap van kaste en stand naar een klassenmaatschappij zijn we een formeel egalitaire, maar in de feiten ongelijke samenleving geworden.",
-        "Kaste en klasse zijn twee termen die naar hetzelfde begrip verwijzen."
-      ],
-      "a": [
-        2,
-        4
-      ],
-      "u": "Twee uitspraken kloppen niet. In een klassenmaatschappij ligt je plaats formeel niet bij geboorte vast, dat is juist het verschil met een kastensysteem. En kaste en klasse zijn geen synoniemen: een kaste erf je en kan je niet verlaten, een klasse hangt samen met je positie op de markt.",
-      "kies": "fout"
-    },
-    {
-      "h": "h11",
-      "q": "Wat bedoelen sociologen als ze spreken over een 'egalitaire maatschappij'?",
-      "o": [
-        "Ongelijkheid wordt niet langer verantwoord in termen van goddelijke wilsbeschikking of opvattingen over de aard van de kosmos.",
-        "Het individu is de belangrijkste verantwoordelijke voor het verwerven van zijn/haar sterke maatschappelijke positie.",
-        "De meest grove vormen van ongelijkheid zijn onder meer dankzij de welvaartsstaat verdwenen.",
-        "Dat een individu geen schuld treft wanneer hij minder welstellend is.",
-        "Dat het streven naar gelijkheid in de wetten is ingeschreven."
-      ],
-      "a": [
-        0,
-        1
-      ],
-      "u": "In een egalitaire maatschappij is ongelijkheid niet meer vanzelfsprekend door God of de natuur. Je positie wordt gezien als iets waar je zelf verantwoordelijk voor bent. Dat betekent niet dat ongelijkheid verdwenen is."
+      "u": "Egalitair slaat op de manier van verantwoorden: ongelijkheid geldt niet meer als door God of natuur gegeven, en het individu krijgt de verantwoordelijkheid. De feitelijke verschillen zijn niet verdwenen.",
+      "sleutel": "893dd59b"
     },
     {
       "h": "h11",
@@ -1323,35 +1360,37 @@ window.BES_VAK = {
     },
     {
       "h": "h11",
-      "q": "Welke inzichten leverde Veblen met 'The Theory of the Leisure Class'?",
+      "q": "Welke twee gedachten horen bij Veblens analyse in 'The Theory of the Leisure Class'?",
       "o": [
-        "Dat een hogere sociale positie zich altijd uitdrukt in 'conspicuous consumption'.",
-        "Dat een sociale positie zich symbolisch uitdrukt onder de vorm van een specifiek smakenpatroon.",
-        "Dat in elke samenleving de elite zich wil laten onderscheiden van de lagere sociale klassen via onder meer zijn smakenpatroon.",
-        "Dat de vrijetijdsbesteding van een persoon een compensatie of uitlaatklep kan bieden voor zijn/haar minder sterke sociale positie.",
-        "Dat men niet enkel geld, maar ook kennis en vaardigheden nodig heeft om zich via smaak en consumptie een bepaalde status aan te meten."
+        "Hobby's dienen vooral om een lage positie te compenseren.",
+        "De toplaag probeert zich telkens van wie lager staat te onderscheiden, onder meer door haar smaak.",
+        "Iemands plaats op de ladder wordt zichtbaar in een eigen soort voorkeuren.",
+        "Wie hoog op de ladder staat, geeft altijd en noodzakelijk opzichtig geld uit.",
+        "Smaak staat volledig los van de sociale ladder en is puur persoonlijk."
       ],
       "a": [
         1,
         2
       ],
-      "u": "Veblen toont dat smaak een teken is van je positie: de elite wil zich met haar smaak onderscheiden van lagere klassen. Dat hoeft niet altijd via opzichtig geld uitgeven."
+      "u": "Voor Veblen is smaak een symbool van positie waarmee de elite afstand markeert. Opvallende consumptie is een mogelijke uitdrukking daarvan, geen verplichte.",
+      "sleutel": "0110bdba"
     },
     {
       "h": "h11",
-      "q": "Welke twee mechanismen schuilen onder de etiketteringstheorie?",
+      "q": "Een jongen met een reputatie als 'dief' komt in de problemen. Welke twee processen voorspelt de etiketteringstheorie?",
       "o": [
-        "Mensen die de slechte reputatie van een persoon kennen, gaan zijn/haar gedrag sneller interpreteren als afwijkend.",
-        "De geëtiketteerde persoon internaliseert na verloop van tijd het negatieve beeld dat de anderen van hem/haar hebben.",
-        "Personen in een sociaal zwakke positie zoeken compensatie via het 'zwartmaken' van welgestelde individuen.",
-        "Het toekennen van een 'etiket' aan personen die afwijkend handelden, verkleint de kans dat ze recidiveren.",
-        "Het statuscompenserende gedrag van personen uit een lage sociale klasse krijgt sneller een negatieve interpretatie."
+        "Omstanders zien in zijn twijfelachtige gedrag sneller een nieuwe overtreding.",
+        "Zijn gedrag wordt milder beoordeeld omdat men zijn verleden kent.",
+        "Op den duur gaat hij zichzelf bekijken zoals anderen hem bekijken.",
+        "Het etiket schrikt hem zo sterk af dat hij zich extra netjes gaat gedragen en herhaling zeldzaam wordt.",
+        "Hij zoekt eerherstel door rijkere leeftijdsgenoten zwart te maken."
       ],
       "a": [
         0,
-        1
+        2
       ],
-      "u": "Etikettering werkt in twee richtingen. De omgeving ziet gedrag sneller als afwijkend door de slechte reputatie, en de persoon gaat na een tijd zelf in dat beeld geloven."
+      "u": "Het etiket werkt langs twee kanten: de omgeving interpreteert zijn daden vanuit de reputatie, en hij neemt dat beeld geleidelijk over.",
+      "sleutel": "b4d85861"
     },
     {
       "h": "h12",
@@ -1407,52 +1446,55 @@ window.BES_VAK = {
     },
     {
       "h": "h12",
-      "q": "Welke drie principes van stratificatie onderscheidt Max Weber? Duid de twee FOUTE antwoorden.",
+      "q": "Max Weber onderscheidt drie dimensies van stratificatie. Welke twee begrippen horen daar NIET bij?",
       "o": [
+        "Partij",
         "Klasse",
         "Stand",
-        "Partij",
-        "Kaste",
-        "Beroepsgroep"
+        "Beroepsgroep",
+        "Kaste"
       ],
       "a": [
         3,
         4
       ],
-      "u": "Je zoekt de twee foute antwoorden. Weber onderscheidt klasse (economisch), stand (aanzien) en partij (politieke macht). Kaste en beroepsgroep horen niet bij zijn drie principes.",
-      "kies": "fout"
+      "u": "Webers drie principes zijn klasse (economische positie), stand (aanzien) en partij (politieke macht). Kaste en beroepsgroep zijn geen van deze drie.",
+      "kies": "fout",
+      "sleutel": "0c2eeb9f"
     },
     {
       "h": "h12",
-      "q": "Welke principes en ideeën horen bij de term 'meritocratie' zoals Michael Young die beschreef?",
+      "q": "Een land voert de meritocratie in zoals Michael Young die beschreef. Welke twee principes gelden er?",
       "o": [
-        "Opwaartse sociale mobiliteit is uitsluitend een gevolg van inzet en prestatie.",
-        "Talent en intelligentie zijn gelijk verdeeld over de diverse sociale klassen.",
-        "Onderwijskansen worden geboden op basis van talent en intelligentie.",
-        "Sociale mobiliteit is onvoorspelbaar.",
-        "Laaggeschoolden en mensen in sociaal zwakke posities hebben pech gehad."
-      ],
-      "a": [
-        0,
-        2
-      ],
-      "u": "In een meritocratie hangt je plaats af van talent en inzet, en niet van je afkomst. Onderwijskansen volgen dus uit intelligentie en stijgen doe je door te presteren."
-    },
-    {
-      "h": "h12",
-      "q": "Waar doelde Max Weber op met het onderscheid tussen 'een klasse op zichzelf' en 'een klasse voor zichzelf'?",
-      "o": [
-        "Het is niet omdat mensen een aantal economische levenscondities delen dat ze zich daarom noodzakelijk zullen verenigen of politiek organiseren.",
-        "Met dit begrippenpaar verwijst Weber naar het bewustwordingsproces van lotgenoten uit eenzelfde sociale klasse.",
-        "Met dit begrippenpaar maakt Weber duidelijk dat de Geest van het Kapitalisme moet doordringen in het bewustzijn van de arbeidersklasse.",
-        "Niet de gemeenschappelijke smaakpatronen maar de gedeelde ervaring van gelijke economische condities zijn van belang voor groepsvorming.",
-        "Een 'klasse voor zichzelf' groepeert mensen met een gelijke economische situatie; we spreken van een 'klasse op zichzelf' wanneer deze mensen zich ook bewust zijn van hun gedeelde lot."
+        "Toegang tot onderwijs wordt verdeeld volgens begaafdheid en verstand.",
+        "Wie omhoog klimt, heeft dat enkel aan eigen werk en presteren te danken.",
+        "Aanleg is in elke sociale klasse precies even vaak aanwezig, per definitie.",
+        "Wie hoe ver komt, laat zich door niemand voorspellen.",
+        "Wie onderaan blijft, geldt louter als slachtoffer van pech."
       ],
       "a": [
         0,
         1
       ],
-      "u": "Een klasse op zichzelf deelt dezelfde economische omstandigheden. Pas als de leden zich daarvan bewust worden en zich verenigen, is het een klasse voor zichzelf. Dat laatste gebeurt niet vanzelf."
+      "u": "In een meritocratie bepalen talent en inspanning de plaats, en dus niet afkomst of geluk. Daardoor wordt wie laag eindigt juist zelf verantwoordelijk geacht.",
+      "sleutel": "e9c87a55"
+    },
+    {
+      "h": "h12",
+      "q": "Fabrieksarbeiders met hetzelfde lage loon kennen elkaar niet en organiseren zich niet. Welke twee uitspraken passen bij het onderscheid 'klasse op zichzelf' en 'klasse voor zichzelf'?",
+      "o": [
+        "De eerste term duidt een bewuste en strijdbare groep aan, de tweede een louter statistische.",
+        "De overgang naar het tweede vraagt dat lotgenoten zich van hun gemeenschappelijke toestand bewust worden.",
+        "Gedeelde economische omstandigheden leiden niet vanzelf tot gezamenlijke actie.",
+        "Vooral hun gelijke smaak beslist of ze een klasse vormen.",
+        "Ze vormen al een klasse voor zichzelf zodra hun lonen gelijk zijn."
+      ],
+      "a": [
+        1,
+        2
+      ],
+      "u": "Een klasse op zichzelf deelt alleen de economische situatie. Een klasse voor zichzelf ontstaat pas door bewustwording en organisatie, en dat gebeurt niet automatisch.",
+      "sleutel": "dbfbbced"
     },
     {
       "h": "h12",
@@ -1472,87 +1514,92 @@ window.BES_VAK = {
     },
     {
       "h": "h13",
-      "q": "Met welke term verwijzen sociale wetenschappers naar het bestaan van verzuiling?",
+      "q": "Katholieken, socialisten en liberalen hadden elk eigen scholen, kranten en ziekenfondsen. Welke vakterm gebruiken sociale wetenschappers voor zulke verzuiling?",
       "o": [
-        "Ideologische concentratie",
         "Socio-culturele insluiting",
-        "Cultureel pluralisme",
-        "Ideologische pilaarvorming",
+        "Ideologische concentratie",
+        "Subcultureel solidarisme",
         "Gesegmenteerd pluralisme",
         "Waardenconcentratie",
-        "Socio-culturele stratificatie",
-        "Subcultureel solidarisme",
         "Socio-culturele demodificatie",
-        "Socio-culturele etikettering"
+        "Socio-culturele etikettering",
+        "Ideologische pilaarvorming",
+        "Cultureel pluralisme",
+        "Socio-culturele stratificatie"
       ],
       "a": [
-        4
+        3
       ],
-      "u": "Bij gesegmenteerd pluralisme leven groepen met een eigen levensbeschouwing naast elkaar, elk met eigen scholen, media en verenigingen. Dat is wat we in België en Nederland verzuiling noemen."
+      "u": "Gesegmenteerd pluralisme duidt op meerdere levensbeschouwelijke blokken met elk een eigen net van organisaties. Cultureel pluralisme is veel ruimer en veronderstelt die gescheiden organisaties niet.",
+      "sleutel": "0a93ec27"
     },
     {
       "h": "h13",
-      "q": "Welke stellingen over Marshalls essay 'Citizenship and Social Class' zijn correct?",
+      "q": "Welke twee uitspraken over 'Citizenship and Social Class' van Marshall zijn juist?",
       "o": [
-        "Volgens Marshall zijn basisrechten de voorwaarde en toegang tot volwaardig burgerschap.",
-        "Marshall signaleert dat migratie het vraagstuk van burgerschap complexer maakt.",
-        "Marshall benadert burgerschap als een giftrelatie waarin de regels van proportionaliteit en reciprociteit gelden.",
-        "Hedendaagse samenlevingen garanderen, via het koppelen van diverse soorten rechten aan het burgerschap, een minimum aan macht voor alle burgers.",
-        "Marshall benadrukt in dit essay onvoldoende het idee dat rechten gekoppeld moeten worden aan plichten."
-      ],
-      "a": [
-        3,
-        4
-      ],
-      "u": "Marshall laat zien hoe burgerlijke, politieke en sociale rechten elke burger een minimum aan macht geven. De kritiek is dat hij te weinig zegt over de plichten die daarbij horen."
-    },
-    {
-      "h": "h13",
-      "q": "De scheiding der machten poogt ongeoorloofde transformaties van macht te verhinderen. Welke zijn voorbeelden van zulke ongeoorloofde transformaties?",
-      "o": [
-        "Cliëntelisme, waarbij bijvoorbeeld een partij kiezers aan zich bindt via persoonlijke economische voordelen.",
-        "Corruptie, waarbij bijvoorbeeld een ambtenaar zijn reguliere macht gebruikt om zich persoonlijk te verrijken.",
-        "Staking, waarbij werknemers de activiteiten stilleggen om beslissingen van werkgevers te beïnvloeden.",
-        "Sponsoring, waarbij bedrijven sportclubs financieren in ruil voor reclame.",
-        "Promotie, waarbij een werknemer een hogere functie in de hiërarchie inneemt en een hoger aanzien krijgt."
-      ],
-      "a": [
-        0,
-        1
-      ],
-      "u": "Ongeoorloofd is dat de ene soort macht in de andere wordt omgezet: stemmen kopen met voordelen (cliëntelisme) of een ambt gebruiken om rijk te worden (corruptie). Staken, sponsoren en promotie zijn toegelaten."
-    },
-    {
-      "h": "h13",
-      "q": "Welke kritieken formuleren de aanhangers van een pluralistische visie op macht aan het adres van de theorie van de heersende klasse?",
-      "o": [
-        "Pluralisten wijzen op de heterogene samenstelling van de elite en op de belangenconflicten binnen de groep van machtigen.",
-        "De aanhangers van een multidimensioneel perspectief pleiten voor een verregaande omzetbaarheid van de diverse machtsvormen.",
-        "Volgens de pluralisten zijn de leden van de elite onderling verbonden via netwerken en ontmoetingsplaatsen.",
-        "Ten gevolge van de commercialisering van kunst en cultuur hebben deze hun maatschappijkritische functie verloren.",
-        "De aanhangers van de meerdimensionale kijk op macht menen dat verschillende machtsvormen tegen elkaar gebruikt kunnen worden."
-      ],
-      "a": [
-        0,
-        4
-      ],
-      "u": "Pluralisten zeggen dat de elite geen gesloten blok is: haar leden hebben verschillende belangen. Omdat er meerdere soorten macht zijn, kunnen die elkaar ook tegenhouden."
-    },
-    {
-      "h": "h13",
-      "q": "Esping-Andersen construeerde een typologie van verzorgingsstaten. Welke twee vormen van uitgebouwde welvaartsstaten onderscheidt hij?",
-      "o": [
-        "Neo-corporatistische type.",
-        "Sociaaldemocratische type.",
-        "Conservatief-corporatistische type.",
-        "Liberale type.",
-        "Rijnlandse type."
+        "Marshall stelt vooral dat migratie burgerschap ingewikkelder maakt.",
+        "Marshall krijgt als kritiek dat de plichten tegenover de rechten onderbelicht blijven.",
+        "Door burgerlijke, politieke en sociale rechten aan burgerschap te verbinden krijgt elke burger een ondergrens aan macht.",
+        "Marshall vindt dat sociale rechten buiten het burgerschap horen te blijven.",
+        "Marshall bouwt zijn essay op rond de gift en de wedergift."
       ],
       "a": [
         1,
         2
       ],
-      "u": "Esping-Andersen noemt drie types. Het sociaaldemocratische en het conservatief-corporatistische type zijn sterk uitgebouwd. Het liberale type biedt maar een beperkt vangnet."
+      "u": "Marshall beschrijft hoe opeenvolgende soorten rechten aan burgerschap werden gekoppeld, zodat iedereen minstens wat macht heeft. Over plichten zegt het essay weinig.",
+      "sleutel": "2ebf11ce"
+    },
+    {
+      "h": "h13",
+      "q": "De scheiding der machten wil verhinderen dat de ene soort macht zomaar in een andere wordt omgezet. Welke twee situaties zijn zulke ongeoorloofde omzettingen?",
+      "o": [
+        "Een partij regelt woningen of jobs voor wie op haar stemt.",
+        "Een brouwer betaalt shirtreclame bij de plaatselijke voetbalclub.",
+        "Een inspecteur keurt een onveilig pand goed in ruil voor een envelop.",
+        "Treinpersoneel legt het werk neer om de directie tot overleg te dwingen.",
+        "Een arbeidster wordt ploegleidster en krijgt meer aanzien."
+      ],
+      "a": [
+        0,
+        2
+      ],
+      "u": "Bij corruptie wordt reguliere macht omgezet in persoonlijk geld, bij cliëntelisme worden materiële voordelen omgezet in politieke steun. Staken, sponsoren en promoveren zijn aanvaarde wegen.",
+      "sleutel": "e00fc864"
+    },
+    {
+      "h": "h13",
+      "q": "Welke twee argumenten gebruiken pluralisten tegen het idee van één heersende klasse?",
+      "o": [
+        "Alle machtsvormen kunnen vrijwel onbeperkt in elkaar worden omgezet.",
+        "Kunst heeft door commercie haar kritische rol verloren.",
+        "Wie bovenaan staat, vormt geen blok: de belangen lopen er uiteen en botsen.",
+        "Topfiguren uit politiek en economie ontmoeten elkaar voortdurend in dezelfde besloten clubs en netwerken.",
+        "Omdat macht meerdere gedaanten heeft, kan de ene vorm als tegengewicht voor de andere dienen."
+      ],
+      "a": [
+        2,
+        4
+      ],
+      "u": "Pluralisten wijzen op verdeeldheid binnen de elite en op verschillende machtsbronnen die elkaar in toom houden. Hechte netwerken zouden juist voor een heersende klasse pleiten.",
+      "sleutel": "eff269e3"
+    },
+    {
+      "h": "h13",
+      "q": "Esping-Andersen vergelijkt welvaartsstaten. Welke twee van deze types gelden als sterk uitgebouwd?",
+      "o": [
+        "Neo-corporatistische type.",
+        "Rijnlandse type.",
+        "Conservatief-corporatistische type.",
+        "Sociaaldemocratische type.",
+        "Liberale type."
+      ],
+      "a": [
+        2,
+        3
+      ],
+      "u": "Zowel de sociaaldemocratische als de conservatief-corporatistische staat biedt uitgebreide bescherming. Het liberale type houdt het bij een beperkt vangnet.",
+      "sleutel": "b6d63d96"
     },
     {
       "h": "h13",
@@ -1572,39 +1619,41 @@ window.BES_VAK = {
     },
     {
       "h": "h13",
-      "q": "Volgens Lipset en Rokkan moeten we de huidige maatschappij begrijpen als product van een reeks conflictueuze transformaties. Welke twee maatschappelijke ontwikkelingen zijn volgens hen cruciaal voor de huidige breuklijnen?",
+      "q": "Lipset en Rokkan voeren de huidige politieke breuklijnen terug op twee grote omwentelingen. Welke twee?",
       "o": [
-        "Moderne staatsvorming",
-        "Reformatie",
-        "Expansie van het onderwijs",
-        "Naoorlogse verzorgingsstaat",
-        "Industriële revolutie"
+        "De opbouw van de moderne nationale staat",
+        "De verzorgingsstaat na de oorlog",
+        "De industrialisering",
+        "De Reformatie",
+        "De uitbreiding van het onderwijs"
       ],
       "a": [
         0,
-        4
+        2
       ],
-      "u": "Lipset en Rokkan leiden de breuklijnen af uit twee omwentelingen: de vorming van de moderne staat en de industriële revolutie. Daaruit kwamen onder meer kerk tegenover staat en arbeid tegenover kapitaal voort."
+      "u": "Staatsvorming en industriële revolutie veroorzaakten conflicten zoals kerk tegenover staat en arbeid tegenover kapitaal, die de partijvorming blijvend hebben getekend.",
+      "sleutel": "6ae1fc44"
     },
     {
       "h": "h14",
-      "q": "In het kader van de moderniseringstheorie wordt onder de 'rationalisering van het mens- en maatschappijbeeld' het volgende verstaan:",
+      "q": "Een boer stopt met bidden om regen en gaat neerslag meten om zijn oogst te plannen. Welk onderdeel van de modernisering, de rationalisering van het mens- en maatschappijbeeld, komt hier tot uiting?",
       "o": [
-        "De opkomst en bloei van het protestantisme.",
-        "De groei van doeltreffende, gebureaucratiseerde staten.",
-        "De expansie van het kapitalisme.",
-        "De schaalvergroting in de handel.",
-        "De groei van vertrouwen in de kenbaarheid van de werkelijkheid op basis van empirisch-rationele kennis.",
-        "De toenemende inzet van technische hulpmiddelen waarmee productieprocessen doelmatiger werden georganiseerd.",
-        "De achteruitgang van het geloof.",
-        "Het ontstaan van een doeltreffende samenwerking tussen wetenschappers en ambachtslui.",
-        "De spectaculaire groei van het onderwijssysteem.",
-        "De groei van de individuele keuzevrijheid door redelijke individuen."
+        "Het geloof dat de wereld te kennen valt door waarneming en verstand.",
+        "De samenwerking tussen geleerden en ambachtslieden.",
+        "De opbouw van sterke bureaucratische staten.",
+        "De toename van persoonlijke keuzevrijheid.",
+        "De uitbreiding van de handel in goederen over steeds grotere afstanden.",
+        "De bloei van het protestantisme als kerkgenootschap.",
+        "De verspreiding van het kapitalisme.",
+        "Het volledige verdwijnen van elk religieus gevoel.",
+        "De massale groei van scholen en universiteiten.",
+        "De inzet van machines om sneller te produceren."
       ],
       "a": [
-        4
+        0
       ],
-      "u": "Rationalisering van het wereldbeeld betekent dat mensen erop vertrouwen dat ze de werkelijkheid kunnen kennen met waarneming en rede. Bureaucratie, techniek en handel zijn andere delen van de modernisering."
+      "u": "Rationalisering van het wereldbeeld is het groeiende vertrouwen dat men de werkelijkheid met empirisch-rationele kennis kan begrijpen. Dat is niet hetzelfde als het verdwijnen van alle geloof.",
+      "sleutel": "b46c29bc"
     },
     {
       "h": "h14",
@@ -1640,68 +1689,72 @@ window.BES_VAK = {
     },
     {
       "h": "h14",
-      "q": "Waarom kon de 'geest van het kapitalisme' volgens Weber economisch succes in de hand werken?",
+      "q": "Welke twee redeneringen leggen uit waarom de kapitalistische 'geest' die Weber beschrijft tot economische groei kon leiden?",
       "o": [
-        "De geest van het kapitalisme maakte, zoals Benjamin Franklin opmerkte, het krijgen van krediet gemakkelijker.",
-        "De geest van het kapitalisme stimuleerde het streven naar eigenbelang.",
-        "De geest van het kapitalisme kon zich emanciperen van zijn religieuze oorsprong en stimuleerde daardoor het kapitalisme.",
-        "De geest van het kapitalisme verantwoordde het verdienen van geld.",
-        "De geest van het kapitalisme zette aan tot sober leven en verhoogde dus de kans op sparen en investeren."
+        "Ze liet de staat alle investeringen van burgers overnemen.",
+        "Ze verbood het lenen en sparen van geld als zondig.",
+        "Doordat men matig leefde, bleef er kapitaal over om opnieuw in te zetten.",
+        "Ze moedigde handelaars aan om elke behaalde winst meteen in genot, aanzien en luxe om te zetten.",
+        "Ze gaf geld verdienen een morele rechtvaardiging."
+      ],
+      "a": [
+        2,
+        4
+      ],
+      "u": "Winst streven werd iets fatsoenlijks, en de nadruk op soberheid zorgde dat de opbrengst werd gespaard en geïnvesteerd in plaats van verbrast.",
+      "sleutel": "e8130c82"
+    },
+    {
+      "h": "h14",
+      "q": "Een zeventiende-eeuwse puriteinse handelaar werkt van vroeg tot laat. Welke twee elementen van de protestantse ethiek verklaren dat volgens Weber?",
+      "o": [
+        "Het geloof en het dagelijkse werk werden beschouwd als twee strikt van elkaar gescheiden werelden.",
+        "De leer stond een losse, soepele omgang met regels toe.",
+        "Vlijtig zijn in je beroep gold als een opdracht van God.",
+        "Slagen in het werk kon worden gelezen als teken dat men bij de uitverkorenen hoorde.",
+        "Puriteinse groepen voerden uitdrukkelijk campagne voor het kapitalisme."
+      ],
+      "a": [
+        2,
+        3
+      ],
+      "u": "Arbeid kreeg een religieuze lading en beroepssucces gaf gelovigen houvast over hun uitverkiezing. Het kapitalisme bevorderen was niet hun bedoeling.",
+      "sleutel": "b827b9a1"
+    },
+    {
+      "h": "h14",
+      "q": "Welke twee beweringen geven Webers opvatting over de 'geest van het kapitalisme' VERKEERD weer?",
+      "o": [
+        "Spaarzaamheid staat er centraal in.",
+        "De geschriften van Benjamin Franklin vormen er een duidelijke en treffende illustratie van.",
+        "Op zichzelf is die geest genoeg en onmisbaar om kapitalistische groei te verklaren.",
+        "Uit die geest is later de protestantse ethiek voortgekomen.",
+        "Nuttigheid wordt er aan geld verdienen gekoppeld."
+      ],
+      "a": [
+        2,
+        3
+      ],
+      "u": "Weber ziet de protestantse ethiek als voedingsbodem van die geest, niet als gevolg ervan. En de geest is een van meerdere factoren, geen noodzakelijke en voldoende voorwaarde.",
+      "kies": "fout",
+      "sleutel": "14da8fb3"
+    },
+    {
+      "h": "h14",
+      "q": "Weber benadrukt dat niet alleen materiële oorzaken het succes van protestanten verklaren. Welke twee religieuze elementen bedoelt hij?",
+      "o": [
+        "Het ideaal van de veelzijdige renaissancemens.",
+        "De hervormingsbeweging die binnen de katholieke kerk ontstond als antwoord op het optreden van Luther.",
+        "Een buitensporige hebzucht die de kerk aanmoedigde.",
+        "Het geloof dat redding vooraf vastligt en dat men naar tekenen van uitverkiezing kan zoeken.",
+        "Een strenge, beheerste levenswijze midden in het gewone leven in plaats van in het klooster."
       ],
       "a": [
         3,
         4
       ],
-      "u": "De geest van het kapitalisme maakte geld verdienen moreel aanvaardbaar. Hij vroeg ook om sober te leven, waardoor er geld overbleef om te sparen en te investeren."
-    },
-    {
-      "h": "h14",
-      "q": "Welke fundamentele kenmerken van de protestantse ethiek hebben volgens Weber bijgedragen tot de verspreiding van de geest van het kapitalisme?",
-      "o": [
-        "Binnen de protestantse ethiek werd het werken een belangrijke religieuze plicht.",
-        "De puriteinse sekten verdedigden sterk de groei van het kapitalisme.",
-        "De protestantse ethiek werkte een flexibele houding in de hand die het kapitalisme bevorderde.",
-        "Binnen het protestantse geloof werden wereldlijke en religieuze zaken strikt van elkaar gescheiden.",
-        "Het streven naar succes in het beroep was een uiterlijk teken van het uitverkoren zijn."
-      ],
-      "a": [
-        0,
-        4
-      ],
-      "u": "Werken was voor protestanten een religieuze plicht. Succes in je beroep gold als teken dat je uitverkoren was. Samen zorgde dat voor hard werken en investeren."
-    },
-    {
-      "h": "h14",
-      "q": "Voor Weber is de 'geest van het kapitalisme'… Duid de twee FOUTIEVE antwoorden.",
-      "o": [
-        "gekenmerkt door een sterke nadruk op zuinigheid.",
-        "gekenmerkt door een koppeling van nut aan geld.",
-        "duidelijk terug te vinden in de geschriften van Benjamin Franklin.",
-        "een oorzaak van de protestantse ethiek.",
-        "een noodzakelijke en voldoende voorwaarde voor de groei van het kapitalisme."
-      ],
-      "a": [
-        3,
-        4
-      ],
-      "u": "Je zoekt de twee foute antwoorden. De geest van het kapitalisme komt volgens Weber juist voort uit de protestantse ethiek, niet omgekeerd. Hij is ook maar één factor en volstaat dus niet op zichzelf.",
-      "kies": "fout"
-    },
-    {
-      "h": "h14",
-      "q": "Het verband tussen protestantisme en kapitalistisch succes is volgens Weber een gevolg van religieuze ontwikkelingen die niet tot materiële oorzaken herleidbaar zijn. Welke ontwikkelingen had Weber voor ogen?",
-      "o": [
-        "Het overdreven winstbejag van de protestanten.",
-        "Het feit dat protestanten meer geneigd waren te leven als Renaissance-mensen en zo hun talenten beter ontwikkelden.",
-        "De contrareformatie.",
-        "De leer van de tekenen van gratie (predestinatieleer).",
-        "Het belang dat wordt gehecht aan ascese in de wereld."
-      ],
-      "a": [
-        3,
-        4
-      ],
-      "u": "Volgens de predestinatieleer staat vast wie gered wordt, en gelovigen zochten daar tekenen van in hun leven. Samen met ascese in de wereld leidde dat tot hard werken en sober leven."
+      "u": "Predestinatie maakte gelovigen onzeker over hun redding en deed hen zoeken naar tekenen. De ascese in de wereld richtte hun energie op werk en soberheid.",
+      "sleutel": "8dc3bb55"
     },
     {
       "h": "h15",
@@ -1725,36 +1778,38 @@ window.BES_VAK = {
     },
     {
       "h": "h15",
-      "q": "Welke twee uitspraken over het moderniseringsproces zijn FOUT? (Tijdens het moderniseringsproces is…)",
+      "q": "Welke twee beweringen geven de modernisering FOUT weer?",
       "o": [
-        "het belang van de internationale handel toegenomen.",
-        "het gezin als basis-eenheid van de maatschappij verdwenen.",
-        "de rol van wetenschappelijk onderzoek ten opzichte van de landbouw belangrijker geworden.",
-        "de gemiddelde levensverwachting toegenomen.",
-        "de mate van politieke centralisatie afgenomen."
+        "Wetenschap werd belangrijker in verhouding tot de landbouw.",
+        "Gezinnen hielden op te bestaan als bouwsteen van de samenleving.",
+        "De politieke macht raakte steeds meer versnipperd over lokale heren.",
+        "Mensen gingen gemiddeld langer leven.",
+        "Handel over landsgrenzen ging steeds meer ook gewone goederen omvatten."
       ],
       "a": [
         1,
-        4
+        2
       ],
-      "u": "Tijdens de modernisering nam de internationale handel net toe: vroeger ging het om een beperkt aantal luxeproducten, nu verloopt ook de ruil van dagelijkse goederen op internationale schaal. Ook de rol van wetenschap tegenover landbouw en de levensverwachting stegen. Fout zijn dus: het gezin is niet verdwenen als basiseenheid van de maatschappij, en de politieke centralisatie nam toe in plaats van af, met nationale machtscentra in plaats van lokale elites.",
-      "kies": "fout"
+      "u": "De macht werd juist gecentraliseerd in nationale staten. Het gezin veranderde en gaf taken af, maar verdween niet als basiseenheid.",
+      "kies": "fout",
+      "sleutel": "94e69d5a"
     },
     {
       "h": "h15",
-      "q": "Welke twee stellingen verdedigen de aanhangers van de dependentie- en wereldsysteemtheorieën?",
+      "q": "Een land blijft arm terwijl het vooral koffie uitvoert naar rijke landen. Welke twee verklaringen zouden dependentie- en wereldsysteemdenkers geven?",
       "o": [
-        "De onderontwikkeling van Latijns-Amerikaanse landen is te wijten aan de ongelijke relaties tussen deze landen en de meer ontwikkelde landen.",
-        "De economische afhankelijkheid uit zich onder meer in de verplichting zich te specialiseren in de productie van welbepaalde goederen.",
-        "Binnen het wereldsysteem onderscheiden de dependistas drie sferen: centrum, periferie en multinationale ondernemingen.",
-        "Het gebrek aan interne dynamiek van de ontwikkelingslanden is verantwoordelijk voor hun achterstandspositie.",
-        "Een toename van welvaart in de ontwikkelingslanden is afhankelijk van hun democratiseringsproces."
+        "Het wereldstelsel bestaat uit kern, randgebied en als derde laag de multinationals.",
+        "Zijn achterstand komt voort uit een scheve verhouding met sterkere economieën.",
+        "Welvaart komt pas zodra het land een democratie wordt.",
+        "Het zit vast in een rol als leverancier van een beperkt aantal producten.",
+        "Het land mist van binnenuit de wil en dynamiek om te veranderen."
       ],
       "a": [
-        0,
-        1
+        1,
+        3
       ],
-      "u": "Dependistas leggen de oorzaak buiten het land: ongelijke verhoudingen met rijkere landen, en een opgelegde specialisatie in enkele producten of grondstoffen. De drie sferen van het wereldsysteem zijn centrum, periferie en semiperiferie, niet multinationals. En wie de oorzaak bij een gebrek aan interne dynamiek legt, verdedigt juist de tegenovergestelde visie."
+      "u": "Deze theorieën leggen de oorzaak in de internationale verhoudingen en de opgelegde specialisatie. De derde laag in het wereldsysteem is de semiperiferie.",
+      "sleutel": "e7f79ac9"
     },
     {
       "h": "h15",
@@ -1822,24 +1877,25 @@ window.BES_VAK = {
     },
     {
       "h": "h16",
-      "q": "In primaire interactiekaders… Selecteer het FOUTE antwoord.",
+      "q": "Denk aan een hechte vriendengroep als primair interactiekader. Welke van deze beweringen past daar NIET bij?",
       "o": [
-        "zijn face-to-face relaties belangrijk.",
-        "is directe communicatie belangrijk.",
-        "wordt vaak een eigen taal ontwikkeld.",
-        "zijn de contacten intiem.",
-        "kunnen verschillende doelen nagestreefd worden.",
-        "zijn de relaties particularistisch.",
-        "zijn de relaties persoonlijk.",
-        "voelen mensen zich onderling verbonden.",
-        "zijn de doelen gespecificeerd.",
-        "hebben de gevolgen van veranderingen in individuele leden een grote invloed."
+        "Men praat rechtstreeks met elkaar.",
+        "Wie je bent telt meer dan algemene regels.",
+        "Men ziet elkaar vaak in levenden lijve.",
+        "De groep kan allerlei dingen tegelijk nastreven.",
+        "Er groeien eigen woorden en grapjes.",
+        "Verandert één lid sterk, dan merkt de hele groep dat.",
+        "De omgang is vertrouwelijk.",
+        "Leden zijn niet zomaar vervangbaar als persoon.",
+        "Er is een wij-gevoel.",
+        "Het doel van de groep is nauw en vooraf omschreven."
       ],
       "a": [
-        8
+        9
       ],
-      "u": "Je zoekt het foute antwoord. Duidelijk afgebakende doelen horen bij een formele organisatie. In een primair kader, zoals een gezin of vriendengroep, zijn de doelen juist breed en wisselend.",
-      "kies": "fout"
+      "u": "Een smal, vooraf vastgelegd doel hoort bij een formele organisatie. In primaire kaders zijn de doelen ruim en kunnen ze verschuiven.",
+      "kies": "fout",
+      "sleutel": "821a281f"
     },
     {
       "h": "h16",
@@ -1925,57 +1981,60 @@ window.BES_VAK = {
     },
     {
       "h": "h16",
-      "q": "Welke twee uitspraken over structureel-functionele differentiatie zijn FOUT?",
+      "q": "Een student maakt een samenvatting over hoe taken zich over aparte instellingen verdelen. Welke twee zinnen daarin zijn verkeerd?",
       "o": [
-        "We spreken van differentiatie wanneer het aantal functies dat door een interactiekader wordt verricht, toeneemt.",
-        "Bepaalde evoluties in het ouderlijke gezag kunnen beschouwd worden als een gevolg van differentiatie.",
-        "De differentiatie van gezin en productie-eenheid bevordert het romantische huwelijk.",
-        "Echtscheidingen zijn vaak het gevolg van de differentiatie van de huwelijkspartners.",
-        "De affectieve relatie tussen ouders en kinderen is een gevolg van de differentiatie van werk en gezin."
+        "Veranderingen in het ouderlijk gezag kunnen er mee samenhangen.",
+        "Ze verwijst naar partners die qua karakter uit elkaar groeien en daarom scheiden.",
+        "Doordat gezin en bedrijf uit elkaar gingen, kon de liefde zwaarder wegen bij de partnerkeuze.",
+        "De scheiding van werk en thuis maakte ruimte voor een gevoelsband tussen ouders en kinderen.",
+        "Ze betekent dat eenzelfde instelling steeds meer taken op zich neemt."
       ],
       "a": [
-        0,
-        3
+        1,
+        4
       ],
-      "u": "Je zoekt de twee foute uitspraken. Bij differentiatie neemt het aantal functies van een kader juist af, omdat andere kaders ze overnemen. En het gaat over taken van instellingen, niet over verschillen tussen partners.",
-      "kies": "fout"
+      "u": "Differentiatie betekent dat taken over aparte, gespecialiseerde kaders worden verdeeld, zodat elk kader er minder vervult. Het gaat niet om persoonlijke verschillen tussen mensen.",
+      "kies": "fout",
+      "sleutel": "e7c84240"
     },
     {
       "h": "h18",
-      "q": "Welke sociologische term wordt hier beschreven: tegenstellingen die voor lange tijd de politieke conflictmaterie bepalen en de strijdende kampen en partijen afbakenen?",
+      "q": "De tegenstelling tussen arbeid en kapitaal bepaalt al generaties lang welke partijen tegenover elkaar staan. Welke sociologische term past op zo'n tegenstelling?",
       "o": [
-        "Stratificatie",
         "Decommodificatie",
-        "Stand",
-        "Corporatie",
-        "Breuklijn",
+        "Stratificatie",
         "Zuil",
-        "Segmentatie",
-        "Homogamie",
+        "Stand",
         "Klasse",
+        "Breuklijn",
+        "Homogamie",
+        "Corporatie",
+        "Segmentatie",
         "Sociaal conflict"
       ],
       "a": [
-        4
+        5
       ],
-      "u": "Een breuklijn (cleavage) is een diepe tegenstelling die de politieke strijd langdurig structureert, zoals arbeid tegenover kapitaal of kerk tegenover staat. Een zuil is de organisatorische uitbouw die zich rond zo een breuklijn vormt, dus dat is het gevolg en niet de tegenstelling zelf."
+      "u": "Een breuklijn is een duurzame tegenstelling die politieke kampen afbakent. Een zuil is het net van organisaties dat rond zo'n lijn kan groeien, en een sociaal conflict kan ook kort en toevallig zijn.",
+      "sleutel": "3e1f392c"
     },
     {
       "h": "h18",
-      "q": "Welke kenmerken passen eerder bij niet-primaire relaties dan bij primaire relaties? Duid de twee kenmerken aan die er NIET bij horen.",
+      "q": "Je vergelijkt de band met een loketbediende met die in een gezin. Welke twee kenmerken horen NIET bij de niet-primaire band aan het loket?",
       "o": [
-        "Een gevoel van verbondenheid",
-        "Indirecte communicatie",
-        "De relatie heeft een specifiek doel",
-        "Een intiem karakter",
-        "De relatie is onpersoonlijk"
+        "Ze kan via een scherm of formulier verlopen",
+        "Ze dient een welbepaald doel",
+        "Ze voelt vertrouwelijk en intiem",
+        "Ze is zakelijk en onpersoonlijk",
+        "Ze schept een sterk wij-gevoel"
       ],
       "a": [
-        0,
-        3
+        2,
+        4
       ],
-      "u": "Niet-primaire of secundaire relaties zijn onpersoonlijk, doelgericht en verlopen vaak indirect. Verbondenheid en intimiteit zijn juist de kenmerken van primaire relaties, dus die twee horen niet in het rijtje thuis.",
-      "kies": "fout"
+      "u": "Intimiteit en verbondenheid typeren primaire relaties. Niet-primaire relaties zijn doelgericht, onpersoonlijk en kunnen indirect verlopen.",
+      "kies": "fout",
+      "sleutel": "f28112f9"
     },
     {
       "h": "h18",
@@ -2015,19 +2074,20 @@ window.BES_VAK = {
     },
     {
       "h": "h18",
-      "q": "Welke twee termen ontbreken in dit citaat? '... is een overgeleverd geheel van betekenissen die vervat zijn in ...; een geheel van opvattingen uitgedrukt in de ... via dewelke mensen met elkaar communiceren, hun kennis van en houdingen ten opzichte van het leven ontwikkelen en doorgeven.'",
+      "q": "Vul aan met twee begrippen: 'Een ... bestaat uit betekenissen die generaties aan elkaar doorgeven en die zijn vastgelegd in ... zoals woorden, vlaggen en gebaren.'",
       "o": [
-        "Een maatschappij",
-        "Een rol",
-        "Vormen",
         "Symbolen",
-        "Cultuur"
+        "Rol",
+        "Cultuur",
+        "Maatschappij",
+        "Vormen"
       ],
       "a": [
-        3,
-        4
+        0,
+        2
       ],
-      "u": "Dit is de klassieke omschrijving van cultuur als een historisch overgeleverd patroon van betekenissen dat in symbolen vervat zit. Cultuur is dus het eerste ontbrekende woord en symbolen het tweede."
+      "u": "Cultuur is een overgeleverd geheel van betekenissen, en symbolen zijn de dragers waarmee mensen die betekenissen delen en doorgeven.",
+      "sleutel": "6e6561f8"
     },
     {
       "h": "h18",
@@ -2071,39 +2131,41 @@ window.BES_VAK = {
     },
     {
       "h": "h18",
-      "q": "Bij de studie van de manier waarop een interactiekader of een organisatie haar leden beïnvloedt en controleert, maken auteurs een onderscheid tussen kenmerken van het lidmaatschap. Welke twee kenmerken worden daarbij weerhouden?",
+      "q": "Auteurs vergelijken organisaties naar de greep die ze op hun leden hebben en letten daarbij op twee kenmerken van het lidmaatschap. Welke?",
       "o": [
-        "Kosten",
-        "Omvang",
-        "Prestige",
-        "Indringendheid",
-        "Gulzigheid van de organisatie"
+        "Hoe hoog de bijdrage is die men betaalt",
+        "Hoe groot het deel van iemands leven is dat het lidmaatschap beslaat",
+        "Hoeveel maatschappelijk aanzien het lidmaatschap aan iemand oplevert",
+        "Hoeveel jaar de organisatie al bestaat",
+        "Hoe diep de invloed in iemands persoon doordringt"
       ],
       "a": [
         1,
-        3
+        4
       ],
-      "u": "Het gaat om de omvang van het lidmaatschap, dus hoeveel van je leven het opeist, en om de indringendheid, dus hoe diep de organisatie in je persoonlijke leven doordringt. Gulzige instituties zijn een voorbeeld waarin beide hoog scoren, maar dat is geen apart kenmerk."
+      "u": "Men onderscheidt omvang (hoeveel van het leven erbij betrokken is) en indringendheid (hoe diep de beïnvloeding gaat). Kosten en prestige zeggen daar weinig over.",
+      "sleutel": "2d5d7895"
     },
     {
       "h": "h18",
-      "q": "Het theorema van W.I. Thomas luidt: als mensen situaties voor werkelijk houden, dan zijn die ook reëel in hun gevolgen. Wat verklaart dat theorema?",
+      "q": "Klanten geloven ten onrechte dat hun bank failliet gaat, halen massaal hun geld af en de bank gaat echt ten onder. Welk begrip legt uit waarom dit het Thomas-theorema illustreert?",
       "o": [
-        "Het geloof dat de modernisering tot een gevoelsarme wereld heeft geleid",
-        "Het mechanisme van de zelfvervullende voorspelling",
-        "Het relatieve belang van discursieve theorieën",
-        "De godsdienst als ervaring",
-        "De ijzeren wet van de oligarchie",
-        "Het onderscheid tussen normatieve en cognitieve verwachtingen",
-        "De dominantie van waarden boven de structurele kenmerken van het sociale",
-        "Het probleem van de collectieve actie",
-        "De robuustheid van het sociale",
-        "De Gemeinschaft-nostalgie bij bepaalde groepen"
+        "Cognitief tegenover normatief verwachten",
+        "Olsons meeliftersdilemma",
+        "De taaiheid van sociale verbanden",
+        "Het gewicht van uitgesproken theorieën",
+        "Heimwee naar de Gemeinschaft",
+        "Machtsconcentratie aan de top van een organisatie",
+        "De zichzelf waarmakende voorspelling",
+        "Religie als beleving",
+        "Waarden boven structuren",
+        "De ontluistering van het wereldbeeld"
       ],
       "a": [
-        1
+        6
       ],
-      "u": "Omdat mensen handelen naar hun definitie van de situatie, maken ze die definitie ook waar. Precies dat mechanisme zit achter de zelfvervullende voorspelling, bijvoorbeeld bij een bankrun."
+      "u": "Mensen handelen naar hoe ze de situatie definiëren, en door dat handelen wordt het vermeende werkelijkheid. Dat is precies de zichzelf vervullende voorspelling.",
+      "sleutel": "04eb9928"
     },
     {
       "h": "h18",
@@ -2124,158 +2186,167 @@ window.BES_VAK = {
     },
     {
       "h": "h18",
-      "q": "De kennis van normen, gedragscodes en regels die mensen wel weten te gebruiken, doch niet altijd uitdrukkelijk kunnen formuleren, noemen we:",
+      "q": "Je weet feilloos hoeveel afstand je houdt in een lift, maar kunt de regel niet onder woorden brengen. Hoe heet dit soort weten?",
       "o": [
+        "universele kennis",
+        "technische kennis",
         "beredeneerde kennis",
         "praktische kennis",
-        "wetenschappelijke kennis",
-        "normatieve kennis",
-        "universele kennis",
+        "theoretische kennis",
+        "juridische kennis",
         "manifeste kennis",
-        "discursieve kennis",
-        "regelkennis",
-        "technische kennis"
-      ],
-      "a": [
-        1
-      ],
-      "u": "Praktische kennis is het soort weten dat je in je vingers hebt zonder het te kunnen uitleggen, zoals weten hoe dicht je bij iemand mag gaan staan. Discursieve kennis is het tegenovergestelde: kennis die je wel onder woorden kan brengen."
-    },
-    {
-      "h": "h18",
-      "q": "De eerste voorwaarden waaraan een spion moet voldoen is een perfecte kennis van de taal, zonder dewelke hij niet kan overleven, laat staan zijn opdracht vervullen. Zo’n kennis slaat op meer dan een perfect gebruik van de taal. De agent moet zich als een inboorling weten te gedragen, denken we maar eens aan al die onbenullige details die we kennen omdat we ergens zijn opgegroeid: kinderversjes, spreekwoorden, liedjes, de namen van sportmannen en filmsterren, het geheel van die verhoudingen waaruit regionale en klassenverschillen blijken, …’ (E. Cookridge). In deze opmerking betreffende de opleiding van spionnen wordt de nadruk gelegd op:",
-      "o": [
-        "het probleem van de dubbele contingentie",
-        "het bestaan van algemene codes",
-        "het belang van de definitie van de situatie",
-        "de socialisatie",
-        "normatieve verwachtingen",
-        "praktische kennis",
-        "sanctioneren",
-        "totale controle",
-        "talige communicatie",
-        "regionalisme"
-      ],
-      "a": [
-        5
-      ],
-      "u": "De spion kent de regels niet alleen in theorie, hij weet ze ook toe te passen zonder erbij na te denken. Dat onuitgesproken kunnen meedraaien is precies praktische kennis."
-    },
-    {
-      "h": "h18",
-      "q": "Het is geweten dat de houders van diploma X gemakkelijker aan werk geraken dan de houders van diploma Y. Op basis van die kennis kiezen een groot aantal studenten studierichting X. Als zij afstuderen stellen zij vast dat heel wat personen met diploma X zich op de arbeidsmarkt aanbieden, en dat de tewerkstellingskansen van de houders van dit diploma bijzonder ongunstig wordt. Dit is een voorbeeld van:",
-      "o": [
-        "een Mattheüs-effect",
-        "een Gropius-curve",
-        "een Popper-gevolg",
-        "een zelfvernietigende voorspelling",
-        "een misplaatst gebruik van de ziekterol",
-        "een onbedoeld gevolg van de snelle universitaire expansie",
-        "een bewijs dat een universitair diploma aan waarde verliest",
-        "een illustratie van het probleem van de collectieve actie"
+        "wetenschappelijke kennis",
+        "discursieve kennis"
       ],
       "a": [
         3
       ],
-      "u": "Doordat de voorspelling bekend raakt, kiezen zoveel studenten die richting dat het voordeel verdwijnt. De voorspelling ondergraaft zichzelf, dat is een zelfvernietigende voorspelling."
+      "u": "Praktische kennis is toepassen zonder te kunnen uitleggen. Discursieve kennis is wat je wel uitdrukkelijk kunt formuleren.",
+      "sleutel": "8be7b464"
     },
     {
       "h": "h18",
-      "q": "Welke twee stellingen horen bij de reductionistische visie op de ziekterol? Duid de twee juiste antwoorden aan.",
+      "q": "Een uitwisselingsstudente spreekt vlekkeloos Japans, maar buigt telkens net verkeerd en snapt de grapjes niet. Wat ontbreekt haar vooral?",
       "o": [
-        "De afwijkingen en onbekwaamheden die in de ziekterol toelaatbaar zijn, worden beschouwd als rechtstreekse gevolgen van de ziekte zelf",
-        "De fysieke toestand van het organisme is kenbaar via de medische wetenschap. Er kan dan ook objectief bepaald worden of iemand al dan niet ziek is",
-        "De ziekterol is een sociaal verschijnsel dat niet kan worden teruggebracht tot een toestand van het organisme",
-        "De fysieke toestand van het organisme bepaalt wanneer iemand als ziek wordt beschouwd en het sociaal- cultureel gegeven bepaalt hoe de ziekterol wordt ingevuld",
-        "De ziekterol bepaalt hoe men in een bepaalde cultuur de ziekte benadert en oefent dus ook invloed uit op specifieke manier waarop de kunst van het genezen en de medische wetenschap zich daar ontwikkelen"
+        "Praktische kennis van de onuitgesproken omgangsregels",
+        "Een regionale identiteit",
+        "Het vermogen om anderen te sanctioneren",
+        "Discursieve kennis van de grammatica",
+        "Normatieve verwachtingen tegenover haar gastgezin",
+        "Inzicht in formele organisatiestructuren",
+        "Kennis van wetenschappelijke theorieën",
+        "Een definitie van dubbele contingentie",
+        "Een talige vorm van communicatie",
+        "Ervaring met een totale institutie"
+      ],
+      "a": [
+        0
+      ],
+      "u": "Wie ergens opgroeit, weet vanzelf hoe men zich gedraagt en wat de toespelingen betekenen. Dat vlot kunnen meedraaien is meer dan de taal beheersen.",
+      "sleutel": "ba605a62"
+    },
+    {
+      "h": "h18",
+      "q": "Een app voorspelt dat de kust zondag rustig zal zijn. Daarop trekt iedereen erheen en is het stampvol. Hoe noem je dit?",
+      "o": [
+        "Een Mattheus-effect",
+        "Een vorm van etikettering",
+        "De ijzeren wet van de oligarchie",
+        "Het probleem van de collectieve actie",
+        "Een voorbeeld van roldistantie",
+        "Een toepassing van de ziekterol",
+        "Een zelfvernietigende voorspelling",
+        "Een zelfvervullende voorspelling"
+      ],
+      "a": [
+        6
+      ],
+      "u": "De voorspelling wordt bekend, mensen passen hun gedrag aan en daardoor komt ze juist niet uit. Bij een zelfvervullende voorspelling gebeurt het omgekeerde.",
+      "sleutel": "dbad8440"
+    },
+    {
+      "h": "h18",
+      "q": "Iemand zegt: 'Of je mag thuisblijven, hangt puur af van wat er in je lichaam misgaat.' Welke twee uitspraken sluiten bij die reductionistische kijk aan?",
+      "o": [
+        "Een dokter kan met medische kennis objectief vaststellen of iemand ziek is.",
+        "Wat een zieke niet hoeft te kunnen, volgt rechtstreeks uit de aandoening.",
+        "De ziekterol is een maatschappelijk gegeven dat niet uit het organisme af te leiden valt.",
+        "De cultuur van de ziekterol stuurt mee hoe de geneeskunde zich ontwikkelt.",
+        "Het lichaam beslist wie ziek is, maar de cultuur beslist hoe de rol wordt ingevuld."
       ],
       "a": [
         0,
         1
       ],
-      "u": "De reductionistische visie brengt de ziekterol terug tot het lichaam: wat je mag, volgt rechtstreeks uit de aandoening, en de geneeskunde stelt objectief vast of je ziek bent. De andere uitspraken zien de ziekterol juist als een sociaal en cultureel verschijnsel."
+      "u": "Reductionisme herleidt de ziekterol volledig tot de toestand van het organisme, objectief vast te stellen door de geneeskunde. Elke eigen rol voor cultuur past daar niet in.",
+      "sleutel": "d082b749"
     },
     {
       "h": "h18",
-      "q": "Duid de twee juiste stellingen aan over de taken en de houding van een socioloog.",
+      "q": "Welke twee beweringen over wat sociologen doen en hoe ze zich opstellen zijn juist?",
       "o": [
-        "Met de praktische taak wordt bedoeld dat de socioloog met zijn onderzoeksresultaten en theorieën vaak tegen bestaande belangen en vooroordelen ingaat. Hij verschijnt dan als een soort mythejager. Achter de werkelijkheid zoals zij lijkt te zijn, toont hij een dieperliggende werkelijkheid",
-        "Met de kritische taak wordt bedoeld dat sociologen slechts tot echte inzichten in de samenleving kunnen komen als ze de samenhang van diverse verschijnselen weten te vatten en verschijnselen in hun samenhang met andere leren zien",
-        "Empirisch-analytische kennis kan nuttig zijn bij het evalueren van beleid. Het aanleren van de methoden om die kennis verwerven, neemt dan ook een belangrijke plaats in de opleiding van sociologen",
-        "De Belgische socioloog Claude Javeau opteert voor een sociologie van het ‘dagelijks leven’ waarin de socioloog het gedrag niet beschrijft in termen van theorieën die dan worden getoetst, maar in de terminologie en de voorstellingswijzen die de mensen zelf gebruiken. Dit sluit aan bij de praktische taak van de socioloog",
-        "Een goede socioloog moet kiezen tussen het nastreven de praktische taak, de kritische taak en de empirische- analytische taak. Het is niet mogelijk meer dan één van deze taken tegelijk na te streven"
+        "Het ontmaskeren van vooroordelen en verborgen belangen is de kern van de praktische taak.",
+        "Claude Javeaus aandacht voor het alledaagse, beschreven in de woorden van de mensen zelf, sluit aan bij de praktische taak.",
+        "Onderzoeksmethoden leren is belangrijk omdat degelijke kennis helpt om beleid te beoordelen.",
+        "Verschijnselen in hun onderlinge samenhang zien is precies wat men met de kritische taak bedoelt.",
+        "Wie de kritische taak opneemt, mag zich niet meer met empirisch onderzoek inlaten."
+      ],
+      "a": [
+        1,
+        2
+      ],
+      "u": "De praktische taak gaat over bruikbaarheid en aansluiting bij de leefwereld. Als mythejager optreden hoort bij de kritische taak, en de taken sluiten elkaar niet uit.",
+      "sleutel": "62e2de4b"
+    },
+    {
+      "h": "h18",
+      "q": "Duizenden fietsers willen betere fietspaden, maar de fietsersbond heeft weinig leden. Welke twee uitspraken volgen uit Olsons redenering?",
+      "o": [
+        "Bij een grote groep loont het voor wie rationeel aan zichzelf denkt om niet mee te doen.",
+        "Mensen doen pas mee als ze verplicht worden of er zelf iets extra's aan overhouden.",
+        "De staat hoort zich altijd te schikken naar de vrije markt, omdat die nu eenmaal bij de menselijke natuur past.",
+        "Belangeloos idealisme vormt het grootste gevaar voor de sociale orde.",
+        "Collectieve goederen komen vanzelf tot stand, zonder dat instellingen nodig zijn."
+      ],
+      "a": [
+        0,
+        1
+      ],
+      "u": "Iedereen geniet van de fietspaden, ook wie niets bijdraagt, dus meeliften is aantrekkelijk. Dwang of selectieve voordelen doorbreken dat.",
+      "sleutel": "829724f5"
+    },
+    {
+      "h": "h18",
+      "q": "Welke twee gedachten over terrorisme passen bij de analyse van Habermas?",
+      "o": [
+        "De vrees is groot omdat een aanslag statistisch meer schade doet dan het verkeer.",
+        "Een regering stelt burgers het best gerust door de oorlog aan het terrorisme te verklaren.",
+        "Zijn macht schuilt erin dat niemand weet waar en wanneer er toegeslagen wordt.",
+        "Het boezemt angst in omdat het zich net als andere misdaden goed laat voorzien.",
+        "De ontwrichting komt in grote mate van de manier waarop samenleving en overheid reageren."
       ],
       "a": [
         2,
-        3
+        4
       ],
-      "u": "De eerste twee uitspraken verwisselen de taken: de mythejager hoort bij de kritische taak, niet bij de praktische. En een socioloog moet niet kiezen tussen de drie taken, die kunnen samengaan."
+      "u": "Habermas legt de nadruk op onvoorspelbaarheid en op de reactie die aanslagen uitlokken. Een militair antwoord kan die ontwrichting nog vergroten.",
+      "sleutel": "99ab1250"
     },
     {
       "h": "h18",
-      "q": "Het probleem van de collectieve actie, zoals geformuleerd door Olson, maakt duidelijk dat... Duid de twee juiste antwoorden aan.",
+      "q": "Welke twee verwijten zou een conflictsocioloog NIET aan het functionalisme richten?",
       "o": [
-        "... in grote groepen een rationeel, eigenbelang handelend individu zich niet zal inzetten voor collectieve actie",
-        "... het sociale zelfregulerend is en dat er dus geen sociale instellingen nodig zijn om collectieve actie te sturen of collectieve goederen te voorzien",
-        "... de vrije markt de staat moet onderwerpen, net omdat de principes van de vrije mark nu éénmaal in de natuur van de mens liggen",
-        "... oprecht en belangloos idealisme bestaan maar deze bedreigend zijn voor de sociale orde",
-        "...enkel dwang of persoonlijke winsten mensen ertoe overhalen deel te nemen aan collectieve actie"
+        "Het ziet belangen, strategie en strijd grotendeels over het hoofd.",
+        "Het overbelicht hoe machtsverhoudingen bepalen wie wat krijgt.",
+        "Het draait volledig om de overlevingsstrijd waarin de sterkste wint.",
+        "Het gebruikt het belang van het geheel om de gevestigde orde te rechtvaardigen.",
+        "Het neemt te vlug aan dat alles wat er is ook wel een nut heeft."
       ],
       "a": [
-        0,
-        4
+        1,
+        2
       ],
-      "u": "Olson toont dat wie zuiver zijn eigenbelang volgt in een grote groep beter kan meeliften op de inspanning van anderen. Alleen dwang of een persoonlijk voordeel dat enkel naar de deelnemers gaat, krijgt mensen toch in beweging."
+      "u": "De klacht luidt juist dat functionalisten te weinig naar macht kijken. De strijd om het bestaan is een idee uit het sociaal darwinisme.",
+      "kies": "fout",
+      "sleutel": "0cc002ed"
     },
     {
       "h": "h18",
-      "q": "Wat stelt Habermas over terrorisme? Duid de twee juiste antwoorden aan.",
+      "q": "Welke twee beweringen over de onderzoekscyclus zijn FOUT?",
       "o": [
-        "De kracht van het terrorisme vloeit uit het onverwachte voort: een aanslag kan altijd en overal plaatsvinden",
-        "Het is belangrijk dat een staat die wordt geconfronteerd met terrorisme ook een ‘oorlog tegen terrorisme’ start. Op die manier zal de bevolking zich geruster voelen omdat ze weten er effectief wordt opgetreden tegen dat terrorisme",
-        "Terrorisme is zo beangstigend omdat we de acties kunnen plaatsen in een te verwachten schema van handelingen, hoe afkeurenswaardig ook",
-        "Er is veel meer angst voor een terroristische aanslag dan voor een verkeersongeval omdat de persoonlijke gevolgen in het eerste geval veel groter zijn",
-        "De impact van terrorisme vloeit veel meer voor uit de reacties die het teweegbrengt dan uit de gruwel van de aanslagen zelf"
+        "Uit een algemene theorie leidt men een toetsbare verwachting af.",
+        "Blijkt een verwachting niet te kloppen, dan is de cyclus mislukt en stukgelopen.",
+        "Eén tegenvallende uitkomst volstaat om de hele theorie als waardeloos weg te gooien.",
+        "De bevindingen kunnen ertoe leiden dat de theorie wordt bijgeschaafd.",
+        "Men vergelijkt de verwachting met wat men in werkelijkheid waarneemt."
       ],
       "a": [
-        0,
-        4
+        1,
+        2
       ],
-      "u": "Volgens Habermas zit de kracht van terrorisme in de onvoorspelbaarheid en vooral in de reactie die het uitlokt. De maatschappelijke ontwrichting komt dus grotendeels van hoe wij erop reageren."
-    },
-    {
-      "h": "h18",
-      "q": "Welke kritieken zouden conflictsociologen geven op het functionalisme? Duid de twee foute antwoorden aan.",
-      "o": [
-        "Wat bestaat, wordt al te snel gelijkgesteld aan wat functioneel en nuttig is",
-        "Functionalisten hebben een gebrek aan aandacht voor verschijnselen als belangen, strategisch handelen uit eigenbelang, macht en conflicten die daaruit voortvloeien",
-        "Er wordt te frequent naar samenhang gegrepen als een legitimerende derde en zo wordt het status quo, de bestaande orde, verdedigd",
-        "Functionalisten leggen te veel nadruk op machtsrelaties die het handelen sturen en beslissen over de verdeling van de goederen",
-        "Het functionalisme wordt te sterk gebaseerd op de idee van een struggle for existence of struggle for survival"
-      ],
-      "a": [
-        3,
-        4
-      ],
-      "u": "Conflictsociologen verwijten het functionalisme net te weinig oog voor macht en belangen, dus die eerste uitspraak keert het verwijt om. En de struggle for existence hoort bij het sociaal darwinisme, niet bij het functionalisme.",
-      "kies": "fout"
-    },
-    {
-      "h": "h18",
-      "q": "Voor de empirisch-analytische taak van de socioloog is de onderzoekscyclus een belangrijk element. Welke stappen maken deel uit van een onderzoekscyclus? Duid de twee foute antwoorden.",
-      "o": [
-        "Indien een hypothese wordt weerlegd, wordt de onderzoekscyclus eigenlijk verbroken en moet opnieuw beginnen met het onderzoek",
-        "Het opstellen van een hypothese. Dit is een stelling die wordt afgeleid uit theorie, met andere woorden uit een meer algemene visie op hoe de sociale werkelijkheid in elkaar uit",
-        "De conclusies na het doorlopen van een volledige onderzoekscyclus kunnen ertoe leiden dat de theorie wordt aangepast",
-        "Een hypothese moet door onderzoek worden getoetst. Er wordt dan geobserveerd of de stelling strookt met de empirische realiteit",
-        "Indien een hypothese niet klopt komt het er eigenlijk op neer dat de theorie terzijde moet worden geschoven omdat ze onbruikbaar is"
-      ],
-      "a": [
-        0,
-        4
-      ],
-      "u": "Een weerlegde hypothese breekt de onderzoekscyclus niet af, ze stuurt hem juist: je past de theorie aan en toetst opnieuw. En een theorie gaat niet meteen de vuilbak in omdat een afgeleide hypothese niet klopt.",
-      "kies": "fout"
+      "u": "Een weerlegging is een gewone en nuttige stap: ze voedt de theorie, die men aanpast en opnieuw toetst. Ze betekent niet dat alles verloren is.",
+      "kies": "fout",
+      "sleutel": "a44c361e"
     },
     {
       "h": "h18",
@@ -2295,19 +2366,20 @@ window.BES_VAK = {
     },
     {
       "h": "h18",
-      "q": "Het probleem van collectieve actie, zoals voorgesteld door Olson verklaart niet waarom er dan toch zoveel collectieve acties zijn (bv stakingsacties, betogingen,...). Hoe verklaart Olson dit? Duid de twee juiste antwoorden aan.",
+      "q": "Toch trekken duizenden werknemers samen de straat op. Welke twee verklaringen kan Olson daarvoor geven zonder zijn uitgangspunt op te geven?",
       "o": [
-        "Olson heeft zijn theorie later bijgesteld. Initieel blijft het probleem van collectieve actie bestaan, maar na verloop van tijd kan door middel van communicatie duidelijk worden dat er genoeg mensen aan bepaald belang delen en zullen ze zich toch verenigen rondom dit gedeeld belang",
-        "Olson heeft toegegeven dat zijn redenering fout was. Hij heeft later namelijk gezegd dat wanneer er dwang in het spel is, mensen zich hierdoor gaan inzetten voor collectieve acties. In die redenering klopt zijn uitgangspunt dat mensen handelen als rationeel handelende individuen niet meer",
-        "Olson zegt dat wanneer er dwang in het spel is, mensen zich hierdoor gaan inzetten voor collectieve acties",
-        "Olson stelt dat de collectieve acties die er wel zijn, eerder moeten gezien worden als uitzonderingen die de regel bevestigen. Er zijn nog altid heel veel onderwerpen waarrond mensen een gedeeld belang hebben maar waarbij er geen collectieve actie is ontstaan",
-        "Olson stelt dat voordelen van deelname aan collectieve actie geparticulariseerd kunnen worden, wat betekent dat mensen een duidelijk persoonlijk voordeel kunnen halen uit hun lidmaatschap"
+        "Wie niet meedoet, wordt daartoe gedwongen of riskeert een nadeel.",
+        "Na veel gesprekken beseffen mensen dat genoeg anderen meedoen en zetten ze zich vanzelf in.",
+        "Acties zijn louter toeval en vragen helemaal geen verklaring.",
+        "Mensen blijken bij nader inzien niet rationeel, waardoor zijn model vervalt.",
+        "Deelnemers krijgen een eigen voordeel dat niet-leden moeten missen."
       ],
       "a": [
-        2,
+        0,
         4
       ],
-      "u": "Olson houdt vast aan zijn redenering en verklaart bestaande acties op twee manieren: dwang, bijvoorbeeld verplicht lidmaatschap, en voordelen die alleen naar de deelnemers gaan. Zonder een van die twee blijft meeliften voor het individu de slimste keuze."
+      "u": "Met selectieve voordelen of dwang wordt meedoen voor het individu de verstandigste keuze, zodat de aanname van rationeel eigenbelang overeind blijft.",
+      "sleutel": "588a2385"
     },
     {
       "h": "h18",
@@ -2328,35 +2400,37 @@ window.BES_VAK = {
     },
     {
       "h": "h18",
-      "q": "De socioloog zoekt de verklaring van het menselijk gedrag in (1 antwoord):",
+      "q": "Waarom studeren kinderen van hoogopgeleide ouders vaker verder? Waar zal een socioloog de verklaring in de eerste plaats zoeken?",
       "o": [
-        "Goddelijke wilsbeschikking",
-        "De wetten van de natuur",
-        "De individuele behoeften",
-        "De wetten van de stand",
-        "De invloed van bekende tv-presentatoren en sociale media",
-        "Geen van bovenstaande mogelijkheden is juist"
+        "In onveranderlijke natuurwetten",
+        "In de persoonlijke behoeften die elk kind afzonderlijk en los van zijn omgeving heeft",
+        "In de sociale verwachtingen en verhoudingen waarin die kinderen opgroeien",
+        "Uitsluitend in de invloed van televisiesterren",
+        "In voorschriften die elke stand bij wet zijn opgelegd",
+        "In de wil van God voor elk afzonderlijk kind"
       ],
       "a": [
-        5
+        2
       ],
-      "u": "Een socioloog zoekt de verklaring niet bij god, de natuur of losse individuele behoeften, maar bij de sociale verhoudingen waarin mensen leven. Geen van de opgesomde mogelijkheden dekt dat, dus 'geen van bovenstaande' is juist."
+      "u": "Sociologen verklaren gedrag vanuit het sociale: de relaties, verwachtingen en omgeving van mensen. Natuur, godheid of losse behoeften kunnen zulke patronen tussen groepen niet verklaren.",
+      "sleutel": "57e87228"
     },
     {
       "h": "h18",
-      "q": "De ‘etiketteringtheorie’ heeft een eigen perspectief ontwikkeld op afwijkend gedrag. Kies uit de onderstaande mechanismen de twee die in de etiketteringtheorie een belangrijke rol spelen bij de verklaring van de dynamiek van afwijkend gedrag.",
+      "q": "Een meisje geldt op school als 'onhandelbaar'. Welke twee mechanismen uit de etiketteringstheorie kunnen verklaren dat het van kwaad naar erger gaat?",
       "o": [
-        "Personen met een neiging tot afwijkend gedrag zijn vaak herkenbaar aan een aantal zogenaamde ‘etiketterende’ kenmerken",
-        "Personen die het slachtoffer zijn van etikettering ontwikkelen vaak een zelfbeeld dat tegemoet komt aan de negatieve verwachtingen van anderen",
-        "De handelingen van personen met een slechte reputatie worden veel sneller als afwijkend geïnterpreteerd dan de handelingen van andere personen",
-        "Personen die slecht presteren in een bepaalde context hebben vaak de neiging dit te compenseren met afwijkend gedrag in andere contexten",
-        "Samenlevingen waar formele gelijkheid bestaat zijn geneigd om de bestaande ongelijkheden toe te schrijven aan individuele onbekwaamheid"
+        "Zwakke schoolresultaten compenseert ze door buiten school regels te breken.",
+        "Aan haar uiterlijk kon men vooraf aflezen dat ze zou ontsporen.",
+        "Leraren duiden wat ze doet veel vlugger als misdragen dan bij een ander.",
+        "Ze gaat zichzelf zien als lastig en gedraagt zich ernaar.",
+        "Omdat iedereen formeel gelijk is, wijt men haar toestand aan eigen onvermogen."
       ],
       "a": [
-        1,
-        2
+        2,
+        3
       ],
-      "u": "De etiketteringstheorie draait om wat het label met iemand doet. Wie als afwijkend bestempeld wordt, gaat zich naar dat beeld gedragen, en zijn gedrag wordt door anderen ook sneller als afwijkend gelezen. Zo versterkt het etiket zichzelf."
+      "u": "Het etiket stuurt zowel de blik van anderen als het zelfbeeld van wie het krijgt. Zo versterken beide kanten elkaar.",
+      "sleutel": "4b6b0adb"
     },
     {
       "h": "h19",
@@ -2547,19 +2621,20 @@ window.BES_VAK = {
     },
     {
       "h": "h18",
-      "q": "Wat vind je wel terug in een klassensamenleving, maar niet in een kastensamenleving?",
+      "q": "Arjun leeft in een klassenmaatschappij, zijn verre voorouder in een kastenstelsel. Welke twee zaken gelden wel voor Arjun maar niet voor de voorouder?",
       "o": [
-        "Feitelijke ongelijkheid tussen groepen mensen",
-        "Persoonlijke verantwoordelijkheid voor je positie",
-        "Formele gelijkheid voor iedereen",
-        "Formele ongelijkheid die van bij de geboorte vastligt",
-        "Feitelijke gelijkheid tussen alle leden"
+        "Zijn positie is officieel bij de geboorte bepaald",
+        "Iedereen beschikt daadwerkelijk over evenveel",
+        "Voor de wet staat hij op gelijke voet met de anderen",
+        "Er bestaan in het dagelijks leven werkelijke verschillen in welstand tussen groepen",
+        "Waar hij terechtkomt, wordt hem in principe zelf aangerekend"
       ],
       "a": [
-        1,
-        2
+        2,
+        4
       ],
-      "u": "In een klassensamenleving is iedereen formeel gelijk en wordt je positie in principe aan jezelf toegeschreven. Feitelijke ongelijkheid vind je in allebei, en formele ongelijkheid is net het kenmerk van een kastensysteem, waar je plaats bij je geboorte vastligt."
+      "u": "Klassen gaan samen met formele gelijkheid en persoonlijke verantwoordelijkheid. Feitelijke verschillen kenden beide stelsels, en de vastgelegde geboortepositie hoort bij kasten.",
+      "sleutel": "58c94253"
     },
     {
       "h": "h18",
@@ -2593,19 +2668,20 @@ window.BES_VAK = {
     },
     {
       "h": "h18",
-      "q": "Welke twee eigenschappen verbindt Max Weber met bureaucratie?",
+      "q": "Een stadsdienst wil werken volgens Webers model van de bureaucratie. Welke twee maatregelen passen daarbij?",
       "o": [
-        "Een geschreven archief van alle handelingen",
-        "Inefficiëntie door een te groot aantal regels en voorschriften",
-        "Een doorgedreven verdeling van het werk en de bevoegdheden",
-        "Een steile hiërarchie waarin elke overste maar enkele ondergeschikten heeft",
-        "Een vage afbakening van de bevoegdheden van de ambtenaren"
+        "Wat er gebeurt telkens schriftelijk vastleggen in dossiers.",
+        "Elke chef slechts enkele medewerkers geven, zodat de ladder zeer steil wordt.",
+        "Zoveel regels invoeren dat het werk traag wordt.",
+        "De bevoegdheden van elke ambtenaar bewust vaag houden.",
+        "Elke taak aan een duidelijk afgebakende functie toewijzen."
       ],
       "a": [
         0,
-        2
+        4
       ],
-      "u": "Weber beschrijft bureaucratie als het toppunt van rationele organisatie: alles wordt vastgelegd op papier en het werk is strikt verdeeld in duidelijk afgebakende bevoegdheden. Inefficiëntie en vage bevoegdheden zijn latere kritieken, geen kenmerken uit zijn model."
+      "u": "Weber koppelt bureaucratie aan schriftelijke vastlegging en een strikte verdeling van taken en bevoegdheden. Traagheid is een kritiek achteraf en geen doel van zijn model.",
+      "sleutel": "7ce09b0e"
     },
     {
       "h": "h18",

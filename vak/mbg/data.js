@@ -116,16 +116,17 @@ window.BES_VAK = {
   },
   {
    "h": "h1",
-   "q": "Wat is de ruggengraat van alle organische moleculen?",
+   "q": "Suikers, vetten en eiwitten zijn allemaal opgebouwd rond een skelet van ketens en ringen. Van welk element is dat skelet gemaakt?",
    "o": [
-    "zuurstof",
-    "zwavel",
     "stikstof",
     "koolstof",
-    "fosfor"
+    "zuurstof",
+    "fosfor",
+    "zwavel"
    ],
-   "a": 3,
-   "u": "Het juiste antwoord is: koolstof."
+   "a": 1,
+   "u": "Koolstof kan vier covalente bindingen aangaan en zo lange ketens en ringen vormen. Stikstof, zwavel en fosfor komen wel voor in organische moleculen, maar vormen niet het geraamte.",
+   "sleutel": "15be6eaa"
   },
   {
    "h": "h1",
@@ -258,16 +259,17 @@ window.BES_VAK = {
   },
   {
    "h": "h1",
-   "q": "Wat is de functie van enzymen?",
+   "q": "Een onderzoeker voegt aan een reactiemengsel het passende enzym toe. Wat mag die verwachten?",
    "o": [
-    "reacties versnellen zonder het eindresultaat te veranderen",
-    "reacties veroorzaken die anders niet zouden plaatsvinden",
-    "reacties vertragen die anders zouden plaatsvinden",
-    "de pH in chemische reacties in balans houden",
-    "energie leveren aan biochemische reacties"
+    "Er ontstaan producten die zonder enzym onmogelijk waren",
+    "Het enzym raakt op doordat het in het product wordt ingebouwd",
+    "Dezelfde producten als voordien, maar ze verschijnen veel sneller",
+    "De reactie verloopt trager en daardoor nauwkeuriger",
+    "De reactie krijgt extra energie die uit het enzym zelf komt"
    ],
-   "a": 0,
-   "u": "Het juiste antwoord is: reacties versnellen zonder het eindresultaat te veranderen."
+   "a": 2,
+   "u": "Een enzym verlaagt de activeringsenergie en versnelt zo een reactie die ook zonder enzym mogelijk is. Het levert geen energie, verandert het eindresultaat niet en wordt niet verbruikt.",
+   "sleutel": "faef0ecc"
   },
   {
    "h": "h2",
@@ -1045,15 +1047,16 @@ window.BES_VAK = {
   },
   {
    "h": "h6",
-   "q": "Wat vormt het grootste volume van het bloed?",
+   "q": "Je centrifugeert een buisje bloed met een stollingsremmer. Welk onderdeel neemt in het buisje de meeste ruimte in?",
    "o": [
-    "bloedplaatjes",
-    "rode bloedcellen",
-    "plasma",
-    "witte bloedcellen"
+    "De laag met rode bloedcellen",
+    "De dunne witte laag met witte bloedcellen",
+    "De bloedplaatjes op de scheidingslijn",
+    "De lichtgele vloeistof bovenaan"
    ],
-   "a": 2,
-   "u": "Het juiste antwoord is: plasma."
+   "a": 3,
+   "u": "Het plasma, de gele vloeistof bovenaan, maakt iets meer dan de helft van het bloedvolume uit. De rode bloedcellen komen op de tweede plaats, witte cellen en plaatjes vormen samen maar een dun laagje.",
+   "sleutel": "137772c0"
   },
   {
    "h": "h6",
@@ -1117,15 +1120,16 @@ window.BES_VAK = {
   },
   {
    "h": "h6",
-   "q": "Wat hebben myeloblasten, lymfoblasten en monoblasten gemeen?",
+   "q": "In een beenmergstaal ziet een laborant veel myeloblasten, monoblasten en lymfoblasten. Welke productie is duidelijk actief?",
    "o": [
-    "ze ontwikkelen zich tot witte bloedcellen",
-    "ze ontwikkelen zich tot rode bloedcellen",
-    "ze circuleren in het bloed",
-    "ze ontwikkelen zich tot bloedplaatjes"
+    "die van leukocyten",
+    "die van erytrocyten",
+    "die van trombocyten",
+    "die van plasma-eiwitten"
    ],
    "a": 0,
-   "u": "Het juiste antwoord is: ze ontwikkelen zich tot witte bloedcellen."
+   "u": "Deze drie blasten zijn voorlopers van verschillende soorten witte bloedcellen. Rode bloedcellen ontstaan uit erytroblasten en bloedplaatjes uit megakaryocyten.",
+   "sleutel": "1061b621"
   },
   {
    "h": "h6",
@@ -1177,15 +1181,16 @@ window.BES_VAK = {
   },
   {
    "h": "h6",
-   "q": "Wat kan leiden tot bloedarmoede?",
+   "q": "Wie loopt een duidelijk verhoogd risico op bloedarmoede?",
    "o": [
-    "ijzertekort",
-    "tekort aan vitamine B12",
-    "verblijf op grote hoogte",
-    "zowel a als b"
+    "Iemand die enkel te weinig ijzer opneemt, want vitamine B12 speelt geen rol",
+    "Zowel iemand met te weinig ijzer als iemand met te weinig vitamine B12",
+    "Iemand die enkel B12 tekortkomt, want ijzer speelt geen rol",
+    "Iemand die maandenlang hoog in de bergen woont en gezond eet"
    ],
-   "a": 3,
-   "u": "Het juiste antwoord is: zowel a als b."
+   "a": 1,
+   "u": "IJzer is nodig om hemoglobine te maken en vitamine B12 om nieuwe rode bloedcellen te laten delen en rijpen. Op grote hoogte maakt het lichaam juist extra rode bloedcellen aan.",
+   "sleutel": "2c988cf5"
   },
   {
    "h": "h6",
@@ -1213,15 +1218,16 @@ window.BES_VAK = {
   },
   {
    "h": "h7",
-   "q": "Welk bloedvat is het best geschikt voor uitwisseling van gassen en voedingsstoffen?",
+   "q": "In welk type vat is de wand zo dun dat zuurstof en voedingsstoffen vlot naar de omliggende cellen kunnen?",
    "o": [
-    "Arterie",
-    "Vene",
-    "Capillair",
-    "Arteriole"
+    "in een slagader",
+    "in een arteriole",
+    "in een haarvat",
+    "in een ader"
    ],
    "a": 2,
-   "u": "Het juiste antwoord is: Capillair."
+   "u": "De wand van een haarvat bestaat uit slechts één laag endotheelcellen en het bloed stroomt er traag. Slagaders, arteriolen en aders hebben dikkere wanden en dienen vooral voor transport en regeling.",
+   "sleutel": "89f51d11"
   },
   {
    "h": "h7",
@@ -2029,15 +2035,16 @@ window.BES_VAK = {
   },
   {
    "h": "h11",
-   "q": "Wat is de hoofdrol van de galblaas?",
+   "q": "Bij iemand is de galblaas operatief verwijderd. Welke taak valt daardoor weg?",
    "o": [
-    "Productie van gal",
-    "Opslag en concentratie van gal",
-    "Afgifte van enzymen en HCl",
-    "Afgifte van bicarbonaat en gal"
+    "Het aanmaken van gal uit cholesterol",
+    "Het afscheiden van zoutzuur en verteringsenzymen",
+    "Het leveren van bicarbonaat om maagzuur te neutraliseren",
+    "Het bewaren en indikken van gal tussen de maaltijden"
    ],
-   "a": 1,
-   "u": "Het juiste antwoord is: Opslag en concentratie van gal."
+   "a": 3,
+   "u": "De lever blijft gal maken, maar die druppelt nu voortdurend naar de darm. De galblaas diende alleen als voorraadzak waarin gal werd ingedikt en bij een vette maaltijd vrijkwam.",
+   "sleutel": "11210029"
   },
   {
    "h": "h11",
@@ -2125,15 +2132,16 @@ window.BES_VAK = {
   },
   {
    "h": "h12",
-   "q": "Welke organen zijn betrokken bij de synthese van actief vitamine D?",
+   "q": "Vitamine D wordt stap voor stap in zijn actieve vorm omgezet. Welke drie organen werken daarbij na elkaar?",
    "o": [
-    "Hart en hersenen",
-    "Alvleesklier en nieren",
-    "Lever en alvleesklier",
-    "Huid, lever en nieren"
+    "De huid, daarna de lever en ten slotte de nieren",
+    "De huid, daarna de alvleesklier en ten slotte de longen",
+    "De darm, daarna de milt en ten slotte het hart",
+    "De schildklier, daarna de alvleesklier en ten slotte de hersenen"
    ],
-   "a": 3,
-   "u": "Het juiste antwoord is: Huid, lever en nieren."
+   "a": 0,
+   "u": "Onder invloed van uv-licht ontstaat in de huid een voorloper, die in de lever en vervolgens in de nieren een hydroxylgroep krijgt. Pas na die laatste stap is de vitamine actief.",
+   "sleutel": "9506278f"
   },
   {
    "h": "h12",
@@ -3001,87 +3009,94 @@ window.BES_VAK = {
   },
   {
    "h": "h1",
-   "q": "Wat is de universele energiedrager in het lichaam?",
+   "q": "Een spiercel verbrandt glucose, maar kan die energie niet rechtstreeks gebruiken om samen te trekken. In welke molecule wordt ze eerst overgezet?",
    "o": [
-    "Adenosinedifosfaat (ADP)",
-    "Creatinefosfaat",
-    "Adenosinetrifosfaat (ATP)",
-    "Glycogeen"
-   ],
-   "a": 2,
-   "u": "Het juiste antwoord is: Adenosinetrifosfaat (ATP)."
-  },
-  {
-   "h": "h1",
-   "q": "Als je een ei kookt, verandert het eiwit in een vaste substantie door:",
-   "o": [
-    "Kristallisatie",
-    "Depolarisatie",
-    "Solidificatie",
-    "Denaturatie"
-   ],
-   "a": 3,
-   "u": "Hitte/pH-extremen → onomkeerbare vormverandering = denaturatie."
-  },
-  {
-   "h": "h1",
-   "q": "Waarvoor is een dehydratatiereactie (condensatie) belangrijk?",
-   "o": [
-    "Afbraak van proteïnen",
-    "Samenstellen van macromoleculen",
-    "Energievoorziening",
-    "Regeling van de zuurtegraad (pH) in de cel"
+    "in glycogeen",
+    "in ATP",
+    "in ADP",
+    "in creatinefosfaat"
    ],
    "a": 1,
-   "u": "Twee monomeren samenvoegen onder afsplitsing van water = dehydratiesynthese."
+   "u": "ATP is de directe energiebron voor bijna alle celprocessen. Glycogeen en creatinefosfaat zijn voorraden, en ADP is de vorm die na afgifte van energie overblijft.",
+   "sleutel": "e789185e"
   },
   {
    "h": "h1",
-   "q": "Wat hoort NIET bij de macromoleculen (welke bewering is fout)?",
+   "q": "Bij hoge koorts kunnen enzymen hun ruimtelijke vorm verliezen en niet meer werken. Hoe heet dit verschijnsel, dat je ook ziet als eiwit stolt in de pan?",
    "o": [
-    "Een peptide bestaat uit meer dan 100 aminozuren",
-    "Ribose is een koolhydraat",
-    "Triglyceriden worden gesynthetiseerd door dehydratie",
-    "DNA is opgebouwd uit nucleotiden"
-   ],
-   "a": 0,
-   "u": "Korte keten = peptide; >100 aminozuren = eiwit/proteïne. Dit is dus de foute bewering."
-  },
-  {
-   "h": "h1",
-   "q": "Wat is het verschil tussen steroïde en niet-steroïde hormonen?",
-   "o": [
-    "Niet-steroïden zijn vetoplosbaar en diffunderen zelf de cel in",
-    "Steroïden hebben geen receptoren nodig",
-    "Niet-steroïden worden gemaakt uit cholesterol",
-    "Steroïden zijn vetoplosbaar (en gaan door het membraan)"
-   ],
-   "a": 3,
-   "u": "Het juiste antwoord is: Steroïden zijn vetoplosbaar (en gaan door het membraan)."
-  },
-  {
-   "h": "h1",
-   "q": "Hoe geraakt een steroïdhormoon in een cel?",
-   "o": [
-    "Het gaat door het membraan en bindt aan een intracellulaire receptor",
-    "Bindt aan membraanreceptor → omzetting naar cAMP",
-    "Het wordt via endocytose in een blaasje opgenomen en zo naar de kern gebracht",
-    "Wordt door een carriereiwit actief naar binnen gepompt"
-   ],
-   "a": 0,
-   "u": "Het juiste antwoord is: Het gaat door het membraan en bindt aan een intracellulaire receptor."
-  },
-  {
-   "h": "h1",
-   "q": "Welke soort binding zie je tussen watermoleculen?",
-   "o": [
-    "Zuurstofbinding",
-    "Covalente binding",
-    "Waterstofbinding",
-    "Ionbinding"
+    "depolarisatie",
+    "hydrolyse",
+    "denaturatie",
+    "kristallisatie"
    ],
    "a": 2,
-   "u": "Het juiste antwoord is: Waterstofbinding."
+   "u": "Hitte of een extreme pH verbreekt de zwakke bindingen die een eiwit gevouwen houden. Bij hydrolyse zouden de peptidebindingen zelf worden doorgeknipt.",
+   "sleutel": "013c4790"
+  },
+  {
+   "h": "h1",
+   "q": "Een cel koppelt twee glucosemoleculen en er komt daarbij een watermolecule vrij. Welke soort opdracht vervult dit type reactie in de cel?",
+   "o": [
+    "Polymeren afbreken tot losse bouwstenen",
+    "Energie vrijmaken voor spierarbeid",
+    "De zuurtegraad van het cytoplasma stabiel houden",
+    "Grote moleculen opbouwen uit kleine eenheden"
+   ],
+   "a": 3,
+   "u": "Bij een dehydratiesynthese (condensatie) worden monomeren aan elkaar gezet terwijl water wordt afgesplitst. Afbraak gebeurt net omgekeerd, door hydrolyse.",
+   "sleutel": "2b8a9663"
+  },
+  {
+   "h": "h1",
+   "q": "Een student maakt vier uitspraken over biologische moleculen. Welke is onjuist?",
+   "o": [
+    "Een keten van ruim 100 aminozuren noemt men een peptide",
+    "De suiker ribose behoort tot de koolhydraten",
+    "Bij het vormen van een triglyceride komt water vrij",
+    "Nucleotiden zijn de bouwstenen van DNA"
+   ],
+   "a": 0,
+   "u": "Korte ketens van aminozuren heten peptiden, maar vanaf ongeveer honderd aminozuren spreekt men van een eiwit of proteïne.",
+   "sleutel": "56a26702"
+  },
+  {
+   "h": "h1",
+   "q": "Waarom kunnen steroïde hormonen hun doelcel anders beïnvloeden dan de meeste niet-steroïde hormonen?",
+   "o": [
+    "Ze zijn wateroplosbaar en blijven daarom aan de buitenkant",
+    "Ze lossen op in vet en kunnen zo door het celmembraan heen",
+    "Ze hebben geen enkele receptor nodig om te werken",
+    "Ze zijn opgebouwd uit aminozuren en worden actief opgenomen"
+   ],
+   "a": 1,
+   "u": "Steroïden worden uit cholesterol gemaakt en zijn vetoplosbaar, waardoor ze de dubbele fosfolipidenlaag passeren. Ze hebben wel een receptor nodig, maar die zit binnen in de cel.",
+   "sleutel": "b2727ed7"
+  },
+  {
+   "h": "h1",
+   "q": "Welke weg volgt een steroïdhormoon nadat het bij zijn doelcel is aangekomen?",
+   "o": [
+    "Het blijft buiten en laat via een membraanreceptor cAMP ontstaan",
+    "Het wordt door een pomp met verbruik van ATP naar binnen gebracht",
+    "Het diffundeert door de fosfolipiden en koppelt binnenin aan zijn receptor",
+    "Het wordt in een blaasje ingesnoerd en zo tot bij de kern vervoerd"
+   ],
+   "a": 2,
+   "u": "Omdat het vetoplosbaar is, heeft het geen transporteiwit nodig om binnen te geraken. Het complex van hormoon en receptor beïnvloedt daarna de genexpressie; cAMP hoort bij hormonen die buiten de cel blijven.",
+   "sleutel": "07bfd53e"
+  },
+  {
+   "h": "h1",
+   "q": "Water heeft een opvallend hoog kookpunt voor zo'n kleine molecule. Welke aantrekking tussen de moleculen verklaart dat?",
+   "o": [
+    "covalente bindingen",
+    "ionbindingen",
+    "hydrofobe interacties",
+    "waterstofbruggen"
+   ],
+   "a": 3,
+   "u": "De licht positieve waterstof van de ene molecule trekt de licht negatieve zuurstof van een andere aan. De covalente bindingen zitten binnen één watermolecule, niet ertussen.",
+   "sleutel": "7408ce32"
   },
   {
    "h": "h1",
@@ -3097,111 +3112,120 @@ window.BES_VAK = {
   },
   {
    "h": "h1",
-   "q": "Hoeveel keer méér waterstofionen bevat een oplossing met pH 6 dan met pH 8?",
+   "q": "Oplossing X heeft pH 3 en oplossing Y pH 5. Wat geldt voor de concentratie waterstofionen in X vergeleken met Y?",
    "o": [
-    "100 keer",
-    "2 keer",
-    "1000 keer",
-    "10 keer"
+    "ze is 100 keer hoger",
+    "ze is 2 keer hoger",
+    "ze is 100 keer lager",
+    "ze is 20 keer hoger"
    ],
    "a": 0,
-   "u": "Elke pH-eenheid = factor 10; 2 eenheden = 10×10 = 100."
+   "u": "De pH-schaal is logaritmisch: elke eenheid lager betekent tien keer meer waterstofionen. Twee eenheden verschil geeft dus 10 maal 10.",
+   "sleutel": "74b20339"
   },
   {
    "h": "h1",
-   "q": "Foto van de pH-schaal met pijlen op 2 en 6: welke lichaamsvloeistoffen horen hierbij?",
+   "q": "Op een pH-schaal is een staal A aangeduid bij ongeveer 2 en een staal B bij ongeveer 6. Welk paar past hier het best bij?",
    "o": [
-    "Speeksel en bloed",
-    "Zweet (≈2) en speeksel (≈6)",
-    "Maagsap (≈2) en urine (≈6)",
-    "Bloed en urine"
-   ],
-   "a": 2,
-   "u": "Terugkerende vraag, bloed ≈ 7,4 (licht basisch), maagsap ≈ 2, urine ≈ 6."
-  },
-  {
-   "h": "h1",
-   "q": "Wat zijn de monomeren (bouwstenen) van DNA?",
-   "o": [
-    "Koolhydraten",
-    "Nucleotiden",
-    "Vetzuren",
-    "Aminozuren"
+    "A is bloed en B is speeksel",
+    "A is maagsap en B is urine",
+    "A is urine en B is maagsap",
+    "A is zweet en B is bloed"
    ],
    "a": 1,
-   "u": "Het juiste antwoord is: Nucleotiden."
+   "u": "Maagsap is door zoutzuur sterk zuur en urine meestal licht zuur. Bloed is met een pH rond 7,4 net licht basisch.",
+   "sleutel": "d9c78930"
   },
   {
    "h": "h1",
-   "q": "Wat is 'slecht' cholesterol?",
+   "q": "Een enzym knipt een DNA-streng volledig in haar kleinste herhalende eenheden. Wat houd je over?",
+   "o": [
+    "aminozuren",
+    "vetzuren",
+    "nucleotiden",
+    "monosachariden"
+   ],
+   "a": 2,
+   "u": "DNA is een polymeer van nucleotiden, elk bestaande uit een suiker, een fosfaatgroep en een stikstofbase. Aminozuren zijn de bouwstenen van eiwitten.",
+   "sleutel": "0e8cbfdd"
+  },
+  {
+   "h": "h1",
+   "q": "Bij een bloedonderzoek krijgt iemand te horen dat één waarde te hoog is omdat dat deeltje cholesterol in de vaatwand helpt afzetten. Welk deeltje is dat?",
    "o": [
     "HDL",
-    "Onverzadigde vetten",
-    "Verzadigde vetten",
+    "glycogeen",
+    "albumine",
     "LDL"
    ],
    "a": 3,
-   "u": "Het juiste antwoord is: LDL."
+   "u": "LDL brengt cholesterol naar de weefsels en een overschot kan zich in de slagaderwand ophopen. HDL voert cholesterol juist terug naar de lever.",
+   "sleutel": "0fdc8681"
   },
   {
    "h": "h1",
-   "q": "Welke is een sporenelement (trace mineral)?",
+   "q": "Van welk van deze mineralen heeft je lichaam per dag slechts een heel kleine hoeveelheid nodig, zodat het tot de sporenelementen wordt gerekend?",
    "o": [
-    "Natrium",
-    "Kalium",
-    "IJzer",
-    "Calcium"
+    "ijzer",
+    "calcium",
+    "natrium",
+    "kalium"
    ],
-   "a": 2,
-   "u": "Het juiste antwoord is: IJzer. IJzer is een sporenelement: het lichaam heeft het maar in kleine hoeveelheden nodig (net als bv. jodium en zink). Natrium, kalium en calcium zijn macromineralen, die je in grotere hoeveelheden nodig hebt."
+   "a": 0,
+   "u": "IJzer is onmisbaar voor hemoglobine, maar je hebt er weinig van nodig. Calcium, natrium en kalium zijn macromineralen waarvan je veel grotere hoeveelheden nodig hebt.",
+   "sleutel": "bc1b7acd"
   },
   {
    "h": "h2",
-   "q": "Welk proces zorgt ervoor dat 'nadien vanzelf alles volgt' bij reabsorptie in de proximale tubulus?",
+   "q": "In de proximale tubulus van de nier stoppen de cellen door een vergif met het verbruik van ATP. Daardoor valt ook de terugopname van water en glucose grotendeels stil. Welk proces is de motor achter dit alles?",
    "o": [
-    "Passief transport",
-    "Actief natriumtransport",
-    "Gefaciliteerd natriumtransport",
-    "Waterdiffusie/osmose"
+    "de osmose van water",
+    "het actief wegpompen van natrium",
+    "de gefaciliteerde diffusie van natrium",
+    "de gewone diffusie van chloride"
    ],
    "a": 1,
-   "u": "Actief Na⁺-transport drijft de reabsorptie van water, glucose, Cl⁻ … aan."
+   "u": "De natriumpomp verbruikt ATP en bouwt zo een concentratieverschil op. Glucose, chloride en water volgen daarna mee, zonder dat daarvoor rechtstreeks energie nodig is.",
+   "sleutel": "45661b65"
   },
   {
    "h": "h2",
-   "q": "Hoe verplaatst water zich via aquaporines?",
+   "q": "Een niercel heeft veel aquaporines in haar membraan. Buiten de cel is de concentratie opgeloste stoffen hoger dan binnen. Hoe verlaat het water de cel?",
    "o": [
-    "Differentiatie",
-    "Gefaciliteerd transport",
-    "Actief transport",
-    "Osmose"
+    "door endocytose in kleine blaasjes",
+    "door een pomp die ATP verbruikt",
+    "door osmose",
+    "door exocytose van druppeltjes"
+   ],
+   "a": 2,
+   "u": "Aquaporines zijn waterkanalen waardoor water passief beweegt naar de kant met de meeste opgeloste deeltjes. Er is geen energie en geen blaasje voor nodig.",
+   "sleutel": "d8883b15"
+  },
+  {
+   "h": "h2",
+   "q": "Een zakje met een membraan dat enkel water doorlaat, is gevuld met sterke suikeroplossing en hangt in zuiver water. Wat zie je gebeuren?",
+   "o": [
+    "De suiker stroomt naar buiten tot beide kanten gelijk zijn",
+    "Water wordt met verbruik van ATP uit het zakje gepompt",
+    "Het zakje verliest water aan de omgeving en krimpt",
+    "Water dringt het zakje binnen, dat daardoor opzwelt"
    ],
    "a": 3,
-   "u": "Het juiste antwoord is: Osmose."
+   "u": "Bij osmose gaat water door een semipermeabel membraan naar de kant met de hoogste concentratie opgeloste stof. De suiker zelf kan niet door het membraan.",
+   "sleutel": "fa6255cb"
   },
   {
    "h": "h2",
-   "q": "Wat gebeurt er op de afbeelding (deeltjes met pijl, water door semipermeabel membraan)?",
+   "q": "Wanneer de energievoorziening van een cel wegvalt, stapelt natrium zich binnenin op. Welk type transport hield het natrium normaal buiten?",
    "o": [
-    "Osmose (water van lage → hoge opgeloste-stofconcentratie)",
-    "Diffusie van eiwit",
-    "Actief transport",
-    "Endocytose van water door insluiting in blaasjes aan het membraan"
+    "actief transport",
+    "simpele diffusie",
+    "gefaciliteerde diffusie",
+    "osmose"
    ],
    "a": 0,
-   "u": "Het juiste antwoord is: Osmose (water van lage → hoge opgeloste-stofconcentratie)."
-  },
-  {
-   "h": "h2",
-   "q": "Cellen transporteren Na⁺ uit de cel tegen de gradiënt in. Dit is een voorbeeld van:",
-   "o": [
-    "Actief transport",
-    "Gefaciliteerde diffusie",
-    "Simpele diffusie",
-    "Endocytose"
-   ],
-   "a": 0,
-   "u": "Het juiste antwoord is: Actief transport."
+   "u": "Natrium wordt tegen zijn concentratiegradiënt in de cel uitgepompt en dat kost ATP. Diffusie werkt alleen met de gradiënt mee.",
+   "sleutel": "5ca0b3fa"
   },
   {
    "h": "h2",
@@ -3217,567 +3241,614 @@ window.BES_VAK = {
   },
   {
    "h": "h2",
-   "q": "Wat hoort NIET bij het celmembraan?",
+   "q": "Je isoleert zuivere celmembranen en bepaalt de samenstelling. Welke stof zou je er niet in mogen terugvinden?",
    "o": [
-    "Cholesterol",
-    "Eiwitten",
-    "Chromatine",
-    "Fosfolipiden"
-   ],
-   "a": 2,
-   "u": "Het juiste antwoord is: Chromatine."
-  },
-  {
-   "h": "h2",
-   "q": "Wat is fout bij een prokaryote cel?",
-   "o": [
-    "Ze heeft geen kern",
-    "Ze is eencellig",
-    "Ze heeft geen mitochondriën",
-    "Ze heeft geen celmembraan"
-   ],
-   "a": 3,
-   "u": "Prokaryoten hebben WEL een celmembraan; ze missen kern en membraanorganellen."
-  },
-  {
-   "h": "h2",
-   "q": "Bij welk systeem hoort het lysosoom?",
-   "o": [
-    "Endomembraansysteem",
-    "Exocytisch systeem",
-    "Fagocytair systeem",
-    "Cytoskeletsysteem"
-   ],
-   "a": 0,
-   "u": "Vesikels zijn exo; lysosomen blijven constant in de cel → endomembraansysteem."
-  },
-  {
-   "h": "h2",
-   "q": "Hoe geraakt glucose in de cel?",
-   "o": [
-    "Actief transport",
-    "Differentiatie",
-    "Gefaciliteerd transport",
-    "Osmose door de fosfolipiden"
-   ],
-   "a": 2,
-   "u": "Het juiste antwoord is: Gefaciliteerd transport."
-  },
-  {
-   "h": "h2",
-   "q": "Welk transportproces is afgebeeld (receptor + instulping)?",
-   "o": [
-    "Receptor-gemedieerde exocytose",
-    "Simpele diffusie",
-    "Osmose",
-    "Receptor-gemedieerde endocytose"
-   ],
-   "a": 3,
-   "u": "Het juiste antwoord is: Receptor-gemedieerde endocytose."
-  },
-  {
-   "h": "h3",
-   "q": "Waar zit los (areolair) bindweefsel?",
-   "o": [
-    "Enkel in pezen en ligamenten",
-    "Rond/onder interne zachte organen en tussen weefsels",
-    "Enkel in de wanden van bloedvaten en de luchtwegen",
-    "Enkel in gewrichtskapsels"
+    "cholesterol",
+    "chromatine",
+    "fosfolipiden",
+    "membraaneiwitten"
    ],
    "a": 1,
-   "u": "Het juiste antwoord is: Rond/onder interne zachte organen en tussen weefsels."
+   "u": "Chromatine is DNA met eiwitten en zit in de celkern. Het membraan bestaat uit een dubbele laag fosfolipiden met cholesterol en eiwitten ertussen.",
+   "sleutel": "542afec7"
   },
   {
-   "h": "h3",
-   "q": "Uit welk soort weefsel is de lever opgebouwd?",
+   "h": "h2",
+   "q": "Een bacterie wordt beschreven met vier kenmerken. Welk kenmerk kan niet kloppen?",
    "o": [
-    "Los bindweefsel (reticulair stroma)",
-    "Skeletspierweefsel met dwarsgestreepte vezels",
-    "Elastisch weefsel",
-    "Dens bindweefsel"
+    "Het erfelijk materiaal ligt niet in een kern",
+    "Het organisme bestaat uit één enkele cel",
+    "De inhoud is niet door een membraan van de buitenwereld gescheiden",
+    "Er zijn geen mitochondriën aanwezig"
    ],
-   "a": 0,
-   "u": "Het juiste antwoord is: Los bindweefsel (reticulair stroma)."
+   "a": 2,
+   "u": "Elke cel, ook een prokaryote, is omgeven door een plasmamembraan. Wat prokaryoten missen, is een kern en organellen met een membraan.",
+   "sleutel": "1b353999"
   },
   {
-   "h": "h3",
-   "q": "Welk weefsel bestaat uit veel collageen, elastische vezels, adipocyten, mastcellen en bloedvaten?",
+   "h": "h2",
+   "q": "Het ruw ER, het Golgi-apparaat en de lysosomen werken nauw samen via membraanblaasjes. Onder welke verzamelnaam vallen ze?",
    "o": [
-    "Vetweefsel",
-    "Epidermis",
-    "Leverweefsel",
-    "Bindweefsel"
+    "het cytoskelet",
+    "het immuunsysteem",
+    "het ademhalingssysteem van de cel",
+    "het endomembraansysteem"
    ],
    "a": 3,
-   "u": "Het juiste antwoord is: Bindweefsel."
+   "u": "Lysosomen ontstaan uit het Golgi-apparaat en blijven in de cel om materiaal af te breken. Ze horen daarom bij het stelsel van inwendige membranen, niet bij het cytoskelet.",
+   "sleutel": "43622d3e"
   },
   {
-   "h": "h3",
-   "q": "Welk soort epitheel zit in de huid (epidermis)?",
+   "h": "h2",
+   "q": "Na een maaltijd neemt een spiercel glucose op uit het bloed, waar de concentratie hoger is dan in de cel. Op welke manier passeert de glucose het membraan?",
    "o": [
-    "Eenvoudig kubisch epitheel",
-    "Eenvoudig plaveiselepitheel",
-    "Gestratificeerd plaveiselepitheel (squamous)",
-    "Eenlagig cilindrisch epitheel met trilharen"
-   ],
-   "a": 2,
-   "u": "Het juiste antwoord is: Gestratificeerd plaveiselepitheel (squamous)."
-  },
-  {
-   "h": "h3",
-   "q": "Welk soort junction zorgt ervoor dat cellen kunnen communiceren?",
-   "o": [
-    "Tight junctions",
-    "Gap junctions",
-    "Adhesie-junctions",
-    "Desmosomen"
-   ],
-   "a": 1,
-   "u": "Het juiste antwoord is: Gap junctions."
-  },
-  {
-   "h": "h3",
-   "q": "Hoe communiceren hartspiercellen met elkaar?",
-   "o": [
-    "Tight junctions",
-    "Via chemische synapsen met acetylcholine als boodschapper",
-    "Via gap junctions (in de geïntercaleerde schijven)",
-    "Desmosomen alleen"
-   ],
-   "a": 2,
-   "u": "Het juiste antwoord is: Via gap junctions (in de geïntercaleerde schijven)."
-  },
-  {
-   "h": "h3",
-   "q": "Welke cel geeft mucus (slijm) af?",
-   "o": [
-    "Keratinocyt",
-    "Bekercel (goblet cell)",
-    "Trilhaarcel (ciliated cell)",
-    "Fibroblast"
-   ],
-   "a": 1,
-   "u": "Het juiste antwoord is: Bekercel (goblet cell)."
-  },
-  {
-   "h": "h3",
-   "q": "Welk weefseltype is geen gespecialiseerd bindweefsel?",
-   "o": [
-    "Dermis (los bindweefsel)",
-    "Kraakbeen",
-    "Botweefsel (osseus weefsel)",
-    "Bloed"
+    "via een transporteiwit, met de gradiënt mee",
+    "via een pomp die per molecule ATP verbruikt",
+    "rechtstreeks tussen de fosfolipiden door",
+    "door osmose via waterkanalen"
    ],
    "a": 0,
-   "u": "Vraag kan ook omgekeerd: dermis is wél bindweefsel maar 'los', niet de gespecialiseerde types."
+   "u": "Glucose is te polair om vlot door de vetlaag te gaan en gebruikt daarom een drager. Omdat het met de gradiënt meegaat, kost dit geen energie; dat is gefaciliteerde diffusie.",
+   "sleutel": "56d0552f"
+  },
+  {
+   "h": "h2",
+   "q": "Een deeltje bindt aan specifieke eiwitten op het celoppervlak, waarna het membraan op die plek instulpt en als blaasje afsnoert. Hoe heet dit?",
+   "o": [
+    "receptor-gemedieerde exocytose",
+    "receptor-gemedieerde endocytose",
+    "gefaciliteerde diffusie",
+    "pinocytose zonder receptoren"
+   ],
+   "a": 1,
+   "u": "De binding aan receptoren maakt de opname selectief en het instulpen brengt de stof de cel in. Bij exocytose versmelt een blaasje juist met het membraan om iets af te geven.",
+   "sleutel": "56a85874"
   },
   {
    "h": "h3",
-   "q": "Wat zorgt voor de huidskleur?",
+   "q": "Een chirurg maakt organen voorzichtig los van elkaar en komt daarbij een soepel, los web van vezels tegen. Waar is dit areolair bindweefsel typisch te vinden?",
    "o": [
-    "Keratinocyten met keratine",
-    "Langerhanscellen",
+    "Alleen waar een spier aan een bot vastzit",
+    "Alleen als stevige ring rond de gewrichten",
+    "Tussen weefsels en als kussen rondom inwendige organen",
+    "Alleen als veerkrachtige laag in de grote slagaders"
+   ],
+   "a": 2,
+   "u": "Los bindweefsel vult ruimtes op, ondersteunt en verbindt. Voor pezen, ligamenten en gewrichtskapsels is veel steviger, dicht bindweefsel nodig.",
+   "sleutel": "c58c723c"
+  },
+  {
+   "h": "h3",
+   "q": "De levercellen worden op hun plaats gehouden door een fijn inwendig geraamte. Uit welk weefsel bestaat dat steunnetwerk?",
+   "o": [
+    "dicht regelmatig bindweefsel",
+    "elastisch bindweefsel",
+    "dwarsgestreept spierweefsel",
+    "reticulair (los) bindweefsel"
+   ],
+   "a": 3,
+   "u": "Reticulaire vezels vormen een ijl netwerk (stroma) waarin de cellen van zachte organen liggen. Dicht bindweefsel zit vooral in pezen en banden.",
+   "sleutel": "6aa81126"
+  },
+  {
+   "h": "h3",
+   "q": "Onder de microscoop zie je een weefsel met losjes verspreide cellen, waaronder vetcellen en mastcellen, in een matrix vol collageen en elastische vezels, doorkruist door bloedvaatjes. Tot welke hoofdgroep behoort het?",
+   "o": [
+    "bindweefsel",
+    "epitheelweefsel",
+    "spierweefsel",
+    "zenuwweefsel"
+   ],
+   "a": 0,
+   "u": "Veel tussenstof met vezels en verspreide cellen is typisch voor bindweefsel. Epitheel bestaat uit dicht opeengepakte cellen zonder eigen bloedvaten.",
+   "sleutel": "ea79b339"
+  },
+  {
+   "h": "h3",
+   "q": "De buitenste laag van de huid moet wrijving en uitdroging weerstaan. Welk type epitheel is daarvoor geschikt?",
+   "o": [
+    "één laag platte cellen",
+    "meerlagig plaveiselepitheel",
+    "één laag kubusvormige cellen",
+    "cilindrische cellen met trilhaartjes"
+   ],
+   "a": 1,
+   "u": "Vele lagen bieden bescherming omdat bovenste cellen kunnen afslijten en van onderuit vervangen worden. Eenlagig epitheel zit waar stoffen vlot moeten passeren.",
+   "sleutel": "3a153058"
+  },
+  {
+   "h": "h3",
+   "q": "Twee naburige cellen moeten ionen en kleine signaalmoleculen rechtstreeks van cytoplasma naar cytoplasma kunnen doorgeven. Welke verbinding maakt dat mogelijk?",
+   "o": [
+    "desmosomen",
+    "tight junctions",
+    "gap junctions",
+    "adhesie-junctions"
+   ],
+   "a": 2,
+   "u": "Gap junctions vormen kleine kanaaltjes tussen twee cellen. Tight junctions dichten de ruimte af en desmosomen en adhesie-junctions zorgen voor stevigheid.",
+   "sleutel": "44da5bc3"
+  },
+  {
+   "h": "h3",
+   "q": "Een elektrische prikkel verspreidt zich razendsnel van de ene hartspiercel naar de volgende, zodat ze samen knijpen. Waaraan is dat te danken?",
+   "o": [
+    "aan neurotransmitters die tussen elke twee cellen vrijkomen",
+    "aan tight junctions die de cellen waterdicht afsluiten",
+    "aan desmosomen, die de prikkel mechanisch doorduwen",
+    "aan gap junctions in de intercalaire schijven"
+   ],
+   "a": 3,
+   "u": "Door de gap junctions stromen ionen direct naar de buurcel. De desmosomen in dezelfde schijven houden de cellen alleen stevig bij elkaar.",
+   "sleutel": "dad8400a"
+  },
+  {
+   "h": "h3",
+   "q": "Bij een verkoudheid produceert het epitheel van de luchtwegen extra slijm. Welk celtype is daarvoor verantwoordelijk?",
+   "o": [
+    "de slijmbekercel",
+    "de trilhaarcel",
+    "de keratinocyt",
+    "de fibroblast"
+   ],
+   "a": 0,
+   "u": "Bekercellen scheiden mucus af. Trilhaarcellen maken het slijm niet, ze schuiven het alleen verder richting keel.",
+   "sleutel": "a015e1ab"
+  },
+  {
+   "h": "h3",
+   "q": "Bot, bloed en kraakbeen gelden als gespecialiseerde vormen van bindweefsel. Welk van de volgende hoort niet in dat rijtje, maar bij het gewone (eigenlijke) bindweefsel?",
+   "o": [
+    "hyalien kraakbeen",
+    "de lederhuid",
+    "sponsachtig bot",
+    "bloed"
+   ],
+   "a": 1,
+   "u": "De dermis bestaat uit gewoon bindweefsel met vezels en fibroblasten. Kraakbeen, bot en bloed hebben een eigen, sterk aangepaste tussenstof en cellen.",
+   "sleutel": "14b10b22"
+  },
+  {
+   "h": "h3",
+   "q": "Twee mensen verschillen sterk in huidskleur. Welke cellen bepalen dat verschil vooral door het pigment dat ze maken?",
+   "o": [
     "Merkelcellen",
-    "Melanocyten (melanine)"
+    "Langerhanscellen",
+    "melanocyten",
+    "fibroblasten"
    ],
-   "a": 3,
-   "u": "Het juiste antwoord is: Melanocyten (melanine)."
+   "a": 2,
+   "u": "Melanocyten maken melanine en geven dat door aan de omliggende keratinocyten. Langerhanscellen hebben een afweerfunctie en Merkelcellen dienen voor de tastzin.",
+   "sleutel": "ac88e673"
   },
   {
    "h": "h3",
-   "q": "Welke cellen liggen diep in de epidermis?",
+   "q": "Welk duo hoort bij de cellen die je in de diepere lagen van de opperhuid aantreft?",
    "o": [
-    "Melanocyten en Langerhanscellen",
-    "Langerhanscellen en adipocyten",
-    "Melanocyten en adipocyten",
-    "Fibroblasten en adipocyten"
+    "fibroblasten en vetcellen",
+    "mastcellen en fibroblasten",
+    "vetcellen en melanocyten",
+    "melanocyten en Langerhanscellen"
    ],
-   "a": 0,
-   "u": "Het juiste antwoord is: Melanocyten en Langerhanscellen."
+   "a": 3,
+   "u": "Beide celtypes liggen tussen de keratinocyten diep in de epidermis: de ene maakt pigment, de andere bewaakt tegen indringers. Fibroblasten en vetcellen liggen onder de opperhuid.",
+   "sleutel": "e5587a8f"
   },
   {
    "h": "h3",
-   "q": "Hoe beschermt de huid tegen pathogenen?",
+   "q": "Wat helpt de huid actief om bacteriën op haar oppervlak te bestrijden?",
    "o": [
-    "Alkalische pH van de huid",
-    "T-cellen die in het zweet worden uitgescheiden en bacteriën op de huid doden",
-    "Antibacteriële werking via antimicrobiële peptiden (o.a. dermicidine) in zweet",
-    "Pigment/melanocyten"
-   ],
-   "a": 2,
-   "u": "Melanine beschermt tegen UV; de huid heeft een ZURE pH."
-  },
-  {
-   "h": "h4",
-   "q": "Waarom herstelt bot sneller dan kraakbeen?",
-   "o": [
-    "Bot is een zachter weefsel dan kraakbeen",
-    "Chondrocyten verdwijnen na de kindertijd",
-    "Kraakbeen bevat geen levende cellen",
-    "Bot heeft een rijkere bloedtoevoer"
-   ],
-   "a": 3,
-   "u": "Het juiste antwoord is: Bot heeft een rijkere bloedtoevoer."
-  },
-  {
-   "h": "h4",
-   "q": "Uit welk kraakbeen ontwikkelt het foetale skelet?",
-   "o": [
-    "Vezelig kraakbeen",
-    "Hyalien kraakbeen",
-    "Elastisch kraakbeen",
-    "Verkalkt (gemineraliseerd) kraakbeen"
-   ],
-   "a": 1,
-   "u": "Het juiste antwoord is: Hyalien kraakbeen."
-  },
-  {
-   "h": "h4",
-   "q": "Welke cellen maken kraakbeen aan bij botvorming?",
-   "o": [
-    "Chondroblasten",
-    "Rijpe osteocyten",
-    "Osteoblasten",
-    "Osteoclasten"
+    "antimicrobiële peptiden in het zweet, zoals dermcidine",
+    "een uitgesproken basische pH die microben afschrikt",
+    "melanine, dat bacteriën afbreekt",
+    "lymfocyten die met het zweet naar buiten komen"
    ],
    "a": 0,
-   "u": "Het juiste antwoord is: Chondroblasten."
+   "u": "Zweet bevat eiwitfragmenten die bacteriën aantasten en de huid is bovendien licht zuur. Melanine beschermt tegen uv-straling, niet tegen microben.",
+   "sleutel": "4a3824b6"
   },
   {
    "h": "h4",
-   "q": "Welke cellen breken botweefsel af?",
+   "q": "Na een skiongeval geneest een gebroken bot in enkele maanden, terwijl een kraakbeenscheur in de knie veel moeizamer herstelt. Wat is de voornaamste verklaring?",
    "o": [
-    "Osteoblasten (bouwen op)",
-    "Chondrocyten",
-    "Osteoclasten",
-    "Osteocyten"
+    "Kraakbeen is een dode stof zonder cellen",
+    "Bot wordt veel beter van bloed voorzien",
+    "Volwassenen hebben geen kraakbeencellen meer",
+    "Bot is soepeler en vervormt daardoor minder"
+   ],
+   "a": 1,
+   "u": "Herstel vraagt aanvoer van zuurstof, voedingsstoffen en cellen via het bloed. Kraakbeen heeft geen eigen bloedvaten en is afhankelijk van trage diffusie.",
+   "sleutel": "ea97aa5b"
+  },
+  {
+   "h": "h4",
+   "q": "Voor de geboorte bestaat het model van de lange beenderen nog niet uit bot. Welk weefsel vormt dat voorlopige skelet?",
+   "o": [
+    "vezelig kraakbeen",
+    "elastisch kraakbeen",
+    "hyalien kraakbeen",
+    "dicht bindweefsel zoals in pezen"
    ],
    "a": 2,
-   "u": "Het juiste antwoord is: Osteoclasten."
+   "u": "Het glasachtige hyaliene kraakbeen wordt later geleidelijk door bot vervangen. Elastisch kraakbeen zit bijvoorbeeld in de oorschelp en vezelig kraakbeen in de tussenwervelschijven.",
+   "sleutel": "6a0e43c4"
   },
   {
    "h": "h4",
-   "q": "Wat is het periosteum?",
+   "q": "Bij de groei van een lang bot moet eerst nieuwe kraakbeenmatrix worden neergelegd. Welke cellen doen dat?",
    "o": [
-    "Groeischijf",
-    "Sponsachtig bot",
-    "Kraakbeen tegen de centrale holte",
-    "Bindweefsel(vlies) rond het bot"
+    "osteoclasten",
+    "osteoblasten",
+    "osteocyten",
+    "chondroblasten"
    ],
    "a": 3,
-   "u": "Het juiste antwoord is: Bindweefsel(vlies) rond het bot."
+   "u": "Het voorvoegsel chondro verwijst naar kraakbeen en blast naar een opbouwende cel. Osteoblasten maken botweefsel en osteoclasten breken het af.",
+   "sleutel": "a16b512f"
   },
   {
    "h": "h4",
-   "q": "Wat zijn de platen in sponsachtig (spongy) bot?",
+   "q": "Wanneer het bloed te weinig calcium bevat, komt er calcium uit het skelet vrij. Welke cellen lossen daarvoor de botmatrix op?",
    "o": [
-    "Osteonen",
-    "Trabeculae",
-    "Canaliculi",
-    "Lacunae"
-   ],
-   "a": 1,
-   "u": "Het juiste antwoord is: Trabeculae."
-  },
-  {
-   "h": "h4",
-   "q": "Hoe wisselen osteocyten in compact bot nutriënten uit met de omgeving?",
-   "o": [
-    "Via canaliculi",
-    "Via trabeculae",
-    "Via lacunae",
-    "Via de lamellen"
+    "osteoclasten",
+    "osteoblasten",
+    "osteocyten",
+    "chondrocyten"
    ],
    "a": 0,
-   "u": "Canaliculi verbinden lacunae onderling en met het centrale kanaal."
+   "u": "Osteoclasten scheiden zuur en enzymen af die bot afbreken, waardoor calcium in het bloed komt. Osteoblasten doen het omgekeerde en leggen nieuw bot aan.",
+   "sleutel": "bd752871"
   },
   {
    "h": "h4",
-   "q": "Wat is de concentrische structuur in compact bot?",
+   "q": "Een voetballer krijgt een trap tegen het scheenbeen en voelt felle pijn in het vlies dat het bot aan de buitenkant omhult. Hoe heet dat vlies?",
    "o": [
-    "Osteocyt",
-    "Osteon",
-    "Trabecula",
-    "Periost"
+    "endosteum",
+    "periost",
+    "pericard",
+    "perimysium"
    ],
    "a": 1,
-   "u": "Het juiste antwoord is: Osteon."
+   "u": "Het periost is een bindweefselvlies rond het bot, rijk aan zenuwen en bloedvaten. Het endosteum bekleedt de binnenkant, het pericard zit rond het hart en het perimysium rond spierbundels.",
+   "sleutel": "07c27872"
   },
   {
    "h": "h4",
-   "q": "Wat hoort NIET bij het appendiculair skelet?",
+   "q": "Aan de uiteinden van een lang bot zie je een open rasterwerk van dunne botplaatjes en balkjes, met merg ertussen. Hoe noem je die balkjes?",
    "o": [
-    "Falangen",
-    "Carpalia",
-    "Patella (knieschijf)",
-    "Sternum (borstbeen)"
+    "osteonen",
+    "canaliculi",
+    "trabekels",
+    "lamellen van Havers"
+   ],
+   "a": 2,
+   "u": "Trabekels volgen de belastingslijnen en maken spongieus bot sterk maar licht. Osteonen en de bijbehorende lamellen zijn kenmerkend voor compact bot.",
+   "sleutel": "27759460"
+  },
+  {
+   "h": "h4",
+   "q": "Botcellen in compact bot zitten opgesloten in een harde matrix. Langs welke weg krijgen ze toch voedingsstoffen aangevoerd?",
+   "o": [
+    "langs de trabekels",
+    "via de groeischijf",
+    "door de holte van de lacune zelf",
+    "door fijne kanaaltjes, de canaliculi"
    ],
    "a": 3,
-   "u": "Sternum, ribben en wervelkolom = axiaal skelet."
+   "u": "De canaliculi verbinden de holtes van de botcellen met elkaar en met het centrale kanaal waarin bloedvaten lopen. Een lacune is alleen het holletje waarin de cel ligt.",
+   "sleutel": "9f0330f3"
   },
   {
    "h": "h4",
-   "q": "Hoeveel cervicale wervels heeft de wervelkolom?",
+   "q": "Op een dwarse doorsnede van compact bot zie je cirkels in cirkels rond een centraal kanaal, als jaarringen. Hoe heet zo'n eenheid?",
    "o": [
+    "een osteon",
+    "een trabekel",
+    "een lacune",
+    "een epifyse"
+   ],
+   "a": 0,
+   "u": "Een osteon bestaat uit concentrische lamellen rond een kanaal met bloedvaten en zenuwen. Een lacune is slechts de kleine holte van één botcel.",
+   "sleutel": "bf0379b5"
+  },
+  {
+   "h": "h4",
+   "q": "Het skelet wordt verdeeld in een axiaal en een appendiculair deel. Welk van deze botten valt onder het axiale deel en is dus de vreemde eend tussen de andere?",
+   "o": [
+    "een vingerkootje",
+    "het borstbeen",
+    "een handwortelbeentje",
+    "de knieschijf"
+   ],
+   "a": 1,
+   "u": "Het borstbeen vormt samen met schedel, wervelkolom en ribben de lichaamsas. De andere drie horen bij de ledematen.",
+   "sleutel": "20c6c9cd"
+  },
+  {
+   "h": "h4",
+   "q": "Uit hoeveel wervels is het halsgedeelte van de menselijke wervelkolom opgebouwd?",
+   "o": [
+    "5",
     "12",
-    "4",
     "7",
-    "5"
+    "4"
    ],
    "a": 2,
-   "u": "Het juiste antwoord is: 7."
+   "u": "De hals telt zeven wervels. Twaalf is het aantal borstwervels en vijf het aantal lendenwervels.",
+   "sleutel": "db764cf6"
   },
   {
    "h": "h4",
-   "q": "Hoeveel botten telt het menselijk lichaam?",
+   "q": "Een anatomisch model toont het volledige skelet van een volwassene. Welk aantal botten hoort daar ongeveer bij?",
    "o": [
-    "160",
-    "206",
-    "500",
-    "1000"
-   ],
-   "a": 1,
-   "u": "Het juiste antwoord is: 206."
-  },
-  {
-   "h": "h4",
-   "q": "Wat zijn de botten in vingers en tenen?",
-   "o": [
-    "Metacarpalia",
-    "Carpalia (handwortel)",
-    "Tarsalia",
-    "Falangen (phalanges)"
+    "106",
+    "306",
+    "506",
+    "206"
    ],
    "a": 3,
-   "u": "Het juiste antwoord is: Falangen (phalanges)."
+   "u": "Een volwassen skelet telt ongeveer 206 botten. Bij pasgeborenen zijn het er meer, omdat sommige later met elkaar vergroeien.",
+   "sleutel": "489f09c9"
   },
   {
    "h": "h4",
-   "q": "Welk proces hoort bij de vorming van de tibia (lang been)?",
+   "q": "Iemand breekt het bovenste kootje van de ringvinger. Tot welke groep botten behoort dat kootje?",
    "o": [
-    "Endochondrale ossificatie",
-    "Fibrocartilagineuze callus",
-    "Intramembraneuze ossificatie",
-    "Vorming van fibreuze naden (suturen), zoals in de schedel"
+    "de falangen",
+    "de metacarpalia",
+    "de carpalia",
+    "de tarsalia"
    ],
    "a": 0,
-   "u": "Het juiste antwoord is: Endochondrale ossificatie."
+   "u": "Alle kootjes van vingers en tenen heten falangen. De metacarpalia liggen in de handpalm, de carpalia in de pols en de tarsalia in de enkel.",
+   "sleutel": "ca76d5ba"
   },
   {
    "h": "h4",
-   "q": "In welke volgorde liggen de zones in een groeischijf (van epifyse naar diafyse)?",
+   "q": "Het scheenbeen begint als een kraakbeenmodel dat geleidelijk door bot wordt vervangen. Welke vorm van botvorming is dit?",
    "o": [
-    "Ossificatie → proliferatie → rust",
-    "Proliferatiezone → rustzone → hypertrofiezone → ossificatiezone",
-    "Rustzone → proliferatiezone → (hypertrofie) → ossificatiezone",
-    "Hypertrofiezone → ossificatiezone → proliferatiezone → rustzone"
+    "intramembraneuze verbening",
+    "endochondrale verbening",
+    "callusvorming na een breuk",
+    "appositie van vezelig kraakbeen"
    ],
-   "a": 2,
-   "u": "Het juiste antwoord is: Rustzone → proliferatiezone → (hypertrofie) → ossificatiezone."
+   "a": 1,
+   "u": "Endochondraal betekent binnen kraakbeen: lange beenderen ontstaan op die manier. Intramembraneuze verbening gebeurt rechtstreeks uit een bindweefselvlies, zoals bij de platte schedelbeenderen.",
+   "sleutel": "2686b5af"
   },
   {
    "h": "h4",
-   "q": "Waarom komt osteoporose vaker voor bij vrouwen?",
+   "q": "Je volgt een kraakbeencel in de groeischijf, beginnend aan de kant van de epifyse en eindigend aan de kant van de diafyse. Welke opeenvolging maakt ze door?",
    "o": [
-    "Vrouwen verliezen vanaf de puberteit voortdurend calcium via menstruatie",
-    "Vrouwen hebben zwaardere en dikkere botten dan mannen",
-    "Vrouwen bereiken hun piekbotmassa pas na hun 50ste",
-    "Vrouwen hebben meer botverlies na de menopauze (oestrogeendaling)"
+    "delen, dan rusten, dan verbenen, dan opzwellen",
+    "opzwellen, dan delen, dan rusten, dan verbenen",
+    "rusten, dan delen, dan opzwellen, dan plaatsmaken voor bot",
+    "verbenen, dan opzwellen, dan delen, dan rusten"
    ],
-   "a": 3,
-   "u": "Het juiste antwoord is: Vrouwen hebben meer botverlies na de menopauze (oestrogeendaling)."
+   "a": 2,
+   "u": "Bij de epifyse ligt reservekraakbeen, daaronder delen de cellen, vervolgens vergroten ze en ten slotte verkalkt de zone en komt er bot. Zo schuift nieuw bot aan de kant van de schacht aan.",
+   "sleutel": "dfd97183"
   },
   {
    "h": "h4",
-   "q": "Waar is collageen het meest aanwezig?",
+   "q": "Waarom neemt bij veel vrouwen vanaf middelbare leeftijd de kans op broze botten sterk toe?",
    "o": [
-    "Vezelig kraakbeen",
-    "Hyalien kraakbeen",
-    "Compact bot",
-    "Elastisch bindweefsel"
-   ],
-   "a": 2,
-   "u": "Het juiste antwoord is: Compact bot."
-  },
-  {
-   "h": "h5",
-   "q": "Welke rol speelt ATP bij spiercontractie?",
-   "o": [
-    "Enkel het terugpompen van Ca²⁺ naar het sarcoplasmatisch reticulum na de contractie",
-    "Enkel losmaken myosinekop van actine",
-    "Enkel binden van Ca²⁺ aan troponine",
-    "Alle bovenstaande: brug myosine-actine, losmaken van myosinekop én Ca²⁺ terug naar SR"
+    "Hun botten verliezen vooral calcium door elke menstruatie",
+    "Hun skelet is van nature zwaarder en slijt daardoor sneller",
+    "Ze bereiken hun maximale botmassa pas op hoge leeftijd",
+    "Na de menopauze daalt het oestrogeen en versnelt de botafbraak"
    ],
    "a": 3,
-   "u": "ATP laat de myosinekop loskomen van actine én pompt Ca²⁺ terug in het sarcoplasmatisch reticulum."
+   "u": "Oestrogeen remt de activiteit van osteoclasten; valt het weg, dan overheerst de afbraak. Vrouwen starten bovendien meestal met een lagere piekbotmassa dan mannen.",
+   "sleutel": "8498f07e"
   },
   {
-   "h": "h5",
-   "q": "Waar bindt calcium aan tijdens spiercontractie?",
+   "h": "h4",
+   "q": "Welk van deze weefsels is in verhouding het rijkst aan dikke bundels collageen, waardoor het sterke trek- en schokkrachten aankan?",
    "o": [
-    "Myosine",
-    "Troponine",
-    "Actine",
-    "Tropomyosine"
-   ],
-   "a": 1,
-   "u": "Het juiste antwoord is: Troponine."
-  },
-  {
-   "h": "h5",
-   "q": "Wat zorgt voor spiercontractie (neurotransmitter)?",
-   "o": [
-    "Acetylcholine",
-    "Amfetamine",
-    "Noradrenaline",
-    "Glycogeen"
+    "vezelig kraakbeen",
+    "hyalien kraakbeen",
+    "elastisch kraakbeen",
+    "sponsachtig bot"
    ],
    "a": 0,
-   "u": "Het juiste antwoord is: Acetylcholine."
+   "u": "Vezelig kraakbeen, zoals in de tussenwervelschijven, zit vol dikke collageenbundels. Bot bevat ook veel collageen, maar een groot deel van zijn massa bestaat uit mineralen.",
+   "sleutel": "5883a730"
   },
   {
    "h": "h5",
-   "q": "Welke cellen kunnen meer dan één kern hebben?",
+   "q": "Bij een spiercontractie speelt ATP op verschillende momenten mee. Voor welke stap is er echter geen ATP nodig?",
    "o": [
-    "Gladde spiercellen",
-    "Skeletspiercellen",
-    "Zenuwcellen",
-    "Botcellen"
+    "het loslaten van de myosinekop van actine",
+    "het binden van calcium aan troponine",
+    "het terugpompen van calcium in het sarcoplasmatisch reticulum",
+    "het opnieuw opspannen van de myosinekop"
    ],
    "a": 1,
-   "u": "Het juiste antwoord is: Skeletspiercellen."
+   "u": "Calcium koppelt vanzelf aan troponine zodra zijn concentratie stijgt. Voor het loslaten en opspannen van myosine en voor de calciumpomp is ATP wel nodig.",
+   "sleutel": "0f45688d"
   },
   {
    "h": "h5",
-   "q": "Hoe werken de filamenten in glad spierweefsel?",
+   "q": "Na een zenuwprikkel stroomt calcium uit het sarcoplasmatisch reticulum. Aan welk eiwit hecht het, zodat de bindingsplaatsen voor myosine vrijkomen?",
    "o": [
-    "Vastgehecht aan Z-lijnen die de filamenten strak in rijen houden",
-    "Parallel in sarcomeren",
-    "Er zijn geen actine- en myosinefilamenten aanwezig",
-    "Kriskras, vastgehecht aan celmembraan-eiwitten (geen sarcomeren)"
-   ],
-   "a": 3,
-   "u": "Het juiste antwoord is: Kriskras, vastgehecht aan celmembraan-eiwitten (geen sarcomeren)."
-  },
-  {
-   "h": "h5",
-   "q": "Welke spier is aangeduid op de tekening (bil)?",
-   "o": [
-    "Biceps femoris",
-    "Sartorius",
-    "Gluteus maximus",
-    "Rectus femoris"
+    "aan tropomyosine",
+    "aan actine",
+    "aan troponine",
+    "aan myosine"
    ],
    "a": 2,
-   "u": "Het juiste antwoord is: Gluteus maximus."
+   "u": "Door de binding verandert troponine van vorm en trekt het tropomyosine opzij. Tropomyosine zelf bindt geen calcium.",
+   "sleutel": "98b5aa04"
   },
   {
    "h": "h5",
-   "q": "Wat is myasthenia gravis?",
+   "q": "Een gif verhindert dat de motorische zenuw haar boodschapper aan de skeletspier afgeeft, waardoor verlamming optreedt. Om welke boodschapperstof gaat het?",
    "o": [
-    "Een gewrichtsziekte",
-    "Een erfelijke botziekte waarbij de botafbraak versneld verloopt",
-    "Een (auto-immuun) spierziekte (aanval op acetylcholinereceptoren)",
-    "Een virale infectie van de spieren"
-   ],
-   "a": 2,
-   "u": "Het juiste antwoord is: Een (auto-immuun) spierziekte (aanval op acetylcholinereceptoren)."
-  },
-  {
-   "h": "h5",
-   "q": "Welk weefsel tast myasthenia gravis aan?",
-   "o": [
-    "Botweefsel",
-    "De myosinekoppen in de dwarsgestreepte spiervezels",
-    "De myelineschede rond de zenuwvezels",
-    "Acetylcholinereceptoren (neuromusculaire junctie)"
+    "noradrenaline",
+    "dopamine",
+    "serotonine",
+    "acetylcholine"
    ],
    "a": 3,
-   "u": "Het juiste antwoord is: Acetylcholinereceptoren (neuromusculaire junctie)."
+   "u": "Aan de neuromusculaire junctie geeft de zenuw acetylcholine af, dat de spiervezel prikkelt. Noradrenaline werkt vooral in het sympathische zenuwstelsel.",
+   "sleutel": "33da71d0"
   },
   {
    "h": "h5",
-   "q": "Waardoor ontstaat spierpijn na het sporten?",
+   "q": "Onder de microscoop zie je een lange vezel met vele kernen tegen de rand. Welk celtype heb je voor je?",
    "o": [
-    "Melkzuur bij anaeroob metabolisme",
-    "Afbraak van creatinefosfaat",
-    "Een tekort aan Ca²⁺ in het sarcoplasmatisch reticulum",
-    "Verhoogde ATP-aanmaak bij aerobe verbranding"
+    "een skeletspiercel",
+    "een gladde spiercel",
+    "een zenuwcel",
+    "een botcel"
    ],
    "a": 0,
-   "u": "Dit is het antwoord dat op het examen verwacht wordt. Ter info: de spierpijn die je pas dagen later voelt komt vooral door microscheurtjes in de spiervezels; melkzuur verklaart het brandende gevoel tijdens de inspanning zelf."
+   "u": "Skeletspiervezels ontstaan door versmelting van vele voorlopercellen en zijn daardoor meerkernig. Gladde spiercellen, zenuwcellen en botcellen hebben normaal één kern.",
+   "sleutel": "48d0dfb6"
   },
   {
-   "h": "h6",
-   "q": "Welke witte bloedcel komt het meest voor in het bloed (eerste responder)?",
+   "h": "h5",
+   "q": "Glad spierweefsel toont geen dwarsstrepen. Hoe zijn de actine- en myosinedraden er dan geordend?",
    "o": [
-    "Monocyten (≈5%)",
-    "Neutrofielen (≈60%)",
-    "Basofielen (≈0,5%)",
-    "Lymfocyten (≈30%)"
+    "netjes naast elkaar in opeenvolgende sarcomeren",
+    "schuin door de cel, verankerd aan het membraan",
+    "strak opgehangen tussen Z-lijnen",
+    "er zijn alleen actinedraden en geen myosine"
    ],
    "a": 1,
-   "u": "Het juiste antwoord is: Neutrofielen (≈60%)."
+   "u": "Glad spierweefsel heeft wel actine en myosine, maar niet in sarcomeren. Doordat de draden schuin lopen en aan membraaneiwitten vastzitten, verkort de hele cel bij samentrekking.",
+   "sleutel": "8931b481"
   },
   {
-   "h": "h6",
-   "q": "Wat maakt het grootste volume van het bloed uit (≈55%)?",
+   "h": "h5",
+   "q": "Bij het traplopen en rechtkomen uit een stoel levert de grootste spier van het zitvlak veel kracht om de heup te strekken. Welke spier is dat?",
    "o": [
-    "Rode bloedcellen",
-    "Plasma",
-    "Serum",
-    "Witte bloedcellen"
-   ],
-   "a": 1,
-   "u": "Het juiste antwoord is: Plasma."
-  },
-  {
-   "h": "h6",
-   "q": "Welke cel speelt de hoofdrol bij bloedstolling?",
-   "o": [
-    "Plasma-eiwitten zoals albumine",
-    "Witte bloedcellen",
-    "Bloedplaatjes (trombocyten)",
-    "Rode bloedcellen"
+    "rectus femoris",
+    "sartorius",
+    "gluteus maximus",
+    "biceps femoris"
    ],
    "a": 2,
-   "u": "Het juiste antwoord is: Bloedplaatjes (trombocyten)."
+   "u": "De gluteus maximus vormt de massa van de bil en strekt de heup krachtig. De andere drie zijn dijspieren.",
+   "sleutel": "b2246bde"
   },
   {
-   "h": "h6",
-   "q": "Wat is de eerste stap van de hemostase?",
+   "h": "h5",
+   "q": "Iemand krijgt in de loop van de dag steeds meer hangende oogleden en spierzwakte, die na rust verbetert. De diagnose is myasthenia gravis. Wat voor aandoening is dat?",
    "o": [
-    "Vorming van een fibrineklonter",
-    "Vorming bloedplaatjesprop",
-    "Omzetting van protrombine naar trombine",
-    "Vasculaire spasmen (vaatvernauwing)"
+    "een infectie van spiervezels door een virus",
+    "een slijtage van het kraakbeen in de gewrichten",
+    "een erfelijk defect in de aanmaak van botweefsel",
+    "een auto-immuunziekte die de spierprikkeling verstoort"
    ],
    "a": 3,
-   "u": "Het juiste antwoord is: Vasculaire spasmen (vaatvernauwing)."
+   "u": "Het eigen afweersysteem maakt antilichamen tegen receptoren op de spiervezel. Daardoor komt de zenuwboodschap zwakker aan en raakt de spier snel vermoeid.",
+   "sleutel": "ca451367"
   },
   {
-   "h": "h6",
-   "q": "Wat is de laatste stap van de bloedstolling?",
+   "h": "h5",
+   "q": "Bij myasthenia gravis geeft de zenuw haar boodschapper normaal af, maar de spier reageert zwak. Wat is er door antilichamen aangetast?",
    "o": [
-    "Fibrinogeen → fibrine",
-    "Fibrine → trombine",
-    "Protrombine → trombine",
-    "Tromboplastine → protrombine"
+    "de receptoren voor acetylcholine op de spiervezel",
+    "de myelineschede rond de zenuwvezel",
+    "de myosinekoppen binnen in de sarcomeren",
+    "de calciumvoorraad in het botweefsel"
    ],
    "a": 0,
-   "u": "Het juiste antwoord is: Fibrinogeen → fibrine."
+   "u": "De antilichamen blokkeren en vernietigen de receptoren aan de neuromusculaire junctie. Schade aan myeline hoort bij een andere ziekte, zoals multiple sclerose.",
+   "sleutel": "88803c9d"
+  },
+  {
+   "h": "h5",
+   "q": "Twee dagen na een zware eerste training met veel afremmende bewegingen doen je dijen pijn. Wat verklaart die napijn het best?",
+   "o": [
+    "melkzuur dat al die tijd in de spier blijft zitten",
+    "kleine beschadigingen in spiervezels met een ontstekingsreactie",
+    "een blijvende uitputting van alle ATP in de spier",
+    "het vastgroeien van myosine aan actine"
+   ],
+   "a": 1,
+   "u": "Vooral afremmende (excentrische) bewegingen veroorzaken microscheurtjes die daarna ontstekingspijn geven. Melkzuur is al binnen enkele uren grotendeels weggewerkt.",
+   "sleutel": "70f53e54"
   },
   {
    "h": "h6",
-   "q": "Als iemand een stollingsprobleem heeft, welk eiwit is hierbij betrokken?",
+   "q": "Bij een verse bacteriële wonde snellen bepaalde witte bloedcellen als eerste toe; ze zijn ook het talrijkst in het bloed. Welke zijn dat?",
    "o": [
-    "Hemoglobine",
-    "Fibrinogeen",
-    "Albumine",
-    "Gammaglobuline"
+    "lymfocyten",
+    "basofielen",
+    "neutrofielen",
+    "monocyten"
+   ],
+   "a": 2,
+   "u": "Neutrofielen vormen ongeveer 60% van de witte bloedcellen en fagocyteren bacteriën snel. Lymfocyten zijn ook talrijk, maar horen bij de tragere, specifieke afweer.",
+   "sleutel": "039fea7c"
+  },
+  {
+   "h": "h6",
+   "q": "Van een liter bloed bestaat ongeveer 550 milliliter uit één bepaald bestanddeel. Welk?",
+   "o": [
+    "erytrocyten",
+    "leukocyten",
+    "serum",
+    "plasma"
+   ],
+   "a": 3,
+   "u": "Ongeveer 55% van het bloed is plasma, dat vooral uit water met eiwitten en zouten bestaat. Serum is plasma zonder de stollingseiwitten en komt pas na stolling vrij.",
+   "sleutel": "3df82e50"
+  },
+  {
+   "h": "h6",
+   "q": "Iemand heeft door een beenmergziekte veel te weinig van een bepaald bloedbestanddeel en krijgt spontaan blauwe plekken omdat wondjes in de vaatwand niet dichtgestopt worden. Wat ontbreekt?",
+   "o": [
+    "trombocyten",
+    "erytrocyten",
+    "lymfocyten",
+    "albumine"
+   ],
+   "a": 0,
+   "u": "Bloedplaatjes kleven aan een beschadigde vaatwand, vormen een prop en zetten de stolling mee in gang. Albumine speelt daarbij geen hoofdrol.",
+   "sleutel": "110a56ac"
+  },
+  {
+   "h": "h6",
+   "q": "Je snijdt in je vinger. Welke reactie van het lichaam treedt als allereerste op om het bloedverlies te beperken?",
+   "o": [
+    "de bloedplaatjes bouwen een prop",
+    "het beschadigde vat knijpt samen",
+    "er ontstaat een net van fibrine",
+    "protrombine verandert in trombine"
    ],
    "a": 1,
-   "u": "Het juiste antwoord is: Fibrinogeen."
+   "u": "De vaatspasme werkt onmiddellijk en verkleint de opening. Daarna volgen de plaatjesprop en ten slotte de eigenlijke stolling met fibrine.",
+   "sleutel": "9ff87568"
+  },
+  {
+   "h": "h6",
+   "q": "De stollingscascade eindigt met het ontstaan van stevige draden waarin bloedcellen blijven hangen. Welke omzetting levert die draden?",
+   "o": [
+    "van protrombine in trombine",
+    "van trombine in protrombine",
+    "van fibrinogeen in fibrine",
+    "van fibrine in fibrinogeen"
+   ],
+   "a": 2,
+   "u": "Trombine knipt het oplosbare fibrinogeen tot onoplosbare fibrinedraden. De vorming van trombine uit protrombine gaat daaraan vooraf.",
+   "sleutel": "edc57ee5"
+  },
+  {
+   "h": "h6",
+   "q": "Bij een patiënt stolt het bloed slecht doordat de lever een bepaald plasma-eiwit onvoldoende aanmaakt. Welk eiwit kan dit zijn?",
+   "o": [
+    "hemoglobine",
+    "albumine",
+    "gammaglobuline",
+    "fibrinogeen"
+   ],
+   "a": 3,
+   "u": "Fibrinogeen is de grondstof voor de fibrinedraden van een stolsel. Albumine regelt de osmotische druk, gammaglobulinen zijn antilichamen en hemoglobine zit in de rode bloedcellen.",
+   "sleutel": "a8a09fd0"
   },
   {
    "h": "h6",
@@ -3793,123 +3864,133 @@ window.BES_VAK = {
   },
   {
    "h": "h6",
-   "q": "Welk plasma-eiwit bepaalt mee de osmotische druk en komt het meest voor?",
+   "q": "Bij ernstige ondervoeding zwelt de buik op doordat er te weinig van een bepaald eiwit is om water in de bloedvaten te houden. Om welk eiwit gaat het vooral?",
    "o": [
-    "Gammaglobuline",
-    "Fibrinogeen",
-    "Hemoglobine",
-    "Albumine"
-   ],
-   "a": 3,
-   "u": "Het juiste antwoord is: Albumine."
-  },
-  {
-   "h": "h6",
-   "q": "Wat is de belangrijkste buffer voor de pH van het bloed?",
-   "o": [
-    "Bilirubine",
-    "Albumine, het meest voorkomende plasma-eiwit",
-    "Bicarbonaat (koolzuur/bicarbonaat-systeem)",
-    "Hemoglobine"
-   ],
-   "a": 2,
-   "u": "Het juiste antwoord is: Bicarbonaat (koolzuur/bicarbonaat-systeem)."
-  },
-  {
-   "h": "h6",
-   "q": "In welke vorm wordt het meeste CO₂ in het bloed vervoerd?",
-   "o": [
-    "Koolstofmonoxide",
-    "Bicarbonaat",
-    "Carboxyhemoglobine",
-    "Koolzuur"
-   ],
-   "a": 1,
-   "u": "Het juiste antwoord is: Bicarbonaat."
-  },
-  {
-   "h": "h6",
-   "q": "Te weinig ijzer geeft kans op:",
-   "o": [
-    "Polycytemie",
-    "Geelzucht",
-    "Leukemie (bloedkanker)",
-    "Anemie (bloedarmoede)"
-   ],
-   "a": 3,
-   "u": "Het juiste antwoord is: Anemie (bloedarmoede)."
-  },
-  {
-   "h": "h6",
-   "q": "Wat is de oorzaak van anemie bij te weinig erytropoëtine?",
-   "o": [
-    "Bloedverlies",
-    "Lysis van RBC",
-    "Disfunctie van de nieren",
-    "Disfunctie van de lever"
-   ],
-   "a": 2,
-   "u": "EPO wordt in de nieren gemaakt en stimuleert de RBC-aanmaak."
-  },
-  {
-   "h": "h6",
-   "q": "Andere naam voor rode en witte bloedcellen?",
-   "o": [
-    "Erytrocyten, leukocyten",
-    "Monocyten, trombocyten",
-    "Trombocyten, erytrocyten",
-    "Leukocyten, megakaryocyten"
+    "albumine",
+    "fibrinogeen",
+    "hemoglobine",
+    "gammaglobuline"
    ],
    "a": 0,
-   "u": "Het juiste antwoord is: Erytrocyten, leukocyten."
+   "u": "Albumine is het talrijkste plasma-eiwit en trekt door osmose water naar het bloed. Bij een tekort blijft vocht in de weefsels achter.",
+   "sleutel": "2ee65678"
   },
   {
    "h": "h6",
-   "q": "Wat behoort NIET tot de gevormde elementen van het bloed?",
+   "q": "Bij zware inspanning komt er extra zuur in het bloed, maar de pH daalt maar heel weinig. Welk systeem vangt dit het meest op?",
    "o": [
-    "Bloedeiwitten / adipocyten",
-    "Trombocyten",
-    "Leukocyten (witte bloedcellen)",
-    "Erytrocyten"
-   ],
-   "a": 0,
-   "u": "Het juiste antwoord is: Bloedeiwitten / adipocyten."
-  },
-  {
-   "h": "h6",
-   "q": "Waarom is bloedgroep O de universele donor?",
-   "o": [
-    "O heeft geen antilichamen",
-    "O is de meest voorkomende bloedgroep",
-    "RBC van O hebben geen A- en B-antigenen op hun oppervlak",
-    "O-bloed draagt zowel A- als B-antigenen op de rode bloedcellen"
-   ],
-   "a": 2,
-   "u": "Het juiste antwoord is: RBC van O hebben geen A- en B-antigenen op hun oppervlak."
-  },
-  {
-   "h": "h6",
-   "q": "Bloed van iemand met AB+: van welke groep(en) mag ze ontvangen?",
-   "o": [
-    "Alleen AB",
-    "Van alle groepen (AB+ is universele ontvanger)",
-    "Alleen van groep O, omdat dat de universele donor is",
-    "Alleen van A en B"
+    "het hemoglobine in de rode cellen",
+    "de buffer van koolzuur en bicarbonaat",
+    "de galkleurstof bilirubine",
+    "het eiwit albumine"
    ],
    "a": 1,
-   "u": "Het juiste antwoord is: Van alle groepen (AB+ is universele ontvanger)."
+   "u": "Bicarbonaat bindt waterstofionen tot koolzuur, dat als CO2 kan worden uitgeademd. Hemoglobine en eiwitten helpen mee, maar zijn niet de belangrijkste buffer.",
+   "sleutel": "75bc94ad"
   },
   {
    "h": "h6",
-   "q": "Wat is fout over bilirubine?",
+   "q": "CO2 uit de weefsels moet naar de longen. Wat gebeurt er met het grootste deel ervan onderweg?",
    "o": [
-    "Het geeft kleur aan urine/ontlasting",
-    "Het wordt uitgescheiden bij de ontlasting",
-    "Het ontstaat bij de afbraak van hemoglobine",
-    "Bilirubine zorgt voor de vertering van suikers"
+    "Het blijft als gas opgelost in het plasma",
+    "Het bindt aan hemoglobine tot carboxyhemoglobine",
+    "Het reist mee in de vorm van bicarbonaationen",
+    "Het wordt omgezet in koolstofmonoxide"
+   ],
+   "a": 2,
+   "u": "In de rode bloedcellen wordt CO2 met water omgezet tot bicarbonaat, dat met het plasma meestroomt. Carboxyhemoglobine is de verbinding van hemoglobine met koolstofmonoxide.",
+   "sleutel": "a0fd7aa6"
+  },
+  {
+   "h": "h6",
+   "q": "Iemand eet al maanden nauwelijks ijzerhoudend voedsel en is voortdurend moe en bleek. Aan welke aandoening denk je?",
+   "o": [
+    "polycytemie",
+    "leukemie",
+    "hemofilie",
+    "anemie"
    ],
    "a": 3,
-   "u": "Bilirubine is een afbraakproduct van heem; het verteert geen suikers."
+   "u": "Zonder ijzer kan er te weinig hemoglobine worden gemaakt en vervoert het bloed minder zuurstof. Polycytemie is juist een teveel aan rode bloedcellen.",
+   "sleutel": "96035090"
+  },
+  {
+   "h": "h6",
+   "q": "Een patiënt heeft bloedarmoede omdat er te weinig erytropoëtine is. In welk orgaan moet je de oorzaak in de eerste plaats zoeken?",
+   "o": [
+    "in de nieren",
+    "in de lever",
+    "in de milt",
+    "in de longen"
+   ],
+   "a": 0,
+   "u": "De nieren maken het grootste deel van de erytropoëtine, het hormoon dat het beenmerg aanzet tot aanmaak van rode bloedcellen. Bij nierfalen valt die prikkel grotendeels weg.",
+   "sleutel": "b356b804"
+  },
+  {
+   "h": "h6",
+   "q": "In een medisch verslag staat dat het aantal erytrocyten laag is en het aantal leukocyten hoog. Wat betekent dit?",
+   "o": [
+    "Weinig witte en veel rode bloedcellen",
+    "Weinig rode en veel witte bloedcellen",
+    "Weinig bloedplaatjes en veel rode bloedcellen",
+    "Weinig rode bloedcellen en veel bloedplaatjes"
+   ],
+   "a": 1,
+   "u": "Erytro betekent rood en leuko betekent wit. Bloedplaatjes heten trombocyten.",
+   "sleutel": "064088fb"
+  },
+  {
+   "h": "h6",
+   "q": "Tot de gevormde elementen van het bloed rekent men de cellen en celfragmenten. Wat hoort daar niet bij?",
+   "o": [
+    "de bloedplaatjes",
+    "de rode bloedcellen",
+    "de opgeloste eiwitten",
+    "de witte bloedcellen"
+   ],
+   "a": 2,
+   "u": "Plasma-eiwitten zijn losse moleculen opgelost in de vloeistof, geen cellen. Bloedplaatjes zijn celfragmenten en tellen wel mee.",
+   "sleutel": "d4cdcf47"
+  },
+  {
+   "h": "h6",
+   "q": "In een noodgeval geeft men rode bloedcellen van groep O wanneer de bloedgroep van het slachtoffer onbekend is. Waarom kan dat met weinig risico wat het ABO-systeem betreft?",
+   "o": [
+    "Deze cellen zorgen zelf dat de ontvanger geen antilichamen maakt",
+    "Groep O komt zo vaak voor dat iedereen eraan gewend is",
+    "Deze cellen dragen beide merkers en lijken dus op elke groep",
+    "Op deze cellen zit geen A- of B-antigeen waartegen de ontvanger kan reageren"
+   ],
+   "a": 3,
+   "u": "Antilichamen van de ontvanger richten zich tegen A- of B-antigenen, en die ontbreken op cellen van groep O. Voor de resusfactor kiest men daarbij liefst negatief bloed.",
+   "sleutel": "7c12a1e4"
+  },
+  {
+   "h": "h6",
+   "q": "Een patiënte met bloedgroep AB positief heeft dringend rode bloedcellen nodig. Welke donoren komen volgens het ABO- en resussysteem in aanmerking?",
+   "o": [
+    "donoren van elke ABO-groep, resuspositief of resusnegatief",
+    "uitsluitend donoren die zelf AB positief zijn",
+    "uitsluitend donoren van groep O negatief",
+    "alleen donoren van groep A of B"
+   ],
+   "a": 0,
+   "u": "Zij heeft A-, B- en resusantigenen zelf al en maakt daar geen antilichamen tegen. Daarom is AB positief de universele ontvanger.",
+   "sleutel": "4fec0031"
+  },
+  {
+   "h": "h6",
+   "q": "Vier studenten zeggen iets over bilirubine. Wie vergist zich?",
+   "o": [
+    "Student 1: het komt vrij wanneer hemoglobine wordt afgebroken",
+    "Student 2: het helpt in de darm om suikers te splitsen",
+    "Student 3: het verlaat het lichaam grotendeels via de stoelgang",
+    "Student 4: omgezette vormen ervan kleuren urine en ontlasting"
+   ],
+   "a": 1,
+   "u": "Bilirubine is een afvalproduct van heem en heeft geen verterende werking. Suikers worden gesplitst door enzymen zoals amylase.",
+   "sleutel": "61d7edc1"
   },
   {
    "h": "h6",
@@ -3925,495 +4006,536 @@ window.BES_VAK = {
   },
   {
    "h": "h6",
-   "q": "Wat hebben myeloblasten, lymfoblasten en monoblasten gemeen?",
+   "q": "Wat zou je verwachten als in het beenmerg de myeloblasten, monoblasten en lymfoblasten niet meer kunnen uitrijpen?",
    "o": [
-    "Ze groeien uit tot rode bloedcellen",
-    "Het zijn onrijpe cellen die uitgroeien tot witte bloedcellen",
-    "Het zijn voorlopercellen die uitgroeien tot bloedplaatjes",
-    "Het zijn rijpe cellen die antilichamen aanmaken"
-   ],
-   "a": 1,
-   "u": "Het juiste antwoord is: Het zijn onrijpe cellen die uitgroeien tot witte bloedcellen."
-  },
-  {
-   "h": "h7",
-   "q": "Wat zijn de twee componenten van het cardiovasculaire systeem?",
-   "o": [
-    "Arteriën en venen",
-    "Arteriën en hart",
-    "Hart en bloedvaten",
-    "Venen en capillairen"
+    "Vooral een gebrek aan rode bloedcellen voor zuurstoftransport",
+    "Vooral een gebrek aan bloedplaatjes voor de stolling",
+    "Een tekort aan verschillende soorten afweercellen",
+    "Een tekort aan albumine in het plasma"
    ],
    "a": 2,
-   "u": "Het juiste antwoord is: Hart en bloedvaten."
+   "u": "Uit deze blasten ontstaan de granulocyten, monocyten en lymfocyten, allemaal witte bloedcellen. Zonder uitrijping verzwakt dus de afweer.",
+   "sleutel": "1061b621"
   },
   {
    "h": "h7",
-   "q": "Wat is de pacemaker van het hart (waar start de actiepotentiaal)?",
+   "q": "Het woord cardiovasculair verwijst naar de twee grote onderdelen van dit stelsel. Welke zijn dat?",
    "o": [
-    "Purkinjevezels",
-    "AV-bundel",
-    "AV-knoop in het septum",
-    "SA-knoop (sinusknoop)"
+    "de slagaders en de aders",
+    "het hart en de longen",
+    "de aders en de haarvaten",
+    "het hart en de vaten"
    ],
    "a": 3,
-   "u": "Het juiste antwoord is: SA-knoop (sinusknoop)."
+   "u": "Cardio slaat op het hart en vasculair op de bloedvaten. Slagaders, aders en haarvaten zijn alle drie soorten bloedvaten.",
+   "sleutel": "b19c7e62"
   },
   {
    "h": "h7",
-   "q": "Waar in de hersenen ligt de hartcontrole (cardiovasculair centrum)?",
+   "q": "Een hart dat uit het lichaam is genomen, kan nog even ritmisch blijven kloppen. In welke structuur ontstaat normaal de prikkel die dat ritme bepaalt?",
    "o": [
-    "Medulla oblongata",
-    "Pons in de hersenstam",
-    "Grote hersenen",
-    "Cerebellum"
+    "in de sinusknoop",
+    "in de atrioventriculaire knoop",
+    "in de bundel van His",
+    "in de Purkinjevezels"
    ],
    "a": 0,
-   "u": "Het juiste antwoord is: Medulla oblongata."
+   "u": "De SA-knoop in de wand van de rechterboezem ontlaadt het snelst en geeft daarom het tempo aan. De andere delen geleiden de prikkel vooral verder.",
+   "sleutel": "84d16e11"
   },
   {
    "h": "h7",
-   "q": "Werking van de aorta:",
+   "q": "Na een letsel kan iemand zijn hartslag en vaatdiameter niet meer goed automatisch regelen. Welk hersengebied is dan wellicht beschadigd?",
    "o": [
-    "Vervoert zuurstofarm bloed naar de longen",
-    "Vervoert zuurstofrijk bloed naar het hele lichaam",
-    "Voert zuurstofrijk bloed van de longen naar het linkerhart",
-    "Verzamelt zuurstofarm bloed uit het lichaam naar de rechterboezem"
+    "de kleine hersenen",
+    "het verlengde merg",
+    "de grote hersenschors",
+    "het corpus callosum"
    ],
    "a": 1,
-   "u": "Het juiste antwoord is: Vervoert zuurstofrijk bloed naar het hele lichaam."
+   "u": "In de medulla oblongata liggen de centra voor hart en bloedvaten, naast die voor de ademhaling. De kleine hersenen regelen vooral evenwicht en coördinatie.",
+   "sleutel": "f7eb640a"
   },
   {
    "h": "h7",
-   "q": "Een dokter spuit iets in een ader van de rechterarm. Naar welke hartkamer gaat dit eerst?",
+   "q": "Bij een ongeval scheurt de aorta. Wat voor bloed stroomt daar normaal door, en waarheen?",
    "o": [
-    "Rechter ventrikel",
-    "Linker atrium (boezem)",
-    "Rechter atrium (boezem)",
-    "Linker ventrikel"
+    "zuurstofarm bloed van het hart naar de longen",
+    "zuurstofrijk bloed van de longen naar het hart",
+    "zuurstofrijk bloed van het hart naar de organen",
+    "zuurstofarm bloed van de organen naar het hart"
    ],
    "a": 2,
-   "u": "Het juiste antwoord is: Rechter atrium (boezem)."
+   "u": "De aorta vertrekt uit de linkerkamer en is de hoofdslagader van de grote bloedsomloop. Naar de longen gaat de longslagader en van de longen komen de longaders.",
+   "sleutel": "5908dc9b"
   },
   {
    "h": "h7",
-   "q": "Waarom hebben arteriën een dikkere wand dan venen?",
+   "q": "Een geneesmiddel wordt via een infuus in een armader toegediend. In welke holte van het hart komt het het eerst terecht?",
    "o": [
-    "Venen moeten bloed tegen de zwaartekracht in naar het hart brengen",
-    "Groter bloedvolume",
-    "Arteriën liggen dieper in het lichaam en hebben meer bescherming nodig",
-    "Er heerst een hogere druk in arteriën"
+    "de linkerkamer",
+    "de rechterkamer",
+    "de linkerboezem",
+    "de rechterboezem"
    ],
    "a": 3,
-   "u": "Het juiste antwoord is: Er heerst een hogere druk in arteriën."
+   "u": "Aders uit het lichaam monden via de bovenste en onderste holle ader uit in de rechterboezem. Pas daarna volgen rechterkamer, longen en de linkerhelft.",
+   "sleutel": "6bd86013"
   },
   {
    "h": "h7",
-   "q": "Welk bloedvat is best geschikt voor uitwisseling van gassen en nutriënten?",
+   "q": "Op een doorsnede liggen een slagader en een ader naast elkaar; de slagader heeft een veel stevigere, gespierde wand. Welke eigenschap van haar bloedstroom verklaart dit?",
    "o": [
-    "Capillair (haarvat)",
-    "Arteriole",
-    "Arterie",
-    "Venule (kleine ader)"
+    "de hoge druk waarmee het hart er bloed in perst",
+    "het grotere volume bloed dat ze als voorraad opslaat",
+    "de zwaartekracht die het bloed er tegenwerkt",
+    "het hogere gehalte aan zuurstof in het bloed"
    ],
    "a": 0,
-   "u": "Het juiste antwoord is: Capillair (haarvat)."
+   "u": "Slagaders vangen bij elke hartslag een drukgolf op en moeten daartegen bestand zijn. De grootste bloedvoorraad zit juist in de dunwandige aders.",
+   "sleutel": "0952be7b"
   },
   {
    "h": "h7",
-   "q": "Wat is de functie van de kleppen in venen?",
+   "q": "Een weefsel wil zo veel mogelijk stoffen met het bloed uitwisselen. Van welk soort vaatje heeft het daarvoor vooral een dicht netwerk nodig?",
    "o": [
-    "Gasuitwisseling",
-    "Bloeddruk verhogen",
-    "Het bloed filteren voordat het het hart bereikt",
-    "Voorkomen dat bloed terugstroomt"
-   ],
-   "a": 3,
-   "u": "Het juiste antwoord is: Voorkomen dat bloed terugstroomt."
-  },
-  {
-   "h": "h7",
-   "q": "Wat regelt de bloeddruk bij een DALING van de bloeddruk?",
-   "o": [
-    "Osmoreceptoren in de vaatwand meten de bloeddruk en remmen het sympathisch zenuwstelsel",
-    "Baroreceptoren beïnvloeden hartslag en bloedvatdiameter (vasoconstrictie)",
-    "De hartslag daalt verder",
-    "De bloedvaten verwijden zich (vasodilatatie)"
+    "venulen",
+    "capillairen",
+    "arteriolen",
+    "slagaders"
    ],
    "a": 1,
-   "u": "Het juiste antwoord is: Baroreceptoren beïnvloeden hartslag en bloedvatdiameter (vasoconstrictie)."
+   "u": "Capillairen hebben een zeer groot gezamenlijk oppervlak en een wand van één cellaag. Arteriolen regelen vooral de doorstroming naar dat netwerk.",
+   "sleutel": "1a1b56d0"
   },
   {
    "h": "h7",
-   "q": "Waar zit de binnenbekleding van het hart?",
+   "q": "Bij iemand met spataders in de benen sluiten bepaalde structuren niet meer goed, waardoor bloed zich onderin ophoopt. Wat deden die structuren normaal?",
    "o": [
-    "Myocardium",
-    "Epitheel",
-    "Endocardium",
-    "Epicardium"
+    "de bloeddruk in de ader sterk opdrijven",
+    "zuurstof aan het omringende weefsel afgeven",
+    "de terugvloei van bloed tegenhouden",
+    "klontertjes uit het bloed zeven"
    ],
    "a": 2,
-   "u": "Het juiste antwoord is: Endocardium."
+   "u": "Kleppen in de aders laten het bloed maar in één richting stromen, naar het hart. Samen met de beenspieren helpen ze tegen de zwaartekracht.",
+   "sleutel": "508afb1b"
   },
   {
    "h": "h7",
-   "q": "Wat is een myocardinfarct?",
+   "q": "Je staat snel op en je bloeddruk zakt even. Hoe stuurt het lichaam dit bij?",
    "o": [
-    "Verlies van contractiekracht",
-    "Voorbijgaande pijn op de borst die bij rust weer verdwijnt (angina)",
-    "Een ontsteking van het hartzakje (pericard)",
-    "Afsterven van hartspierweefsel door tekort aan doorbloeding"
+    "Het hart vertraagt zodat de boezems beter kunnen vullen",
+    "De vaten zetten uit om meer ruimte voor bloed te maken",
+    "De nieren scheiden meteen veel extra urine af",
+    "Drukreceptoren laten het hart versnellen en de vaten vernauwen"
    ],
    "a": 3,
-   "u": "Het juiste antwoord is: Afsterven van hartspierweefsel door tekort aan doorbloeding."
+   "u": "Baroreceptoren in de grote slagaders melden de daling, waarna het sympathisch zenuwstelsel hartslag en vaatweerstand verhoogt. Vaatverwijding of tragere slag zou de druk nog doen dalen.",
+   "sleutel": "74a6e610"
   },
   {
    "h": "h7",
-   "q": "Wat is preventief tegen een hartinfarct (levensstijl)?",
+   "q": "Hoe heet de gladde laag van de hartwand die rechtstreeks in contact staat met het bloed in de kamers?",
    "o": [
-    "Hoge serum-LDL",
-    "Onverzadigde vetten / omega-3 verlagen de kans",
-    "Meer verzadigde vetzuren",
-    "Zo weinig mogelijk bewegen en veel stilzitten"
+    "endocard",
+    "myocard",
+    "epicard",
+    "pericard"
+   ],
+   "a": 0,
+   "u": "Endo betekent binnen: het endocard bekleedt de holtes en kleppen. Het myocard is de spierlaag, het epicard de buitenkant en het pericard het hartzakje.",
+   "sleutel": "aad24c2d"
+  },
+  {
+   "h": "h7",
+   "q": "Een kransslagader raakt volledig afgesloten door een klonter. Wat houdt het hartinfarct dat volgt precies in?",
+   "o": [
+    "een tijdelijke pijn zonder blijvende schade",
+    "het afsterven van een stuk hartspier door zuurstofgebrek",
+    "een ontsteking van het vlies rond het hart",
+    "een verstoring van het ritme zonder schade aan cellen"
    ],
    "a": 1,
-   "u": "Het juiste antwoord is: Onverzadigde vetten / omega-3 verlagen de kans."
+   "u": "Zonder doorbloeding krijgen de spiercellen geen zuurstof en gaan ze dood. Pijn die bij rust verdwijnt zonder weefselsterfte past bij angina pectoris.",
+   "sleutel": "540a7a14"
   },
   {
    "h": "h7",
-   "q": "Atherosclerose, wat is correct?",
+   "q": "Welke aanpassing van de leefstijl verlaagt het risico op een hartinfarct?",
    "o": [
-    "Start altijd op jongvolwassen leeftijd door één oorzaak",
-    "Plaques ontstaan uitsluitend in de venen van de benen",
-    "Het ontstaan is complex; plaquevorming in de vaatwand speelt een centrale rol",
-    "Het is een zuiver erfelijke aandoening waar leefstijl en voeding niets aan veranderen"
+    "boter en vet vlees vaker op het menu zetten",
+    "lange dagen zittend doorbrengen om het hart te sparen",
+    "vaker onverzadigde vetten eten, zoals omega-3 uit vis",
+    "voeding kiezen die het LDL in het bloed verhoogt"
    ],
    "a": 2,
-   "u": "Het juiste antwoord is: Het ontstaan is complex; plaquevorming in de vaatwand speelt een centrale rol."
+   "u": "Onverzadigde vetten hebben een gunstige invloed op de bloedvetten en vaatwanden. Verzadigd vet, hoog LDL en weinig beweging verhogen juist het risico.",
+   "sleutel": "516a65f1"
   },
   {
    "h": "h7",
-   "q": "Te hoge bloeddruk waardoor vocht uit de capillairen lekt en niet terug kan → gezwollen ledematen:",
+   "q": "Welke uitspraak over aderverkalking (atherosclerose) is juist?",
    "o": [
-    "Hypertensie",
-    "Hypotensie",
-    "Diabetes",
-    "Dehydratie"
+    "Ze is volledig erfelijk, zodat voeding er niets aan verandert",
+    "Ze treft alleen de aders, vooral die in de benen",
+    "Ze heeft één oorzaak en begint altijd op hoge leeftijd",
+    "Meerdere factoren dragen bij en in de slagaderwand groeien plaques"
+   ],
+   "a": 3,
+   "u": "Vetten, ontstekingscellen en bindweefsel stapelen zich op in de wand van slagaders, beïnvloed door onder meer aanleg, roken, druk en voeding. Het proces kan al op jonge leeftijd starten.",
+   "sleutel": "34d636b5"
+  },
+  {
+   "h": "h7",
+   "q": "Bij iemand wordt door een te grote druk in de haarvaten meer vocht naar buiten geperst dan er kan terugkeren, en de enkels zwellen. Welke toestand van de bloeddruk of het lichaam past hierbij?",
+   "o": [
+    "hypertensie",
+    "hypotensie",
+    "dehydratie",
+    "hypoglykemie"
    ],
    "a": 0,
-   "u": "Het juiste antwoord is: Hypertensie."
+   "u": "Een verhoogde druk duwt meer vocht uit de capillairen dan de osmotische kracht kan terughalen, waardoor oedeem ontstaat. Lage druk of uitdroging zou net minder vocht naar het weefsel brengen.",
+   "sleutel": "2c55b69b"
   },
   {
    "h": "h7",
-   "q": "Wat is de scheiding tussen de linker- en rechterventrikel?",
+   "q": "Een baby wordt geboren met een opening in de wand tussen de twee hartkamers, waardoor bloed van links naar rechts lekt. In welke structuur zit dat gat?",
    "o": [
-    "Septum",
-    "Pulmonalisklep",
-    "Halvemaanvormige klep",
-    "Atrioventriculaire klep"
+    "In de klep naar de longslagader",
+    "In een van de halvemaanvormige kleppen",
+    "In het septum",
+    "In een klep tussen voorkamer en kamer"
+   ],
+   "a": 2,
+   "u": "Het septum is de gespierde tussenwand die de linker- en rechterharthelft scheidt. Kleppen zorgen alleen dat het bloed in de juiste richting stroomt.",
+   "sleutel": "973409e0"
+  },
+  {
+   "h": "h7",
+   "q": "Je staat snel recht uit bed en je baroreceptoren slaan meteen alarm. Welke verandering hebben ze opgemerkt?",
+   "o": [
+    "Een daling van de bloeddruk",
+    "Een daling van de lichaamstemperatuur",
+    "Een stijging van de zuurtegraad",
+    "Een tekort aan zuurstof"
    ],
    "a": 0,
-   "u": "Het juiste antwoord is: Septum."
+   "u": "Baroreceptoren meten de rek van de vaatwand en dus de bloeddruk. Veranderingen in pH of zuurstof worden door chemoreceptoren opgemerkt.",
+   "sleutel": "67a4ad1a"
   },
   {
-   "h": "h7",
-   "q": "Wat zijn baroreceptoren gevoelig voor?",
+   "h": "h8",
+   "q": "Welke uitspraak past bij de aangeboren afweer?",
    "o": [
-    "Temperatuur",
-    "Bloeddruk",
-    "pH",
-    "Zuurstofconcentratie"
+    "Ze komt pas na enkele dagen op gang",
+    "Ze richt zich zonder onderscheid tegen alle soorten indringers",
+    "Ze onthoudt elke ziekteverwekker voor later",
+    "Ze treedt alleen op tegen virale infecties"
    ],
    "a": 1,
-   "u": "Het juiste antwoord is: Bloeddruk."
+   "u": "De aangeboren afweer is niet-specifiek en reageert snel op om het even welke indringer. Geheugen en doelgerichte herkenning horen bij de adaptieve afweer.",
+   "sleutel": "4706a8f7"
   },
   {
    "h": "h8",
-   "q": "Waar staat de aangeboren (innate) afweer voor?",
+   "q": "Na een splinter wordt je vinger snel rood en warm doordat histamine vrijkomt. Bij welk type afweer hoort deze reactie?",
    "o": [
-    "Zeer traag",
-    "Ze werkt enkel tegen virussen en niet tegen bacteriën",
-    "Ze vormt geheugencellen na het eerste contact",
-    "Niet-selectief: pakt elke indringer aan (discrimineert niet)"
-   ],
-   "a": 3,
-   "u": "Het juiste antwoord is: Niet-selectief: pakt elke indringer aan (discrimineert niet)."
-  },
-  {
-   "h": "h8",
-   "q": "Histamine bij de ontstekingsreactie is een voorbeeld van welke afweer?",
-   "o": [
-    "Cel-gemedieerde",
-    "Passieve (overgedragen)",
-    "Aangeboren (innate)",
-    "Adaptieve"
-   ],
-   "a": 2,
-   "u": "Het juiste antwoord is: Aangeboren (innate)."
-  },
-  {
-   "h": "h8",
-   "q": "Wat doet histamine bij de ontstekingsreactie?",
-   "o": [
-    "Geïnfecteerde lichaamscellen rechtstreeks doden met perforine en enzymen",
-    "Antilichamen maken",
-    "Verwijding (dilatatie) en doorlaatbaarheid van de bloedvaten verhogen",
-    "De bloedvaten vernauwen zodat er minder vocht weglekt"
-   ],
-   "a": 2,
-   "u": "Het juiste antwoord is: Verwijding (dilatatie) en doorlaatbaarheid van de bloedvaten verhogen."
-  },
-  {
-   "h": "h8",
-   "q": "Welke cellen maken antilichamen?",
-   "o": [
-    "B-cellen (plasmacellen)",
-    "Cytotoxische T-cellen (CD8)",
-    "T-helpercellen",
-    "Macrofagen"
-   ],
-   "a": 0,
-   "u": "Het juiste antwoord is: B-cellen (plasmacellen)."
-  },
-  {
-   "h": "h8",
-   "q": "Welke factor scheiden helper-T-cellen af?",
-   "o": [
-    "Histamine",
-    "Perforine",
-    "Interferon",
-    "Cytokinen"
-   ],
-   "a": 3,
-   "u": "Het juiste antwoord is: Cytokinen."
-  },
-  {
-   "h": "h8",
-   "q": "Welke soort immuniteit ontstaat als er antilichamen worden ingespoten?",
-   "o": [
-    "Secundaire immuniteit",
+    "Adaptieve afweer",
+    "Cel-gemedieerde afweer",
     "Passieve immuniteit",
-    "Latente immuniteit",
-    "Actieve immuniteit"
+    "Aangeboren afweer"
+   ],
+   "a": 3,
+   "u": "Een ontsteking is een snelle, niet-specifieke reactie die niet afhangt van eerder contact. Dat is kenmerkend voor de aangeboren afweer.",
+   "sleutel": "0b52daf5"
+  },
+  {
+   "h": "h8",
+   "q": "Waardoor zwelt een ontstoken wondje op wanneer histamine vrijkomt?",
+   "o": [
+    "De vaten knijpen samen en het bloed hoopt zich erachter op",
+    "Antilichamen klonteren samen in het weefsel",
+    "De vaten worden wijder en laten meer vocht door",
+    "Perforine maakt de cellen van de vaatwand kapot"
+   ],
+   "a": 2,
+   "u": "Histamine zorgt voor vaatverwijding en een grotere doorlaatbaarheid. Daardoor lekt vocht, samen met afweercellen, naar het weefsel.",
+   "sleutel": "d1b11cbc"
+  },
+  {
+   "h": "h8",
+   "q": "Iemand heeft een aandoening waarbij er geen plasmacellen kunnen ontstaan. Welk celtype ligt aan de basis van dat probleem?",
+   "o": [
+    "Macrofagen",
+    "B-cellen",
+    "Cytotoxische T-cellen",
+    "Natural killer-cellen"
    ],
    "a": 1,
-   "u": "Het juiste antwoord is: Passieve immuniteit."
+   "u": "Plasmacellen zijn geactiveerde B-cellen die antilichamen uitscheiden. T-cellen en macrofagen maken zelf geen antilichamen.",
+   "sleutel": "d0afdfe8"
   },
   {
    "h": "h8",
-   "q": "Wat is geen voorbeeld van passieve immunisatie?",
+   "q": "Met welke signaalstoffen zetten T-helpercellen andere afweercellen aan het werk?",
    "o": [
-    "Een vaccin",
-    "Borstvoeding (antilichamen)",
-    "Antilichamen via de placenta",
-    "Toediening van een serum met kant-en-klare antilichamen"
+    "Cytokines",
+    "Histamine",
+    "Perforines",
+    "Antilichamen"
    ],
    "a": 0,
-   "u": "Een vaccin lokt je eigen afweer uit = actieve immunisatie."
+   "u": "T-helpercellen sturen de afweer aan door cytokines af te geven, die onder meer B-cellen en cytotoxische T-cellen activeren. Perforine dient om cellen te doorboren en antilichamen komen van plasmacellen.",
+   "sleutel": "6c8206e2"
   },
   {
    "h": "h8",
-   "q": "Hoe noemt het wanneer iemand antigenen (vaccin) krijgt?",
+   "q": "Na een slangenbeet krijgt iemand een serum met antilichamen tegen het gif. Hoe noem je de bescherming die zo ontstaat?",
    "o": [
-    "Latente immunisatie",
+    "Actieve immuniteit",
+    "Aangeboren immuniteit",
+    "Secundaire immuniteit",
+    "Passieve immuniteit"
+   ],
+   "a": 3,
+   "u": "De persoon ontvangt kant-en-klare antilichamen en maakt ze niet zelf. Daardoor is de bescherming meteen aanwezig, maar tijdelijk en zonder geheugencellen.",
+   "sleutel": "4b0d9693"
+  },
+  {
+   "h": "h8",
+   "q": "In welke situatie bouwt het lichaam zelf antilichamen op, zodat het GEEN passieve immunisatie is?",
+   "o": [
+    "Een zuigeling drinkt moedermelk",
+    "Een foetus krijgt antistoffen via de placenta",
+    "Een peuter krijgt een prik met een verzwakt virus",
+    "Een patiënt krijgt na een beet een antiserum"
+   ],
+   "a": 2,
+   "u": "Een verzwakt virus in een vaccin lokt een eigen afweerreactie uit, dus actieve immunisatie. In de andere gevallen worden bestaande antilichamen doorgegeven.",
+   "sleutel": "ab5e352b"
+  },
+  {
+   "h": "h8",
+   "q": "Bij een griepprik worden antigenen toegediend zodat je lichaam zelf geheugencellen vormt. Hoe heet deze werkwijze?",
+   "o": [
+    "Actieve immunisatie",
     "Passieve immunisatie",
     "Aangeboren immuniteit",
-    "Actieve immunisatie"
-   ],
-   "a": 3,
-   "u": "Het juiste antwoord is: Actieve immunisatie."
-  },
-  {
-   "h": "h8",
-   "q": "Waarom is de secundaire immuunrespons sneller dan de primaire?",
-   "o": [
-    "Door antilichamen alleen",
-    "Door histamine",
-    "Door geheugencellen",
-    "Door de snellere werking van het complementsysteem"
-   ],
-   "a": 2,
-   "u": "Het juiste antwoord is: Door geheugencellen."
-  },
-  {
-   "h": "h8",
-   "q": "Hoe doden fagocyten bacteriën?",
-   "o": [
-    "Door de wand met complement te doorbreken",
-    "Met enzymen in lysosomen",
-    "Met perforines",
-    "Door interferonen af te geven die de bacterie doden"
-   ],
-   "a": 1,
-   "u": "Het juiste antwoord is: Met enzymen in lysosomen."
-  },
-  {
-   "h": "h8",
-   "q": "Hoe doden complement-eiwitten (proteïnen)?",
-   "o": [
-    "Ze maken gaten zodat de cel barst (lysis)",
-    "Ze gebruiken interferonen",
-    "Ze verteren de bacterie in hun lysosomen",
-    "Ze schakelen de indringer uit door histamine vrij te geven"
+    "Serumtherapie"
    ],
    "a": 0,
-   "u": "Het juiste antwoord is: Ze maken gaten zodat de cel barst (lysis)."
+   "u": "Bij actieve immunisatie reageert het eigen immuunsysteem op een antigeen en bouwt het geheugen op. Bij passieve immunisatie krijg je de antilichamen kant-en-klaar.",
+   "sleutel": "c47a6841"
   },
   {
    "h": "h8",
-   "q": "Wat is GEEN functie van complement-eiwitten?",
+   "q": "Een kind kreeg jaren geleden de mazelen en komt nu opnieuw in contact met het virus. Wat maakt dat de afweer deze keer veel vlugger reageert?",
    "o": [
-    "Neutrofielen aantrekken",
-    "Fagocytose bevorderen",
-    "Bacteriën doen barsten door poriën in hun wand te maken",
-    "Antigenen presenteren"
+    "Een grotere hoeveelheid histamine in het bloed",
+    "Geheugencellen die van de eerste infectie overbleven",
+    "Een complementsysteem dat intussen sneller is geworden",
+    "Macrofagen die het virus hebben onthouden"
+   ],
+   "a": 1,
+   "u": "Na de eerste infectie blijven B- en T-geheugencellen achter die het antigeen meteen herkennen. Complement en macrofagen werken niet-specifiek en hebben geen zulk geheugen.",
+   "sleutel": "7b060cda"
+  },
+  {
+   "h": "h8",
+   "q": "Een neutrofiel heeft een bacterie opgeslokt. Waarmee wordt die bacterie daarna afgebroken?",
+   "o": [
+    "Met interferonen die in de omgeving vrijkomen",
+    "Met perforines die van buitenaf gaten slaan",
+    "Met antilichamen die de cel zelf aanmaakt",
+    "Met verteringsenzymen uit lysosomen"
    ],
    "a": 3,
-   "u": "Antigen presenteren doen MHC-moleculen, niet complement."
+   "u": "Bij fagocytose versmelt het blaasje met de bacterie met lysosomen, waarvan de enzymen de inhoud verteren. Fagocyten maken geen antilichamen.",
+   "sleutel": "39336529"
   },
   {
    "h": "h8",
-   "q": "Wat hoort NIET bij de tweede verdedigingslinie (niet-specifieke afweer)?",
+   "q": "Op welke manier kunnen complement-eiwitten een bacterie rechtstreeks uitschakelen?",
    "o": [
-    "Interferonen",
-    "Fagocyten",
+    "Door haar in te sluiten en te verteren",
+    "Door het vrijzetten van interferonen",
+    "Door poriën in haar wand te vormen zodat ze openbarst",
+    "Door haar eiwitsynthese met histamine te blokkeren"
+   ],
+   "a": 2,
+   "u": "Complementeiwitten vormen samen een kanaal door de celwand, waardoor water binnenstroomt en de cel lyseert. Insluiten en verteren doen fagocyten.",
+   "sleutel": "6d7813a9"
+  },
+  {
+   "h": "h8",
+   "q": "Welke taak neemt het complementsysteem NIET op zich?",
+   "o": [
+    "Stukjes antigeen tonen aan T-cellen",
+    "Neutrofielen naar de infectieplaats lokken",
+    "Bacteriën aantrekkelijker maken voor fagocyten",
+    "De wand van bacteriën doorboren"
+   ],
+   "a": 0,
+   "u": "Antigenen presenteren gebeurt met MHC-moleculen op cellen. Complement lokt fagocyten, markeert indringers en kan ze lyseren.",
+   "sleutel": "8aa60320"
+  },
+  {
+   "h": "h8",
+   "q": "Welk onderdeel van de afweer hoort pas thuis in de derde, specifieke verdedigingslinie?",
+   "o": [
+    "Koorts",
     "Antilichamen",
-    "Koorts"
-   ],
-   "a": 2,
-   "u": "Antilichamen horen bij de derde (specifieke/adaptieve) lijn."
-  },
-  {
-   "h": "h8",
-   "q": "Welke cellen behoren tot de derde verdedigingslinie?",
-   "o": [
-    "Natural killer-cellen (NK)",
-    "CD4-cellen (T-lymfocyten)",
-    "Macrofagen",
-    "Neutrofielen"
+    "Interferonen",
+    "Fagocyten"
    ],
    "a": 1,
-   "u": "Het juiste antwoord is: CD4-cellen (T-lymfocyten)."
+   "u": "Antilichamen zijn gericht tegen één bepaald antigeen en horen bij de adaptieve afweer. Koorts, interferonen en fagocyten werken niet-specifiek.",
+   "sleutel": "e3704cd2"
   },
   {
    "h": "h8",
-   "q": "Wat is GEEN functie van MHC?",
+   "q": "Welke van deze cellen werkt antigeenspecifiek en maakt dus deel uit van de derde verdedigingslinie?",
    "o": [
-    "Lichaamseigen cellen als 'self' herkenbaar maken",
-    "Activatie van CD4-cellen",
-    "Activatie van CD8-cellen",
-    "Vormen van een antigen-antilichaamcomplex"
+    "Neutrofiel",
+    "Macrofaag",
+    "Natural killer-cel",
+    "CD4-T-lymfocyt"
    ],
    "a": 3,
-   "u": "Het juiste antwoord is: Vormen van een antigen-antilichaamcomplex."
+   "u": "T-lymfocyten herkennen met hun receptor een specifiek antigeen. Neutrofielen, macrofagen en NK-cellen behoren tot de niet-specifieke afweer.",
+   "sleutel": "4ec8580c"
   },
   {
    "h": "h8",
-   "q": "Wat doet een interferon wanneer het bindt aan de receptor van een tweede cel?",
+   "q": "Welk proces is GEEN rol van de MHC-moleculen?",
    "o": [
-    "Het virus kan er nog in maar niet vrijkomen",
-    "Het waarschuwt de cel zodat het virus er niet meer in kan dupliceren",
-    "Het doodt de tweede cel meteen zodat het virus geen kans krijgt",
-    "Het laat de tweede cel antilichamen tegen het virus aanmaken"
-   ],
-   "a": 1,
-   "u": "Interferon = communicatiemolecule: 'ik ben besmet'."
-  },
-  {
-   "h": "h8",
-   "q": "Wat is fout over HIV?",
-   "o": [
-    "HIV is een retrovirus",
-    "HIV kan niet overleven in een droge omgeving",
-    "HIV bevat DNA",
-    "HIV valt vooral de CD4-T-helpercellen aan"
+    "Eigen cellen herkenbaar maken als lichaamseigen",
+    "Antigeen voorstellen aan CD4-cellen",
+    "Antigenen vastklonteren tot immuuncomplexen",
+    "Antigeen voorstellen aan CD8-cellen"
    ],
    "a": 2,
-   "u": "HIV is een RETROvirus: het genetisch materiaal is RNA, omgezet naar DNA via reverse transcriptase."
+   "u": "Antigeen-antilichaamcomplexen ontstaan doordat antilichamen zich aan antigenen binden. MHC-moleculen zitten op celoppervlakken en dienen voor herkenning en presentatie.",
+   "sleutel": "7f7d55f8"
   },
   {
    "h": "h8",
-   "q": "Hoe herken je fase 2 van HIV?",
+   "q": "Een cel die door een virus is besmet, geeft interferon af dat een buurcel bereikt. Wat is het gevolg voor die buurcel?",
    "o": [
-    "Daling van CD4-cellen (chronische fase, met symptomen van verzwakt immuunsysteem)",
-    "Toename opportunistische infecties en kanker (= fase 3/AIDS)",
-    "Het aantal CD8-cellen daalt sterk terwijl het aantal CD4-cellen stabiel blijft",
-    "Het virus is nog helemaal niet aantoonbaar in het bloed"
+    "Ze wordt beter beschermd, zodat het virus zich er niet kan vermenigvuldigen",
+    "Ze gaat onmiddellijk dood om het virus geen gastheer te geven",
+    "Ze begint zelf antilichamen tegen het virus te produceren",
+    "Ze houdt nieuw gevormde virussen binnen zonder de vermenigvuldiging te remmen"
    ],
    "a": 0,
-   "u": "Het juiste antwoord is: Daling van CD4-cellen (chronische fase, met symptomen van verzwakt immuunsysteem)."
+   "u": "Interferon is een waarschuwingssignaal waarna de buurcel stoffen aanmaakt die de virale vermenigvuldiging remmen. Het doodt de cel niet en maakt er geen antilichaamfabriek van.",
+   "sleutel": "c7d2cab8"
   },
   {
    "h": "h8",
-   "q": "Wat klopt over auto-immuunziekten?",
+   "q": "Welke uitspraak over hiv klopt NIET?",
    "o": [
-    "Medicatie-allergie geneest ze",
-    "Ze komen het vaakst voor bij ouderen",
-    "Ze komen vaker voor bij mannen dan bij vrouwen",
-    "Ze kunnen leiden tot neuropsychiatrische stoornissen"
+    "Het virus richt zich vooral op T-helpercellen",
+    "Buiten het lichaam overleeft het een droge omgeving slecht",
+    "Het erfelijk materiaal in het virusdeeltje is DNA",
+    "Het virus heeft reverse transcriptase nodig"
+   ],
+   "a": 2,
+   "u": "Hiv is een retrovirus met RNA als erfelijk materiaal. Pas in de gastheercel zet reverse transcriptase dat om in DNA.",
+   "sleutel": "88a9e587"
+  },
+  {
+   "h": "h8",
+   "q": "Waaraan herken je de tweede, chronische fase van een hiv-infectie?",
+   "o": [
+    "Het virus is nog nergens in het bloed te vinden",
+    "Het aantal CD4-cellen daalt en de afweer verzwakt",
+    "Ernstige opportunistische infecties en kankers breken uit",
+    "Alleen de CD8-cellen verdwijnen, de CD4-cellen blijven op peil"
+   ],
+   "a": 1,
+   "u": "In de chronische fase vermenigvuldigt het virus zich verder en nemen de CD4-cellen geleidelijk af. Uitgesproken opportunistische infecties en kankers kenmerken het eindstadium aids.",
+   "sleutel": "ffe6c465"
+  },
+  {
+   "h": "h8",
+   "q": "Welke bewering over auto-immuunziekten is correct?",
+   "o": [
+    "Ze treffen mannen duidelijk vaker dan vrouwen",
+    "Ze beginnen bijna uitsluitend op hoge leeftijd",
+    "Ze zijn te genezen met een behandeling tegen medicatie-allergie",
+    "Ze kunnen ook psychische en neurologische klachten geven"
    ],
    "a": 3,
-   "u": "Het juiste antwoord is: Ze kunnen leiden tot neuropsychiatrische stoornissen."
+   "u": "Bijvoorbeeld bij lupus kan de afweer het zenuwstelsel aantasten, met neuropsychiatrische klachten als gevolg. Auto-immuunziekten komen juist vaker bij vrouwen voor.",
+   "sleutel": "fb4207d3"
   },
   {
    "h": "h8",
-   "q": "Welke ziekte hoort NIET bij de auto-immuunziekten?",
+   "q": "Bij welke aandoening ligt de oorzaak in een erfelijk defect gen en niet in een afweer die het eigen lichaam aanvalt?",
    "o": [
+    "Lupus",
     "Mucoviscidose",
-    "Diabetes type 1",
     "Reumatoïde artritis",
-    "Lupus"
-   ],
-   "a": 0,
-   "u": "Het juiste antwoord is: Mucoviscidose."
-  },
-  {
-   "h": "h8",
-   "q": "Tot welk stelsel behoort de thymus?",
-   "o": [
-    "Reproductief",
-    "Immuunsysteem",
-    "Cardiovasculair",
-    "Spijsverteringsstelsel"
+    "Diabetes type 1"
    ],
    "a": 1,
-   "u": "Het juiste antwoord is: Immuunsysteem."
+   "u": "Mucoviscidose ontstaat door een mutatie in het CFTR-gen, waardoor het slijm taai wordt. De andere drie zijn auto-immuunziekten.",
+   "sleutel": "77414f87"
   },
   {
    "h": "h8",
-   "q": "Waar worden T-cellen geproduceerd en waar rijpen ze?",
+   "q": "De thymus ligt achter het borstbeen en is vooral actief bij kinderen. Bij welk stelsel hoort dit orgaan?",
    "o": [
-    "Geproduceerd en gerijpt in de thymus",
-    "Beenmerg en thyroïd",
-    "Geproduceerd in het rode beenmerg, rijpen in de thymus",
-    "Geproduceerd in de milt, rijpen in de lymfeknopen"
-   ],
-   "a": 2,
-   "u": "Het juiste antwoord is: Geproduceerd in het rode beenmerg, rijpen in de thymus."
-  },
-  {
-   "h": "h9",
-   "q": "Waardoor vullen de longen zich met lucht bij het inademen?",
-   "o": [
-    "De luchtpijp zet uit",
-    "De pleuraholte zet zelf uit",
-    "De longen trekken zelf actief samen om lucht aan te zuigen",
-    "Het diafragma trekt samen (zet uit/daalt) → druk in longen daalt"
+    "Hart- en vaatstelsel",
+    "Spijsverteringsstelsel",
+    "Voortplantingsstelsel",
+    "Immuunsysteem"
    ],
    "a": 3,
-   "u": "Het juiste antwoord is: Het diafragma trekt samen (zet uit/daalt) → druk in longen daalt."
+   "u": "In de thymus rijpen de T-lymfocyten uit. Daarom is het een belangrijk orgaan van de afweer.",
+   "sleutel": "916e6064"
+  },
+  {
+   "h": "h8",
+   "q": "Welk traject leggen T-lymfocyten af voor ze inzetbaar zijn?",
+   "o": [
+    "Ze ontstaan in het rode beenmerg en rijpen in de thymus",
+    "Ze ontstaan in de thymus en rijpen in het beenmerg",
+    "Ze ontstaan in de milt en rijpen in de lymfeknopen",
+    "Ze ontstaan in de schildklier en rijpen in het beenmerg"
+   ],
+   "a": 0,
+   "u": "Alle bloedcellen, ook de voorlopers van T-cellen, ontstaan in het rode beenmerg. De T van T-cel verwijst naar de thymus, waar ze uitrijpen.",
+   "sleutel": "0be8bc2c"
   },
   {
    "h": "h9",
-   "q": "Welke bewering over inademen klopt NIET?",
+   "q": "Wat zet bij een rustige inademing de luchtstroom naar de longen in gang?",
    "o": [
-    "De druk in de longen neemt toe",
-    "Het diafragma trekt samen en beweegt naar beneden",
-    "De intercostaalspieren trekken samen",
-    "Het volume van de borstkas neemt toe"
+    "De longen knijpen actief samen en zuigen zo lucht op",
+    "De luchtpijp verwijdt zich en trekt lucht mee",
+    "Het middenrif spant aan en daalt, waardoor de druk in de longen zakt",
+    "Het vocht in de pleuraholte zet uit en duwt de longen open"
    ],
-   "a": 0,
-   "u": "Bij inademen DAALT de druk in de longen (onder atmosferische druk)."
+   "a": 2,
+   "u": "Door de samentrekking van het diafragma wordt de borstholte groter en daalt de druk onder die van de buitenlucht. De longen hebben zelf geen spieren om lucht aan te zuigen.",
+   "sleutel": "749ad63c"
+  },
+  {
+   "h": "h9",
+   "q": "Een student beschrijft wat er bij een inademing gebeurt. Welk onderdeel van die beschrijving is FOUT?",
+   "o": [
+    "Het middenrif wordt platter en zakt",
+    "De tussenribspieren spannen zich op",
+    "De borstholte wordt groter",
+    "De druk binnen de longen loopt op"
+   ],
+   "a": 3,
+   "u": "Omdat het volume toeneemt, daalt de druk in de longen tot onder de buitendruk. Daardoor stroomt lucht naar binnen.",
+   "sleutel": "be7b77ba"
   },
   {
    "h": "h9",
@@ -4429,315 +4551,341 @@ window.BES_VAK = {
   },
   {
    "h": "h9",
-   "q": "Wat is fout over astma/emfyseem?",
+   "q": "Welke uitspraak over astma en emfyseem is onjuist?",
    "o": [
-    "Astma is een chronische ontsteking met zwelling van de bronchiolen",
-    "Emfyseem is episodisch",
-    "Emfyseem is schade aan de alveoli",
-    "Emfyseem komt vaak voor bij rokers"
+    "Bij astma zwellen de bronchiolen door een chronische ontsteking",
+    "Emfyseem komt in aanvallen die daarna volledig overgaan",
+    "Bij emfyseem gaan longblaasjes blijvend stuk",
+    "Roken is een belangrijke oorzaak van emfyseem"
    ],
    "a": 1,
-   "u": "Het juiste antwoord is: Emfyseem is episodisch."
+   "u": "Emfyseem is blijvende schade aan de alveoli en dus voortdurend aanwezig. Aanvallen met herstel ertussen zijn juist typisch voor astma.",
+   "sleutel": "43a99fd2"
   },
   {
    "h": "h9",
-   "q": "Welk weefsel houdt de trachea (luchtpijp) open?",
+   "q": "Waarom klapt de luchtpijp niet dicht wanneer je krachtig inademt?",
    "o": [
-    "Glad spierweefsel (spierringen)",
-    "Fibreus weefsel",
-    "Kraakbeen (kraakbeenringen)",
-    "Bindweefsel"
-   ],
-   "a": 2,
-   "u": "Het juiste antwoord is: Kraakbeen (kraakbeenringen)."
-  },
-  {
-   "h": "h9",
-   "q": "Wat is de vitale capaciteit?",
-   "o": [
-    "Volume van één rustige ademhaling (tidal volume)",
-    "Lucht die in de longen blijft na geforceerde uitademing",
-    "De hoeveelheid lucht die per minuut wordt geademd",
-    "Max. lucht in- én uitademen tijdens één ademhaling"
-   ],
-   "a": 3,
-   "u": "Het juiste antwoord is: Max. lucht in- én uitademen tijdens één ademhaling."
-  },
-  {
-   "h": "h9",
-   "q": "Wat is het tidal volume (ademvolume)?",
-   "o": [
-    "Restvolume dat altijd in de longen blijft",
-    "Het volume van één (rustige) ademhaling",
-    "Maximaal uitademingsvolume",
-    "Het extra volume dat je na een gewone inademing nog kunt inademen"
-   ],
-   "a": 1,
-   "u": "Het juiste antwoord is: Het volume van één (rustige) ademhaling."
-  },
-  {
-   "h": "h9",
-   "q": "Waar zijn de carotis- en aortalichaampjes gevoelig voor?",
-   "o": [
-    "Veranderingen in de pH/CO₂ van het bloed (chemoreceptoren)",
-    "Temperatuur",
-    "De hoeveelheid rode bloedcellen en dus het hemoglobinegehalte",
-    "De rek van de longblaasjes"
+    "Ze wordt verstevigd door ringen van kraakbeen",
+    "Ze is omgeven door ringen van glad spierweefsel",
+    "Ze hangt vast aan stevige vezels van bindweefsel",
+    "Ze is bekleed met een laag taai slijm"
    ],
    "a": 0,
-   "u": "Het juiste antwoord is: Veranderingen in de pH/CO₂ van het bloed (chemoreceptoren)."
+   "u": "De kraakbeenringen geven de trachea stevigheid, zodat ze open blijft bij drukverschillen. Glad spierweefsel zou de buis eerder kunnen vernauwen.",
+   "sleutel": "a26d497d"
   },
   {
    "h": "h9",
-   "q": "Hoe moet je ademen om een te zure bloed-pH te herstellen?",
+   "q": "Bij een longfunctietest ademt iemand zo diep mogelijk in en blaast daarna alles uit wat kan. Welke maat wordt zo gemeten?",
    "o": [
-    "Trager en minder diep",
-    "In een zakje ademen zodat je CO₂ opnieuw inademt",
-    "De adem zo lang mogelijk inhouden",
-    "Sneller en dieper (meer CO₂ uitademen)"
+    "Het ademvolume",
+    "Het restvolume",
+    "De vitale capaciteit",
+    "Het ademminuutvolume"
+   ],
+   "a": 2,
+   "u": "De vitale capaciteit is het grootste volume dat je in één ademhaling kunt verplaatsen. Het restvolume blijft achter en kan niet worden uitgeblazen.",
+   "sleutel": "d1a5c9bf"
+  },
+  {
+   "h": "h9",
+   "q": "Iemand zit ontspannen te lezen en ademt rustig in en uit. Hoe noem je de hoeveelheid lucht die daarbij per ademhaling wordt verplaatst?",
+   "o": [
+    "Vitale capaciteit",
+    "Inspiratoir reservevolume",
+    "Restvolume",
+    "Tidal volume"
    ],
    "a": 3,
-   "u": "Het juiste antwoord is: Sneller en dieper (meer CO₂ uitademen)."
+   "u": "Het tidal volume of ademvolume is de lucht van één gewone ademhaling. Het reservevolume is wat je daarbovenop nog extra kunt inademen.",
+   "sleutel": "6d04406f"
   },
   {
    "h": "h9",
-   "q": "Welke ziekte van de bovenste luchtwegen komt vaak voor bij jonge kinderen (buis van Eustachius)?",
+   "q": "De chemoreceptoren in de halsslagader en de aortaboog sturen signalen naar het ademcentrum. Op welke verandering in het bloed reageren ze?",
    "o": [
-    "Tonsillitis",
-    "Sinusitis",
+    "Een wijziging van de temperatuur",
+    "Een verschuiving van pH en CO₂",
+    "Een daling van het aantal rode bloedcellen",
+    "Een sterkere rek van de longblaasjes"
+   ],
+   "a": 1,
+   "u": "Deze lichaampjes zijn chemoreceptoren die de samenstelling van de bloedgassen bewaken. Rek van de longen wordt door rekreceptoren in de longen zelf gemeten.",
+   "sleutel": "e0933388"
+  },
+  {
+   "h": "h9",
+   "q": "Bij een patiënt is het bloed te zuur door een ophoping van zure stoffen. Hoe probeert het ademhalingsstelsel dit op te vangen?",
+   "o": [
+    "Door trager en oppervlakkiger te ademen",
+    "Door de adem telkens lang vast te houden",
+    "Door dieper en sneller te ademen",
+    "Door de uitgeademde lucht opnieuw in te ademen"
+   ],
+   "a": 2,
+   "u": "Sneller en dieper ademen voert meer CO₂ af, waardoor er minder koolzuur in het bloed zit en de pH stijgt. De andere manieren houden CO₂ juist vast.",
+   "sleutel": "f144ddc1"
+  },
+  {
+   "h": "h9",
+   "q": "Een kleuter krijgt na een verkoudheid oorpijn omdat kiemen via de buis van Eustachius zijn opgeklommen. Welke diagnose past hierbij?",
+   "o": [
     "Otitis media",
-    "Laryngitis"
-   ],
-   "a": 2,
-   "u": "Het juiste antwoord is: Otitis media."
-  },
-  {
-   "h": "h9",
-   "q": "Waarom komt longfibrose relatief vaak voor in België?",
-   "o": [
-    "Dieseldampen alleen",
-    "Asbest(blootstelling)",
-    "Open haard",
-    "Pollen in de lente"
-   ],
-   "a": 1,
-   "u": "Het juiste antwoord is: Asbest(blootstelling)."
-  },
-  {
-   "h": "h9",
-   "q": "Mensen kunnen hun adem niet lang inhouden, wat regelt dit NIET?",
-   "o": [
-    "Baroreceptoren",
-    "Diafragma",
-    "Intercostaalspieren",
-    "CO₂/pH (chemoreceptoren)"
+    "Laryngitis",
+    "Tonsillitis",
+    "Sinusitis"
    ],
    "a": 0,
-   "u": "Het juiste antwoord is: Baroreceptoren."
+   "u": "Otitis media is een middenoorontsteking. Bij jonge kinderen is de buis van Eustachius kort en vlak, zodat kiemen uit de keel makkelijk het middenoor bereiken.",
+   "sleutel": "d3a20d9f"
   },
   {
-   "h": "h10",
-   "q": "Door welk hormoon wordt de productie van testosteron gestimuleerd?",
+   "h": "h9",
+   "q": "Een gepensioneerde arbeider uit de Belgische bouwsector heeft longfibrose. Naar welke blootstelling uit het verleden zal een arts als eerste vragen?",
    "o": [
-    "Aldosteron",
-    "FSH (follikelstimulerend hormoon)",
-    "LH (luteïniserend hormoon)",
-    "Prolactine"
-   ],
-   "a": 2,
-   "u": "Het juiste antwoord is: LH (luteïniserend hormoon)."
-  },
-  {
-   "h": "h10",
-   "q": "Welk hormoon van het bijniermerg (adrenal medulla)?",
-   "o": [
-    "Cortisol",
-    "Aldosteron (bijnierschors)",
-    "Oxytocine",
-    "Epinefrine (adrenaline)"
+    "Stuifmeel in het voorjaar",
+    "Rook van een open haard",
+    "Uitlaatgassen van dieselmotoren",
+    "Vezels van asbest"
    ],
    "a": 3,
-   "u": "Het juiste antwoord is: Epinefrine (adrenaline)."
+   "u": "Asbest werd in België lang veel gebruikt en de ingeademde vezels veroorzaken littekenweefsel in de long, vaak pas tientallen jaren later. Pollen geven eerder allergie dan fibrose.",
+   "sleutel": "784b3db6"
+  },
+  {
+   "h": "h9",
+   "q": "Wie de adem inhoudt, moet na een tijdje toch ademen. Welke structuur speelt bij die regeling van de ademhaling GEEN rol?",
+   "o": [
+    "De chemoreceptoren voor CO₂ en pH",
+    "De baroreceptoren",
+    "Het middenrif",
+    "De spieren tussen de ribben"
+   ],
+   "a": 1,
+   "u": "Baroreceptoren bewaken de bloeddruk. Het oplopende CO₂ wordt door chemoreceptoren gemeld, waarna middenrif en tussenribspieren de ademhaling uitvoeren.",
+   "sleutel": "b1412ed1"
   },
   {
    "h": "h10",
-   "q": "Welk hormoon stimuleert de osteoblasten / beïnvloedt botopbouw?",
+   "q": "Bij een man maakt de hypofyse van één bepaald hormoon te weinig aan, waardoor de cellen van Leydig nauwelijks testosteron produceren. Om welk hormoon gaat het?",
    "o": [
-    "PTH",
-    "Calcitonine",
-    "Cortisol",
+    "FSH",
+    "Prolactine",
+    "LH",
     "Aldosteron"
    ],
-   "a": 1,
-   "u": "In deze cursus wordt calcitonine als antwoord gehanteerd (verlaagt bloed-Ca, bevordert botopslag)."
+   "a": 2,
+   "u": "LH zet de Leydigcellen in de teelballen aan tot testosteronproductie. FSH is vooral nodig voor de rijping van zaadcellen.",
+   "sleutel": "905136c8"
   },
   {
    "h": "h10",
-   "q": "Welk hormoon zorgt voor MEER calcium in het bloed?",
+   "q": "Bij plotse schrik geeft het merg van de bijnier vrijwel meteen een hormoon af dat je hart sneller doet slaan. Welk hormoon is dat?",
    "o": [
-    "Parathyroïdhormoon (PTH)",
-    "Calcitonine",
-    "Cortisol uit de bijnierschors",
-    "Thyroxine"
-   ],
-   "a": 0,
-   "u": "Het juiste antwoord is: Parathyroïdhormoon (PTH)."
-  },
-  {
-   "h": "h10",
-   "q": "Welke twee hormonen werken tegengesteld op het bloedcalcium?",
-   "o": [
-    "Parathyroïdhormoon (PTH) en calcitonine",
-    "Thyroxine en calcitonine",
-    "Aldosteron en calcitonine",
-    "Calcitriol (vitamine D) en parathormoon"
-   ],
-   "a": 0,
-   "u": "Het juiste antwoord is: Parathyroïdhormoon (PTH) en calcitonine."
-  },
-  {
-   "h": "h10",
-   "q": "Welk hormoon stimuleert de lever om suiker uit het bloed te halen (verlaagt bloedsuiker)?",
-   "o": [
-    "Glucagon",
-    "Insuline",
     "Adrenaline",
+    "Cortisol",
+    "Aldosteron",
+    "Oxytocine"
+   ],
+   "a": 0,
+   "u": "Het bijniermerg scheidt vooral epinefrine of adrenaline af voor de snelle stressreactie. Cortisol en aldosteron komen uit de bijnierschors.",
+   "sleutel": "bfca0ec1"
+  },
+  {
+   "h": "h10",
+   "q": "Welk hormoon bevordert dat calcium uit het bloed in het bot wordt opgeslagen?",
+   "o": [
+    "Parathormoon",
+    "Cortisol",
+    "Aldosteron",
+    "Calcitonine"
+   ],
+   "a": 3,
+   "u": "Calcitonine uit de schildklier verlaagt het calciumgehalte in het bloed en bevordert de opslag in bot. Parathormoon haalt er juist calcium uit vrij.",
+   "sleutel": "544b8007"
+  },
+  {
+   "h": "h10",
+   "q": "Het calciumgehalte in het bloed van een patiënt is te laag. Welk hormoon zal het lichaam nu meer afgeven om dat te herstellen?",
+   "o": [
+    "Calcitonine",
+    "Parathormoon",
+    "Thyroxine",
     "Cortisol"
    ],
    "a": 1,
-   "u": "Het juiste antwoord is: Insuline."
+   "u": "Parathormoon maakt calcium vrij uit bot, beperkt het verlies via de nieren en activeert vitamine D. Calcitonine doet het calciumgehalte juist dalen.",
+   "sleutel": "89e32eec"
   },
   {
    "h": "h10",
-   "q": "Welk hormoon stimuleert de lever om glucose vrij te geven (verhoogt bloedsuiker)?",
+   "q": "Het bloedcalcium wordt als met een gaspedaal en een rem geregeld. Welk koppel vormt die twee tegenpolen?",
+   "o": [
+    "Thyroxine en calcitonine",
+    "Calcitriol en parathormoon",
+    "Parathormoon en calcitonine",
+    "Aldosteron en calcitonine"
+   ],
+   "a": 2,
+   "u": "Parathormoon verhoogt en calcitonine verlaagt het calciumgehalte in het bloed. Calcitriol en parathormoon werken in dezelfde richting.",
+   "sleutel": "53b1dd72"
+  },
+  {
+   "h": "h10",
+   "q": "Na een zware maaltijd moet de lever glucose uit het bloed opnemen en opslaan. Welk hormoon geeft daartoe het signaal?",
    "o": [
     "Insuline",
-    "Calcitonine",
+    "Glucagon",
+    "Adrenaline",
+    "Cortisol"
+   ],
+   "a": 0,
+   "u": "Insuline zet de lever aan om glucose op te nemen en als glycogeen te bewaren. Glucagon, adrenaline en cortisol doen de bloedsuiker stijgen.",
+   "sleutel": "b8fe9611"
+  },
+  {
+   "h": "h10",
+   "q": "Iemand heeft sinds de vorige avond niets gegeten. Welk hormoon zorgt ervoor dat de lever nu glucose aan het bloed afgeeft?",
+   "o": [
+    "Insuline",
     "Aldosteron",
+    "Calcitonine",
     "Glucagon"
    ],
    "a": 3,
-   "u": "Het juiste antwoord is: Glucagon."
+   "u": "Bij vasten scheiden de alfacellen glucagon af, dat de lever glycogeen laat afbreken. Insuline doet het omgekeerde.",
+   "sleutel": "73eb436d"
   },
   {
    "h": "h10",
-   "q": "Je eet een chocoladereep, wat gebeurt er?",
+   "q": "Kort nadat je een glas frisdrank met suiker hebt gedronken, reageren de eilandjes van Langerhans. Wat doen ze?",
    "o": [
-    "Bètacellen maken glucagon",
-    "Alfacellen maken glucagon",
-    "Bètacellen maken insuline aan",
-    "Alfacellen maken insuline aan"
+    "De alfacellen geven meer insuline af",
+    "De bètacellen geven meer insuline af",
+    "De bètacellen geven meer glucagon af",
+    "De alfacellen geven meer glucagon af"
    ],
-   "a": 2,
-   "u": "Het juiste antwoord is: Bètacellen maken insuline aan."
+   "a": 1,
+   "u": "De stijgende bloedsuiker prikkelt de bètacellen tot insulineafgifte. Alfacellen maken glucagon, dat vooral bij een lage bloedsuiker nodig is.",
+   "sleutel": "39ce0736"
   },
   {
    "h": "h10",
-   "q": "Welk hormoon scheidt de placenta af?",
+   "q": "Een zwangerschapstest reageert op een hormoon dat door de placenta wordt afgescheiden. Welk hormoon is dat?",
    "o": [
-    "hCG (humaan choriongonadotrofine)",
     "LH",
-    "Cortisol",
-    "FSH (follikelstimulerend hormoon)"
-   ],
-   "a": 0,
-   "u": "Het juiste antwoord is: hCG (humaan choriongonadotrofine)."
-  },
-  {
-   "h": "h10",
-   "q": "Waar wordt oxytocine geproduceerd?",
-   "o": [
-    "De bijnierschors, die het samen met cortisol bij stress afgeeft",
-    "Hypothalamus (opgeslagen/afgegeven via de posterieure hypofyse)",
-    "Anterieure hypofyse",
-    "Pijnappelklier (epifyse)"
-   ],
-   "a": 1,
-   "u": "Het juiste antwoord is: Hypothalamus (opgeslagen/afgegeven via de posterieure hypofyse)."
-  },
-  {
-   "h": "h10",
-   "q": "Wat wordt er aangemaakt in de neurohypofyse (posterieure hypofyse)?",
-   "o": [
     "FSH",
-    "Prolactine (en GH)",
-    "ACTH",
-    "Oxytocine (en ADH)"
-   ],
-   "a": 3,
-   "u": "Het juiste antwoord is: Oxytocine (en ADH)."
-  },
-  {
-   "h": "h10",
-   "q": "Welke hormonen worden door de ANTERIEURE hypofyse afgegeven?",
-   "o": [
-    "Antidiuretisch hormoon (ADH), oxytocine en melatonine",
-    "Insuline en glucagon",
-    "Gonadotrope hormonen (FSH/LH), TSH, ACTH, GH, prolactine",
-    "Cortisol en aldosteron"
+    "hCG",
+    "Cortisol"
    ],
    "a": 2,
-   "u": "ADH en oxytocine komen vrij via de posterieure hypofyse."
+   "u": "hCG wordt vanaf de vroege zwangerschap door het placentaweefsel gemaakt en houdt het gele lichaam in stand. LH en FSH komen uit de hypofyse.",
+   "sleutel": "1d874ba5"
   },
   {
    "h": "h10",
-   "q": "Welk orgaan stuurt de hypofyse aan?",
+   "q": "Oxytocine komt via de achterste hypofyse in het bloed. Waar maken zenuwcellen dit hormoon eigenlijk aan?",
    "o": [
-    "Cerebellum",
-    "Hypothalamus",
-    "Hippocampus",
-    "Thalamus"
-   ],
-   "a": 1,
-   "u": "Het juiste antwoord is: Hypothalamus."
-  },
-  {
-   "h": "h10",
-   "q": "Wat is GEEN peptidehormoon?",
-   "o": [
-    "Cortisol",
-    "Glucagon",
-    "Oxytocine",
-    "Insuline"
+    "In de hypothalamus",
+    "In de voorste hypofyse",
+    "In de bijnierschors",
+    "In de pijnappelklier"
    ],
    "a": 0,
-   "u": "Het juiste antwoord is: Cortisol. Cortisol is een steroïdhormoon (gemaakt uit cholesterol), dus geen peptidehormoon. Glucagon, oxytocine en insuline zijn peptidehormonen: ketens van aminozuren."
+   "u": "Neuronen in de hypothalamus maken oxytocine en vervoeren het langs hun uitlopers naar de achterste hypofyse, waar het wordt opgeslagen en vrijgegeven.",
+   "sleutel": "4e494fb2"
   },
   {
    "h": "h10",
-   "q": "Wat is de oorzaak van het syndroom van Cushing?",
+   "q": "Welke hormonen komen vanuit de neurohypofyse in de bloedbaan terecht?",
    "o": [
-    "Te weinig cortisol door uitval van de bijnierschors (Addison)",
-    "Te veel aldosteron alleen",
-    "Te weinig schildklierhormoon (hypothyreoïdie)",
-    "Te veel glucocorticoïden/cortisol (vaak door cortisol-medicatie)"
+    "FSH en LH",
+    "Prolactine en groeihormoon",
+    "ACTH en TSH",
+    "Oxytocine en ADH"
    ],
    "a": 3,
-   "u": "Het juiste antwoord is: Te veel glucocorticoïden/cortisol (vaak door cortisol-medicatie)."
+   "u": "De neurohypofyse geeft oxytocine en ADH af die in de hypothalamus zijn gemaakt. De andere hormonen worden door de voorste hypofyse geproduceerd.",
+   "sleutel": "09687324"
   },
   {
    "h": "h10",
-   "q": "Wat is de ziekte van Addison?",
+   "q": "Een tumor legt de voorste kwab van de hypofyse stil. Van welke groep hormonen valt de afgifte dan weg?",
    "o": [
-    "Te veel cortisol",
-    "Te veel schildklierhormoon (hyperthyreoïdie)",
-    "Te weinig cortisol (bijnierschorsinsufficiëntie)",
-    "Te weinig ADH (diabetes insipidus)"
-   ],
-   "a": 2,
-   "u": "Het juiste antwoord is: Te weinig cortisol (bijnierschorsinsufficiëntie)."
-  },
-  {
-   "h": "h10",
-   "q": "Wat is goiter (krop)?",
-   "o": [
-    "Te veel natrium",
-    "Tekort aan jodium",
-    "Te veel kalium",
-    "Tekort aan ijzer"
+    "ADH, oxytocine en melatonine",
+    "FSH, LH, TSH, ACTH, groeihormoon en prolactine",
+    "Insuline en glucagon",
+    "Cortisol, aldosteron en adrenaline"
    ],
    "a": 1,
-   "u": "Het juiste antwoord is: Tekort aan jodium."
+   "u": "Deze hormonen worden door de adenohypofyse gemaakt en afgegeven. ADH en oxytocine komen via de achterkwab vrij, en de overige genoemde hormonen komen uit andere klieren.",
+   "sleutel": "7d610545"
+  },
+  {
+   "h": "h10",
+   "q": "Welke hersenstructuur werkt als de baas boven de hypofyse en stuurt haar hormoonafgifte?",
+   "o": [
+    "De thalamus",
+    "De hippocampus",
+    "De hypothalamus",
+    "Het cerebellum"
+   ],
+   "a": 2,
+   "u": "De hypothalamus stuurt de voorste hypofyse met releasing- en remmende hormonen en de achterste via zenuwuitlopers. Zo koppelt ze zenuwstelsel en hormoonstelsel.",
+   "sleutel": "2bb82794"
+  },
+  {
+   "h": "h10",
+   "q": "Welk hormoon uit deze lijst is opgebouwd uit cholesterol en dus geen peptide?",
+   "o": [
+    "Cortisol",
+    "Insuline",
+    "Glucagon",
+    "Oxytocine"
+   ],
+   "a": 0,
+   "u": "Cortisol is een steroïdhormoon en wordt uit cholesterol gevormd. Insuline, glucagon en oxytocine bestaan uit ketens van aminozuren.",
+   "sleutel": "a4da8e34"
+  },
+  {
+   "h": "h10",
+   "q": "Iemand neemt al maanden hoge dosissen corticosteroïden en krijgt een vollemaansgezicht en vetophoping op de romp. Waardoor ontstaat dit syndroom van Cushing?",
+   "o": [
+    "Een tekort aan cortisol doordat de bijnierschors uitvalt",
+    "Een overmaat aan aldosteron zonder andere hormonen",
+    "Een te traag werkende schildklier",
+    "Een langdurige overmaat aan glucocorticoïden"
+   ],
+   "a": 3,
+   "u": "Cushing is het gevolg van te veel cortisol of gelijkaardige medicatie. Een tekort aan cortisol geeft juist de ziekte van Addison.",
+   "sleutel": "94832597"
+  },
+  {
+   "h": "h10",
+   "q": "Bij een patiënt is de bijnierschors grotendeels vernield, met vermoeidheid en lage bloeddruk. Welke aandoening hoort hierbij?",
+   "o": [
+    "Syndroom van Cushing",
+    "Ziekte van Addison",
+    "Hyperthyreoïdie",
+    "Diabetes insipidus"
+   ],
+   "a": 1,
+   "u": "Addison is bijnierschorsinsufficiëntie, waardoor er te weinig cortisol en vaak ook te weinig aldosteron is. Bij Cushing is er juist te veel cortisol.",
+   "sleutel": "13179fc2"
+  },
+  {
+   "h": "h10",
+   "q": "In een afgelegen bergstreek hebben veel mensen een zichtbaar gezwollen schildklier. Welk voedingsprobleem ligt daar het meest waarschijnlijk aan de basis?",
+   "o": [
+    "Te weinig ijzer",
+    "Te veel natrium",
+    "Te weinig jodium",
+    "Te veel kalium"
+   ],
+   "a": 2,
+   "u": "De schildklier heeft jodium nodig om haar hormonen te maken. Bij een tekort blijft TSH de klier prikkelen, waardoor ze vergroot.",
+   "sleutel": "db2e178d"
   },
   {
    "h": "h10",
@@ -4753,219 +4901,237 @@ window.BES_VAK = {
   },
   {
    "h": "h10",
-   "q": "Te veel groeihormoon bij een volwassene leidt tot:",
+   "q": "Een man van veertig merkt dat zijn schoenen en ringen te klein worden en zijn kaak breder wordt door een overschot aan groeihormoon. Hoe heet dit beeld?",
    "o": [
     "Acromegalie",
     "Gigantisme",
-    "Dwerggroei (nanisme)",
+    "Nanisme",
     "Kretinisme"
    ],
    "a": 0,
-   "u": "Gigantisme = te veel GH als kind (vóór epifysefusie)."
+   "u": "Bij volwassenen zijn de groeischijven gesloten, zodat vooral handen, voeten en gezicht dikker en grover worden. Gigantisme ontstaat bij een overschot tijdens de kinderjaren.",
+   "sleutel": "73eb711b"
   },
   {
    "h": "h10",
-   "q": "Waardoor wordt het hormoon ADH (antidiuretisch hormoon) gekenmerkt?",
+   "q": "Hoe zorgt antidiuretisch hormoon ervoor dat je minder en donkerder plast?",
    "o": [
-    "Het remt de terugresorptie van natrium waardoor je meer verdunde urine plast",
-    "Het wordt door de nieren afgescheiden",
-    "Het maakt de verzamelbuis doorlaatbaarder voor water → meer waterresorptie",
-    "Het wordt afgegeven door de anterieure hypofyse"
-   ],
-   "a": 2,
-   "u": "Het juiste antwoord is: Het maakt de verzamelbuis doorlaatbaarder voor water → meer waterresorptie."
-  },
-  {
-   "h": "h10",
-   "q": "Welke uitspraak over melatonine is juist?",
-   "o": [
-    "De secretie is laag tijdens de nacht",
-    "De afscheiding is gerelateerd aan lichtintensiteit",
-    "Het wordt geproduceerd in de bijnierschors",
-    "Het verhoogt de bloedsuikerspiegel bij langdurige stress"
-   ],
-   "a": 1,
-   "u": "Het juiste antwoord is: De afscheiding is gerelateerd aan lichtintensiteit."
-  },
-  {
-   "h": "h10",
-   "q": "Wat is fout over het endocriene stelsel?",
-   "o": [
-    "Endocriene klieren hebben geen afvoergangen (ducts)",
-    "Hormonen zijn communicatiemoleculen",
-    "Hormonen werken alleen op cellen met de juiste receptoren (doelwitcellen)",
-    "Hormonen worden via exocytose buiten het lichaam afgescheiden"
+    "Door de opname van natrium in de nier te blokkeren",
+    "Door de nieren zelf meer van dit hormoon te laten maken",
+    "Door de filtratie in de glomerulus volledig stil te leggen",
+    "Door de wand van de verzamelbuis meer water te laten doorlaten"
    ],
    "a": 3,
-   "u": "Het juiste antwoord is: Hormonen worden via exocytose buiten het lichaam afgescheiden."
+   "u": "ADH maakt de verzamelbuis doorlaatbaarder, zodat meer water naar het bloed terugkeert. Het hormoon komt uit de achterste hypofyse, niet uit de nier.",
+   "sleutel": "e5b68613"
   },
   {
    "h": "h10",
-   "q": "Wat is fout over het endocriene systeem vs. zenuwstelsel?",
+   "q": "Welke bewering over melatonine klopt?",
    "o": [
-    "Ze werken samen",
-    "Het effect van hormonen houdt langer aan dan dat van zenuwimpulsen",
-    "Hormonen zijn sneller dan het zenuwstelsel",
-    "Het zenuwstelsel werkt met elektrische impulsen, het endocriene stelsel met chemische boodschappers"
+    "De spiegel is het laagst in het holst van de nacht",
+    "De hoeveelheid die vrijkomt hangt af van het omgevingslicht",
+    "De bijnierschors is de plaats waar het wordt gemaakt",
+    "Het doet bij langdurige stress de bloedsuiker stijgen"
+   ],
+   "a": 1,
+   "u": "Licht dat op het netvlies valt remt de pijnappelklier, in het donker stijgt de melatonine. Daarom speelt het een rol in het slaap-waakritme.",
+   "sleutel": "395af831"
+  },
+  {
+   "h": "h10",
+   "q": "Welke uitspraak over het hormoonstelsel is onjuist?",
+   "o": [
+    "Hormoonklieren missen een afvoerbuis",
+    "Alleen cellen met een passende receptor reageren op een hormoon",
+    "Endocriene klieren lozen hun hormonen via exocytose buiten het lichaam",
+    "Hormonen zijn chemische boodschappers"
    ],
    "a": 2,
-   "u": "Het zenuwstelsel werkt sneller; hormonen werken trager maar langduriger."
+   "u": "Endocriene klieren geven hormonen af aan het weefselvocht en het bloed, dus binnen het lichaam. Afscheiding naar buiten of in een holte met een buis is exocrien.",
+   "sleutel": "e069a2f7"
   },
   {
    "h": "h10",
-   "q": "Wat hoort NIET bij het endocriene systeem?",
+   "q": "Iemand vergelijkt het hormoonstelsel met het zenuwstelsel. Welke vergelijking is FOUT?",
    "o": [
-    "Speekselklier",
-    "Thyroïd (schildklier)",
-    "Nieren",
-    "Maag"
+    "Hormonen bereiken hun doel sneller dan zenuwimpulsen",
+    "Het effect van hormonen duurt meestal langer",
+    "Beide stelsels stemmen hun werking op elkaar af",
+    "Zenuwen gebruiken elektrische signalen, klieren chemische boodschappers"
    ],
    "a": 0,
-   "u": "De speekselklier is een zuiver EXOCRIENE klier. Maag en nieren hebben wél endocriene cellen (gastrine, EPO/ renine)."
+   "u": "Zenuwimpulsen werken binnen milliseconden, terwijl hormonen via het bloed moeten reizen. Ze zijn dus trager maar werken langer door.",
+   "sleutel": "90e0d2bd"
+  },
+  {
+   "h": "h10",
+   "q": "Welk orgaan uit de lijst is een zuiver exocriene klier en telt dus niet mee bij het endocriene systeem?",
+   "o": [
+    "Schildklier",
+    "Nier",
+    "Maag",
+    "Speekselklier"
+   ],
+   "a": 3,
+   "u": "De speekselklier voert haar product via een buis af naar de mond. Nieren en maag hebben cellen die hormonen zoals erytropoëtine en gastrine aan het bloed afgeven.",
+   "sleutel": "98ebfeb4"
   },
   {
    "h": "h11",
-   "q": "Waar worden de meeste voedingsstoffen opgenomen in het maag-darmkanaal?",
+   "q": "Bij een operatie wordt een groot stuk van één darmdeel verwijderd, waarna de patiënt voedingsstoffen veel slechter opneemt. Welk deel is dat meest waarschijnlijk?",
    "o": [
-    "Slokdarm",
     "Dikke darm",
-    "Maag",
-    "Dunne darm"
-   ],
-   "a": 3,
-   "u": "Het juiste antwoord is: Dunne darm."
-  },
-  {
-   "h": "h11",
-   "q": "Wat doet het maag-darmkanaal (gastro-intestinaal stelsel)?",
-   "o": [
-    "Afvalstoffen afscheiden",
-    "Bloed vervoeren",
-    "Voedingsstoffen verteren en absorberen",
-    "Zuurstof en koolstofdioxide uitwisselen"
-   ],
-   "a": 2,
-   "u": "Het juiste antwoord is: Voedingsstoffen verteren en absorberen."
-  },
-  {
-   "h": "h11",
-   "q": "Welk orgaan produceert gal?",
-   "o": [
-    "Nieren",
-    "Lever",
-    "Pancreas",
-    "Galblaas (slaat op)"
-   ],
-   "a": 1,
-   "u": "Het juiste antwoord is: Lever."
-  },
-  {
-   "h": "h11",
-   "q": "Wat is de hoofdrol van de galblaas?",
-   "o": [
-    "Gal concentreren en opslaan",
-    "Gal produceren",
-    "Enzymen afscheiden",
-    "Vetten afbreken tot vetzuren en glycerol"
-   ],
-   "a": 0,
-   "u": "Het juiste antwoord is: Gal concentreren en opslaan."
-  },
-  {
-   "h": "h11",
-   "q": "Waar wordt pepsine aangemaakt/gebruikt?",
-   "o": [
-    "Maag",
     "Dunne darm",
     "Slokdarm",
-    "Alvleesklier (pancreas)"
-   ],
-   "a": 0,
-   "u": "Het juiste antwoord is: Maag."
-  },
-  {
-   "h": "h11",
-   "q": "Wat duwt de bolus naar de slokdarm?",
-   "o": [
-    "De glottis",
-    "De larynx",
-    "De epiglottis",
-    "De tong"
-   ],
-   "a": 3,
-   "u": "Het juiste antwoord is: De tong."
-  },
-  {
-   "h": "h11",
-   "q": "Welk proces zorgt voor het voortbewegen van voedsel (slikken/darmen)?",
-   "o": [
-    "Diffusie",
-    "Peristaltiek",
-    "Segmentatie alleen",
-    "Osmose"
+    "Endeldarm"
    ],
    "a": 1,
-   "u": "Het juiste antwoord is: Peristaltiek."
+   "u": "De dunne darm heeft met plooien en villi een enorm oppervlak en neemt de meeste voedingsstoffen op. De dikke darm haalt vooral water en zouten terug.",
+   "sleutel": "8bca9f4d"
   },
   {
    "h": "h11",
-   "q": "Welk eiwit/enzym begint de vertering van zetmeel in de mond?",
+   "q": "Wat is de kerntaak van de lange buis die van de mond tot de anus loopt?",
+   "o": [
+    "Bloed rondpompen door het lichaam",
+    "Afvalstoffen uit het bloed filteren",
+    "Eten afbreken en de bruikbare stoffen opnemen",
+    "Gassen uitwisselen met de buitenlucht"
+   ],
+   "a": 2,
+   "u": "Het maag-darmkanaal verteert voedsel en absorbeert de voedingsstoffen. Filteren van bloed is de taak van de nieren en gaswisseling die van de longen.",
+   "sleutel": "170c143a"
+  },
+  {
+   "h": "h11",
+   "q": "Iemands galblaas is weggenomen en toch komt er nog gal in de darm. Welk orgaan maakt die gal?",
+   "o": [
+    "De lever",
+    "De alvleesklier",
+    "De nier",
+    "De maag"
+   ],
+   "a": 0,
+   "u": "Gal wordt door de lever geproduceerd. De galblaas is alleen een opslagplaats, dus zonder galblaas loopt de gal rechtstreeks naar de darm.",
+   "sleutel": "12709828"
+  },
+  {
+   "h": "h11",
+   "q": "Wat gebeurt er met de gal in de galblaas tussen twee maaltijden?",
+   "o": [
+    "Ze wordt daar uit afgebroken bloedcellen nieuw gevormd",
+    "Ze wordt vermengd met enzymen die eiwitten knippen",
+    "Ze splitst daar vetten in vetzuren en glycerol",
+    "Ze wordt er ingedikt en bewaard tot er vet eten komt"
+   ],
+   "a": 3,
+   "u": "De galblaas slaat gal op en onttrekt er water aan. Gal maken doet de lever, en vetten splitsen is het werk van lipasen.",
+   "sleutel": "11210029"
+  },
+  {
+   "h": "h11",
+   "q": "In welk deel van het spijsverteringskanaal begint pepsine eiwitten in stukken te knippen?",
+   "o": [
+    "In de slokdarm",
+    "In de maag",
+    "In de dunne darm",
+    "In de alvleesklier"
+   ],
+   "a": 1,
+   "u": "Kliercellen in de maagwand maken pepsinogeen, dat door maagzuur wordt omgezet in pepsine. Pepsine werkt alleen goed in zo'n zure omgeving.",
+   "sleutel": "c40c2e2d"
+  },
+  {
+   "h": "h11",
+   "q": "Je hebt een hap fijngekauwd en tot een balletje gevormd. Wat duwt dit naar achteren om het slikken te starten?",
+   "o": [
+    "Het strotklepje",
+    "Het strottenhoofd",
+    "De tong",
+    "De stemspleet"
+   ],
+   "a": 2,
+   "u": "De tong drukt de bolus tegen het gehemelte naar de keelholte. Het strotklepje sluit alleen de luchtweg af.",
+   "sleutel": "46e3931c"
+  },
+  {
+   "h": "h11",
+   "q": "Astronauten kunnen ook ondersteboven zweven en toch eten doorslikken. Welke beweging van de spierwand maakt dat mogelijk?",
+   "o": [
+    "Peristaltiek",
+    "Segmentatie",
+    "Diffusie",
+    "Osmose"
+   ],
+   "a": 0,
+   "u": "Peristaltiek is een golf van samentrekkingen die de inhoud vooruitduwt, los van de zwaartekracht. Segmentatie mengt vooral ter plaatse.",
+   "sleutel": "7c1c7b40"
+  },
+  {
+   "h": "h11",
+   "q": "Wie lang op een stuk brood kauwt, proeft een zoete smaak. Welk enzym is daarvoor verantwoordelijk?",
    "o": [
     "Pepsine",
     "Trypsine",
-    "Speekselamylase (salivary amylase)",
-    "Pancreaslipase (uit de alvleesklier)"
-   ],
-   "a": 2,
-   "u": "Het juiste antwoord is: Speekselamylase (salivary amylase)."
-  },
-  {
-   "h": "h11",
-   "q": "Wat is GEEN functie van de lever?",
-   "o": [
-    "Cholesterol reguleren",
-    "Aanmaak van pepsine",
-    "Opslaan van glucose (glycogeen)",
-    "Ontgiften van schadelijke stoffen (o.a. alcohol)"
-   ],
-   "a": 1,
-   "u": "Pepsine wordt door de maag gemaakt."
-  },
-  {
-   "h": "h11",
-   "q": "Wat lokt de afgifte van gastrine uit?",
-   "o": [
-    "Beweging van de dunne darm",
-    "Een hoge zuurtegraad in het maagsap na het eten",
-    "Vet in de twaalfvingerige darm",
-    "Een eiwitrijke maaltijd (high protein)"
+    "Pancreaslipase",
+    "Speekselamylase"
    ],
    "a": 3,
-   "u": "Het juiste antwoord is: Een eiwitrijke maaltijd (high protein)."
+   "u": "Amylase in het speeksel knipt zetmeel al in de mond in kleinere suikers. Pepsine en trypsine verteren eiwitten, lipase vetten.",
+   "sleutel": "3381bb62"
   },
   {
    "h": "h11",
-   "q": "In welke laag (na de mucosa) zitten de bloedvaten, zenuwen en lymfevaten?",
+   "q": "Welke opdracht vervult de lever NIET?",
    "o": [
-    "Submucosa",
-    "Muscularis",
-    "Mucosa",
-    "Serosa"
+    "Glucose bewaren als glycogeen",
+    "Pepsine produceren voor de eiwitvertering",
+    "Alcohol en andere schadelijke stoffen onschadelijk maken",
+    "Het cholesterolgehalte mee regelen"
    ],
-   "a": 0,
-   "u": "Het juiste antwoord is: Submucosa."
+   "a": 1,
+   "u": "Pepsine ontstaat in de maag uit pepsinogeen. De lever regelt onder meer suikeropslag, ontgifting en cholesterol.",
+   "sleutel": "66dcbde9"
   },
   {
    "h": "h11",
-   "q": "Welke laag is vooral verantwoordelijk voor peristaltiek en segmentatie?",
+   "q": "Na welke situatie geeft de maagwand het meeste gastrine af?",
    "o": [
-    "Submucosa",
-    "Serosa",
-    "Muscularis",
-    "Mucosa"
+    "Wanneer het maagsap al zeer zuur is",
+    "Wanneer er vet in de twaalfvingerige darm aankomt",
+    "Wanneer je net een stuk kip hebt gegeten",
+    "Wanneer de dunne darm sterk beweegt"
    ],
    "a": 2,
-   "u": "Het juiste antwoord is: Muscularis."
+   "u": "Eiwitten en hun afbraakproducten in de maag prikkelen de afgifte van gastrine, dat de zuurproductie opdrijft. Een heel lage pH en vet in de darm remmen die juist.",
+   "sleutel": "8e5686e5"
+  },
+  {
+   "h": "h11",
+   "q": "Een bioptnaald gaat van binnen uit door het slijmvlies van de darm. In welke laag komt ze daarna terecht, rijk aan bloedvaten, lymfevaten en zenuwen?",
+   "o": [
+    "De submucosa",
+    "De spierlaag",
+    "De serosa",
+    "Het dekweefsel van de mucosa"
+   ],
+   "a": 0,
+   "u": "Vlak onder de mucosa ligt de submucosa, een laag bindweefsel met vaten en zenuwen. Pas daarna volgen de spierlaag en de serosa.",
+   "sleutel": "993f12a2"
+  },
+  {
+   "h": "h11",
+   "q": "Bij een aandoening werken de gladde spiercellen van de darm niet meer, zodat kneden en voortstuwen stilvallen. Welke wandlaag is getroffen?",
+   "o": [
+    "Mucosa",
+    "Submucosa",
+    "Serosa",
+    "Muscularis"
+   ],
+   "a": 3,
+   "u": "De muscularis bestaat uit lagen gladde spieren die peristaltiek en segmentatie uitvoeren. De andere lagen hebben vooral een rol bij opname, aanvoer en bescherming.",
+   "sleutel": "8138a566"
   },
   {
    "h": "h11",
@@ -4981,315 +5147,341 @@ window.BES_VAK = {
   },
   {
    "h": "h11",
-   "q": "Waarvoor wordt ureum in de lever geproduceerd?",
+   "q": "Bij de afbraak van aminozuren ontstaat een giftige stof die de lever omzet in ureum. Welke stof wordt zo onschadelijk gemaakt?",
    "o": [
-    "Voor de bloedstolling",
-    "Om vetten te emulgeren in de dunne darm",
-    "Om de bloedsuikerspiegel te verhogen",
-    "Om ammoniak (toxisch) te neutraliseren"
-   ],
-   "a": 3,
-   "u": "Het juiste antwoord is: Om ammoniak (toxisch) te neutraliseren."
-  },
-  {
-   "h": "h11",
-   "q": "Wat is diverticulose/diverticulitis?",
-   "o": [
-    "Goedaardige woekeringen van het darmslijmvlies (poliepen)",
-    "Zakvormige uitstulpingen van de mucosa (die kunnen ontsteken)",
-    "Ontsteking van de hele GI-tractus",
-    "Een zweer in de maagwand door Helicobacter pylori"
+    "Bilirubine",
+    "Ammoniak",
+    "Creatinine",
+    "Melkzuur"
    ],
    "a": 1,
-   "u": "Het juiste antwoord is: Zakvormige uitstulpingen van de mucosa (die kunnen ontsteken)."
+   "u": "Ammoniak komt vrij wanneer de aminogroep van aminozuren wordt verwijderd en is schadelijk voor de hersenen. Ureum is veel minder giftig en verlaat het lichaam via de urine.",
+   "sleutel": "4072ee9c"
   },
   {
    "h": "h11",
-   "q": "Casus: jarenlange gewrichtspijn, soms bloed in stoelgang, ontstoken (transmurale) darm, rectum normaal. Diagnose?",
+   "q": "Bij een kijkonderzoek ziet de arts kleine zakjes die uit de darmwand naar buiten puilen, waarvan er één ontstoken is. Om welke aandoening gaat het?",
+   "o": [
+    "Darmpoliepen",
+    "Een maagzweer door Helicobacter pylori",
+    "Diverticulitis",
+    "Een ontsteking van het hele maag-darmkanaal"
+   ],
+   "a": 2,
+   "u": "Divertikels zijn uitstulpingen van het slijmvlies door zwakke plekken in de wand. Poliepen groeien juist naar binnen, in de darmholte.",
+   "sleutel": "011d6639"
+  },
+  {
+   "h": "h11",
+   "q": "Een patiënt heeft al jaren pijnlijke gewrichten en af en toe bloed in de stoelgang. De darm is over de volle dikte ontstoken, maar het rectum is gespaard. Wat is het meest waarschijnlijk?",
    "o": [
     "Ziekte van Crohn",
-    "Kan niet bepaald worden",
+    "Colitis ulcerosa",
     "Sweet-syndroom",
-    "Colitis ulcerosa"
+    "Prikkelbaredarmsyndroom"
    ],
    "a": 0,
-   "u": "Het juiste antwoord is: Ziekte van Crohn."
+   "u": "Ontsteking door alle wandlagen met een vrij rectum is typisch voor Crohn. Colitis ulcerosa begint in het rectum en blijft in het slijmvlies.",
+   "sleutel": "1d5b3f0a"
   },
   {
    "h": "h11",
-   "q": "Inflammatoire darmziekte (IBD), wat is fout?",
+   "q": "Welke uitspraak over inflammatoire darmziekten (IBD) is fout?",
    "o": [
-    "Symptomen zijn o.a. diarree, buikpijn, gewichtsverlies",
-    "Het kan volledig genezen worden",
-    "De ziekte van Crohn en colitis ulcerosa zijn vormen van IBD",
-    "Het verloopt in opstoten, met periodes van rust ertussen"
+    "Buikpijn, diarree en vermageren zijn vaak voorkomende klachten",
+    "Goede medicatie geneest de ziekte definitief",
+    "Opflakkeringen wisselen af met rustige periodes",
+    "Crohn en colitis ulcerosa vallen allebei onder deze groep"
    ],
    "a": 1,
-   "u": "Het juiste antwoord is: Het kan volledig genezen worden."
+   "u": "IBD is chronisch: medicatie kan de ontsteking lang onder controle houden, maar de ziekte niet definitief wegnemen.",
+   "sleutel": "6715f578"
   },
   {
    "h": "h11",
-   "q": "Waarop heeft IBD GEEN effect?",
+   "q": "IBD kan klachten geven buiten de darm. Welk onderdeel wordt daarbij normaal NIET aangetast?",
    "o": [
-    "Beenderen/gewrichten",
+    "Gewrichten",
     "Ogen",
-    "De huid en het mondslijmvlies",
-    "Het ruggenmerg (spinal cord)"
+    "Huid en mondslijmvlies",
+    "Ruggenmerg"
    ],
    "a": 3,
-   "u": "Het juiste antwoord is: Het ruggenmerg (spinal cord)."
+   "u": "Bekende verschijnselen buiten de darm zijn gewrichtsontsteking, oogontsteking, huidletsels en aften. Het ruggenmerg hoort niet bij dat patroon.",
+   "sleutel": "08614151"
   },
   {
    "h": "h11",
-   "q": "Wat is GEEN eetstoornis (mentale aandoening)?",
+   "q": "Welke toestand wordt beschreven als een lichamelijk probleem met overgewicht en geldt op zich NIET als psychische eetstoornis?",
    "o": [
-    "Binge-eating disorder",
-    "Boulimia nervosa",
+    "Anorexia nervosa",
     "Obesitas",
-    "Anorexia nervosa"
+    "Boulimia nervosa",
+    "Eetbuistoornis"
    ],
-   "a": 2,
-   "u": "Het juiste antwoord is: Obesitas."
+   "a": 1,
+   "u": "Obesitas is een teveel aan lichaamsvet met uiteenlopende oorzaken en staat niet als psychische stoornis geclassificeerd. De andere drie wel.",
+   "sleutel": "e49c8445"
   },
   {
    "h": "h11",
-   "q": "Door welk vitaminetekort ontstaat rachitis?",
+   "q": "Een jong kind dat zelden buiten komt, heeft kromme benen door slecht verkalkte botten. Van welke vitamine is er een tekort?",
    "o": [
-    "Vitamine D",
-    "Vitamine A",
-    "Vitamine B1",
-    "Vitamine C"
-   ],
-   "a": 0,
-   "u": "Het juiste antwoord is: Vitamine D."
-  },
-  {
-   "h": "h11",
-   "q": "Wernicke-Korsakov bij alcoholici ontstaat door tekort aan:",
-   "o": [
-    "Vitamine B12",
-    "Vitamine D",
-    "Foliumzuur (vitamine B11)",
-    "Thiamine (vitamine B1)"
-   ],
-   "a": 3,
-   "u": "Het juiste antwoord is: Thiamine (vitamine B1)."
-  },
-  {
-   "h": "h11",
-   "q": "Welk vitaminetekort geeft psychologische stoornissen zoals manie / pernicieuze anemie?",
-   "o": [
-    "Vitamine B1",
-    "Vitamine B12",
     "Vitamine C",
-    "Vitamine E"
+    "Vitamine A",
+    "Vitamine D",
+    "Vitamine B1"
    ],
-   "a": 1,
-   "u": "Het juiste antwoord is: Vitamine B12."
+   "a": 2,
+   "u": "Zonder vitamine D wordt er te weinig calcium uit de darm opgenomen, met rachitis als gevolg. Een tekort aan vitamine C geeft scheurbuik.",
+   "sleutel": "8d74298e"
   },
   {
    "h": "h11",
-   "q": "Hoeveel kiezen (molaren) heeft een volwassene normaal?",
+   "q": "Een man met een jarenlange alcoholverslaving is verward en vult gaten in zijn geheugen op met verzonnen verhalen. Welke vitamine zal de arts vooral toedienen?",
    "o": [
-    "Twaalf (incl. verstandskiezen)",
-    "Zes (zonder verstandskiezen)",
-    "Tien",
-    "Acht"
+    "Thiamine",
+    "Vitamine B12",
+    "Foliumzuur",
+    "Vitamine D"
    ],
    "a": 0,
-   "u": "Het juiste antwoord is: Twaalf (incl. verstandskiezen)."
+   "u": "Het syndroom van Wernicke-Korsakov komt door een tekort aan vitamine B1. Alcohol vermindert de opname ervan en drinkers eten vaak eenzijdig.",
+   "sleutel": "3d2228a7"
   },
   {
-   "h": "h12",
-   "q": "Wat wordt NIET gereabsorbeerd in de nier (komt in de urine)?",
+   "h": "h11",
+   "q": "Iemand heeft pernicieuze anemie en vertoont ook stemmingsklachten, tot zelfs manie. Aan welke vitamine ontbreekt het?",
    "o": [
-    "Bicarbonaat",
-    "Kalium",
-    "Creatinine",
-    "Glucose"
-   ],
-   "a": 2,
-   "u": "Het juiste antwoord is: Creatinine."
-  },
-  {
-   "h": "h12",
-   "q": "Hoeveel glucose wordt normaal gereabsorbeerd bij tubulaire reabsorptie?",
-   "o": [
-    "Ongeveer de helft",
-    "Alles (100%)",
-    "Niets",
-    "Ongeveer een kwart"
-   ],
-   "a": 1,
-   "u": "Het juiste antwoord is: Alles (100%)."
-  },
-  {
-   "h": "h12",
-   "q": "Op welk deel van de nier werkt ADH in?",
-   "o": [
-    "Glomerulus (kluwen haarvaten)",
-    "Lus van Henle",
-    "Proximale tubulus",
-    "Verzamelbuis (collecting duct)"
+    "Vitamine B1",
+    "Vitamine E",
+    "Vitamine C",
+    "Vitamine B12"
    ],
    "a": 3,
-   "u": "Het juiste antwoord is: Verzamelbuis (collecting duct)."
+   "u": "Bij pernicieuze anemie wordt vitamine B12 niet opgenomen. B12 is nodig voor zowel de bloedaanmaak als een goede werking van het zenuwstelsel.",
+   "sleutel": "9392a575"
   },
   {
-   "h": "h12",
-   "q": "Wat doet ADH in de nier?",
+   "h": "h11",
+   "q": "Een volledig volwassen gebit bevat ook alle vier de wijsheidstanden. Hoeveel molaren zijn dat in totaal?",
    "o": [
-    "Verhoogt de waterreabsorptie in de verzamelbuis",
-    "Reabsorptie van water in de proximale tubulus",
-    "Vermindert de waterreabsorptie",
-    "Verhoogt de filtratie in de glomerulus"
-   ],
-   "a": 0,
-   "u": "Het juiste antwoord is: Verhoogt de waterreabsorptie in de verzamelbuis."
-  },
-  {
-   "h": "h12",
-   "q": "Waardoor is de eerste ochtendurine sterk geconcentreerd?",
-   "o": [
-    "ANH",
-    "Renine ('s nachts verhoogd → sterkere terugname van natrium)",
-    "ADH (wordt 's nachts afgescheiden → meer waterreabsorptie)",
-    "EPO (erytropoëtine)"
-   ],
-   "a": 2,
-   "u": "Het juiste antwoord is: ADH (wordt 's nachts afgescheiden → meer waterreabsorptie)."
-  },
-  {
-   "h": "h12",
-   "q": "Wat gebeurt er als iemand veel dorst heeft op een warme dag?",
-   "o": [
-    "ANH wordt afgescheiden",
-    "ADH wordt afgescheiden (meer waterreabsorptie)",
-    "Renine wordt onderdrukt",
-    "De glomerulaire filtratie stijgt, waardoor er meer urine wordt gemaakt"
+    "Acht",
+    "Twaalf",
+    "Zes",
+    "Tien"
    ],
    "a": 1,
-   "u": "Het juiste antwoord is: ADH wordt afgescheiden (meer waterreabsorptie)."
+   "u": "Elke kaakhelft telt drie molaren, de wijsheidstand inbegrepen. Vier keer drie geeft twaalf.",
+   "sleutel": "46aa4956"
   },
   {
    "h": "h12",
-   "q": "Welke stof wordt door de huid opgenomen en verder in nieren/lever verwerkt?",
+   "q": "Welke stof laat een gezonde nier bijna volledig in de urine achter in plaats van ze terug te halen?",
    "o": [
+    "Glucose",
+    "Bicarbonaat",
+    "Creatinine",
+    "Kalium"
+   ],
+   "a": 2,
+   "u": "Creatinine is een afvalstof uit de spieren die gefilterd en niet teruggenomen wordt. Daarom is het een maat voor de nierfunctie.",
+   "sleutel": "fc8b280f"
+  },
+  {
+   "h": "h12",
+   "q": "Bij een gezond persoon wordt glucose in de glomerulus gefilterd. Welk deel daarvan keert in de tubulus terug naar het bloed?",
+   "o": [
+    "Alles",
+    "Ongeveer de helft",
+    "Ongeveer een kwart",
+    "Niets"
+   ],
+   "a": 0,
+   "u": "De tubulus neemt normaal alle glucose weer op, zodat er geen in de urine zit. Glucose in de urine wijst op een te hoge bloedsuiker of een nierprobleem.",
+   "sleutel": "8096a00e"
+  },
+  {
+   "h": "h12",
+   "q": "Een medicijn schakelt de receptoren voor ADH uit. In welk stuk van het nefron merk je daarvan het effect?",
+   "o": [
+    "In de glomerulus",
+    "In de proximale tubulus",
+    "In de lus van Henle",
+    "In de verzamelbuis"
+   ],
+   "a": 3,
+   "u": "ADH werkt vooral op de cellen van de verzamelbuis, waar het de doorlaatbaarheid voor water regelt. In de glomerulus wordt alleen gefilterd.",
+   "sleutel": "e1038a7b"
+  },
+  {
+   "h": "h12",
+   "q": "Wat verandert er in de nier wanneer de ADH-spiegel stijgt?",
+   "o": [
+    "Er wordt meer vocht door de glomerulus gefilterd",
+    "Er keert meer water uit de verzamelbuis terug naar het bloed",
+    "Er wordt minder water teruggewonnen",
+    "Vooral de proximale tubulus neemt extra water op"
+   ],
+   "a": 1,
+   "u": "ADH laat de verzamelbuis meer water doorlaten, zodat de urine geconcentreerder wordt. De opname in de proximale tubulus hangt niet van dit hormoon af.",
+   "sleutel": "e000ae2f"
+  },
+  {
+   "h": "h12",
+   "q": "Waarom ziet de eerste plas na een nacht slapen er donkerder uit dan de plas overdag?",
+   "o": [
+    "De nieren maken 's nachts veel erytropoëtine",
+    "Het hart geeft 's nachts veel ANH af",
+    "Er is 's nachts meer ADH, waardoor de nier water spaart",
+    "Door nachtelijke renine wordt er alleen meer zout uitgescheiden"
+   ],
+   "a": 2,
+   "u": "De verhoogde ADH-afgifte tijdens de slaap zorgt voor meer terugname van water. De afvalstoffen zitten daardoor in minder vocht.",
+   "sleutel": "1937a739"
+  },
+  {
+   "h": "h12",
+   "q": "Na uren tuinieren in de hitte zonder te drinken heeft iemand hevige dorst. Welke reactie van het lichaam hoort daarbij?",
+   "o": [
+    "De hypofyse geeft meer ADH af om water vast te houden",
+    "Het hart geeft meer ANH af om zout te lozen",
+    "De nieren stoppen met het maken van renine",
+    "De glomeruli filteren extra veel, zodat er meer urine komt"
+   ],
+   "a": 0,
+   "u": "Bij vochtverlies stijgt de concentratie van het bloed, waarna ADH zorgt voor meer terugname van water. ANH en meer urine zouden het tekort vergroten.",
+   "sleutel": "5486040a"
+  },
+  {
+   "h": "h12",
+   "q": "Welke vitamine kan onder invloed van zonlicht in de huid ontstaan en wordt daarna in lever en nieren verder omgezet?",
+   "o": [
+    "Vitamine A",
     "Vitamine B",
     "Vitamine C",
-    "Vitamine A",
     "Vitamine D"
    ],
    "a": 3,
-   "u": "Het juiste antwoord is: Vitamine D."
+   "u": "Uv-licht zet een voorloper in de huid om in vitamine D. Lever en nieren maken er daarna de actieve vorm van.",
+   "sleutel": "d2539f97"
   },
   {
    "h": "h12",
-   "q": "Welke organen zijn betrokken bij de synthese van actief vitamine D?",
+   "q": "Welk rijtje organen werkt na elkaar mee om actief vitamine D te maken?",
    "o": [
-    "Huid en pancreas",
-    "Lever en pancreas",
-    "Huid, lever en nieren",
-    "Huid, nieren en darmen"
+    "Eerst de huid, dan de pancreas, dan de lever",
+    "Eerst de huid, dan de lever, dan de nieren",
+    "Eerst de huid, dan de darmen, dan de nieren",
+    "Eerst de lever, dan de pancreas, dan de darmen"
+   ],
+   "a": 1,
+   "u": "De huid vormt de voorloper onder zonlicht, de lever voert een eerste omzetting uit en de nieren de activerende tweede. Pancreas en darmen nemen daar niet aan deel.",
+   "sleutel": "9506278f"
+  },
+  {
+   "h": "h12",
+   "q": "Een wielrenner traint op grote hoogte, waardoor de nieren meer erytropoëtine afgeven. Wat is daarvan het gevolg?",
+   "o": [
+    "Het beenmerg maakt meer witte bloedcellen",
+    "De milt maakt meer bloedplaatjes",
+    "Het beenmerg maakt meer rode bloedcellen",
+    "De nier scheidt meer natrium uit"
    ],
    "a": 2,
-   "u": "Het juiste antwoord is: Huid, lever en nieren."
+   "u": "EPO uit de nier zet het rode beenmerg aan tot meer rode bloedcellen. Zo kan het bloed meer zuurstof vervoeren.",
+   "sleutel": "0c9b585a"
   },
   {
    "h": "h12",
-   "q": "Wat stimuleert EPO (erytropoëtine)?",
+   "q": "Welk product van de nier is een nuttig signaal voor het lichaam en geen afval dat met de urine weg moet?",
    "o": [
-    "Aanmaak van rode bloedcellen (EPO komt uit de nier en werkt op het beenmerg)",
-    "Aanmaak van witte bloedcellen (EPO komt uit de lever en werkt op de milt)",
-    "Aanmaak van bloedplaatjes in de milt",
-    "Uitscheiding van natrium door de nier"
-   ],
-   "a": 0,
-   "u": "Het juiste antwoord is: Aanmaak van rode bloedcellen (EPO komt uit de nier en werkt op het beenmerg)."
-  },
-  {
-   "h": "h12",
-   "q": "Wat is GEEN afvalstof van het urinair systeem?",
-   "o": [
+    "Erytropoëtine",
     "Ureum",
     "Creatinine",
-    "EPO",
     "Ammonium"
    ],
-   "a": 2,
-   "u": "EPO is een hormoon, geen afvalstof."
-  },
-  {
-   "h": "h12",
-   "q": "Wetenschappelijke naam voor een nierinfectie?",
-   "o": [
-    "Pyelonefritis",
-    "Nefritis",
-    "Cystitis (= blaas)",
-    "Urethritis"
-   ],
    "a": 0,
-   "u": "Het juiste antwoord is: Pyelonefritis."
+   "u": "Erytropoëtine is een hormoon dat de aanmaak van rode bloedcellen stimuleert. Ureum, creatinine en ammonium zijn afbraakproducten.",
+   "sleutel": "2a800705"
   },
   {
    "h": "h12",
-   "q": "Wetenschappelijke naam voor een ontsteking/infectie van de urineblaas?",
+   "q": "Een vrouw heeft hoge koorts, flankpijn en bacteriën in de urine die tot in de nier zijn opgeklommen. Hoe heet die infectie?",
    "o": [
+    "Cystitis",
     "Urethritis",
-    "Pyelonefritis",
     "Glomerulonefritis",
-    "Cystitis"
+    "Pyelonefritis"
    ],
    "a": 3,
-   "u": "Het juiste antwoord is: Cystitis."
+   "u": "Pyelonefritis is een infectie van het nierbekken en het nierweefsel. Cystitis blijft beperkt tot de blaas en geeft meestal geen hoge koorts of flankpijn.",
+   "sleutel": "bfc9ffc6"
   },
   {
    "h": "h12",
-   "q": "UTI's, meestal veroorzaakt door ___, komen vaker voor bij ___ omdat hun ___ korter zijn.",
+   "q": "Iemand moet vaak kleine beetjes plassen met een branderig gevoel en de huisarts stelt een blaasontsteking vast. Welke medische term hoort daarbij?",
    "o": [
-    "Virussen, mannen, blaas",
-    "Bacteriën, vrouwen, urethra",
-    "Schimmels, vrouwen, nieren",
-    "Bacteriën, mannen, urineleiders"
+    "Pyelonefritis",
+    "Cystitis",
+    "Urethritis",
+    "Nefritis"
    ],
    "a": 1,
-   "u": "Het juiste antwoord is: Bacteriën, vrouwen, urethra."
+   "u": "Het Griekse 'kystis' betekent blaas, vandaar cystitis. Urethritis is een ontsteking van de plasbuis.",
+   "sleutel": "6ca8154f"
   },
   {
    "h": "h12",
-   "q": "Methode om de nier kunstmatig te vervangen?",
+   "q": "Vul aan: urineweginfecties zijn meestal het werk van ___ en treffen vaker ___, omdat de ___ daar korter is.",
    "o": [
-    "Hemodialyse",
-    "Microdialyse",
-    "Plasmaferese",
-    "Katheterisatie"
-   ],
-   "a": 0,
-   "u": "Het juiste antwoord is: Hemodialyse."
-  },
-  {
-   "h": "h12",
-   "q": "Waarvoor wordt hemodialyse gebruikt?",
-   "o": [
-    "Bij een tumor",
-    "Bij sepsis",
-    "Bij nierfalen",
-    "Bij leverfalen (cirrose)"
+    "virussen; mannen; blaas",
+    "schimmels; vrouwen; nier",
+    "bacteriën; vrouwen; urethra",
+    "bacteriën; mannen; urineleider"
    ],
    "a": 2,
-   "u": "Het juiste antwoord is: Bij nierfalen."
+   "u": "Vooral darmbacteriën klimmen via de plasbuis omhoog. Bij vrouwen is die buis kort en ligt de opening dicht bij de anus.",
+   "sleutel": "be10f2b9"
   },
   {
    "h": "h12",
-   "q": "Wat is een gevolg van te veel zout in het bloed?",
+   "q": "Welke techniek neemt het filteren van het bloed over wanneer beide nieren uitvallen?",
    "o": [
-    "Laag bloedvolume",
-    "Hoge bloeddruk (hypertensie)",
-    "Sterk verhoogde urineproductie (polyurie)",
-    "Minder ADH-afgifte door de hypofyse"
+    "Hemodialyse",
+    "Plasmaferese",
+    "Microdialyse",
+    "Blaaskatheterisatie"
+   ],
+   "a": 0,
+   "u": "Bij hemodialyse stroomt het bloed langs een membraan dat afvalstoffen en overtollig vocht verwijdert. Een katheter voert alleen urine uit de blaas af.",
+   "sleutel": "fddffe6b"
+  },
+  {
+   "h": "h12",
+   "q": "Bij welke patiënt is hemodialyse de aangewezen behandeling?",
+   "o": [
+    "Iemand met een goedaardig gezwel",
+    "Iemand met een bloedvergiftiging zonder orgaanschade",
+    "Iemand met levercirrose en gezonde nieren",
+    "Iemand bij wie de nieren het niet meer doen"
+   ],
+   "a": 3,
+   "u": "Dialyse vervangt de filterfunctie van de nieren bij nierfalen. Ze neemt de taken van de lever niet over en verwijdert geen tumoren.",
+   "sleutel": "8285f47a"
+  },
+  {
+   "h": "h12",
+   "q": "Iemand eet jarenlang veel te zout, waardoor het bloed meer natrium vasthoudt. Welk gevolg is te verwachten?",
+   "o": [
+    "Een dalend bloedvolume",
+    "Een stijgende bloeddruk",
+    "Een blijvend lage ADH-afgifte",
+    "Een sterk toegenomen urineproductie"
    ],
    "a": 1,
-   "u": "Het juiste antwoord is: Hoge bloeddruk (hypertensie)."
+   "u": "Meer natrium houdt meer water in de bloedbaan vast, waardoor het volume en de druk stijgen. ADH wordt daarbij eerder verhoogd dan verlaagd.",
+   "sleutel": "d80610c8"
   },
   {
    "h": "h12",
