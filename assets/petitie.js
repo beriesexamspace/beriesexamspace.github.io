@@ -44,6 +44,10 @@
       const gebruiker = await auth?.gebruiker?.();
       const gemaakt = Date.parse(gebruiker?.created_at || '');
       if (!Number.isFinite(gemaakt) || Date.now() - gemaakt < DRIE_DAGEN) return;
+      // Op een ander toestel al getekend: dan niet meer vragen. Lukt het ophalen niet, dan vragen we het een andere keer.
+      const { data, error } = await auth.client.rpc('brief_stand');
+      if (error || !data) return;
+      if (data.mijn) { bewaar(); return; }
       window.setTimeout(toon, 1200);
     } catch {}
   });

@@ -1,0 +1,101 @@
+<!doctype html>
+<html lang="nl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <script src="assets/deur.js?v=90"></script>
+  <link rel="apple-touch-icon" href="/assets/icoon-180.png">
+  <link rel="manifest" href="/manifest.webmanifest">
+  <meta name="robots" content="noindex">
+  <meta name="theme-color" content="#FFFFFF">
+  <script>
+    (() => {
+      let keuze;
+      try { keuze = window.localStorage.getItem('bes_thema'); } catch {}
+      const donker = keuze === 'donker' || (keuze !== 'licht' && window.matchMedia('(prefers-color-scheme: dark)').matches);
+      document.documentElement.dataset.theme = donker ? 'dark' : 'light';
+      document.querySelector('meta[name="theme-color"]').content = donker ? '#0B0B0C' : '#FFFFFF';
+    })();
+  </script>
+  <title>Handtekeningen | Berie's Exam Space</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/style.css?v=98">
+  <script src="assets/app.js?v=97" defer></script>
+  <script src="assets/config.js?v=89" defer></script>
+  <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.45.4/dist/umd/supabase.js" defer></script>
+  <script src="assets/auth.js?v=104" defer></script>
+  <script src="assets/plan.js?v=90" defer></script>
+  <script src="assets/handtekening.js?v=1" defer></script>
+  <script src="assets/handtekeningen.js?v=1" defer></script>
+  <style>
+    .h-wrap { max-width: 880px; }
+    .h-kop { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 16px; }
+    .h-kop h1 { margin: 0; }
+    .h-status { margin: 0 0 20px; color: var(--ink-soft); line-height: 1.55; }
+    .h-cijfers { display: grid; grid-template-columns: repeat(auto-fit, minmax(120px, 1fr)); gap: 16px; margin: 0 0 32px; }
+    .h-cijfers > div { display: flex; flex-direction: column; gap: 6px; padding: 20px; }
+    .h-cijfers dt { order: 1; color: var(--ink-soft); font-size: .8125rem; line-height: 1.5; }
+    .h-cijfers dd { margin: 0; font-size: 1.75rem; font-weight: 600; line-height: 1.2; font-variant-numeric: tabular-nums; }
+    .h-lijst { display: grid; gap: 12px; margin: 0; padding: 0; list-style: none; }
+    .h-rij { display: grid; grid-template-columns: 148px minmax(0, 1fr) auto; align-items: center; gap: 12px 24px; padding: 18px 20px; }
+    .h-inkt { display: grid; place-items: center; height: 64px; color: var(--ink-soft); font-size: .8125rem; text-align: center; transition: opacity 200ms var(--ease); }
+    .h-inkt svg { width: 100%; height: 64px; overflow: visible; color: var(--ink); }
+    .h-inkt path { fill: none; stroke: currentColor; stroke-width: 1.8; stroke-linecap: round; stroke-linejoin: round; vector-effect: non-scaling-stroke; }
+    .h-tekst { min-width: 0; overflow-wrap: anywhere; line-height: 1.5; transition: opacity 200ms var(--ease); }
+    .h-tekst b { font-weight: 600; }
+    .h-tekst small { display: block; color: var(--ink-soft); font-size: .875rem; }
+    .h-tekst p { margin: 8px 0 0; font-size: .9375rem; }
+    .h-rij.is-weg :is(.h-inkt, .h-tekst) { opacity: .5; }
+    .h-knop { min-height: 44px; padding: 0 16px; border: 1px solid var(--line); border-radius: var(--radius-pill); background: var(--card); color: var(--ink); font: inherit; font-size: .875rem; font-weight: 500; cursor: pointer; transition: background-color 150ms var(--ease), transform 150ms var(--ease); }
+    :where(html.has-hover) .h-knop:hover { background: var(--surface); }
+    .h-knop:active { transform: scale(.97); }
+    .h-knop:focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; }
+    .h-kop .knop[disabled] { opacity: .5; cursor: default; }
+    [hidden] { display: none !important; }
+    @media (max-width: 640px) {
+      .h-cijfers { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px; }
+      .h-rij { grid-template-columns: minmax(0, 1fr) auto; }
+      .h-inkt { grid-column: 1 / -1; justify-items: start; }
+      .h-inkt svg { max-width: 180px; }
+      .h-kop .knop { width: 100%; }
+    }
+  </style>
+</head>
+<body>
+  <a class="skip-link" href="#inhoud">Ga naar inhoud</a>
+  <header class="site-header">
+    <nav class="navigation" aria-label="Hoofdnavigatie">
+      <a class="brand" href="index.html" aria-label="Berie's Exam Space, startpagina">
+        <span class="brand-symbol" aria-hidden="true">B</span>
+        <span class="brand-name"><span>Berie's</span> <span>Exam Space</span></span>
+      </a>
+      <a class="home-knop" href="hub.html" aria-label="Home" title="Home">
+        <svg width="18" height="18" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 10.5 12 3l9 7.5M5 9v12h5v-7h4v7h5V9"/></svg>
+      </a>
+      <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="site-menu">Menu</button>
+      <ul class="navigation-links" id="site-menu">
+        <li><a href="hub.html#hoe-werkt-het">Hoe werkt het</a></li>
+        <li><a href="whatsapp.html">WhatsApp-groep</a></li>
+        <li><a href="insturen/formulier.html">Insturen</a></li>
+      </ul>
+      <a class="pill login-button" href="inloggen.html">Inloggen →</a>
+    </nav>
+  </header>
+  <main id="inhoud" class="pagina" aria-labelledby="h-titel">
+    <div class="wrap h-wrap">
+      <a class="terug tekstlink" href="admin.html" data-terug="admin.html" data-terug-tekst="Terug">← Terug</a>
+      <header class="pagina-kop h-kop">
+        <h1 id="h-titel">Handtekeningen</h1>
+        <button class="knop" id="h-pdf" type="button" hidden>Download de brief (pdf)</button>
+      </header>
+      <p class="h-status" id="h-status" role="status">Even laden.</p>
+      <div id="h-inhoud" hidden>
+        <dl class="h-cijfers" id="h-cijfers"></dl>
+        <ul class="h-lijst" id="h-lijst"></ul>
+      </div>
+    </div>
+  </main>
+</body>
+</html>
