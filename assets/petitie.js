@@ -20,7 +20,7 @@
       </div>
       <div class="petitie-tekst">
         <h2 id="petitie-kop">Teken je mee voor de juiste leerstof?</h2>
-        <p>We vragen de opleiding Psychologie om één keer per jaar te kijken of onze hoofdstukken nog kloppen. Hoe meer studenten tekenen, hoe sterker de vraag.</p>
+        <p>We vragen de opleiding Psychologie of onze hoofdstukken nog kloppen, en of we met hun leerstof oefenvragen mogen maken. Hoe meer studenten tekenen, hoe sterker de vraag.</p>
         <div class="petitie-knoppen">
           <a class="knop" href="steunbrief.html">Lees de brief →</a>
           <button class="knop-secundair" type="button">Niet nu</button>
