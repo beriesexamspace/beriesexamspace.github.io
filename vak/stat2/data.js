@@ -3166,7 +3166,7 @@ window.BES_VAK = {
   },
   {
    "h": "h10",
-   "q": "Wat geeft CDF.NORMAL(x,mu,sigma)?",
+   "q": "Je laat SPSS CDF.NORMAL berekenen voor een grens x, met het gemiddelde en de standaardafwijking erbij. Welke kans krijg je terug?",
    "o": [
     "De hoogte van de normale curve zonder oppervlakte",
     "P(X ≤ x)",
@@ -3174,7 +3174,8 @@ window.BES_VAK = {
     "P(X > x)"
    ],
    "a": 1,
-   "u": "CDF geeft altijd de oppervlakte links van de grens, dus de kans op hoogstens x."
+   "u": "CDF geeft altijd de oppervlakte links van de grens, dus de kans op hoogstens x.",
+      "sleutel": "a3279423"
   },
   {
    "h": "h10",
