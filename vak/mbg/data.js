@@ -3553,7 +3553,7 @@ window.BES_VAK = {
   },
   {
    "h": "h4",
-   "q": "Het skelet wordt verdeeld in een axiaal en een appendiculair deel. Welk van deze botten valt onder het axiale deel en is dus de vreemde eend tussen de andere?",
+   "q": "Het skelet wordt verdeeld in een axiaal en een appendiculair deel. Welk van deze botten hoort bij het axiale deel?",
    "o": [
     "een vingerkootje",
     "het borstbeen",
@@ -6147,7 +6147,7 @@ window.BES_VAK = {
    "o": [
     "Lobulair carcinoma in situ heeft een ongunstiger verloop dan ductaal carcinoma in situ",
     "Ook mannen met een fout in BRCA2 lopen een verhoogd risico",
-    "Het risico neemt toe en de ziekte treft vooral vrouwen boven de vijftig",
+    "Het risico neemt toe met de leeftijd en de meeste patiënten zijn ouder dan vijftig",
     "Screening met mammografie verhoogt de kans om te overleven"
    ],
    "a": 0,
@@ -6247,7 +6247,7 @@ window.BES_VAK = {
   },
   {
    "h": "h17",
-   "q": "Een zwangerschapstest reageert op een hormoon dat het jonge vruchtvlies (chorion) afgeeft om het geel lichaam in stand te houden. Welk hormoon is dat?",
+   "q": "Een zwangerschapstest reageert op een hormoon dat het vlokkenvlies (chorion) afgeeft om het geel lichaam in stand te houden. Welk hormoon is dat?",
    "o": [
     "Humaan choriongonadotrofine (hCG)",
     "Follikelstimulerend hormoon (FSH)",
