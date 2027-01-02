@@ -732,16 +732,16 @@ window.BES_VAK = {
   },
   {
    "h": "h6",
-   "q": "Welk model vormt de basis van de WISC-V intelligentietest?",
+   "q": "Een psycholoog wil weten op welke theorie over de structuur van intelligentie de indexscores van de WISC-V vooral steunen. Wat is het antwoord?",
    "sleutel": "7a3095ef",
    "o": [
-    "Het CHC-model",
-    "Het model van Gardner",
-    "De g-factor van Spearman",
-    "De diathese-stresstheorie"
+    "De theorie van meervoudige intelligenties van Gardner",
+    "De Cattell-Horn-Carroll-theorie",
+    "Spearmans opvatting dat er enkel één algemene factor is",
+    "Sternbergs triarchische theorie"
    ],
-   "a": 0,
-   "u": "Het CHC-model is de basis van de WISC-V."
+   "a": 1,
+   "u": "De WISC-V leunt op het CHC-model, dat brede cognitieve vaardigheden onder een algemene factor plaatst. Daardoor krijg je naast een totaalscore ook scores voor deelgebieden."
   },
   {
    "h": "h6",
@@ -1392,7 +1392,7 @@ window.BES_VAK = {
     "Ontwikkelingspsychologie = de wetenschappelijke studie van veranderingsprocessen én stabiliteit bij individuen, van conceptie tot dood, op verschillende domeinen, in wisselwerking met de omgeving.",
     "Correlationeel onderzoek: samenhang tussen 2 variabelen, geen ingrijpen → GEEN oorzaak-gevolg (een derde variabele kan meespelen).",
     "Experimenteel onderzoek: de onderzoeker grijpt in (controlegroep vs experimentele groep, idealiter 1 verschillende factor) → kan wél causaliteit aantonen.",
-    "Levensfases: prenataal · babytijd (0-18 mnd) · peutertijd (18 mnd-3 j) · kleutertijd (3-6 j) · kindertijd (6-12 j) · adolescentie (12-18 j) · emerging adulthood (18-25 j) · vroege (18-30) · midden (30-60) · late volwassenheid (60+).",
+    "Levensfases: eerst de prenatale periode, dan babytijd van 0 tot 18 mnd, peutertijd van 18 mnd tot 3 j, kleutertijd van 3 tot 6 j, kindertijd van 6 tot 12 j, adolescentie van 12 tot 18 j, emerging adulthood van 18 tot 25 j, en volwassenheid: vroeg (18-30), midden (30-60) en laat (vanaf 60).",
     "Basisthema's: continu (gradueel) vs discontinu (stadia/sprongen) · universeel vs individueel · nature (aangeboren) vs nurture (omgeving). Nature én nurture bepalen samen de levensloop."
    ]
   },

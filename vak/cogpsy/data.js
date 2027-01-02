@@ -371,7 +371,7 @@ window.BES_VAK = {
     "Het automatisch verwerken van prikkels zonder dat er ooit een keuze wordt gemaakt"
    ],
    "a": 0,
-   "u": "Selectieve aandacht is de capaciteit om aandacht te richten op bepaalde stimuli ten koste van andere, oftewel de onkunde om alles tegelijk te verwerken."
+   "u": "Omdat we niet alles tegelijk kunnen verwerken, richten we onze aandacht op sommige stimuli en gaat dat ten koste van andere: dat vermogen heet selectieve aandacht."
   },
   {
    "h": "h4",
@@ -757,7 +757,7 @@ window.BES_VAK = {
    "o": [
     "Door spreiding van activatie: het geactiveerde knooppunt verspreidt activatie naar gerelateerde knooppunten",
     "Omdat 'tafel' korter is dan 'garnaal'",
-    "Omdat het semantisch netwerk strikt hierarchisch is opgebouwd",
+    "Omdat het semantisch netwerk strikt hiërarchisch is opgebouwd",
     "Omdat het mentale lexicon alfabetisch geordend is en 'garnaal' daardoor pas veel later in de zoekreeks aan bod komt"
    ],
    "a": 0,
@@ -810,7 +810,7 @@ window.BES_VAK = {
     "Self-serving bias"
    ],
    "a": 2,
-   "u": "Belief bias houdt in dat de gedegenheid van een redenering wordt afgeleid uit de mate waarin men de conclusie gelooft, in plaats van uit de logische geldigheid."
+   "u": "Men spreekt van belief bias wanneer iemand de sterkte van een redenering beoordeelt op basis van hoe geloofwaardig de conclusie lijkt, en niet op basis van de logische geldigheid."
   },
   {
    "h": "h7",
@@ -920,7 +920,7 @@ window.BES_VAK = {
     "Nominale categorie"
    ],
    "a": 3,
-   "u": "Nominale categorieen berusten op een arbitrair criterium. Natuurlijke categorieen komen van nature voor, terwijl artefacten of functionele categorieen met een bepaald doel gemaakt zijn."
+   "u": "Nominale categorieën berusten op een arbitrair criterium. Natuurlijke categorieën komen van nature voor, terwijl artefacten of functionele categorieën met een bepaald doel gemaakt zijn."
   },
   {
    "h": "h8",
@@ -939,9 +939,9 @@ window.BES_VAK = {
    "q": "In het experiment van Gelman (1986) noemden sommige vierjarigen een dinosaurus die sterk op een neushoorn lijkt toch 'koudbloedig', in lijn met de categorie. Waarom is dat belangrijk?",
    "o": [
     "Het toont dat kinderen zich uitsluitend op perceptuele gelijkenis baseren",
-    "Het toont dat kinderen onder de vier nog geen categorieen vormen en enkel losse voorbeelden onthouden",
+    "Het toont dat kinderen onder de vier nog geen categorieën vormen en enkel losse voorbeelden onthouden",
     "Het toont dat kinderen al conceptuele info zwaarder kunnen laten wegen dan het uiterlijk",
-    "Het toont dat kinderen categorieen pas na hun tiende betrouwbaar gebruiken"
+    "Het toont dat kinderen categorieën pas na hun tiende betrouwbaar gebruiken"
    ],
    "a": 2,
    "u": "Vanaf ongeveer 4 jaar laten kinderen in een aantal gevallen de categorie zwaarder doorwegen dan de perceptuele gelijkenis, en leiden ze zo kenmerken af uit lidmaatschap."
@@ -964,7 +964,7 @@ window.BES_VAK = {
    "o": [
     "Familiale gelijkenissen delen zonder dat elk lid alle typische trekken vertoont",
     "Altijd een set noodzakelijke en voldoende kenmerken bezitten",
-    "Strikt hierarchisch en volledig contextonafhankelijk geordend zijn",
+    "Strikt hiërarchisch en volledig contextonafhankelijk geordend zijn",
     "Pas bruikbaar worden nadat elk lid van de categorie apart is opgesomd en vastgelegd"
    ],
    "a": 0,
@@ -1032,7 +1032,7 @@ window.BES_VAK = {
   },
   {
    "h": "h9",
-   "q": "Je leest 'Because he always jogs a mile seems like a short distance to him' en moet even terug omdat je 'seems' eerst aan 'a mile' koppelde. Welk parseerprincipe verklaart dit?",
+   "q": "Een Engelse zin begint met 'Because he always jogs a mile' en loopt zonder komma door met 'seems like a short distance to him'. Daarin koppelde je 'seems' eerst aan 'a mile', waardoor je terug moest lezen. Welk principe van parseren verklaart dat?",
    "o": [
     "Late sluiting",
     "Minimale hechting",
@@ -1040,7 +1040,8 @@ window.BES_VAK = {
     "Coarticulatie"
    ],
    "a": 0,
-   "u": "Late sluiting houdt in dat een nieuw element gehecht wordt aan het meest recent verwerkte zinsdeel. Daardoor koppel je 'seems' aan 'a mile', terwijl daar eigenlijk een komma hoort."
+   "u": "Late sluiting houdt in dat een nieuw element gehecht wordt aan het meest recent verwerkte zinsdeel. Daardoor koppel je 'seems' aan 'a mile', terwijl daar eigenlijk een komma hoort.",
+   "sleutel": "3b3d9241"
   },
   {
    "h": "h9",
@@ -1559,7 +1560,7 @@ window.BES_VAK = {
     "Aandachtsblindheid: je ziet informatie niet wanneer die buiten je aandachtsfocus valt, zelfs bij oogfixatie.",
     "Overte versus coverte aandacht: overt richt je je ogen op iets, covert verplaats je je aandacht zonder oogbewegingen (het geestesoog).",
     "Cue validity effect: sneller reageren wanneer een valide cue correct voorspelt waar het target verschijnt.",
-    "Inhibition of return: nadat aandacht ergens is geweest, treedt er remming op om naar die plek terug te keren, wat efficient zoeken bevordert.",
+    "Inhibition of return: nadat aandacht ergens is geweest, treedt er remming op om naar die plek terug te keren, wat efficiënt zoeken bevordert.",
     "Spotlight- versus zoomlens-model: spotlight heeft een vaste focusdiameter, zoomlens een flexibele focusbreedte.",
     "Vroege selectie: overbodige info wordt vroeg weggefilterd (filtermodel Broadbent = alles-of-niets; verzwakkingsmodel Treisman = verzwakken in plaats van filteren).",
     "Late selectie: alle prikkels worden inhoudelijk verwerkt en de selectie gebeurt pas ter hoogte van het geheugen (bv. subliminale priming).",
@@ -1635,7 +1636,7 @@ window.BES_VAK = {
     "Categorisering: een specifiek object herkennen als lid van een bepaald concept of categorie.",
     "Concept: een interne representatie van je kennis over de buitenwereld.",
     "Categorie: een groep concepten die samenhoren omdat ze een of meer eigenschappen delen, zoals kat en hond die beide zoogdier zijn.",
-    "Natuurlijke, artefact- en nominale categorieen: van nature voorkomend (wesp), met een doel gemaakt (boot), of op een willekeurig criterium gebaseerd (getallen).",
+    "Natuurlijke, artefact- en nominale categorieën: van nature voorkomend (wesp), met een doel gemaakt (boot), of op een willekeurig criterium gebaseerd (getallen).",
     "Klassieke theorie: een categorie is een definitie met noodzakelijke en voldoende kenmerken (definierende attributen), en lidmaatschap is binair.",
     "Definierende attributen: de kenmerken die samen de definitie vormen en die op alle leden van toepassing zijn.",
     "Familiale gelijkenissen (Wittgenstein): leden van een categorie lijken op elkaar op wisselende manieren, maar geen enkel lid heeft alle typische trekken.",

@@ -23,7 +23,7 @@
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="assets/style.css?v=98">
   <script src="assets/app.js?v=97" defer></script>
-  <script src="assets/vakken.js?v=101"></script>
+  <script src="assets/vakken.js?v=102"></script>
   <script src="assets/config.js?v=89" defer></script>
   <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.45.4/dist/umd/supabase.js" defer></script>
   <script src="assets/auth.js?v=104" defer></script>
@@ -309,7 +309,7 @@
     <p class="footer-brand">Berie's Exam Space</p>
     <div class="footer-details">
       <p>Duidelijk leren. Rustig groeien.</p>
-      <p class="project-label">Een project van MB Industries</p>
+      <p class="project-label">Een project van Berat Yıldırım</p>
     </div>
   </footer>
 
@@ -329,7 +329,7 @@
       // Elk bestand één keer; de load-gebeurtenis komt meteen na het uitvoeren, dus window.BES_VAK is dan van dit vak.
       const laadVak = id => laden[id] || (laden[id] = new Promise(resolve => {
         const script = document.createElement('script');
-        script.src = `vak/${id}/data.js?v=96`;
+        script.src = `vak/${id}/data.js?v=97`;
         script.onload = () => { gegevens[id] = window.BES_VAK && window.BES_VAK.id === id ? window.BES_VAK : null; resolve(gegevens[id]); };
         script.onerror = () => { gegevens[id] = null; resolve(null); };
         document.head.append(script);

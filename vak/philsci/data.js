@@ -1111,7 +1111,7 @@ window.BES_VAK = {
     "Metaphysics: what entities exist, and in what sense? Epistemology: what is knowledge, and how do we obtain, justify, transmit and compare it? The course focuses on epistemology.",
     "JTB account: someone knows something if they believe it, it is true, AND they are justified in believing it. All three are needed - a true, believed guess based on a wrong observation is not knowledge.",
     "Justification is what makes scientific knowledge special: science is 'battle-hardened' through empirical testing, an open-minded willingness to be proven wrong, and peer review.",
-    "Peer review: an article is checked by other scientists (usually anonymised) before publication - it is a group of people proposing an idea and a second group checking if it is worthy.",
+    "Peer review: before it gets published, other scientists (their names are usually hidden) examine an article - one group puts forward an idea, and another group judges whether it deserves it.",
     "Deductive reasoning: the conclusion follows necessarily from the premises, but generates no genuinely new knowledge - it only makes explicit what was already implied.",
     "Inductive reasoning: generalising from a limited number of observations to a universal claim (e.g. 'all swans are white'); necessary for science, but the sample is always limited."
    ]

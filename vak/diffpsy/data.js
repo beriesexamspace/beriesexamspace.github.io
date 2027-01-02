@@ -396,7 +396,7 @@ window.BES_VAK = {
     "Omdat verlegenheid enkel via zelfrapportage bestaat en nooit fysiologisch"
    ],
    "a": 1,
-   "u": "De verhoogde hartslag is een fysieke indicator van de angstrespons die situatie en persoonlijkheid samen uitlokken. Het is niet omdat je een verhoogde hartslag hebt dat je een verlegen persoon bent, dus er is geen causale conclusie."
+   "u": "Situatie en persoonlijkheid roepen samen een angstrespons op, en de versnelde hartslag is daar een lichamelijk teken van. Een snellere hartslag maakt niet dat je verlegen bent, zodat je hieruit geen oorzakelijk besluit kunt trekken."
   },
   {
    "h": "h4",
@@ -408,7 +408,7 @@ window.BES_VAK = {
     "Het zuurstofgehalte in het bloed, aangestuurd door het parasympathische zenuwstelsel"
    ],
    "a": 1,
-   "u": "Bij arousal produceren de zweetklieren zweet, wat de elektrische geleiding tussen twee punten verhoogt. De zweetklieren worden beinvloed door het sympathische deel van het autonoom zenuwstelsel dat het lichaam voorbereidt op actie."
+   "u": "Bij arousal produceren de zweetklieren zweet, wat de elektrische geleiding tussen twee punten verhoogt. De zweetklieren worden beïnvloed door het sympathische deel van het autonoom zenuwstelsel dat het lichaam voorbereidt op actie."
   },
   {
    "h": "h4",
@@ -532,15 +532,16 @@ window.BES_VAK = {
   },
   {
    "h": "h5",
-   "q": "Wat beschouwen moderne evolutionaire biologen als het basismechanisme van evolutie?",
+   "q": "Een hedendaagse evolutiebioloog vat Darwins idee opnieuw samen. Welke formulering beschrijft het basisproces zoals die nu meestal wordt gegeven?",
    "o": [
-    "Natuurlijke selectie",
-    "Toename van functionaliteit",
-    "Seksuele selectie",
-    "Differentiële genreproductie"
+    "Soorten worden stap voor stap steeds doelmatiger gebouwd",
+    "Individuen met de meeste aantrekkingskracht vinden vaker een partner",
+    "Organismen geven eigenschappen door die ze tijdens hun leven verwierven",
+    "Sommige genen komen vaker in volgende generaties terecht dan andere"
    ],
    "a": 3,
-   "u": "Hedendaagse evolutionaire biologen herformuleerden Darwins theorie naar differentiële genreproductie: sommige genen, namelijk die welke tot overleving en voortplanting leiden, hebben meer kans om overgeërfd te worden dan andere."
+   "u": "Men spreekt van differentiële genreproductie: genen die bijdragen aan overleven en voortplanten worden vaker doorgegeven. Natuurlijke en seksuele selectie zijn manieren waarop dat verschil ontstaat, en verworven eigenschappen worden zo niet overgeërfd.",
+   "sleutel": "b55d8343"
   },
   {
    "h": "h5",
@@ -640,7 +641,7 @@ window.BES_VAK = {
   },
   {
    "h": "h6",
-   "q": "Welk van de volgende kenmerken hoort NIET bij de top zes essentiele componenten van intelligentie?",
+   "q": "Welk van de volgende kenmerken hoort NIET bij de top zes essentiële componenten van intelligentie?",
    "o": [
     "Abstract redeneren",
     "Emotionele stabiliteit",
@@ -648,7 +649,8 @@ window.BES_VAK = {
     "Aanpassing aan de omgeving"
    ],
    "a": 1,
-   "u": "De zes essentiele componenten zijn abstract redeneren, probleemoplossend vermogen, capaciteit tot verwerven van kennis, geheugen, aanpassing aan de omgeving en mentale snelheid. Emotionele stabiliteit hoort daar niet bij."
+   "u": "De zes essentiële componenten zijn abstract redeneren, probleemoplossend vermogen, capaciteit tot verwerven van kennis, geheugen, aanpassing aan de omgeving en mentale snelheid. Emotionele stabiliteit hoort daar niet bij.",
+   "sleutel": "721eaa61"
   },
   {
    "h": "h6",
@@ -749,7 +751,7 @@ window.BES_VAK = {
   },
   {
    "h": "h6",
-   "q": "Wat houdt het principe van neurale efficientie in als biologische benadering van intelligentie?",
+   "q": "Wat houdt het principe van neurale efficiëntie in als biologische benadering van intelligentie?",
    "o": [
     "Intelligentie hangt uitsluitend af van het totale hersenvolume, zodat grotere hersenen altijd tot hogere testscores leiden",
     "Meer intelligente personen verbruiken minder glucose en tonen sterkere gelokaliseerde hersenactivatie tijdens taken",
@@ -757,7 +759,8 @@ window.BES_VAK = {
     "Meer intelligente personen verbruiken meer glucose en tonen diffuse activatie over de hele cortex"
    ],
    "a": 1,
-   "u": "Volgens de neurale efficientiebenadering verbruiken intelligentere individuen minder glucose en vertonen ze een sterkere gelokaliseerde hersenactivatie tijdens taken. Dit effect is vooral zichtbaar bij taken van lage tot gemiddelde moeilijkheid."
+   "u": "Volgens de neurale efficientiebenadering verbruiken intelligentere individuen minder glucose en vertonen ze een sterkere gelokaliseerde hersenactivatie tijdens taken. Dit effect is vooral zichtbaar bij taken van lage tot gemiddelde moeilijkheid.",
+   "sleutel": "794b8641"
   },
   {
    "h": "h6",
@@ -896,12 +899,12 @@ window.BES_VAK = {
    "q": "Volgens de verklaring rond het delen van voedsel zullen groepen elkaars opbrengsten vooral verdelen wanneer:",
    "o": [
     "de groepsleden dezelfde religieuze overtuiging delen",
-    "de cultuur sterk hierarchisch is met grote economische ongelijkheid",
+    "de cultuur sterk hiërarchisch is met grote economische ongelijkheid",
     "de opbrengst vooral van de eigen inspanning afhangt, zoals bij gekweekte gewassen",
     "de voedselvoorraad van dag tot dag sterk wisselt, zoals bij het jagen op wild"
    ],
    "a": 3,
-   "u": "Bij hoge variatie in de voedselvoorraad, bijvoorbeeld jagers die de ene dag geluk hebben en de andere niet, is dagelijks delen een verstandig besluit. Dit gaat samen met meer gelijkheid, terwijl lage variatie tot egoistischer en hierarchischer gedrag leidt."
+   "u": "Bij hoge variatie in de voedselvoorraad, bijvoorbeeld jagers die de ene dag geluk hebben en de andere niet, is dagelijks delen een verstandig besluit. Dit gaat samen met meer gelijkheid, terwijl lage variatie tot egoïstischer en hiërarchischer gedrag leidt."
   },
   {
    "h": "h8",
@@ -958,10 +961,10 @@ window.BES_VAK = {
     "Rekening houden met wat anderen denken om niet bespot te worden",
     "Je zelfbeeld volledig baseren op hoe ouders en anderen je zien",
     "Je inzetten voor de groep en je verbondenheid met familie en cultuurgenoten benadrukken",
-    "Jezelf differentieren van de grotere groep en je eigen ideeen en vaardigheden nastreven"
+    "Jezelf differentieren van de grotere groep en je eigen ideeën en vaardigheden nastreven"
    ],
    "a": 3,
-   "u": "Onafhankelijkheid of agency verwijst naar hoe iemand zich onderscheidt van de grotere groep, eigen ideeen nastreeft en eigen vaardigheden inzet, wat samenhangt met individualiteit. Inter-afhankelijkheid of communion draait daarentegen om verbondenheid met de groep."
+   "u": "Onafhankelijkheid of agency verwijst naar hoe iemand zich onderscheidt van de grotere groep, eigen ideeën nastreeft en eigen vaardigheden inzet, wat samenhangt met individualiteit. Inter-afhankelijkheid of communion draait daarentegen om verbondenheid met de groep."
   },
   {
    "h": "h8",
@@ -1009,7 +1012,7 @@ window.BES_VAK = {
     "Een stereotype overtuiging over hoe mannen en vrouwen zich zouden gedragen"
    ],
    "a": 2,
-   "u": "Een geslachtsverschil wordt gedefinieerd als het gemiddelde verschil tussen mannen en vrouwen op het vlak van een bepaald kenmerk, bijvoorbeeld dat mannen gemiddeld een bal verder gooien."
+   "u": "Met een geslachtsverschil bedoelt men het verschil tussen het gemiddelde van mannen en dat van vrouwen voor een bepaalde eigenschap; zo gooien mannen een bal gemiddeld verder."
   },
   {
    "h": "h9",
@@ -1081,7 +1084,7 @@ window.BES_VAK = {
     "Op alle persoonlijkheidsdomeinen in gelijke mate, omdat elke persoonlijkheidstrek volgens Buss een evolutionaire adaptatie is"
    ],
    "a": 0,
-   "u": "Volgens Buss worden geslachtsverschillen enkel verwacht op die domeinen waar mannen en vrouwen andere adaptieve problemen en uitdagingen tegenkomen. Onderzoek vindt hiervoor evidentie op vlakken zoals seksualiteit, partnerselectie en agressie."
+   "u": "Buss verwacht geslachtsverschillen alleen daar waar beide geslachten voor verschillende adaptieve uitdagingen en problemen staan. Voor onder meer agressie, partnerkeuze en seksualiteit levert onderzoek daar evidentie voor."
   },
   {
    "h": "h9",
@@ -1129,7 +1132,7 @@ window.BES_VAK = {
     "Het indirecte model geldt enkel voor extraverten en het directe model enkel voor neurotici"
    ],
    "a": 2,
-   "u": "In het indirecte model bepaalt persoonlijkheid de levensstijl die vervolgens emoties oproept, bijvoorbeeld extraversie leidt tot socialer gedrag en zo tot meer positieve ervaringen. In het directe model beinvloedt persoonlijkheid de emotionele reactie meteen, zoals hoog neuroticisme dat leidt tot sterkere negatieve emoties op dezelfde gebeurtenis."
+   "u": "In het indirecte model bepaalt persoonlijkheid de levensstijl die vervolgens emoties oproept, bijvoorbeeld extraversie leidt tot socialer gedrag en zo tot meer positieve ervaringen. In het directe model beïnvloedt persoonlijkheid de emotionele reactie meteen, zoals hoog neuroticisme dat leidt tot sterkere negatieve emoties op dezelfde gebeurtenis."
   },
   {
    "h": "h10",
@@ -1165,7 +1168,7 @@ window.BES_VAK = {
     "Selectie, imitatie en bekrachtiging"
    ],
    "a": 2,
-   "u": "Persoonlijkheid staat in continue interactie met de sociale omgeving via selectie (situaties kiezen), evocatie (reacties uit de omgeving oproepen) en manipulatie (de omgeving intentioneel vormgeven en beinvloeden)."
+   "u": "Persoonlijkheid staat in continue interactie met de sociale omgeving via selectie (situaties kiezen), evocatie (reacties uit de omgeving oproepen) en manipulatie (de omgeving intentioneel vormgeven en beïnvloeden)."
   },
   {
    "h": "h10",
@@ -1213,7 +1216,7 @@ window.BES_VAK = {
     "Het accuraat voorspellen van je eigen toekomstige emoties in een bepaalde situatie"
    ],
    "a": 0,
-   "u": "Bij verwachtingsbevestiging beinvloedt het beeld dat men van iemands persoonlijkheid heeft de manier waarop men met die persoon omgaat, zodat die zich gedraagt conform het beeld. Dit lijkt sterk op een self fulfilling prophecy, zoals aangetoond in het onderzoek van Snyder en Swann waarin proefpersonen agressiever werden behandeld en zelf agressiever reageerden."
+   "u": "Bij verwachtingsbevestiging beïnvloedt het beeld dat men van iemands persoonlijkheid heeft de manier waarop men met die persoon omgaat, zodat die zich gedraagt conform het beeld. Dit lijkt sterk op een self fulfilling prophecy, zoals aangetoond in het onderzoek van Snyder en Swann waarin proefpersonen agressiever werden behandeld en zelf agressiever reageerden."
   },
   {
    "h": "h10",
@@ -1296,7 +1299,7 @@ window.BES_VAK = {
     "Biologisch domein: beschouwt mensen als verzamelingen biologische systemen en bestudeert de genetische, fysiologische en evolutionaire basis van persoonlijkheid.",
     "Intrapsychiatrisch domein: bestudeert vaak onbewuste mentale mechanismen, zoals afweermechanismen (onderdrukking, ontkenning, projectie) en motieven voor power, achievement en intimacy.",
     "Cognitief en ervaringsdomein: richt zich op bewuste gedachten, gevoelens en overtuigingen, waaronder zelfconcept, streefdoelen, emotionele ervaringen en intelligentie.",
-    "Sociaal en cultureel domein: onderzoekt hoe persoonlijkheid cultuur en sociale context beinvloedt en er zelf door beinvloed wordt, bv. culturele verschillen in agressie.",
+    "Sociaal en cultureel domein: onderzoekt hoe persoonlijkheid cultuur en sociale context beïnvloedt en er zelf door beïnvloed wordt, bv. culturele verschillen in agressie.",
     "Domein van aanpassing: bekijkt de sleutelrol van persoonlijkheid bij coping en aanpassing, en de band met gezondheid en persoonlijkheidsstoornissen.",
     "TAT: projectieve methode die binnen het intrapsychiatrische domein motieven zoals power, achievement en intimacy in kaart brengt."
    ]
@@ -1367,7 +1370,7 @@ window.BES_VAK = {
    "items": [
     "Natuurlijke selectie: eigenschappen met overlevingswaarde krijgen een grotere kans om overgeërfd te worden.",
     "Seksuele selectie: eigenschappen met voortplantingswaarde krijgen een grotere kans om overgeërfd te worden, ook als ze de overleving niet dienen.",
-    "Adaptatie: een betrouwbaar ontwikkelende, overgeërfde structuur die een oplossing vormt voor een adaptief probleem door interactie met de terugkerende structuur van de wereld.",
+    "Adaptatie: een overgeërfde structuur die zich betrouwbaar ontwikkelt en, via wisselwerking met de steeds terugkerende structuur van de wereld, een adaptief probleem oplost.",
     "Adaptief probleem: alles wat overleving of reproductie belemmert, zoals natuurgeweld, rivalen, voedseltekort en ziekten.",
     "Intraseksuele competitie: leden van hetzelfde geslacht wedijveren onderling om seksuele toegang tot het andere geslacht.",
     "Interseksuele competitie: leden van een sekse kiezen hun partner op basis van diens eigenschappen, zoals gezondheid of status.",
@@ -1393,11 +1396,11 @@ window.BES_VAK = {
     "Specifieke vaardigheden (s): unieke vaardigheden die de prestatie op een bepaalde taak mee bepalen naast de g-factor.",
     "Gekristalliseerde intelligentie (gc): verworven feitenkennis zoals woordenschat, die toeneemt tijdens de levensloop.",
     "Vloeiende intelligentie (gf): het vermogen verbanden te zien zonder voorkennis, dat afneemt met de leeftijd.",
-    "CHC model: hierarchisch model met een algemene g, brede cognitieve factoren en specifieke vaardigheden, sterk empirisch ondersteund.",
+    "CHC model: hiërarchisch model met een algemene g, brede cognitieve factoren en specifieke vaardigheden, sterk empirisch ondersteund.",
     "Triarchische intelligentietheorie: Sternbergs onderscheid tussen analytische, creatieve en praktische intelligentie.",
     "Meervoudige intelligenties: Gardners theorie van zeven of meer onafhankelijke intelligenties, populair maar weinig empirisch ondersteund.",
     "Deviatie IQ: IQ-maat waarbij de actuele testscore vergeleken wordt met de verwachte score, met gemiddelde 100 en standaardafwijking 15.",
-    "Neurale efficientie: intelligentere personen verbruiken minder glucose en tonen sterkere gelokaliseerde hersenactivatie tijdens taken.",
+    "Neurale efficiëntie: intelligentere personen verbruiken minder glucose en tonen sterkere gelokaliseerde hersenactivatie tijdens taken.",
     "Flynn-effect: de generatie na generatie stijgende IQ-scores, vooral in vloeiende intelligentie."
    ]
   },
@@ -1431,9 +1434,9 @@ window.BES_VAK = {
     "Overgedragen cultuur (transmitted culture): overtuigingen, waarden en attituden die via observatie en interactie van lid op lid worden doorgegeven.",
     "Culturele universaliteit: trekken en eigenschappen die in bijna alle culturen aanwezig zijn, aansluitend bij evolutionaire psychologie.",
     "Cultuur van eer: culturen waarin een belediging als ernstige provocatie geldt waarop directe agressie de gepaste reactie is, samenhangend met de economische wijze van onderhoud.",
-    "Zelfconcept: hoe we onszelf zien en definieren, wat mede door cultuur wordt beinvloed.",
+    "Zelfconcept: hoe we onszelf zien en definieren, wat mede door cultuur wordt beïnvloed.",
     "Inter-afhankelijkheid (communion): verbondenheid met de groep, jezelf inzetten voor familie, omgeving en cultuurgenoten.",
-    "Onafhankelijkheid (agency): jezelf differentieren van de groep en eigen ideeen en vaardigheden nastreven.",
+    "Onafhankelijkheid (agency): jezelf differentieren van de groep en eigen ideeën en vaardigheden nastreven.",
     "Collectivisme versus individualisme (Triandis): het zelf als deel van de groep tegenover het zelf als autonoom met voorrang voor persoonlijke doelen.",
     "Self-enhancement: neiging om zichzelf in positieve en sociaal wenselijke termen te beschrijven, sterker in individualistische culturen.",
     "Acculturatie: proces waarbij iemand de waarden, attituden en gedragingen van een nieuwe cultuur overneemt.",
@@ -1446,7 +1449,7 @@ window.BES_VAK = {
    "kop": "Kernpunten",
    "items": [
     "Geslachtsverschil: het gemiddelde verschil tussen mannen en vrouwen op een bepaald kenmerk.",
-    "Gender: een sociale interpretatie van wat het betekent om man of vrouw te zijn.",
+    "Gender: de sociale invulling die men geeft aan wat man zijn of vrouw zijn betekent.",
     "Cohen's d: maat voor effectgrootte die het verschil tussen groepen uitdrukt in standaarddeviaties, los van de steekproefgrootte (.20 klein, .50 medium, .80 groot).",
     "Minimalisten versus maximalisten: minimalisten benadrukken de overlap en kleine gevolgen, maximalisten stellen dat zelfs kleine effecten belangrijke gevolgen kunnen hebben.",
     "Socialisatietheorie: jongens en meisjes verschillen omdat ze anders opgevoed en bekrachtigd worden, mede via observatie van seksegenoten (sociale leertheorie van Bandura).",
@@ -1470,7 +1473,7 @@ window.BES_VAK = {
     "Wederzijdse causaliteit: geluk leidt tot positieve levensuitkomsten, maar die uitkomsten voeden op hun beurt ook het geluk (Lyubomirsky et al.).",
     "Selectie: op basis van je persoonlijkheid zoek je bepaalde situaties, omgevingen en mensen op of vermijd je ze.",
     "Evocatie: je persoonlijkheid lokt reacties uit bij anderen, en hun kenmerken lokken op hun beurt reacties bij jou uit (continue wisselwerking).",
-    "Manipulatie: de manieren waarop je intentioneel het gedrag, de gevoelens en het denken van anderen probeert te beinvloeden of te veranderen.",
+    "Manipulatie: de manieren waarop je intentioneel het gedrag, de gevoelens en het denken van anderen probeert te beïnvloeden of te veranderen.",
     "Assortative mating: selectief koppelen waarbij partners op elkaar lijken op kenmerken zoals persoonlijkheid, achtergrond en intelligentie (similariteitshypothese).",
     "Violation of desire theorie: scheiding komt vaker voor wanneer de partner de gewenste kenmerken zoals betrouwbaarheid en emotionele stabiliteit mist (Buss).",
     "Verlegenheid: neiging tot spanning en angst bij (anticipatie van) sociale interactie, met vermijding van sociale situaties en risico op isolatie.",

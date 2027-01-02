@@ -417,7 +417,7 @@ window.BES_VAK = {
     "Elke verwachte frequentie moet groter of gelijk zijn aan 5"
    ],
    "a": 0,
-   "u": "Bij df groter dan 1 mag niet meer dan 20% van de verwachte frequenties kleiner zijn dan 5. Enkel wanneer df gelijk is aan 1 moet elke verwachte celfrequentie groter of gelijk aan 5 zijn."
+   "u": "Zijn er meer dan 1 vrijheidsgraden, dan mag hooguit een vijfde (20%) van de verwachte frequenties onder 5 liggen. Alleen bij df gelijk aan 1 is vereist dat alle verwachte celfrequenties minstens 5 bedragen."
   },
   {
    "h": "h4",
@@ -574,7 +574,7 @@ window.BES_VAK = {
     "Kendall's tau"
    ],
    "a": 0,
-   "u": "Bij een verband tussen twee variabelen op ratio-niveau (of interval) is Pearson's correlatiecoefficient de aangewezen toets. In het voorbeeld waren zowel het aantal GSM-masten als het aantal kankerpatienten op ratio-niveau gemeten."
+   "u": "Bij een verband tussen twee variabelen op ratio-niveau (of interval) is Pearson's correlatiecoëfficiënt de aangewezen toets. In het voorbeeld waren zowel het aantal GSM-masten als het aantal kankerpatiënten op ratio-niveau gemeten."
   },
   {
    "h": "h6",
@@ -598,7 +598,7 @@ window.BES_VAK = {
     "Een gepaarde t-toets"
    ],
    "a": 2,
-   "u": "Bij ordinaal gemeten variabelen gebruik je een rangcorrelatiecoefficient, namelijk Spearman of Kendall. Pearson vereist minstens interval- of ratio-niveau."
+   "u": "Bij ordinaal gemeten variabelen gebruik je een rangcorrelatiecoëfficiënt, namelijk Spearman of Kendall. Pearson vereist minstens interval- of ratio-niveau."
   },
   {
    "h": "h6",
@@ -1012,7 +1012,7 @@ window.BES_VAK = {
   },
   {
    "h": "h4",
-   "q": "In een onderzoek in 6 landen wordt de vraag \"Zou u naar een professionele hulpverlener gaan bij ernstige psychische problemen?\" beantwoord met 4 antwoordcategorieën. Hoeveel vrijheidsgraden heeft de chi-kwadraat toets op deze kruistabel?",
+   "q": "In een studie die 6 landen omvat, kiest men uit 4 antwoordcategorieën op de vraag of men bij ernstige psychische problemen \"naar een professionele hulpverlener\" zou stappen. Over hoeveel vrijheidsgraden beschikt de chi-kwadraattoets voor deze kruistabel?",
    "o": [
     "24",
     "23",
@@ -1020,7 +1020,8 @@ window.BES_VAK = {
     "10"
    ],
    "a": 2,
-   "u": "Bij een contingentietabel geldt df = (k - 1) x (r - 1). Met 6 landen en 4 categorieën is dat 5 x 3 = 15."
+   "u": "Bij een contingentietabel geldt df = (k - 1) x (r - 1). Met 6 landen en 4 categorieën is dat 5 x 3 = 15.",
+   "sleutel": "afc5f292"
   },
   {
    "h": "h4",
@@ -1260,7 +1261,7 @@ window.BES_VAK = {
     "De alternatieve hypothese verwerpen terwijl ze eigenlijk fout is"
    ],
    "a": 0,
-   "u": "Bij een type II fout besluit je dat er niets aan de hand is, terwijl er in werkelijkheid wel een effect is. Het is een voorwaardelijke kans: bèta = P(H0 niet verwerpen | Ha correct)."
+   "u": "Een type II fout betekent dat je concludeert dat er niets speelt, hoewel het effect er in feite wel is. Bèta is dus voorwaardelijk: de kans dat H0 niet verworpen wordt, gegeven dat Ha klopt."
   },
   {
    "h": "h1",
@@ -1592,13 +1593,13 @@ window.BES_VAK = {
    "h": "h5",
    "q": "Onderzoekers willen weten of alcoholconsumptie (ratio) het probleemoplossend vermogen (ratio) voorspelt, en hoeveel het probleemoplossend vermogen verandert per extra eenheid alcohol. Welke analyse is aangewezen?",
    "o": [
-    "Een Pearson correlatiecoefficient, want die toont alleen de richting en sterkte van het verband",
+    "Een Pearson correlatiecoëfficiënt, want die toont alleen de richting en sterkte van het verband",
     "Een Spearman rangcorrelatie",
     "Een enkelvoudige lineaire regressie",
     "Een chi-kwadraat afhankelijkheidstoets"
    ],
    "a": 2,
-   "u": "Een correlatiecoefficient toont alleen of er een lineair verband is en hoe sterk dat is. Met een enkelvoudige lineaire regressie schat je de richtingscoefficient b1, zodat je het probleemoplossend vermogen kunt voorspellen en het effect per eenheid alcohol kunt kwantificeren. Chi-kwadraat is voor categorische variabelen en Spearman is voor ordinale data, dus beide passen niet."
+   "u": "Een correlatiecoëfficiënt toont alleen of er een lineair verband is en hoe sterk dat is. Met een enkelvoudige lineaire regressie schat je de richtingscoëfficiënt b1, zodat je het probleemoplossend vermogen kunt voorspellen en het effect per eenheid alcohol kunt kwantificeren. Chi-kwadraat is voor categorische variabelen en Spearman is voor ordinale data, dus beide passen niet."
   },
   {
    "h": "h5",
@@ -1935,7 +1936,7 @@ window.BES_VAK = {
     "Voorwaarde t-test: n groter of gelijk aan 30 of de (verschil)data is normaal verdeeld.",
     "Voorwaarde ongepaarde t-test: n1 en n2 elk minstens 30, of beide steekproeven komen uit een normaal verdeelde populatie.",
     "Betrouwbaarheidsinterval: als de getoetste waarde niet in het BI ligt, wordt H0 verworpen.",
-    "Onderscheidingsvermogen (power): de kans om een reeel effect als significant te detecteren."
+    "Onderscheidingsvermogen (power): de kans om een reëel effect als significant te detecteren."
    ]
   },
   {
@@ -1966,13 +1967,13 @@ window.BES_VAK = {
     "Nulhypothese afhankelijkheidstoets: de twee variabelen zijn stochastisch onafhankelijk; de alternatieve hypothese stelt dat ze stochastisch afhankelijk zijn.",
     "Nulhypothese verdelingstoets: de waargenomen verdeling komt overeen met de opgegeven theoretische verdeling of percentages.",
     "Verwachte frequentie: de frequentie die je onder de nulhypothese verwacht, bij de verdelingstoets berekend als proportie maal steekproefomvang n.",
-    "Voorwaarde 20%-regel: bij df groter dan 1 mag niet meer dan 20% van de verwachte frequenties kleiner zijn dan 5.",
+    "Voorwaarde 20%-regel: zodra er meer dan 1 vrijheidsgraden zijn, mag hoogstens een vijfde van de verwachte frequenties onder 5 uitkomen.",
     "Strenge eis bij df gelijk aan 1: dan moet elke verwachte celfrequentie groter of gelijk aan 5 zijn.",
     "Tweede voorwaarde chi-kwadraat: geen enkele verwachte frequentie mag gelijk zijn aan nul.",
     "Vrijheidsgraden afhankelijkheidstoets: df is (r min 1) maal (k min 1), met r rijen en k kolommen.",
-    "Vrijheidsgraden verdelingstoets: df is (k min 1), met k het aantal klassen of categorieen.",
+    "Vrijheidsgraden verdelingstoets: df is (k min 1), met k het aantal klassen of categorieën.",
     "Kolmogorov-Smirnov test: gaat na of de verdeling van een minstens ordinaal gemeten variabele significant afwijkt van een theoretische verdeling.",
-    "KS-nulhypothese: de waargenomen verdeling wijkt niet meer af van de referentieverdeling dan men kan verwachten bij random steekproeven uit die verdeling.",
+    "KS-nulhypothese: de afwijking tussen de geobserveerde verdeling en de referentieverdeling is niet groter dan wat je bij toevallige steekproeftrekking uit die laatste mag verwachten.",
     "KS-werkwijze: een twee-aan-twee vergelijking tussen waargenomen en verwachte cumulatieve frequenties, waarbij het maximale absolute verschil beslissend is.",
     "Voorwaarde Kolmogorov-Smirnov: de steekproefomvang moet minstens 35 bedragen (n groter of gelijk aan 35)."
    ]
@@ -2003,8 +2004,8 @@ window.BES_VAK = {
     "Voorwaarde Pearson: de data zijn bivariaat normaal verdeeld of de steekproefomvang n is groter dan 25.",
     "Rangcorrelatietesten: Spearman en Kendall, gebruikt wanneer beide variabelen op ordinale schaal gemeten zijn.",
     "Voorwaarde rangcorrelatie: de steekproefomvang n is minstens 10.",
-    "Spearman (rs): rangcorrelatiecoefficient met nulhypothese rs gelijk aan 0.",
-    "Kendall (tau): rangcorrelatiecoefficient gebaseerd op concordante en discordante paren, met nulhypothese tau gelijk aan 0.",
+    "Spearman (rs): rangcorrelatiecoëfficiënt met nulhypothese rs gelijk aan 0.",
+    "Kendall (tau): rangcorrelatiecoëfficiënt gebaseerd op concordante en discordante paren, met nulhypothese tau gelijk aan 0.",
     "Nulhypothese correlatie: er is geen verband (r, rs of tau gelijk aan 0); de alternatieve hypothese stelt een verband.",
     "ANOVA: toets om drie of meer ongepaarde groepsgemiddelden te vergelijken op een ratio-variabele.",
     "Design ANOVA: een categorische variabele met meerdere groepen (ongepaarde steekproeven) en een uitkomst op ratio-niveau.",

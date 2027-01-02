@@ -41,1419 +41,1537 @@ window.BES_VAK = {
  "vragen": [
   {
    "h": "h1",
-   "q": "De prefix ortho in de term orthopedagogiek kan op verschillende manieren begrepen worden. Voor de orthopedagogiek kan slechts een betekenis van toepassing zijn. Welke?",
+   "q": "Een student leidt uit het woord 'orthopedagogiek' af dat het vak kinderen die 'scheef' gaan weer recht moet trekken. Welke lezing van 'ortho' past wel bij het vak?",
    "o": [
-    "als rechtzetten wat krom gegroeid is, als een vorm van rechtzetten",
-    "afkomstig van 'orthopedie mentale' zoals gebruikt door Binet",
-    "als een vorm van terug binnen de norm leiden van wat ervan afwijkt",
-    "als aangepast aan, naar de maat van"
-   ],
-   "a": 3,
-   "u": "Het juiste antwoord is: als aangepast aan, naar de maat van."
-  },
-  {
-   "h": "h1",
-   "q": "De orthopedagogiek kent een drievoudige oorsprong. Welke?",
-   "o": [
-    "het onderwijs aan kinderen met een handicap, de zorg voor verwaarloosde kinderen en de ambulante hulpverlening aan kinderen met gedragsproblemen",
-    "het onderwijs aan kinderen met een handicap, de zorg voor verwaarloosde kinderen en de residentiele hulpverlening aan kinderen met gedragsproblemen",
-    "het onderwijs aan chronisch zieke kinderen, de zorg voor verwaarloosde kinderen en de ambulante hulpverlening aan kinderen met gedragsproblemen",
-    "het onderwijs aan kinderen met een handicap, de zorg voor zwakzinnige kinderen en de ambulante hulpverlening aan kinderen met gedragsproblemen"
+    "opvoeding die zich voegt naar wat dit kind nodig heeft",
+    "opvoeding die een scheve groei weer in de juiste richting buigt",
+    "opvoeding die wie afwijkt opnieuw binnen de norm brengt",
+    "opvoeding die zich richt op het oefenen van houding en beweging"
    ],
    "a": 0,
-   "u": "Het juiste antwoord is: het onderwijs aan kinderen met een handicap, de zorg voor verwaarloosde kinderen en de ambulante hulpverlening aan kinderen met gedragsproblemen."
+   "u": "In de orthopedagogiek staat 'ortho' voor op maat: de opvoeding wordt aangepast aan het kind. Rechtzetten of terugbrengen naar de norm legt de verandering eenzijdig bij het kind.",
+   "sleutel": "c3265b58"
   },
   {
    "h": "h1",
-   "q": "Hoe definieerde Hanselmann, ook wel eens de grondlegger van de orthopedagogiek genoemd, het object ervan?",
+   "q": "Wie de wortels van de orthopedagogiek naspeurt, komt bij drie praktijken uit. Welk drietal is dat?",
    "o": [
-    "als kinderen met ontwikkelingsbelemmeringen",
-    "als de problematische opvoedingssituatie",
-    "als de opvoeding van het kind met tekorten",
-    "als kinderen met opvoedingsbelemmeringen"
-   ],
-   "a": 3,
-   "u": "Het juiste antwoord is: als kinderen met opvoedingsbelemmeringen."
-  },
-  {
-   "h": "h1",
-   "q": "In de ontwikkeling van de orthopedagogiek als wetenschap kunnen een drietal fasen worden onderscheiden. Welke opsomming is juist?",
-   "o": [
-    "Een eerste fase is het onderwijs aan het afwijkende kind, een tweede fase de opvang van het verwaarloosde kind en een derde fase de ambulante zorg aan gezinnen in opvoedingsnood.",
-    "Een eerste fase is de opvoeding van het afwijkende kind, een tweede de hulpverlening aan het kind in opvoedingsnood en een derde fase de hulpverlening bij een problematische opvoedingssituatie.",
-    "Een eerste fase is de opvoeding van het afwijkende kind, een tweede fase de hulpverlening aan het gehandicapte kind en een derde fase de hulpverlening aan het gezin in opvoedingsnood.",
-    "Een eerste fase is de opvoeding van het kind met een handicap, een tweede fase de hulpverlening aan het kind in opvoedingsnood, een derde fase de hulpverlening aan ouders met een verstandelijke beperking."
+    "les voor langdurig zieke kinderen, opvang van verwaarloosde kinderen en begeleiding van jongeren met gedragsproblemen zonder opname",
+    "les voor kinderen met een beperking, opvang van verwaarloosde kinderen en begeleiding van jongeren met gedragsproblemen zonder opname",
+    "les voor kinderen met een beperking, opvang van verwaarloosde kinderen en behandeling van jongeren met gedragsproblemen in instellingen",
+    "les voor kinderen met een beperking, verzorging van zwakzinnige kinderen en begeleiding van jongeren met gedragsproblemen zonder opname"
    ],
    "a": 1,
-   "u": "Het juiste antwoord is: Een eerste fase is de opvoeding van het afwijkende kind, een tweede de hulpverlening aan het kind in opvoedingsnood en een derde fase de hulpverlening bij een problematische opvoedingssituatie.."
+   "u": "De drie bronnen zijn onderwijs aan kinderen met een handicap, zorg voor verwaarloosde kinderen en ambulante hulp bij gedragsproblemen. Zwakzinnigenzorg is geen aparte derde wortel.",
+   "sleutel": "9a4902e5"
+  },
+  {
+   "h": "h1",
+   "q": "Welke vraag zou Hanselmann, een van de grondleggers van het vak, als vertrekpunt van de orthopedagogiek hebben gekozen?",
+   "o": [
+    "Welke tekorten heeft dit kind en hoe voed je het ondanks die tekorten op?",
+    "Wanneer zien ouders en kind in hun opvoedingssituatie geen uitweg meer?",
+    "Wat belemmert de opvoeding van dit kind?",
+    "Wat houdt de ontwikkeling van dit kind tegen?"
+   ],
+   "a": 2,
+   "u": "Hanselmann omschreef het object als kinderen met opvoedingsbelemmeringen, dus de hindernissen liggen in de opvoeding. Ontwikkelingsbelemmeringen en de problematische opvoedingssituatie zijn andere omschrijvingen van het object.",
+   "sleutel": "5a8aa8a5"
+  },
+  {
+   "h": "h1",
+   "q": "In welke reeks staan de accenten van de orthopedagogiek als wetenschap in de juiste volgorde, van vroeger naar later?",
+   "o": [
+    "de problematische opvoedingssituatie, daarna het kind in opvoedingsnood, ten slotte het afwijkende kind",
+    "het kind in opvoedingsnood, daarna het afwijkende kind, ten slotte de problematische opvoedingssituatie",
+    "het afwijkende kind, daarna de problematische opvoedingssituatie, ten slotte het kind in opvoedingsnood",
+    "het afwijkende kind, daarna het kind in opvoedingsnood, ten slotte de problematische opvoedingssituatie"
+   ],
+   "a": 3,
+   "u": "De blik verschoof van het kind dat afwijkt naar het kind dat in nood is en daarna naar de hele opvoedingssituatie. Zo kwam het probleem steeds minder alleen bij het kind te liggen.",
+   "sleutel": "86511455"
   },
   {
    "h": "h2",
-   "q": "Opvoedingsdoelen kunnen gebruikt worden om opvoedingsproblemen te omschrijven. Snelle probeert opvoedingsdoelen uit te leggen in termen van minimale rationaliteit en minimale moraliteit. Hij maakt een onderscheid tussen interne opvoedingsimpassen en externe opvoedingsimpassen. Welke uitspraak is correct?",
+   "q": "Een moeder vindt zelf dat haar zoon niet groeit naar het redelijke en morele gedrag dat zij minimaal verwacht, en zij loopt daarin vast. Hoe noem je dit in de termen van Snik?",
    "o": [
-    "in het geval van een interne opvoedingsimpasse meent een opvoeder dat de ontwikkeling van de opvoedeling niet verloopt in de gewenste richting (van minimale rationaliteit en minimale moraliteit)",
-    "in het geval van een externe opvoedingsimpasse meent een opvoeder dat de ontwikkeling (in termen van minimale rationaliteit en minimale moraliteit) van de opvoedeling negatief beinvloed wordt door negatieve externe factoren",
-    "in het geval van een interne opvoedingsimpasse meent een buitenstander dat de ontwikkeling van de opvoedeling niet verloopt in de gewenste richting (mr en mm) als gevolg van interne factoren bij de opvoedeling of de opvoeder",
-    "in het geval van een externe opvoedingsimpasse betreft het kinderen die traditioneel tot het onderzoeksdomein van de orthopedagogiek worden gerekend zoals kinderen met verstandelijke beperking, met autisme etc."
+    "een interne opvoedingsimpasse, omdat de opvoeder zelf vaststelt dat de gewenste ontwikkeling uitblijft",
+    "een externe opvoedingsimpasse, omdat de opvoeder meent dat invloeden van buiten het gezin de groei schaden",
+    "een interne opvoedingsimpasse, omdat een buitenstander vaststelt dat de oorzaak in de persoon van het kind ligt",
+    "een externe opvoedingsimpasse, omdat het gaat om de klassieke doelgroep met bijvoorbeeld autisme"
    ],
    "a": 0,
-   "u": "Het juiste antwoord is: in het geval van een interne opvoedingsimpasse meent een opvoeder dat de ontwikkeling van de opvoedeling niet verloopt in de gewenste richting (van minimale rationaliteit en minimale moraliteit)."
+   "u": "Bij een interne impasse is het de opvoeder zelf die oordeelt dat de ontwikkeling niet in de richting van minimale rationaliteit en moraliteit gaat. Het oordeel van een buitenstander is daarvoor niet het kenmerk.",
+   "sleutel": "ee04d7d8"
   },
   {
    "h": "h7",
-   "q": "Welke uitspraak is fout?",
+   "q": "Vier studenten doen een uitspraak over classificeren en diagnosticeren. Wie zit ernaast?",
    "o": [
-    "Het doel van classificatie is het ordenen van informatie, communicatie en predictie.",
-    "De verhouding tussen diagnostiek en behandeling of begeleiding is duidelijk. Daar waar de diagnostiek stopt, begint de begeleiding.",
-    "Een classificatie is de beschrijving van de problematiek en geen etiologische uitspraak.",
-    "Het hedendaagse classificeren van kinderen doet een beroep op een mengeling van verschillende modellen waarbij twee modellen op het voorplan staan: het medische en het sociale model."
+    "Arif: door te classificeren kun je informatie ordenen, erover communiceren en voorspellingen doen.",
+    "Bo: diagnostiek stopt strikt op het moment dat de begeleiding van start gaat.",
+    "Cas: een classificatie beschrijft wat het probleem is, maar zegt niet waardoor het ontstond.",
+    "Dana: wie vandaag een kind classificeert, mengt modellen, vooral het medische en het sociale."
    ],
    "a": 1,
-   "u": "Het juiste antwoord is: De verhouding tussen diagnostiek en behandeling of begeleiding is duidelijk. Daar waar de diagnostiek stopt, begint de begeleiding.."
+   "u": "Diagnostiek en begeleiding lopen in elkaar over: ook tijdens de hulp komt nieuwe informatie binnen die het beeld bijstelt. Een strakke grens tussen beide bestaat dus niet.",
+   "sleutel": "2f542586"
   },
   {
    "h": "h7",
-   "q": "Welke uitspraak is correct?",
+   "q": "Een orthopedagoge laat ouders een vragenlijst uit het ASEBA-systeem van Achenbach invullen. Wat voor uitkomst mag zij verwachten?",
    "o": [
-    "Het ASEBA systeem van Achenbach is een orthopedagogisch classificatiesysteem.",
-    "Het ASEBA systeem van Achenbach is een non-categoriaal classificatiesysteem.",
-    "Het ASEBA systeem van Achenbach is een systeem dat afwijkingen op een zeer nauwkeurige kwalitatieve wijze uitdrukt.",
-    "Het ASEBA systeem van Achenbach is een systeem dat steeds onverzoenbaar zal zijn met psychiatrische classificatiesystemen."
-   ],
-   "a": 1,
-   "u": "Het juiste antwoord is: Het ASEBA systeem van Achenbach is een non-categoriaal classificatiesysteem.."
-  },
-  {
-   "h": "h7",
-   "q": "Welke stelling over orthopedagogische diagnostiek is correct?",
-   "o": [
-    "Orthopedagogische diagnostiek is in de eerste plaats een classificerende activiteit. Zodra de stoornis van het kind volgens een classificatiesysteem is benoemd, is het diagnostisch proces afgerond en komt de opvoedingssituatie pas in beeld bij de behandeling.",
-    "Orthopedagogische diagnostiek moet een bijdrage leveren aan de beschrijving en de analyse van de POS. Deze informatie kan aanleiding geven tot een handelingsplan enz. Dit laatste is echter niet noodzakelijk. De diagnosticus kan volstaan met beschrijven en verklaren.",
-    "Orthopedagogische diagnostiek gebeurt in een spanningsveld. De diagnosticus moet heel wat keuzes maken. Duidelijk is wel dat hij steeds zal kiezen voor de deductieve werkwijze.",
-    "Orthopedagogische diagnostiek waarbij een beroep wordt gedaan op de deductieve werkwijze impliceert een binnenperspectief. De orthopedagoog voert een dialoog met de hulpvrager."
-   ],
-   "a": 1,
-   "u": "Het juiste antwoord is: Orthopedagogische diagnostiek moet een bijdrage leveren aan de beschrijving en de analyse van de POS. Deze informatie kan aanleiding geven tot een handelingsplan enz. Dit laatste is echter niet noodzakelijk. De diagnosticus kan volstaan met beschrijven en verklaren.."
-  },
-  {
-   "h": "h8",
-   "q": "Welke uitspraak is juist?",
-   "o": [
-    "Inclusie heeft geen internationale rechtsbasis.",
-    "Inclusie heeft te maken met een geloof in een tolerante en accepterende samenleving.",
-    "Inclusie beperkt zich tot het onderwijs en speelt geen rol bij wonen, werken of vrije tijd.",
-    "Inclusie kan gesitueerd worden in het ontwikkelingsparadigma."
-   ],
-   "a": 1,
-   "u": "Het juiste antwoord is: Inclusie heeft te maken met een geloof in een tolerante en accepterende samenleving.."
-  },
-  {
-   "h": "h3",
-   "q": "In de mensenrechtenbenadering is een verstandelijke beperking...",
-   "o": [
-    "een anomalie of afwijking",
-    "een ontwikkeling die kan worden voorkomen dmv stimuleringsprogramma's",
-    "het resultaat van een niet op gelijkwaardige manier te kunnen participeren aan de maatschappij",
-    "het resultaat van een niet kunnen beantwoorden van een persoon aan de verwachting van de omgeving"
+    "een uitspraak over de vraag tot welke orthopedagogische doelgroep het kind behoort",
+    "een rijk kwalitatief verslag dat precies vertelt hoe elk probleem zich uit",
+    "scores die aangeven in welke mate probleemgedrag aanwezig is, zonder het kind in een categorie te plaatsen",
+    "een psychiatrische diagnose die per definitie niet naast andere systemen kan worden gelegd"
    ],
    "a": 2,
-   "u": "Het juiste antwoord is: het resultaat van een niet op gelijkwaardige manier te kunnen participeren aan de maatschappij."
+   "u": "ASEBA is non-categoriaal: het werkt met dimensies waarop een kind hoger of lager scoort. Het levert cijfers op en is niet per definitie onverenigbaar met psychiatrische classificatie.",
+   "sleutel": "9691574c"
   },
   {
-   "h": "h3",
-   "q": "Welke uitspraak is fout? Een verstandelijke handicap...",
+   "h": "h7",
+   "q": "Een diagnosticus beschrijft en verklaart de problematische opvoedingssituatie van een gezin, maar schrijft geen handelingsplan. Hoe beoordeel je dat?",
    "o": [
-    "Een verstandelijke handicap is steeds genetisch bepaald.",
-    "Een verstandelijke handicap gaat gepaard met een beneden gemiddeld cognitief functioneren.",
-    "Een verstandelijke handicap gaat gepaard met beperkingen op het vlak van de sociale redzaamheid.",
-    "Een verstandelijke handicap moet zich manifesteren voor de leeftijd van 18 jaar."
-   ],
-   "a": 0,
-   "u": "Het juiste antwoord is: Een verstandelijke handicap is steeds genetisch bepaald.."
-  },
-  {
-   "h": "h3",
-   "q": "We onderscheiden 4 subgroepen binnen de auditieve handicaps. Welke groep bestaat niet?",
-   "o": [
-    "doven",
-    "slechthorenden",
-    "perilinguale gehoorstoornis",
-    "postlinguale gehoorstoornis"
-   ],
-   "a": 2,
-   "u": "Het juiste antwoord is: perilinguale gehoorstoornis."
-  },
-  {
-   "h": "h8",
-   "q": "Welke stelling is correct?",
-   "o": [
-    "De toelating tot het BO wordt bepaald door de directie van de school, die op basis van een intakegesprek zelf beslist over de inschrijving.",
-    "De toelating tot het BO kan slechts mits het voorleggen van een inschrijvingsverslag dat bestaat uit een attest en verantwoordingsprotocol.",
-    "De toelating tot het BO kan slechts na doorverwijzing door een huisarts, pediater of psycholoog/orthopedagoog.",
-    "De toelating tot het BO kan slechts na doorverwijzing door een algemene CLB-medewerker zonder verslag."
-   ],
-   "a": 1,
-   "u": "Het juiste antwoord is: De toelating tot het BO kan slechts mits het voorleggen van een inschrijvingsverslag dat bestaat uit een attest en verantwoordingsprotocol.."
-  },
-  {
-   "h": "h3",
-   "q": "Welke uitspraak is juist?",
-   "o": [
-    "De diagnose van een verstandelijke handicap berust uitsluitend op een intelligentiemeting.",
-    "De diagnose van een verstandelijke handicap is een omvattende term voor een stoornis in het ontwikkelingsproces en andere op volwassen leeftijd verworven intellectuele beperkingen zoals een hersenletsel.",
-    "De diagnose van een verstandelijke handicap houdt een IQ tussen de grenzen 70/75-85 in.",
-    "De diagnose van een verstandelijke handicap houdt een beperking in inzake persoonlijke onafhankelijkheid, sociale verantwoordelijkheid en redzaamheid."
+    "Dat is onvolledig, want diagnostiek zonder handelingsplan telt niet als diagnostiek.",
+    "Dat is onjuist, want de diagnosticus had moeten stoppen zodra de stoornis van het kind benoemd was.",
+    "Dat kan alleen als de diagnosticus uitsluitend deductief werkte en met niemand van het gezin in gesprek ging.",
+    "Dat kan, want beschrijven en analyseren is de kern en een plan mag volgen maar hoeft niet."
    ],
    "a": 3,
-   "u": "Het juiste antwoord is: De diagnose van een verstandelijke handicap houdt een beperking in inzake persoonlijke onafhankelijkheid, sociale verantwoordelijkheid en redzaamheid.."
+   "u": "Orthopedagogische diagnostiek moet de problematische opvoedingssituatie helpen beschrijven en analyseren. Een handelingsplan kan daaruit voortkomen, maar is geen verplicht eindproduct.",
+   "sleutel": "a52f3593"
   },
   {
-   "h": "h7",
-   "q": "Welke groep termen hoort niet thuis in het rijtje van het ICF-model?",
+   "h": "h8",
+   "q": "Welke uitgangsgedachte past het best bij het streven naar inclusie?",
    "o": [
-    "Anatomische eigenschappen, functies en stoornissen",
-    "Contextuele factoren: externe omgeving en persoonlijke factoren",
-    "Gunstige ontwikkeling en problematische opvoedingssituatie",
-    "Participatie en participatieproblemen"
+    "Een samenleving kan verschillen tussen mensen verdragen en iedereen erbij laten horen.",
+    "Iemand mag meedoen zodra die zich door training voldoende aan de groep heeft aangepast.",
+    "Gelijke kansen zijn een zaak van de klas; wonen en werk vallen erbuiten.",
+    "Inclusie is een goedbedoeld ideaal waarvoor geen internationaal verdrag een grondslag biedt."
    ],
-   "a": 2,
-   "u": "Het juiste antwoord is: Gunstige ontwikkeling en problematische opvoedingssituatie."
+   "a": 0,
+   "u": "Inclusie steunt op het geloof in een tolerante, aanvaardende samenleving en geldt voor alle levensdomeinen. Eerst moeten aanpassen hoort eerder bij het ontwikkelingsdenken.",
+   "sleutel": "1d31dc97"
   },
   {
    "h": "h3",
-   "q": "Welke uitspraak is fout?",
+   "q": "Noor heeft een verstandelijke beperking en krijgt geen toegang tot de sportclub in haar buurt. Waar legt de mensenrechtenbenadering het probleem?",
    "o": [
-    "In de cognitieve informatieverwerkingsbenadering probeert men kinderen met een verstandelijke beperking metacognitieve vaardigheden bij te brengen.",
-    "Ondersteuning is er in de eerste plaats op gericht dat personen met een verstandelijke beperking zelf keuzes kunnen maken en de regie over hun dagelijkse leven behouden.",
-    "Factoren die de kwaliteit van leven van personen met een verstandelijke beperking bepalen, verschillen fundamenteel van deze factoren van personen zonder verstandelijke beperking.",
-    "Recente modellen van gezinsgericht werken geven een specifieke invulling aan de wijze waarop ouders het best ondersteund worden."
+    "bij een afwijking in Noors aanleg die eerst medisch in kaart moet komen",
+    "bij de drempels waardoor zij niet als gelijke kan deelnemen",
+    "bij het uitblijven van stimulering die de beperking had kunnen voorkomen",
+    "bij Noor, die niet kan voldoen aan wat de club van leden verwacht"
+   ],
+   "a": 1,
+   "u": "In deze benadering ontstaat de beperking doordat iemand niet op voet van gelijkheid aan de maatschappij kan deelnemen. De oplossing ligt dus in rechten en toegankelijkheid, niet in het veranderen van de persoon.",
+   "sleutel": "220fdbc9"
+  },
+  {
+   "h": "h3",
+   "q": "Bij het nalezen van iemands aantekeningen over verstandelijke beperking moet je één regel schrappen. Welke?",
+   "o": [
+    "Het verstandelijk functioneren ligt duidelijk onder het gemiddelde.",
+    "Er zijn ook problemen met zich sociaal redden in het dagelijks leven.",
+    "De oorzaak is altijd terug te voeren op erfelijk materiaal.",
+    "De beperking wordt al tijdens de ontwikkelingsjaren, voor de volwassenheid, zichtbaar."
    ],
    "a": 2,
-   "u": "Het juiste antwoord is: Factoren die de kwaliteit van leven van personen met een verstandelijke beperking bepalen, verschillen fundamenteel van deze factoren van personen zonder verstandelijke beperking.."
+   "u": "Een verstandelijke beperking kan ook andere oorzaken hebben, zoals infecties, zuurstoftekort bij de geboorte of omgevingsfactoren. De overige regels zijn de gangbare criteria.",
+   "sleutel": "ca36fd8d"
+  },
+  {
+   "h": "h3",
+   "q": "Een overzicht van auditieve handicaps telt vier groepen, maar iemand heeft er een verzonnen bijgeschreven. Welke van deze termen hoort niet in dat viertal?",
+   "o": [
+    "slechthorendheid",
+    "prelinguale gehoorstoornis",
+    "postlinguale gehoorstoornis",
+    "perilinguale gehoorstoornis"
+   ],
+   "a": 3,
+   "u": "De indeling telt doven, slechthorenden en pre- en postlinguale gehoorstoornissen. Een perilinguale groep maakt daar geen deel van uit.",
+   "sleutel": "6fa6968c"
+  },
+  {
+   "h": "h8",
+   "q": "Ouders willen hun dochter inschrijven in een school voor buitengewoon onderwijs. Wat moet er volgens de klassieke toelatingsregeling zijn?",
+   "o": [
+    "een inschrijvingsverslag, samengesteld uit een attest en een verantwoordingsprotocol",
+    "een intakegesprek, waarna de directeur zelf over de toelating beslist",
+    "een verwijsbrief van de huisarts, een kinderarts of een psycholoog",
+    "een mondeling advies van een CLB-medewerker, zonder dat er iets op papier staat"
+   ],
+   "a": 0,
+   "u": "In die regeling vraagt toelating een inschrijvingsverslag met een attest en een verantwoordingsprotocol; een arts of directeur kan dat niet vervangen. Sinds het M-decreet spreekt men van een verslag van het CLB.",
+   "sleutel": "92bfc8cc"
+  },
+  {
+   "h": "h3",
+   "q": "Sam, 16 jaar, scoort laag op een intelligentietest. Wat moet nog blijken voor je van een verstandelijke beperking kunt spreken?",
+   "o": [
+    "dat het IQ in de zone van 70/75 tot 85 valt",
+    "dat Sam ook beperkt is in zelfstandig functioneren, sociale verantwoordelijkheid en zelfredzaamheid",
+    "dat niets anders nodig is, omdat de testscore op zichzelf volstaat",
+    "dat het om een verlies gaat dat pas op volwassen leeftijd door hersenletsel optrad"
+   ],
+   "a": 1,
+   "u": "Een lage testscore alleen is niet genoeg: ook het adaptief functioneren moet beperkt zijn. De zone 70/75 tot 85 ligt boven de grens voor een verstandelijke beperking.",
+   "sleutel": "1d31dc97"
+  },
+  {
+   "h": "h7",
+   "q": "Een team vult een ICF-schema in voor een jongen. Welke rubriek zullen ze daarin niet aantreffen?",
+   "o": [
+    "lichaamsfuncties en anatomische structuren, met mogelijke stoornissen",
+    "deelname aan het maatschappelijk leven en de problemen daarbij",
+    "gunstige ontwikkeling tegenover problematische opvoedingssituatie",
+    "externe en persoonlijke factoren die de context vormen"
+   ],
+   "a": 2,
+   "u": "ICF werkt met functies en structuren, activiteiten, participatie en contextfactoren. Het begrippenpaar rond de problematische opvoedingssituatie komt uit de orthopedagogiek, niet uit ICF.",
+   "sleutel": "df7216bb"
+  },
+  {
+   "h": "h3",
+   "q": "Welke bewering over werken met personen met een verstandelijke beperking klopt niet?",
+   "o": [
+    "Binnen de informatieverwerkingsbenadering oefent men ook in nadenken over het eigen denken.",
+    "Goede ondersteuning laat de persoon zelf kiezen en de regie over het dagelijks leven houden.",
+    "Nieuwere gezinsgerichte modellen werken op een eigen manier uit hoe je ouders het best steunt.",
+    "Wat hun leven goed maakt, is van een heel andere aard dan wat dat bij anderen doet."
+   ],
+   "a": 3,
+   "u": "De factoren die de kwaliteit van leven bepalen, zoals relaties, zelfbepaling en deelname, zijn in wezen voor iedereen dezelfde. Wel kan iemand meer ondersteuning nodig hebben om ze te bereiken.",
+   "sleutel": "2f542586"
   },
   {
    "h": "h1",
-   "q": "Wie was historisch gezien het eerst?",
+   "q": "Je zet vier namen uit de geschiedenis van de zorg en het onderwijs op een tijdlijn. Wie komt helemaal links, als vroegste?",
    "o": [
-    "Valentin Haüy",
-    "Charles-Michel de l'Épée",
-    "M.T. De Brabandere",
-    "Jean-Marc Gaspard Itard"
+    "de l'Épée",
+    "Haüy",
+    "Itard",
+    "De Brabandere"
    ],
-   "a": 1,
-   "u": "Het juiste antwoord is: Charles-Michel de l'Épée."
+   "a": 0,
+   "u": "De l'Épée startte zijn dovenonderwijs rond 1760. Haüy volgde met onderwijs voor blinden in de jaren 1780 en Itard werkte rond 1800.",
+   "sleutel": "6f4fb804"
   },
   {
    "h": "h8",
-   "q": "Opleidingsvorm 2 van het buitengewoon onderwijs (BO)...",
+   "q": "Een leerling volgt opleidingsvorm 2 in het buitengewoon onderwijs. Waarop bereidt die vorm voor?",
    "o": [
-    "wordt georganiseerd voor het BO type 1",
-    "Heeft tot doel leerlingen een sociale vorming te geven ten einde hun integratie mogelijk te maken in een beschermd leefmilieu",
-    "Wordt georganiseerd voor het BO type 4",
-    "Heeft tot doel leerlingen een algemene en sociale vorming en beroepsvorming te geven ten einde hun integratie mogelijk te maken in een gewoon arbeids- en leefmilieu"
+    "op een leven en werk in het gewone milieu, met een volwaardige beroepsopleiding",
+    "op een plaats in een beschermd leefmilieu, vooral via sociale vorming",
+    "op doorstroming naar hoger onderwijs, zoals bij leerlingen van type 4",
+    "op de eisen van het gewone lager onderwijs, zoals beoogd voor type 1"
    ],
    "a": 1,
-   "u": "Het juiste antwoord is: Heeft tot doel leerlingen een sociale vorming te geven ten einde hun integratie mogelijk te maken in een beschermd leefmilieu."
+   "u": "Opleidingsvorm 2 richt zich op integratie in een beschermde omgeving. Voorbereiden op het gewone arbeids- en leefmilieu is het doel van een hogere opleidingsvorm.",
+   "sleutel": "ee8e0a34"
   },
   {
    "h": "h8",
-   "q": "Het Geïntegreerd Onderwijs (GON) is sedert 1994 mogelijk ...",
+   "q": "Toen het geïntegreerd onderwijs (GON) vanaf 1994 werd uitgebreid, kon één type van het buitengewoon onderwijs er niet op aansluiten. Welk?",
    "o": [
-    "enkel voor leerlingen met een attest 4, 6 of 7",
-    "voor alle typen van het BO met uitzondering van type 5",
-    "voor type 8 in het kader van reintegratie (deze na minstens 6 maanden in het BO)",
-    "voor leerlingen met een matige en ernstige verstandelijke beperking slechts op het niveau van het kleuter- en lager onderwijs"
+    "type 4",
+    "type 6",
+    "type 5",
+    "type 7"
    ],
-   "a": 1,
-   "u": "Het juiste antwoord is: voor alle typen van het BO met uitzondering van type 5."
+   "a": 2,
+   "u": "GON stond vanaf 1994 open voor alle typen behalve type 5. Dat type is onderwijs voor zieke kinderen, die in een ziekenhuis of voorziening verblijven.",
+   "sleutel": "39cc2caf"
   },
   {
    "h": "h8",
-   "q": "Opleidingsvorm 3 van het BO bestaat uit 3 fasen. Welke fase bestaat niet?",
+   "q": "Een brochure over opleidingsvorm 3 beschrijft de weg die een leerling aflegt. Welke fasenaam is er ten onrechte in geslopen?",
    "o": [
     "Observatiefase",
-    "Diagnostische fase",
-    "Orienteeringsfase",
-    "Kwalificatiefase"
-   ],
-   "a": 1,
-   "u": "Het juiste antwoord is: Diagnostische fase."
-  },
-  {
-   "h": "h8",
-   "q": "Welke uitspraak is fout?",
-   "o": [
-    "Een cruciaal element in het afstemmen van het onderwijsaanbod op de specifieke noden van de leerling betreft de verdeling ervan in pedagogische eenheden.",
-    "Een groepswerkplan wordt opgesteld voor een groep leerlingen en vormt de leidraad voor het dagelijkse functioneren",
-    "De leerlingen uit een pedagogische eenheid kunnen tot verschillende leerjaren behoren.",
-    "Leerlingen van een pedagogische eenheid behoren steeds tot hetzelfde type van het BO"
+    "Oriënteringsfase",
+    "Kwalificatiefase",
+    "Diagnostische fase"
    ],
    "a": 3,
-   "u": "Het juiste antwoord is: Leerlingen van een pedagogische eenheid behoren steeds tot hetzelfde type van het BO."
+   "u": "Opleidingsvorm 3 leidt van observeren en oriënteren naar kwalificeren voor een beroep. Diagnostiek gebeurt bij de verwijzing en is geen leerfase.",
+   "sleutel": "9126c5b5"
   },
   {
    "h": "h8",
-   "q": "Er bestaat heel veel kritiek op het BO. Welke uitspraak is fout?",
+   "q": "Een school voor buitengewoon onderwijs organiseert zich in pedagogische eenheden. Welke veronderstelling hierover is onterecht?",
    "o": [
-    "Steeds meer wordt de rol van het onderwijs benadrukt in het ontstaan van leerproblemen. Het BO vervult er een alibifunctie.",
-    "Het BO creeert etiketten, self-fulfilling prophecy's en stigmatiseert.",
-    "De verschillende soorten beperkingen vertonen veel meetbare verschillen op het gebied van leer- en gedragskenmerken. Het onderwijsaanbod moet dan ook bestaan uit een voldoende groot aantal verschillende onderwijstypes.",
-    "Kinderen uit gezinnen met een migratieachtergrond en uit kansarme gezinnen worden opvallend vaker naar het BO verwezen, wat aantoont dat ook sociale achtergrond en taal meespelen bij een verwijzing."
-   ],
-   "a": 2,
-   "u": "Het juiste antwoord is: De verschillende soorten beperkingen vertonen veel meetbare verschillen op het gebied van leer- en gedragskenmerken. Het onderwijsaanbod moet dan ook bestaan uit een voldoende groot aantal verschillende onderwijstypes.."
-  },
-  {
-   "h": "h5",
-   "q": "De meeste definities van leerstoornissen zijn een combinatie van een aantal criteria. Welke?",
-   "o": [
-    "Het specificiteitcriterium, het discrepantiecriterium en het exclusiviteitscriterium",
-    "Het specificiteitcriterium, het normaliteitscriterium en het exclusiviteitscriterium",
-    "Het discrepantiecriterium, het exclusiviteitcriterium en het normaliteitscriterium",
-    "Het specificiteitcriterium, het discrepantiecriterium en het co-morbiditeitscriterium"
+    "Alle leerlingen in zo'n eenheid moeten uit een en hetzelfde onderwijstype komen.",
+    "Die indeling helpt om het aanbod op de noden van elke leerling af te stemmen.",
+    "Voor een groep komt er een werkplan dat het dagelijks werk richting geeft.",
+    "In een eenheid kunnen leerlingen van uiteenlopende leerjaren samen zitten."
    ],
    "a": 0,
-   "u": "Het juiste antwoord is: Het specificiteitcriterium, het discrepantiecriterium en het exclusiviteitscriterium."
+   "u": "Pedagogische eenheden worden samengesteld op basis van noden, dus over leerjaren en eventueel over typen heen. Gelijk type is geen voorwaarde.",
+   "sleutel": "2f542586"
+  },
+  {
+   "h": "h8",
+   "q": "Drie van deze uitspraken zijn gangbare kritieken op het buitengewoon onderwijs. Welke is dat niet?",
+   "o": [
+    "Het ontlast het gewone onderwijs, dat zo zijn eigen aandeel in leerproblemen niet hoeft te bekijken.",
+    "De groepen verschillen zo duidelijk in leren en gedrag dat elk een eigen onderwijstype verdient.",
+    "Een verwijzing plakt een etiket dat stigmatiseert en verwachtingen kan waarmaken.",
+    "Kinderen uit kansarme en anderstalige gezinnen komen er verhoudingsgewijs te vaak terecht."
+   ],
+   "a": 1,
+   "u": "Critici wijzen er juist op dat de groepen in leer- en gedragskenmerken weinig meetbaar verschillen, zodat een fijne opdeling in types moeilijk te verantwoorden is.",
+   "sleutel": "31b31f1b"
   },
   {
    "h": "h5",
-   "q": "Prevalentiecijfers van leerstoornissen verschillen sterk van onderzoek tot onderzoek. Van welk element zijn zij NIET afhankelijk?",
+   "q": "Bij een jongen met leesproblemen gaat men na of het probleem beperkt is tot een domein, of er een kloof is met wat men verwacht en of andere oorzaken uit te sluiten zijn. Welke drie criteria past men toe?",
    "o": [
-    "de onderzochte populatie",
-    "de gebruikte definitie",
-    "de tijdsperiode waarin het onderzoek werd uitgevoerd",
-    "de prevalentie van depressie bij kinderen"
+    "normaliteit, discrepantie en exclusiviteit",
+    "specificiteit, normaliteit en exclusiviteit",
+    "specificiteit, discrepantie en exclusiviteit",
+    "specificiteit, discrepantie en co-morbiditeit"
    ],
-   "a": 3,
-   "u": "Het juiste antwoord is: de prevalentie van depressie bij kinderen."
+   "a": 2,
+   "u": "Beperkt tot een domein is specificiteit, de kloof is discrepantie en het uitsluiten van andere verklaringen is exclusiviteit. Samen voorkomen met andere stoornissen is geen criterium.",
+   "sleutel": "cad5b99f"
   },
   {
    "h": "h5",
-   "q": "Welke stelling over de behandeling van leerstoornissen is correct?",
+   "q": "Twee onderzoeken vinden heel verschillende percentages kinderen met een leerstoornis. Welke verklaring ligt het minst voor de hand?",
    "o": [
-    "De behandeling van leerstoornissen hoort in de eerste plaats bij de medische sector, omdat de oorzaak neurologisch is",
-    "De behandeling van leerstoornissen gebeurt liefst vanuit het basisfunctiemodel",
-    "De behandeling van leerstoornissen gebeurt adhv lateralisatie-oefeningen",
-    "De behandeling van leerstoornissen moet in de eerste plaats vanuit een pedagogisch perspectief vorm krijgen"
+    "Ze hanteerden niet dezelfde omschrijving van een leerstoornis.",
+    "Ze bestudeerden kinderen uit verschillende groepen.",
+    "Ze werden in een verschillende periode uitgevoerd.",
+    "In de ene regio komt depressie bij kinderen vaker voor."
    ],
    "a": 3,
-   "u": "Het juiste antwoord is: De behandeling van leerstoornissen moet in de eerste plaats vanuit een pedagogisch perspectief vorm krijgen."
+   "u": "Prevalentiecijfers van leerstoornissen hangen af van definitie, populatie en tijd van onderzoek. Hoe vaak depressie voorkomt, bepaalt die cijfers niet.",
+   "sleutel": "bfd4475b"
+  },
+  {
+   "h": "h5",
+   "q": "Een school vraagt hoe ze hulp aan een leerling met een leerstoornis het best opzet. Welk advies past bij de huidige inzichten?",
+   "o": [
+    "Vertrek van wat de leerling pedagogisch en didactisch nodig heeft om te leren.",
+    "Train eerst de onderliggende basisfuncties; het lezen en rekenen volgen dan vanzelf.",
+    "Laat de leerling lateralisatie-oefeningen doen om links en rechts te ordenen.",
+    "Verwijs de behandeling naar de medische sector, want de oorzaak zit in de hersenen."
+   ],
+   "a": 0,
+   "u": "De aanpak hoort in de eerste plaats pedagogisch te zijn, met gerichte oefening van de schoolse vaardigheden zelf. Training van basisfuncties of lateralisatie draagt weinig over naar lezen en rekenen.",
+   "sleutel": "2b97653e"
   },
   {
    "h": "h6",
-   "q": "Welke uitspraak over de secundaire preventie van kindermishandeling is juist?",
+   "q": "Een dienst wil gezinnen met verhoogd risico op kindermishandeling vroeg opsporen. Met welk probleem moet de dienst rekening houden?",
    "o": [
-    "Deze vorm van preventie gaat ervan uit dat alle gezinnen een even groot risico op kindermishandeling dragen",
-    "Het taxeren van de risico's op en het voorspellen of zich al dan niet kindermishandeling zal voordoen is moeilijk",
-    "De POS-schaal is het enige instrument dat geen aanzienlijke foutenmarge heeft",
-    "De secundaire preventie resulteert in een uithuisplaatsing"
+    "Alle gezinnen lopen evenveel risico, zodat selecteren geen zin heeft.",
+    "Voorspellen in welk gezin mishandeling werkelijk zal voorkomen, blijft onzeker.",
+    "De POS-schaal lost dit op, want die maakt als enig instrument haast geen fouten.",
+    "Elk gezin dat als risicogezin wordt aangeduid, komt uit op uithuisplaatsing."
    ],
    "a": 1,
-   "u": "Het juiste antwoord is: Het taxeren van de risico's op en het voorspellen of zich al dan niet kindermishandeling zal voordoen is moeilijk."
+   "u": "Secundaire preventie richt zich op risicogroepen, maar risicotaxatie levert altijd valse alarmen en gemiste gevallen op. Geen enkel instrument is daar vrij van.",
+   "sleutel": "57fbe67e"
   },
   {
    "h": "h8",
-   "q": "De nota van minister F. Vandenbroucke onderscheidt vier zorgniveaus. Welke uitspraak is correct?",
+   "q": "In de nota van minister F. Vandenbroucke met vier zorgniveaus zit een leerling op niveau 2. Wat betekent dat voor leerplan en getuigschrift?",
    "o": [
-    "Op zorgniveau 1 en 2 geldt het gewone curriculum en de normale eindcertificering",
-    "Zorgniveau 1 en 2 worden aangeboden door gewone scholen, zorgniveau 3 en 4 door de scholen voor BO.",
-    "Voor cluster 2 worden alle zorgniveaus georganiseerd",
-    "Iets vergelijkbaars met het huidige GON-onderwijs zal worden georganiseerd voor zorgniveau 2 en 3"
+    "De leerling volgt een individueel leerplan en krijgt een aangepast attest.",
+    "De leerling moet overstappen naar een school voor buitengewoon onderwijs.",
+    "De leerling volgt het gewone curriculum met de normale eindcertificering.",
+    "De leerling krijgt dit niveau alleen als die tot cluster 2 behoort."
    ],
-   "a": 0,
-   "u": "Het juiste antwoord is: Op zorgniveau 1 en 2 geldt het gewone curriculum en de normale eindcertificering."
+   "a": 2,
+   "u": "Op de eerste twee zorgniveaus blijven het gewone curriculum en de gewone certificering gelden. Pas op hogere niveaus wordt daarvan afgeweken.",
+   "sleutel": "f1059b7f"
   },
   {
    "h": "h1",
-   "q": "Welke uitspraak is fout? Volgens Kok is...",
+   "q": "Welke weergave van Koks visie op opvoeden is niet juist?",
    "o": [
-    "Bij specifiek opvoeden plant de opvoeder zijn handelen bewust, voert hij het uit en evalueert hij het achteraf, telkens vanuit de hele opvoedingssituatie",
-    "Specifiek opvoeden is nodig wanneer opvoeden niet meer spontaan en vanzelfsprekend verloopt",
-    "Bij het specifiek opvoeden staat het tweedegraadstrategisch handelen centraal. Het is leidend voor het eerstegraads- en derdegraadstrategisch handelen",
-    "In de opvoedrelatie vormt het kind zich aan een voor-geleefde omgeving"
+    "Wanneer opvoeden niet meer vanzelf lukt, is specifiek opvoeden aangewezen.",
+    "Het kind vormt zich binnen de opvoedrelatie aan een omgeving die de opvoeder voorleeft.",
+    "Bij specifiek opvoeden denkt de opvoeder bewust na over wat die doet en waarom.",
+    "De strategie van de tweede graad stuurt bij specifiek opvoeden die van de eerste en derde graad aan."
    ],
-   "a": 2,
-   "u": "Het juiste antwoord is: Bij het specifiek opvoeden staat het tweedegraadstrategisch handelen centraal. Het is leidend voor het eerstegraads- en derdegraadstrategisch handelen."
+   "a": 3,
+   "u": "De tweede graad is niet de spil die de andere twee stuurt. De basis ligt bij de eerste graad, het opvoedingsklimaat, dat door de andere wordt aangevuld en niet opzijgeschoven.",
+   "sleutel": "d45f2e15"
   },
   {
    "h": "h2",
-   "q": "Wat verstaat Wim Ter Horst precies onder 'problematische opvoedingssituatie' (POS)?",
+   "q": "In welk gezin is volgens Wim Ter Horst sprake van een problematische opvoedingssituatie?",
    "o": [
-    "Het is een opvoedingssituatie waarin de opvoeders de zogenaamde grondvormen (aanraken, spelen, feesten, ...) moeten toepassen",
-    "Het is een opvoedingssituatie waarin de openheid van de opvoeder wordt beperkt door een tekort aan vitaliteit",
-    "Het is een opvoedingssituatie waarin het menselijke plannen in het gedrag komt.",
-    "Het is een opvoedingssituatie die door de betrokkenen als uitzichtloos, zinloos, bedreigend wordt ervaren. Er is geen perspectief meer."
+    "De ouders en hun kind zien geen uitweg meer en beleven de toestand als zinloos en dreigend.",
+    "De ouders passen de grondvormen, zoals spelen en feesten, bewust toe om het contact te voeden.",
+    "De ouders zijn door vermoeidheid wat minder ontvankelijk, maar geloven dat het goed komt.",
+    "De ouders beginnen hun aanpak van een lastige periode stap voor stap te plannen."
    ],
-   "a": 3,
-   "u": "Het juiste antwoord is: Het is een opvoedingssituatie die door de betrokkenen als uitzichtloos, zinloos, bedreigend wordt ervaren. Er is geen perspectief meer.."
+   "a": 0,
+   "u": "Voor Ter Horst draait de POS om de beleving van uitzichtloosheid: de betrokkenen zien geen perspectief meer. Moeilijkheden waarbij men nog vertrouwen heeft, vallen daar niet onder.",
+   "sleutel": "b70521e8"
   },
   {
    "h": "h6",
-   "q": "De langetermijngevolgen van mishandeling zijn ernstig. Welke uitspraak is correct?",
+   "q": "Lien werd als kind mishandeld en verwacht nu zelf een baby. Wat kan de kans verkleinen dat het patroon zich herhaalt?",
    "o": [
-    "Uit longitudinaal onderzoek blijkt dat de intergenerationele overdracht van mishandeling vooral erfelijk bepaald is, waardoor latere ondersteuning van de ouders er weinig aan verandert",
-    "Het hebben van een gehechtheidsband met een of meerdere volwassenen tijdens de kindertijd kan de langetermijngevolgen verzachten en de intergenerationele overdracht tegengaan",
-    "Hierbij geldt de dosishypothese. De ernst van de mishandeling bepaalt uitsluitend de fysieke symptomen",
-    "Mishandelde ouders laten het eigen perspectief meer los ten voordele van het kind."
+    "Niets wezenlijks, want de overdracht tussen generaties ligt vooral in de genen vast.",
+    "Dat zij als kind met minstens één volwassene een veilige gehechtheidsband heeft gehad.",
+    "Dat de mishandeling geen zichtbare lichamelijke sporen naliet, want alleen die tellen.",
+    "Dat zij leert haar eigen standpunt volledig boven dat van haar kind te stellen."
    ],
    "a": 1,
-   "u": "Het juiste antwoord is: Het hebben van een gehechtheidsband met een of meerdere volwassenen tijdens de kindertijd kan de langetermijngevolgen verzachten en de intergenerationele overdracht tegengaan."
+   "u": "Een of meer steunende gehechtheidsrelaties werken als buffer tegen de gevolgen op lange termijn en tegen intergenerationele overdracht. Overdracht is dus geen vast lot.",
+   "sleutel": "54773a25"
   },
   {
    "h": "h3",
-   "q": "Rioux schrijft dat we inzake verstandelijke handicap verschillende benaderingen kunnen onderscheiden. Welke?",
+   "q": "Rioux ordent de manieren van kijken naar verstandelijke handicap. Welk viertal hoort daarbij?",
    "o": [
-    "defectbenadering, de ontwikkelingsbenadering en de burgerschapsbenadering",
-    "de biomedische benadering, de functionele benadering, de omgevingsbenadering en de mensenrechtenbenadering",
-    "de defectbenadering, de gedragsbenadering, de functionele benadering en de burgerschapsbenadering",
-    "de medisch-biologische benadering, de ontwikkelingsbenadering, de functionele benadering en de mensenrechtenbenadering"
+    "de defectbenadering, de gedragsbenadering, de functionele en de burgerschapsbenadering",
+    "de medische, de ontwikkelingsgerichte, de functionele en de mensenrechtenbenadering",
+    "de biomedische, de functionele, de omgevings- en de mensenrechtenbenadering",
+    "de defectbenadering, de ontwikkelings-, de omgevings- en de burgerschapsbenadering"
    ],
-   "a": 1,
-   "u": "Het juiste antwoord is: de biomedische benadering, de functionele benadering, de omgevingsbenadering en de mensenrechtenbenadering."
+   "a": 2,
+   "u": "Rioux onderscheidt twee benaderingen die het probleem in de persoon leggen (biomedisch en functioneel) en twee die naar de samenleving kijken (omgeving en mensenrechten). Defect, ontwikkeling en burgerschap zijn de paradigma's van Van Gennep.",
+   "sleutel": "7f914814"
   },
   {
    "h": "h7",
-   "q": "De cognitieve as in het orthopedagogische classificatiesysteem van Kok heeft twee polen. Welke?",
+   "q": "Op de cognitieve as van Koks classificatie staat een s-pool tegenover een v-pool. Welke uitleg maakt dat verschil op de juiste manier duidelijk?",
    "o": [
-    "De s-pool waar zich het kind bevindt dat veel structuur nodig heeft en de v-pool waar zich het kind bevindt met een overdreven behoefte aan variatie.",
-    "De s-pool waar de vraag naar structuur moet worden gesitueerd en de v-pool waar we de vraag naar langzamerhand variëren moeten lokaliseren.",
-    "De s-pool waar zich het kind bevindt met een gebrek aan structuur en de v-pool waar zich het kind bevindt met een tekort aan variatie",
-    "De s-pool waar zich het kind met ADHD bevindt en de v-pool waar zich het autistische kind bevindt"
-   ],
-   "a": 1,
-   "u": "Het juiste antwoord is: De s-pool waar de vraag naar structuur moet worden gesitueerd en de v-pool waar we de vraag naar langzamerhand variëren moeten lokaliseren.."
-  },
-  {
-   "h": "h8",
-   "q": "Wil inclusief onderwijs slagen, moet aan een aantal voorwaarden worden voldaan. Welke uitspraak is fout?",
-   "o": [
-    "De regelgeving moet worden aangepast. Een voorbeeld hiervan is het doorbreken van het leerstofjaarklassensysteem en het afschaffen van de eindtermen",
-    "Leerkrachten moeten vooral proberen tegemoet te komen aan de behoeften van iedere leerling. Een democratische houding en een geloof in gelijkwaardigheid zijn slechts van secundair belang",
-    "De directeur van de school moet zelf in inclusie geloven, een duidelijke visie uitdragen en zijn leerkrachten concreet ondersteunen met overleg, vorming en tijd om samen les voor te bereiden",
-    "De leerling speelt een actieve rol bij de bepaling van wat zal worden geleerd. Deze stelt een persoonlijk leer- of studieplan op"
-   ],
-   "a": 1,
-   "u": "Het juiste antwoord is: Leerkrachten moeten vooral proberen tegemoet te komen aan de behoeften van iedere leerling. Een democratische houding en een geloof in gelijkwaardigheid zijn slechts van secundair belang."
-  },
-  {
-   "h": "h8",
-   "q": "In het leerzorgkader van Frank Vandenbroucke worden clusters van specifieke onderwijs- en opvoedingsbehoeften onderscheiden. Welke cluster is fout gedefinieerd?",
-   "o": [
-    "cluster 1: deze leerlingen hebben geen beperkingen",
-    "cluster 2: deze leerlingen hebben leerbeperkingen zoals leerstoornissen of een ontwikkelingsachterstand",
-    "cluster 3: deze kinderen hebben functiebeperkingen",
-    "cluster 4: deze leerlingen hebben uitsluitend een autismespectrumstoornis of ADHD"
+    "De s-pool staat voor kinderen met te veel structuur en de v-pool voor kinderen met te veel variatie.",
+    "De s-pool staat voor de stoornis ADHD en de v-pool voor autisme.",
+    "De s-pool staat voor een overdreven drang naar variatie en de v-pool voor een gebrek eraan.",
+    "De s-pool staat voor de nood aan structuur en de v-pool voor de nood aan geleidelijk variëren."
    ],
    "a": 3,
-   "u": "Het juiste antwoord is: cluster 4: deze leerlingen hebben uitsluitend een autismespectrumstoornis of ADHD."
+   "u": "De polen beschrijven wat het kind van de opvoeder vraagt: houvast door structuur of geleidelijk leren variëren. Het zijn geen namen van stoornissen.",
+   "sleutel": "8d83634a"
+  },
+  {
+   "h": "h8",
+   "q": "Een schooldirectie somt op wat nodig is om inclusief onderwijs te doen slagen. Welk punt uit de lijst deugt niet?",
+   "o": [
+    "Inspelen op elke leerling is de kern; een democratische houding en geloof in gelijkwaardigheid komen pas later aan bod.",
+    "Regels zoals het leerstofjaarklassensysteem en de eindtermen moeten ter discussie kunnen staan en zo nodig verdwijnen.",
+    "De directeur draagt de visie zelf uit en maakt tijd vrij voor overleg, vorming en gezamenlijke voorbereiding.",
+    "De leerling denkt actief mee over de leerinhoud en stelt een eigen studieplan op."
+   ],
+   "a": 0,
+   "u": "Een democratische houding en het geloof dat iedereen gelijkwaardig is, vormen juist het fundament van inclusie. Zonder die basis blijft het aanpassen van lessen te weinig.",
+   "sleutel": "b0bb7f61"
+  },
+  {
+   "h": "h8",
+   "q": "Welke koppeling tussen een cluster uit het leerzorgkader van Frank Vandenbroucke en de bedoelde leerlingen is te eng of onjuist?",
+   "o": [
+    "cluster 1 en leerlingen zonder een beperking",
+    "cluster 4 en alleen leerlingen met autisme of ADHD",
+    "cluster 2 en leerlingen met een leerstoornis of ontwikkelingsachterstand",
+    "cluster 3 en leerlingen met een functiebeperking"
+   ],
+   "a": 1,
+   "u": "Cluster 4 is breder dan enkel autisme en ADHD: het gaat ook om andere problemen in gedrag en sociaal functioneren. De andere koppelingen kloppen met de indeling.",
+   "sleutel": "1444160b"
   },
   {
    "h": "h3",
-   "q": "Kruis de juiste uitspraak aan omtrent gehoorstoornissen:",
+   "q": "Je vergelijkt geleidingsstoornissen met perceptiestoornissen van het gehoor. Welke uitspraak is juist?",
    "o": [
-    "Een geleidingsstoornis is een stoornis in de overbrenging van het geluid thv het binnenoor, het middenoor of de uitwendige gehoorgang",
-    "Een perceptiestoornis is een gehoorsverlies als gevolg van een stoornis van het binnenoor, gehoorszenuwen, gehoorbanen en hersenschors",
-    "een geleidingsstoornis gaat gepaard met een abnormaal snelle toename van waargenomen luidheid bij versterking van het geluid",
-    "Een perceptiestoornis resulteert in een maximaal gehoorsverlies van 60 dB"
+    "Een geleidingsstoornis kan haar oorsprong hebben in de gehoorgang, het middenoor of de gehoorzenuw.",
+    "Een geleidingsstoornis herken je eraan dat harder geluid abnormaal snel veel luider lijkt.",
+    "Bij een perceptiestoornis zit het probleem in het binnenoor of verderop, in zenuw, banen of hersenschors.",
+    "Bij een perceptiestoornis kan het verlies nooit groter worden dan ongeveer 60 dB."
    ],
-   "a": 1,
-   "u": "Het juiste antwoord is: Een perceptiestoornis is een gehoorsverlies als gevolg van een stoornis van het binnenoor, gehoorszenuwen, gehoorbanen en hersenschors."
+   "a": 2,
+   "u": "Perceptiestoornissen liggen bij het waarnemen van het signaal, vanaf het binnenoor. Een bovengrens van ongeveer 60 dB hoort bij geleidingsverlies en de snel toenemende luidheid juist bij perceptieverlies.",
+   "sleutel": "36337708"
   },
   {
    "h": "h8",
-   "q": "Een orthopedagogische interventie wil resulteren in een verbetering van het handelen. Dit is mogelijk op drie niveaus. Kruis het foute niveau aan.",
+   "q": "Na een orthopedagogische interventie kijkt men wat er beter is gaan lopen. Welke doelstelling valt buiten de drie niveaus waarop dat kan?",
    "o": [
-    "technische of instrumentele verbeteringen",
-    "verbeteringen in het interpretatiekader",
-    "verbetering van de levensomstandigheden",
-    "verbeteren van het absolute welbevinden"
+    "De opvoeders beschikken over betere technieken en hulpmiddelen.",
+    "De betrokkenen kijken met een ander begrip naar wat er gebeurt.",
+    "De omstandigheden waarin het gezin leeft, zijn verbeterd.",
+    "Iedereen in het gezin bereikt een volkomen welbevinden."
    ],
    "a": 3,
-   "u": "Het juiste antwoord is: verbeteren van het absolute welbevinden."
+   "u": "Verbetering kan instrumenteel zijn, in het interpretatiekader liggen of de levensomstandigheden betreffen. Een absoluut welbevinden is geen haalbaar of onderscheiden niveau.",
+   "sleutel": "b910971a"
   },
   {
    "h": "h8",
-   "q": "Hanteren van situaties door de opvoeder...",
+   "q": "Tijdens het avondeten gooit een kind boos een beker om. De begeleidster reageert zo dat het voorval iets wordt waar het kind van leert. Wat doet zij?",
    "o": [
-    "is een gerichte actie van de opvoeder om een dagelijkse of incidentele gebeurtenis groeibevorderend te laten zijn",
-    "houdt in het nadenken over de totale materiele en immateriele omgeving van het kind",
-    "moet steeds ook als zich geen problemen of incidenten voordoen plaatsvinden",
-    "komt pas aan bod nadat het handelingsplan is opgesteld en beperkt zich tot het bijsturen van probleemgedrag op het moment zelf"
+    "Ze hanteert een situatie: gericht handelen bij een alledaags of onverwacht voorval om er groei uit te halen.",
+    "Ze doet aan klimaatcreatie: ze overdenkt de hele materiële en immateriële omgeving van het kind.",
+    "Ze voert een vast programma uit dat op elk moment moet draaien, ook als er niets voorvalt.",
+    "Ze onderdrukt probleemgedrag, wat pas mag nadat een handelingsplan is vastgelegd."
    ],
    "a": 0,
-   "u": "Het juiste antwoord is: is een gerichte actie van de opvoeder om een dagelijkse of incidentele gebeurtenis groeibevorderend te laten zijn."
+   "u": "Hanteren van situaties is gericht ingrijpen bij gewone of toevallige gebeurtenissen zodat ze de ontwikkeling bevorderen. Het nadenken over de totale omgeving heet klimaatcreatie.",
+   "sleutel": "d852377b"
   },
   {
    "h": "h7",
-   "q": "Aan de dialoog worden een aantal postulaten verondersteld. Kruis het foute alternatief aan:",
+   "q": "Een dialoog veronderstelt bepaalde postulaten over de gesprekspartners. Welke term hoort daar niet bij?",
    "o": [
-    "Intentionaliteit",
-    "Rationaliteit",
-    "Authenticiteit",
-    "Behoeftebeginsel"
+    "authenticiteit",
+    "behoeftebeginsel",
+    "intentionaliteit",
+    "rationaliteit"
    ],
-   "a": 3,
-   "u": "Het juiste antwoord is: Behoeftebeginsel."
+   "a": 1,
+   "u": "Men veronderstelt dat de ander bedoelingen heeft, redelijk is en oprecht spreekt. Het behoeftebeginsel is geen voorwaarde voor dialoog.",
+   "sleutel": "6fc08f88"
   },
   {
    "h": "h8",
-   "q": "Klimaatcreatie impliceert dat er nagedacht wordt over...?",
+   "q": "Een leefgroep herschikt de kamers, het dagritme en de sfeer zodat de kinderen zich er beter kunnen ontwikkelen. Hoe heet dit onderdeel van het opvoedend handelen?",
    "o": [
-    "de totale materiele en immateriele omgeving van het kind",
-    "gerichte acties van een opvoeder om een incidentele gebeurtenis groeibevorderend te laten zijn",
-    "welke de onderhandelbare en niet-onderhandelbare situaties zijn",
-    "hoe aan de opvoedrelatie wordt vormgegeven en hoe deze relatie wordt onderhouden"
+    "hanteren van situaties",
+    "onderhouden van de opvoedrelatie",
+    "klimaatcreatie",
+    "afbakenen van wat onderhandelbaar is"
    ],
-   "a": 0,
-   "u": "Het juiste antwoord is: de totale materiele en immateriele omgeving van het kind."
+   "a": 2,
+   "u": "Klimaatcreatie gaat over de hele omgeving, zowel de materiële inrichting als de sfeer en omgang. Hanteren van situaties slaat op ingrijpen bij een concreet voorval.",
+   "sleutel": "88c6b045"
   },
   {
    "h": "h5",
-   "q": "Er kan een onderscheid gemaakt worden tussen primaire leerstoornissen en secundaire leerproblemen. Kruis het foute alternatief aan:",
+   "q": "Iemand vat het verschil tussen primaire leerstoornissen en secundaire leerproblemen samen. Welke zin uit die samenvatting is verkeerd?",
    "o": [
-    "Primaire leerstoornissen zijn het gevolg van specifieke problemen bij het leren van schoolse vaardigheden zonder dat andere gebieden vertraagd hoeven te zijn",
-    "Primaire leerstoornissen zijn algemene taalontwikkelingsproblemen waardoor alle schoolse vaardigheden automatisch moeilijker verlopen",
-    "Secundaire leerproblemen zijn het gevolg van omstandigheden buiten het leren van die vaardigheden zelf",
-    "Secundaire leerproblemen zijn te situeren in de omgeving (gezin, school) en het kind zelf (gedragsproblemen)"
+    "Een primaire stoornis treft het leren van een schoolse vaardigheid zelf, terwijl andere domeinen niet achter hoeven te lopen.",
+    "Een secundair probleem komt voort uit iets anders dan het leerproces van die vaardigheid.",
+    "Bij secundaire problemen kan de oorzaak bij het gezin, de school of het gedrag van het kind liggen.",
+    "Een primaire stoornis is een brede taalachterstand die daardoor elk schoolvak vanzelf zwaarder maakt."
    ],
-   "a": 1,
-   "u": "Het juiste antwoord is: Primaire leerstoornissen zijn algemene taalontwikkelingsproblemen waardoor alle schoolse vaardigheden automatisch moeilijker verlopen."
+   "a": 3,
+   "u": "Een primaire leerstoornis is specifiek. Een algemeen taalontwikkelingsprobleem dat alle vaardigheden hindert, maakt van de leermoeilijkheden juist een gevolg van iets anders.",
+   "sleutel": "30ea9fa2"
   },
   {
    "h": "h1",
-   "q": "Jan Waterink introduceerde de volgende benamingen in ons vakgebied:",
+   "q": "Naast 'orthopedagogiek' bracht Jan Waterink nog een andere benaming in ons vakgebied binnen. Welke?",
    "o": [
-    "Hij introduceerde de term speciale pedagogiek omdat opvoeding van speciale kinderen betreft.",
-    "Hij introduceerde de term klinische pedagogiek en wilde orthopedagogiek voor lichtere handicaps reserveren.",
-    "Hij introduceerde de term therapeutische pedagogiek omdat hij wilde beklemtonen dat kinderen recht hebben op effectieve therapieën",
-    "Hij introduceerde de term genezende pedagogiek"
+    "klinische pedagogiek",
+    "speciale pedagogiek",
+    "therapeutische pedagogiek",
+    "genezende pedagogiek"
    ],
-   "a": 1,
-   "u": "Het juiste antwoord is: Hij introduceerde de term klinische pedagogiek en wilde orthopedagogiek voor lichtere handicaps reserveren.."
+   "a": 0,
+   "u": "Waterink introduceerde de term klinische pedagogiek en stelde die naast de orthopedagogiek. De andere benamingen zijn niet van hem afkomstig.",
+   "sleutel": "80473242"
   },
   {
    "h": "h8",
-   "q": "Over ziekenhuisopnames van kinderen:",
+   "q": "Een ziekenhuis bekijkt hoe de opname van kinderen de voorbije decennia is veranderd. Welke trend mag het verwachten?",
    "o": [
-    "De meeste kindergeneeskundige ziekenhuisopnames zijn gepland",
-    "Als gevolg van een grotere overlevingskans neemt de gemiddelde duur toe",
-    "Het aantal ziekenhuisopnames bleef stabiel de laatste 20 jaar",
-    "Dagopnames vervangen steeds meer een echte ziekenhuisopname met overnachting"
+    "De meeste opnames op pediatrie worden nu lang vooraf ingepland.",
+    "Steeds vaker gaat een kind dezelfde dag naar huis in plaats van te blijven slapen.",
+    "Doordat meer kinderen overleven, duurt een gemiddelde opname steeds langer.",
+    "Het aantal opnames is al twintig jaar lang op hetzelfde peil gebleven."
    ],
-   "a": 3,
-   "u": "Het juiste antwoord is: Dagopnames vervangen steeds meer een echte ziekenhuisopname met overnachting."
+   "a": 1,
+   "u": "Dagopnames nemen meer en meer de plaats in van verblijven met overnachting. Daardoor daalt de gemiddelde verblijfsduur eerder dan dat die stijgt.",
+   "sleutel": "56924d8c"
   },
   {
    "h": "h6",
-   "q": "Over het probleem van definities van kindermishandeling. Welke uitspraak is fout?",
+   "q": "Welke bewering over het afbakenen van kindermishandeling houdt geen stand?",
    "o": [
-    "Het is zeer moeilijk om een duidelijke definitie te geven van wat kindermishandeling nu juist is",
-    "Opvattingen over het slaan van kinderen wijzigen in de loop van de tijd",
-    "Wanneer kinderen seksueel misbruik rapporteerden werden ze historisch gezien altijd direct geloofd door rechters",
-    "In sommige culturen wordt het slaan van kinderen getolereerd terwijl het in andere landen bij wet is verboden"
+    "Wat als slaan van een kind nog door de beugel kan, verschuift met de tijd.",
+    "Een sluitende omschrijving van mishandeling opstellen blijkt erg lastig.",
+    "Rechtbanken hechtten vroeger steevast meteen geloof aan een kind dat seksueel misbruik meldde.",
+    "Lijfstraffen die in de ene cultuur worden aanvaard, zijn elders wettelijk verboden."
    ],
    "a": 2,
-   "u": "Het juiste antwoord is: Wanneer kinderen seksueel misbruik rapporteerden werden ze historisch gezien altijd direct geloofd door rechters."
+   "u": "Historisch werden kinderen die misbruik meldden vaak gewantrouwd of weggewuifd. Dat de grenzen van mishandeling afhangen van tijd en cultuur, klopt wel.",
+   "sleutel": "f44a6bfb"
   },
   {
    "h": "h8",
-   "q": "Over psychosomatosen en somatoforme klachten:",
+   "q": "Een kind heeft astma-aanvallen die door spanning verergeren. Wat onderscheidt zo'n psychosomatose van een somatoforme klacht?",
    "o": [
-    "In geval van psychosomatosen is er een aantoonbare lichamelijke ziekte",
-    "Somatoforme stoornissen en psychosomatische problemen kunnen duidelijk van elkaar worden onderscheiden",
-    "In geval van somatoforme aandoeningen is een patho-fysiologisch substraat aanwezig",
-    "Functionele klachten en somatoforme stoornissen zijn hetzelfde"
-   ],
-   "a": 0,
-   "u": "Het juiste antwoord is: In geval van psychosomatosen is er een aantoonbare lichamelijke ziekte."
-  },
-  {
-   "h": "h1",
-   "q": "Broekaert schrijft dat studenten in de orthopedagogiek moeten leren 'met Bocuse naar de markt te gaan'. Wat bedoelt hij hiermee?",
-   "o": [
-    "Net als koks, gaan orthopedagogen op een zeer intuïtieve manier te werk.",
-    "De vraag van de cliënt bepaalt wat de orthopedagoog zal aanbieden, net zoals de markt bepaalt wat de kok klaar zal maken.",
-    "Koks trekken zich weinig aan van waarom een gerecht lekker smaakt. Als het maar lekker smaakt! Zo ook orthopedagogen.",
-    "Bocuse is de uitvinder van de 'nouvelle cuisine', een keuken gekenmerkt door eenvoud. Orthopedagogen streven bij het integreren van verschillende methoden ook eenvoud na."
-   ],
-   "a": 1,
-   "u": "Het juiste antwoord is: De vraag van de cliënt bepaalt wat de orthopedagoog zal aanbieden, net zoals de markt bepaalt wat de kok klaar zal maken.."
-  },
-  {
-   "h": "h1",
-   "q": "Louis Van Gelder (1962) heeft het over de drievoudige oorsprong van de orthopedagogiek. Wat bedoelt hij daarmee?",
-   "o": [
-    "Hij bedoelt dat de orthopedagogiek haar oorsprong vindt in onderwijs aan doven, blinden en zwakzinnigen.",
-    "Hij bedoelt dat de orthopedagogiek haar ontstaan heeft te danken aan drie specifieke grondleggers.",
-    "Hij bedoelt dat de orthopedagogiek is voortgekomen uit drie wetenschappen die elk een deel van het vakgebied opeisten, namelijk de geneeskunde, de psychologie en de rechtswetenschap, en dat die drie nog steeds om voorrang strijden.",
-    "Hij bedoelt dat de orthopedagogiek haar oorsprong vindt in het onderwijs aan kinderen met een handicap, in de zorg voor verlaten en verwaarloosde kinderen en in de hulpverlening met de bedoeling crimineel gedrag te voorkomen."
+    "Bij de somatoforme klacht is er een pathofysiologisch substraat, bij astma niet.",
+    "Beide begrippen zijn in de praktijk altijd haarscherp uit elkaar te houden.",
+    "Beide zijn hetzelfde als een functionele klacht, dus er is geen verschil.",
+    "Bij de psychosomatose is er een aantoonbare lichamelijke ziekte."
    ],
    "a": 3,
-   "u": "Het juiste antwoord is: Hij bedoelt dat de orthopedagogiek haar oorsprong vindt in het onderwijs aan kinderen met een handicap, in de zorg voor verlaten en verwaarloosde kinderen en in de hulpverlening met de bedoeling crimineel gedrag te voorkomen.."
+   "u": "Bij een psychosomatose bestaat er een vaststelbare lichamelijke aandoening waarop psychische factoren inwerken. Bij somatoforme klachten vindt men die lichamelijke basis niet.",
+   "sleutel": "ba3a2b81"
   },
   {
    "h": "h1",
-   "q": "Prof. A. Van Gennep (2000) onderscheidt drie paradigma's. Waarom kunnen we Paul Moor een voorloper van het burgerschapsparadigma noemen?",
+   "q": "Broekaert gebruikt het beeld van 'met Bocuse naar de markt gaan' voor studenten orthopedagogiek. Welke werkhouding illustreert dat beeld?",
    "o": [
-    "Omdat hij de aandacht niet toespitst op dat waarin het kind teleurstelt maar op dat wat we voor het kind kunnen doen.",
-    "Omdat hij niet zozeer een stoornis centraal stelt, maar veeleer een bedreiging van de opvoeding.",
-    "Omdat hij aangeeft dat een opvoedingsbelemmering hieruit bestaat dat de in een gemeenschap gangbare opvoedingsvormen niet toegankelijk zijn.",
-    "Omdat hij al beklemtoonde dat de mens pas mens wordt door opvoeding."
+    "Je stemt je aanbod af op wat de cliënt vraagt en wat de situatie biedt, zoals een kok op de markt.",
+    "Je vertrouwt op je intuïtie, zoals een kok die zonder nadenken te werk gaat.",
+    "Je gebruikt wat werkt en vraagt niet waarom, zoals een kok die enkel op smaak let.",
+    "Je houdt het bij het combineren van methoden zo sober mogelijk, zoals in de nouvelle cuisine."
    ],
    "a": 0,
-   "u": "Het juiste antwoord is: Omdat hij de aandacht niet toespitst op dat waarin het kind teleurstelt maar op dat wat we voor het kind kunnen doen.."
+   "u": "Een kok beslist op de markt wat hij klaarmaakt op grond van wat er ligt. Zo bepaalt de hulpvraag wat de orthopedagoog aanbiedt, niet een vooraf vastgelegd recept.",
+   "sleutel": "5d7b28c3"
   },
   {
    "h": "h1",
-   "q": "De uitgangspunten en theoretische inzichten overziend, kunnen we concluderen dat:",
+   "q": "Louis Van Gelder (1962) ziet de orthopedagogiek uit drie stromen ontstaan. Welk trio initiatieven vertegenwoordigt die drie?",
    "o": [
-    "Wim Ter Horst een hermeneutisch-fenomenologische orthopedagoog moet worden genoemd en Jacobus Kok een empirisch-analytische.",
-    "Wim Ter Horst een hermeneutisch-fenomenologische orthopedagoog moet worden genoemd en Jacobus Kok een kritische.",
-    "Wim Ter Horst een kritische orthopedagoog moet worden genoemd en Jacobus Kok een empirisch-analytische.",
-    "Wim Ter Horst en Jacobus Kok beiden hermeneutisch-fenomenologische orthopedagogen moeten worden genoemd."
+    "een school voor doven, een school voor blinden en een gesticht voor zwakzinnige kinderen",
+    "een klas voor kinderen met een handicap, een tehuis voor verlaten kinderen en hulp die criminaliteit moet voorkomen",
+    "een kinderpsychiatrische afdeling, een psychologisch laboratorium en een jeugdrechtbank",
+    "drie scholen die elk door een grondlegger van het vak in een ander land zijn opgericht"
    ],
-   "a": 0,
-   "u": "Het juiste antwoord is: Wim Ter Horst een hermeneutisch-fenomenologische orthopedagoog moet worden genoemd en Jacobus Kok een empirisch-analytische.."
+   "a": 1,
+   "u": "Van Gelder noemt onderwijs aan kinderen met een handicap, zorg voor verlaten en verwaarloosde kinderen en hulp om crimineel gedrag te voorkomen. Drie soorten onderwijs vormen slechts één van die stromen.",
+   "sleutel": "ea82f50c"
   },
   {
-   "h": "h7",
-   "q": "Het medisch model heeft de volgende drie fundamentele kenmerken:",
+   "h": "h1",
+   "q": "Welke gedachte van Paul Moor loopt vooruit op wat Van Gennep later het burgerschapsparadigma noemt?",
    "o": [
-    "Het betreft een algoritmische vertaling van de werkelijkheid; het is een stoornissenmodel; het is een deficit-model.",
-    "De oorzaak van deviant gedrag wordt gesitueerd in biologische anomalieën; het is een deficit-model; het is een cross-cultureel model.",
-    "Het is typisch voor de wijze waarop in de geneeskunde problemen worden aangepakt; het schrijft deviant gedrag toe aan biologisch-biochemische oorzaken; deficits zijn een cross-cultureel fenomeen.",
-    "Problemen worden gesitueerd in het individu en niet in de omgeving; anomalieën zijn onafhankelijk van de sociale status of culturele groep; het is een heuristisch model dat niet letterlijk is op te vatten."
+    "Een mens wordt pas werkelijk mens doordat hij opgevoed wordt.",
+    "Een belemmering bestaat erin dat gewone opvoedingsvormen voor dit kind niet toegankelijk zijn.",
+    "Kijk niet waarin een kind tekortschiet, maar wat wij voor dat kind kunnen doen.",
+    "Niet de stoornis is het eigenlijke probleem, wel dat de opvoeding bedreigd wordt."
    ],
    "a": 2,
-   "u": "Het juiste antwoord is: Het is typisch voor de wijze waarop in de geneeskunde problemen worden aangepakt; het schrijft deviant gedrag toe aan biologisch-biochemische oorzaken; deficits zijn een cross-cultureel fenomeen.."
+   "u": "Moor verlegt de aandacht van wat het kind niet kan naar de ondersteuning die de omgeving kan bieden. Dat sluit aan bij het burgerschapsdenken, waarin ondersteuning centraal staat.",
+   "sleutel": "78dd1b0b"
+  },
+  {
+   "h": "h1",
+   "q": "Je plaatst Wim Ter Horst en Jacobus Kok bij een wetenschapsopvatting. Welke toewijzing is juist?",
+   "o": [
+    "Beiden willen vooral begrijpen hoe opvoeding beleefd wordt en zijn dus hermeneutisch-fenomenologisch.",
+    "Ter Horst werkt empirisch-analytisch en Kok hermeneutisch-fenomenologisch.",
+    "Ter Horst denkt kritisch-maatschappelijk en Kok empirisch-analytisch.",
+    "Ter Horst werkt hermeneutisch-fenomenologisch en Kok empirisch-analytisch."
+   ],
+   "a": 3,
+   "u": "Ter Horst vertrekt van het verstaan van de beleefde opvoedingssituatie. Kok werkt meer vanuit indeling en toetsbare verbanden tussen kindtype en aanpak.",
+   "sleutel": "822546e4"
   },
   {
    "h": "h7",
-   "q": "Twee soorten van classificatiesystemen kunnen worden onderscheiden. Welke omschrijving is juist?",
+   "q": "Welke beschrijving geeft drie grondtrekken van het medisch model weer?",
    "o": [
-    "Klinisch-psychiatrische systemen waarin stoornissen als onafhankelijke entiteiten worden beschouwd; empirisch-statistische systemen steunen op uitkomsten van multivariate analyses op grote steekproeven.",
-    "Klinisch-psychiatrische systemen kenschetsen de etiologie; empirisch-statistische systemen zijn uitsluitend top-down modellen.",
-    "Klinisch-psychiatrische systemen ontstaan uit factoranalyses op vragenlijsten bij grote groepen kinderen; empirisch-statistische systemen worden door commissies van clinici opgesteld en beschrijven stoornissen als aparte entiteiten.",
-    "Klinisch-psychiatrische systemen zijn uitsluitend top-down experimentele modellen; empirisch-statistische zijn inductieve modellen."
+    "werkwijze naar geneeskundig voorbeeld; biologisch-biochemische oorzaken van deviant gedrag; tekorten die in elke cultuur voorkomen",
+    "stappenplan als een algoritme; indeling in stoornissen; aandacht voor wat iemand tekortkomt",
+    "probleem in de omgeving; oorzaak in sociale verhoudingen; tekorten die per cultuur verschillen",
+    "werkwijze naar geneeskundig voorbeeld; oorzaken in de opvoeding; tekorten die per sociale klasse verschillen"
    ],
    "a": 0,
-   "u": "Het juiste antwoord is: Klinisch-psychiatrische systemen waarin stoornissen als onafhankelijke entiteiten worden beschouwd; empirisch-statistische systemen steunen op uitkomsten van multivariate analyses op grote steekproeven.."
+   "u": "Het medisch model past de geneeskundige aanpak toe, zoekt de oorzaak in biologie en biochemie en beschouwt tekorten als onafhankelijk van cultuur. Omgeving en opvoeding als oorzaak horen er niet bij.",
+   "sleutel": "6f87d533"
+  },
+  {
+   "h": "h7",
+   "q": "Een onderzoeker laat via multivariate analyse op gegevens van duizenden kinderen zien welke problemen samen optreden. Wat onderscheidt dit soort systeem van een klinisch-psychiatrisch systeem?",
+   "o": [
+    "Het klinisch-psychiatrische ontstaat uit factoranalyse, terwijl dit systeem door commissies van clinici wordt opgesteld.",
+    "Dit systeem is empirisch-statistisch; het klinisch-psychiatrische ziet stoornissen als op zichzelf staande entiteiten.",
+    "Het klinisch-psychiatrische verklaart altijd de oorzaak, dit systeem werkt uitsluitend van boven naar beneden.",
+    "Het klinisch-psychiatrische berust enkel op experimenten, dit systeem enkel op een theorie vooraf."
+   ],
+   "a": 1,
+   "u": "Empirisch-statistische systemen leiden clusters af uit cijfers van grote steekproeven. Klinisch-psychiatrische systemen gaan uit van afzonderlijke stoornissen, vastgelegd op basis van klinisch oordeel.",
+   "sleutel": "ad28abf5"
   },
   {
    "h": "h5",
-   "q": "In de discussie over oorzaken van leerstoornissen onderscheiden Ghesquière en Ruijssenaars (2001) drie belangrijke benaderingen:",
+   "q": "Ghesquière en Ruijssenaars (2001) groeperen de verklaringen voor leerstoornissen in drie benaderingen. Welk trio is het?",
    "o": [
-    "De genetische benadering; de neuro(psycho)logische; en de cognitieve benadering gebaseerd op de cognitieve psychologie.",
-    "De genetische benadering die zeer oud is; de neuropsychologische; en de emotionele benadering.",
-    "De genetische benadering; de taakanalytische benadering; en de uitsluitend medische benadering.",
-    "De neurologische benadering; de omgevingsbenadering die uitgaat van de kwaliteit van het onderwijs; en de gedragstherapeutische benadering."
+    "genetisch, taakanalytisch en zuiver medisch",
+    "neurologisch, gericht op onderwijskwaliteit en gedragstherapeutisch",
+    "genetisch, neuro(psycho)logisch en cognitief-psychologisch",
+    "genetisch, neuropsychologisch en emotioneel"
    ],
-   "a": 0,
-   "u": "Het juiste antwoord is: De genetische benadering; de neuro(psycho)logische; en de cognitieve benadering gebaseerd op de cognitieve psychologie.."
+   "a": 2,
+   "u": "De drie zoeken de verklaring in erfelijkheid, in de werking van de hersenen en in cognitieve processen zoals de cognitieve psychologie ze beschrijft.",
+   "sleutel": "edf9df03"
   },
   {
    "h": "h7",
-   "q": "Ghesquière en Ruijssenaars (2001) schrijven dat handelingsgerichte diagnostiek verschillende niveaus kent, namelijk:",
+   "q": "Bij handelingsgerichte diagnostiek kun je volgens Ghesquière en Ruijssenaars (2001) op verschillende niveaus kijken. Welke drie?",
    "o": [
-    "het taakniveau, het niveau van de probleemgeschiedenis en het niveau van de algemene cognitieve processen;",
-    "het taakniveau, het niveau van de probleemanalyse en het niveau van de foutenanalyse;",
-    "het verklarende niveau, het niveau van de ontwikkelingsanamnese en het niveau van het cognitief functioneren;",
-    "het niveau van de probleemgeschiedenis, het niveau van de ontwikkelingsanamnese en het niveau van het taakgedrag."
+    "probleemgeschiedenis, ontwikkelingsanamnese en taakgedrag",
+    "verklaring, ontwikkelingsanamnese en cognitief functioneren",
+    "taak, probleemgeschiedenis en algemene denkprocessen",
+    "taak, probleemanalyse en foutenanalyse"
    ],
-   "a": 1,
-   "u": "Het juiste antwoord is: het taakniveau, het niveau van de probleemanalyse en het niveau van de foutenanalyse;."
+   "a": 3,
+   "u": "Handelingsgerichte diagnostiek blijft dicht bij de leertaak: de taak zelf, een analyse van het probleem en een analyse van de fouten. Zo volgen er aanwijzingen voor de aanpak.",
+   "sleutel": "09ed505c"
   },
   {
    "h": "h3",
-   "q": "Maes (2001) schrijft dat onderzoek naar de etiologie van een verstandelijke handicap vooral van belang is in het kader van preventie. Wat houden deze niveaus in?",
+   "q": "Maes (2001) koppelt kennis over de etiologie van verstandelijke handicap aan preventie. Vroege opsporing van een stofwisselingsziekte, zodat de gevolgen milder blijven, hoort bij welke soort, en wat doen de andere twee?",
    "o": [
-    "Primaire preventie is erop gericht de stoornis te voorkomen, secundaire wil door vroegtijdige onderkenning de ernst verminderen en tertiaire probeert de negatieve gevolgen zoveel mogelijk te vermijden.",
-    "Primaire preventie betekent genetisch advies; secundaire omvat genetische manipulatie; tertiaire is opname in een instelling.",
-    "Primaire preventie richt zich op kinderen bij wie de stoornis al is vastgesteld, secundaire preventie op hun ouders en broers en zussen, en tertiaire preventie op de brede bevolking via voorlichting.",
-    "Primaire voorkomt de geboorte; secundaire voorkomt elk probleem; tertiaire haalt het kind uit het gezin."
+    "Secundair; primair wil het ontstaan verhinderen en tertiair de nadelige gevolgen beperken.",
+    "Primair; secundair is genetische manipulatie en tertiair opname in een instelling.",
+    "Tertiair; primair richt zich op wie de stoornis al heeft en secundair op diens familie.",
+    "Secundair; primair is elk probleem uitsluiten en tertiair het kind uit huis plaatsen."
    ],
    "a": 0,
-   "u": "Het juiste antwoord is: Primaire preventie is erop gericht de stoornis te voorkomen, secundaire wil door vroegtijdige onderkenning de ernst verminderen en tertiaire probeert de negatieve gevolgen zoveel mogelijk te vermijden.."
+   "u": "Vroege onderkenning om de ernst te verminderen is secundaire preventie. Primaire preventie voorkomt de stoornis en tertiaire beperkt de negatieve gevolgen van een bestaande stoornis.",
+   "sleutel": "062b3a9b"
   },
   {
    "h": "h1",
-   "q": "Jan Waterink was hoogleraar aan de VU Amsterdam. Welke benamingen introduceerde hij?",
+   "q": "Jan Waterink, hoogleraar aan de VU Amsterdam, wilde twee benamingen voor ons vakgebied naast elkaar gebruiken. Waarop berustte die verdeling?",
    "o": [
-    "Hij introduceerde de term orthopedagogiek voor lichtere handicaps en wilde de term klinische pedagogiek voorbehouden voor ernstige handicaps.",
-    "Hij introduceerde de term klinische pedagogiek (voor lichtere handicaps) en wilde orthopedagogiek reserveren voor ernstige handicaps.",
-    "Hij introduceerde de term therapeutische pedagogiek.",
-    "Hij introduceerde de termen genezende pedagogiek en speciale pedagogiek."
+    "Op de leeftijd van het kind",
+    "Op de ernst van de handicap",
+    "Op de plaats waar het kind hulp krijgt",
+    "Op de oorzaak van de handicap"
    ],
    "a": 1,
-   "u": "Het juiste antwoord is: Hij introduceerde de term klinische pedagogiek (voor lichtere handicaps) en wilde orthopedagogiek reserveren voor ernstige handicaps.."
+   "u": "Waterink maakte onderscheid tussen lichtere en ernstige handicaps en gaf elk een eigen benaming. Leeftijd, plaats en oorzaak speelden in die verdeling geen rol.",
+   "sleutel": "0055895b"
   },
   {
    "h": "h1",
-   "q": "Waarom gaat Vliegenthart niet akkoord met het concept 'beperkte opvoedbaarheid' van Van Gelder?",
+   "q": "Van Gelder sprak van 'beperkte opvoedbaarheid'. Met welk argument verzette Vliegenthart zich daartegen?",
    "o": [
-    "Vliegenthart wil de hulp uitsluitend laten afhangen van de subjectieve beleving van het kind.",
-    "Vliegenthart sluit zich aan bij Langeveld en accentueert de actieve rol van het kind, wat onverzoenbaar is met 'onopvoedbaarheid'.",
-    "Vliegenthart gaat ervan uit dat opvoeding het kind innerlijke houvast moet bieden en dat elk kind in principe opvoedbaar is.",
-    "Vliegenthart gaat ermee akkoord dat sommige kinderen onopvoedbaar zijn."
+    "Alleen hoe het kind zijn situatie zelf beleeft, mag bepalen of het hulp krijgt.",
+    "Opvoeding moet vooral innerlijke houvast geven, en die kan men van buitenaf bij ieder kind inbouwen.",
+    "Met Langeveld ziet hij het kind als actief mede handelend, en dat sluit onopvoedbaarheid uit.",
+    "Sommige kinderen zijn niet op te voeden, dus 'beperkt' drukt het nog te zwak uit."
    ],
-   "a": 1,
-   "u": "Het juiste antwoord is: Vliegenthart sluit zich aan bij Langeveld en accentueert de actieve rol van het kind, wat onverzoenbaar is met 'onopvoedbaarheid'.."
+   "a": 2,
+   "u": "Vliegenthart volgt Langeveld in de nadruk op de eigen activiteit van het kind. Wie het kind als mee handelende persoon ziet, kan het niet als onopvoedbaar afschrijven.",
+   "sleutel": "85809f05"
   },
   {
    "h": "h1",
-   "q": "Volgens Wim Ter Horst is het orthopedagogisch handelen:",
+   "q": "Een meisje is het contact met haar ouders kwijt en heeft ook geen voeling meer met de wereld om haar heen. Waarop richt orthopedagogisch handelen zich dan volgens Wim Ter Horst?",
    "o": [
-    "gericht op het herstellen van de verstoorde dialoog tussen het kind en zijn opvoeders én tussen het kind en de volle werkelijkheid;",
-    "gericht op het herstellen van de verstoorde transactie tussen het kind en zijn opvoeders;",
-    "gericht op de alledaagse dingen des levens en open gesprekken, daarom is het een platvloerse wetenschap.",
-    "gericht op het aanleren van vaardigheden aan het kind, zodat het zich zonder tussenkomst van zijn opvoeders aan de eisen van de omgeving aanpast;"
+    "op het herstellen van de transactie, die alleen tussen het kind en de ouders speelt",
+    "op het trainen van vaardigheden zodat het meisje haar ouders niet meer nodig heeft",
+    "op vrijblijvende praatjes over alledaagse zaken, want meer is zo'n wetenschap niet",
+    "op het herstel van de dialoog, zowel met haar opvoeders als met de volle werkelijkheid"
    ],
-   "a": 0,
-   "u": "Het juiste antwoord is: gericht op het herstellen van de verstoorde dialoog tussen het kind en zijn opvoeders én tussen het kind en de volle werkelijkheid;."
+   "a": 3,
+   "u": "Voor Ter Horst is de verstoorde dialoog de kern, en die is dubbel: met de opvoeders en met de werkelijkheid als geheel. Alleen vaardigheden aanleren herstelt die relatie niet.",
+   "sleutel": "0c8a271d"
   },
   {
    "h": "h8",
-   "q": "'Gebruik maken van cultureel gewaardeerde middelen met de bedoeling persoonlijke gedragingen te ontwikkelen die in de samenleving gebruikelijk zijn'. Wie gaf deze definitie aan normalisatie?",
+   "q": "Normalisatie is omschreven als het inzetten van middelen die een cultuur waardeert, om bij mensen gedrag te ontwikkelen dat in die samenleving gewoon is. Van wie komt die omschrijving?",
    "o": [
     "Wolfensberger",
-    "Van Weelden",
+    "Bank-Mikkelsen",
     "Van Gennep",
-    "Bank-Mikkelsen"
+    "Van Weelden"
    ],
    "a": 0,
-   "u": "Het juiste antwoord is: Wolfensberger."
+   "u": "Wolfensberger legde de nadruk op cultureel gewaardeerde middelen en gedrag. Bank-Mikkelsen, een pionier van normalisatie, sprak vooral over levensomstandigheden die zo gewoon mogelijk zijn.",
+   "sleutel": "924137bd"
   },
   {
    "h": "h8",
-   "q": "Uit onderzoek van Forlin (1998) blijkt dat leerkrachten bezorgdheden uiten tegenover inclusie. Welke zijn de belangrijkste?",
+   "q": "Forlin (1998) onderzocht waar leerkrachten zich zorgen over maken bij inclusie. Welk pakket geeft de voornaamste zorgen weer?",
    "o": [
-    "angst om te mislukken; het gevaar dat het om een modetrend gaat; onvoldoende vaardigheden;",
-    "angst om te mislukken; de haalbaarheid van samen school lopen van kinderen met een zware handicap en normale kinderen; onvoldoende vaardigheden om het waar te maken; het gevaar van burn-out;",
-    "angst om te mislukken; de vrees voor te veel administratie; de overtuiging dat kinderen met een handicap in een gewone klas minder bijleren dan in een school voor buitengewoon onderwijs;",
-    "angst om te mislukken; te veel een 'belief' en te weinig ondersteund door onderzoek;"
+    "vrees dat inclusie een voorbijgaande mode is, dat ze zelf tekortschieten en dat ze falen",
+    "vrees te falen, twijfel over samen les voor kinderen met zware handicap en andere, tekort aan vaardigheden en burn-out",
+    "vrees te falen, te veel papierwerk en de overtuiging dat deze kinderen in het buitengewoon onderwijs meer leren",
+    "vrees te falen en de indruk dat inclusie meer een geloof is dan iets dat onderzoek ondersteunt"
    ],
    "a": 1,
-   "u": "Het juiste antwoord is: angst om te mislukken; de haalbaarheid van samen school lopen van kinderen met een zware handicap en normale kinderen; onvoldoende vaardigheden om het waar te maken; het gevaar van burn-out;."
+   "u": "De zorgen gaan over het eigen kunnen en de draagkracht: mislukken, haalbaarheid bij zware handicaps, onvoldoende vaardigheden en uitgeput raken. Wetenschappelijke of modieuze bezwaren staan niet voorop.",
+   "sleutel": "2029aa05"
   },
   {
    "h": "h2",
-   "q": "Grietens en Hellinckx (2001) gebruiken de term gedragsproblemen voor:",
+   "q": "Grietens en Hellinckx (2001) gebruiken het woord 'gedragsproblemen' op een bepaalde manier. Wat valt er bij hen onder?",
    "o": [
-    "alle gedrag dat door de omgeving als storend wordt ervaren en dat volgens de DSM als een stoornis kan worden geclassificeerd;",
-    "alle zichtbaar ongewoon of abnormaal gedrag, welke ook de ernst, oorzaak of context is van dat gedrag.",
-    "alle probleemgedrag dat niet het gevolg is van een emotioneel probleem;",
-    "alle opvoedingsproblemen die niet tot de ontwikkelingsstoornissen behoren."
+    "alleen gedrag dat de omgeving stoort en dat als stoornis in de DSM past",
+    "alleen probleemgedrag dat niet uit een emotioneel probleem voortkomt",
+    "elk waarneembaar ongewoon gedrag, hoe ernstig ook, wat ook de oorzaak of context is",
+    "alleen opvoedingsmoeilijkheden die geen ontwikkelingsstoornis zijn"
    ],
-   "a": 1,
-   "u": "Het juiste antwoord is: alle zichtbaar ongewoon of abnormaal gedrag, welke ook de ernst, oorzaak of context is van dat gedrag.."
+   "a": 2,
+   "u": "Zij gebruiken de term heel breed, als verzamelnaam voor zichtbaar afwijkend gedrag. Ernst, oorzaak en context bepalen niet of iets eronder valt.",
+   "sleutel": "75e73253"
   },
   {
    "h": "h5",
-   "q": "Ghesquière en Ruijssenaars (2001) delen leerproblemen in op basis van vermoedelijke oorzaken. Welke?",
+   "q": "Een leerling heeft het moeilijk met rekenen nadat die door een lange ziekte veel lessen miste. Hoe kijkt de oorzaakgerichte indeling van Ghesquière en Ruijssenaars (2001) hiernaar?",
    "o": [
-    "enerzijds verbale en anderzijds niet-verbale leerstoornissen",
-    "enerzijds leerproblemen met een aanwijsbare neurologische oorzaak, en anderzijds leerproblemen die louter het gevolg zijn van te weinig motivatie en te weinig inzet bij de leerling zelf",
-    "primaire versus secundaire stoornissen gebaseerd op contextuele factoren",
-    "enerzijds de primaire leerproblemen die het gevolg zijn van problemen in het leren zelf, en anderzijds secundaire leerproblemen die het gevolg zijn van de omgeving of van een ander probleem."
+    "Als een secundair leerprobleem, omdat de oorzaak buiten het rekenen zelf ligt",
+    "Als een primair leerprobleem, omdat de moeilijkheden zich bij een schoolse vaardigheid tonen",
+    "Als een non-verbale leerstoornis, omdat het om rekenen en niet om taal gaat",
+    "Als een motivatieprobleem, omdat er geen neurologische oorzaak aanwijsbaar is"
    ],
-   "a": 3,
-   "u": "Het juiste antwoord is: enerzijds de primaire leerproblemen die het gevolg zijn van problemen in het leren zelf, en anderzijds secundaire leerproblemen die het gevolg zijn van de omgeving of van een ander probleem.."
+   "a": 0,
+   "u": "Secundaire leerproblemen volgen uit de omgeving of uit een ander probleem, zoals hier langdurige afwezigheid. Bij primaire leerproblemen zit de moeilijkheid in het leren zelf, niet enkel in het vak waarin ze zichtbaar worden.",
+   "sleutel": "8b4237ee"
   },
   {
    "h": "h3",
-   "q": "Nakken e.a. (1998) maakten een overzicht van frequent gebruikte programma's in de zorg voor mensen met een ernstig meervoudige beperking:",
+   "q": "Een team werkt met jongeren met een ernstig meervoudige beperking en zoekt programma's die in het overzicht van Nakken e.a. (1998) als veelgebruikt naar voren komen. Welk trio past daarbij?",
    "o": [
-    "snoezelen, basale stimulatie van Andreas Fröhlich en het programma van Veronica Sherborne;",
-    "cognitieve gedragstherapie, beeldcommunicatie en gentle teaching;",
-    "gentle teaching, snoezelen, speltherapie en ruilversterking;",
-    "het programma van Veronica Sherborne, basale stimulatie, gentle teaching en ruilversterking."
+    "Speltherapie, cognitieve gedragstherapie en sociale vaardigheidstraining",
+    "Basale stimulatie, het bewegingsprogramma van Sherborne en snoezelen",
+    "Beeldcommunicatie, zelfinstructietraining en gentle teaching",
+    "Ruilversterking, psychotherapie op basis van gesprekken en gentle teaching"
    ],
-   "a": 0,
-   "u": "Het juiste antwoord is: snoezelen, basale stimulatie van Andreas Fröhlich en het programma van Veronica Sherborne;."
+   "a": 1,
+   "u": "Deze drie vertrekken van zintuiglijke ervaring, lichaamscontact en beweging en vragen weinig taal of inzicht. Werkvormen die op gesprek, zelfsturing of redeneren steunen, liggen bij deze doelgroep minder voor de hand.",
+   "sleutel": "bdd906c6"
   },
   {
    "h": "h1",
-   "q": "Jacobus Kok vat opvoeden in essentie op als een proces met een functioneel karakter. Wat bedoelt hij hiermee?",
+   "q": "Een student leest dat Jacobus Kok het karakter van opvoeden 'functioneel' noemt. Welke parafrase geeft weer wat Kok daarmee wil zeggen?",
    "o": [
-    "Er is direct uit af te leiden hoe het opvoeden gestalte moet krijgen.",
-    "Opvoeder en opvoedeling gaan functioneel met elkaar om zonder intenties. Slechts af en toe treedt verdichting op en spreken we van specifiek opvoeden.",
-    "De opvoeder schrijft en voert een compositie uit die het kind doet bloeien.",
-    "Opvoeden moet worden opgevat als het optimaliseren van het ontwikkelingsproces. Het heeft m.a.w. een functie, geen intentie."
+    "Uit dit uitgangspunt volgt rechtstreeks een stappenplan voor wat de opvoeder moet doen",
+    "Opvoeden gebeurt ongemerkt en zonder bedoelingen, met slechts nu en dan een bewust moment",
+    "Opvoeden heeft als taak de ontwikkeling van het kind zo goed mogelijk te laten verlopen",
+    "De opvoeder bepaalt vooraf het eindresultaat en voert dat plan daarna nauwgezet uit"
    ],
-   "a": 3,
-   "u": "Het juiste antwoord is: Opvoeden moet worden opgevat als het optimaliseren van het ontwikkelingsproces. Het heeft m.a.w. een functie, geen intentie.."
+   "a": 2,
+   "u": "Functioneel verwijst hier naar de functie die opvoeden heeft, namelijk het optimaliseren van de ontwikkeling. Het gaat niet om opvoeden zonder intenties, en ook niet om een recept voor het concrete handelen.",
+   "sleutel": "a29587b1"
   },
   {
    "h": "h1",
-   "q": "Wie definieerde de orthopedagogiek als 'de studie van het handelen, dat een pedagogisch antwoord zoekt en geeft op de problematiek die in de opvoedingssituatie is ontstaan'?",
+   "q": "Wie ziet de orthopedagogiek als nadenken over handelen waarmee men opvoedkundig antwoordt op moeilijkheden die in een opvoedingssituatie gegroeid zijn?",
    "o": [
     "Vliegenthart",
     "Van Acker",
-    "Ter Horst (die de orthopedagogiek een planwetenschap noemt)",
-    "Kok (die de afstemming tussen vraag en antwoord centraal stelt)"
+    "Ter Horst",
+    "Kok"
    ],
    "a": 3,
-   "u": "Het juiste antwoord is: Kok (die de afstemming tussen vraag en antwoord centraal stelt)."
+   "u": "De nadruk op een antwoord geven sluit aan bij Kok, bij wie de afstemming tussen de vraag van het kind en het antwoord van de opvoeder centraal staat. Ter Horst typeert het vak eerder als een planwetenschap rond de problematische opvoedingssituatie.",
+   "sleutel": "76032a1f"
   },
   {
    "h": "h1",
-   "q": "Volgens Ter Horst is de orthopedagogiek een praktische, menselijke planwetenschap. Waarom?",
+   "q": "Ter Horst ziet de orthopedagogiek als een planwetenschap die praktisch en menselijk is. Waar moet haar theorievorming volgens die opvatting in de eerste plaats toe dienen?",
    "o": [
-    "Omdat ze geen object heeft, maar een veld van actie, met name de problematische opvoedingssituatie.",
-    "Omdat ze beoogt een wetenschappelijke theorie te construeren die primair bijdraagt tot het bieden van een perspectiefvolle hulpverlening aan de bij een POS betrokkenen.",
-    "Omdat ze slechts bekommerd is om het concrete, praktische handelen.",
-    "Omdat ze het opstellen en uitvoeren van handelingsplannen als haar kerntaak beschouwt en zich daarbij baseert op de regels en richtlijnen van het hulpverleningsbeleid."
+    "Tot hulp die weer perspectief biedt aan wie bij een problematische opvoedingssituatie betrokken is",
+    "Tot het afbakenen van een eigen studieobject, los van wat er in de praktijk gebeurt",
+    "Tot het oplossen van dagelijkse voorvallen, zonder dat daar theorie voor nodig is",
+    "Tot het vastleggen van beleidsregels waaraan elk handelingsplan van een voorziening moet voldoen"
    ],
-   "a": 1,
-   "u": "Het juiste antwoord is: Omdat ze beoogt een wetenschappelijke theorie te construeren die primair bijdraagt tot het bieden van een perspectiefvolle hulpverlening aan de bij een POS betrokkenen.."
+   "a": 0,
+   "u": "Het woord planwetenschap wijst op theorie die gericht is op planmatig helpen, zodat vastgelopen mensen opnieuw toekomst zien. Ze is praktisch, maar dat betekent niet dat ze de wetenschappelijke theorie laat vallen.",
+   "sleutel": "03c033ab"
   },
   {
    "h": "h3",
-   "q": "Volgens Van Gennep rust het burgerschapsparadigma op vier pijlers:",
+   "q": "Welk onderdeel hoort NIET thuis bij de vier pijlers waarop Van Gennep het burgerschapsparadigma laat steunen?",
    "o": [
-    "burgerschapsperspectief, keuze, controle en ondersteuning.",
-    "burgerschapsperspectief, ondersteuning, kwaliteit van het leven en keuzevrijheid.",
-    "burgerschapsperspectief, empowerment, kwaliteit van het leven en keuzevrijheid.",
-    "burgerschapsperspectief, ondersteuning, kwaliteit van het leven, keuze en controle."
+    "Kwaliteit van het leven",
+    "Stapsgewijze ontwikkelingstraining",
+    "Ondersteuning",
+    "Keuze en controle"
    ],
-   "a": 3,
-   "u": "Het juiste antwoord is: burgerschapsperspectief, ondersteuning, kwaliteit van het leven, keuze en controle.."
+   "a": 1,
+   "u": "De pijlers zijn burgerschapsperspectief, ondersteuning, kwaliteit van het leven en keuze en controle. Ontwikkelen via training past bij het oudere ontwikkelingsparadigma.",
+   "sleutel": "75f1aa33"
   },
   {
    "h": "h7",
-   "q": "Grietens en Hellinckx (2001) schrijven dat classificatie niet hetzelfde is als diagnose. Wat is het verschil?",
+   "q": "Een verslag vermeldt enkel dat een jongen voldoet aan de kenmerken van ADHD. Waarom spreken Grietens en Hellinckx (2001) dan nog niet van een volledige diagnose?",
    "o": [
-    "Classificeren en diagnosticeren verwijzen naar hetzelfde proces: zodra het gedrag met een label uit een classificatiesysteem is benoemd, liggen ook de verklaring en de behandeling vast.",
-    "Bij classificeren gaat het om benoemen. Bij diagnosticeren wil men ook uitzoeken hoe het probleem is ontstaan, hoe het kan worden behandeld en wat de prognose is.",
-    "Diagnose is de act waarvan classificatie het resultaat is.",
-    "Classificatie is de eerste stap in het diagnostisch proces."
+    "Omdat alleen een arts een benaming uit een classificatiesysteem tot diagnose mag verheffen",
+    "Omdat een diagnose aan de benaming voorafgaat en de jongen dus eerst behandeld moet worden",
+    "Omdat ontstaan, mogelijke aanpak en te verwachten verloop nog niet zijn onderzocht",
+    "Omdat een benaming pas geldig is wanneer de behandeling succesvol is afgerond"
    ],
-   "a": 1,
-   "u": "Het juiste antwoord is: Bij classificeren gaat het om benoemen. Bij diagnosticeren wil men ook uitzoeken hoe het probleem is ontstaan, hoe het kan worden behandeld en wat de prognose is.."
+   "a": 2,
+   "u": "Classificeren beperkt zich tot het benoemen van het probleem. Diagnosticeren gaat verder en zoekt ook naar de wordingsgeschiedenis, de behandelmogelijkheden en de prognose.",
+   "sleutel": "1f2ff081"
   },
   {
    "h": "h8",
-   "q": "Wat is volgens Grietens en Hellinckx (2001) het innoverende van de behandeling van gedragsproblemen door Kok?",
+   "q": "Grietens en Hellinckx (2001) vinden Koks kijk op de behandeling van gedragsproblemen vernieuwend. Waarin schuilt die vernieuwing?",
    "o": [
-    "de aandacht voor het hele gezinsfunctioneren, de gezinsstructuur en -organisatie, de communicatievormen en het probleemoplossend vermogen in het gezin",
-    "dat binnen de context van een warme, echte relatie het kind inzicht krijgt in zijn gedrag",
-    "dat voor het eerst een orthopedagogische aanpak wordt gepresenteerd die wortels heeft in de empirie. Kok noemt zijn model daarom een empirische theorie",
-    "dat opvoedingshulp wordt geboden op basis van participerende observatie"
+    "Hij betrok als eerste de communicatie en de organisatie van het hele gezin bij de aanpak",
+    "Hij liet het kind binnen een warme band zelf inzicht krijgen in het eigen gedrag",
+    "Hij liet de begeleider al deelnemend observeren en van daaruit opvoedingshulp geven",
+    "Hij bood een orthopedagogische aanpak die voor het eerst empirisch geworteld was"
    ],
-   "a": 2,
-   "u": "Het juiste antwoord is: dat voor het eerst een orthopedagogische aanpak wordt gepresenteerd die wortels heeft in de empirie. Kok noemt zijn model daarom een empirische theorie."
+   "a": 3,
+   "u": "Het nieuwe is de band met de empirie, waarom Kok van een empirische theorie spreekt. Gezinsgericht werken, inzicht via een relatie en participerend observeren zijn andere accenten.",
+   "sleutel": "4bb62456"
   },
   {
    "h": "h5",
-   "q": "Volgens Ghesquière en Ruijssenaars (2001) kunnen we in de behandeling van leerstoornissen de volgende benaderingen onderscheiden:",
+   "q": "Bij twee kinderen met dyslexie kiest begeleider A voor oefeningen in visuele waarneming en geheugen, en begeleider B voor uitleg en leesstrategieën op echte woorden. Hoe noem je deze keuzes in de termen van Ghesquière en Ruijssenaars (2001)?",
    "o": [
-    "De procesgerichte benadering die ervan uitgaat dat het inoefenen van de leertaak zelf volstaat; de taakgerichte benadering die eerst de onderliggende basisfuncties zoals geheugen en visuele waarneming traint voor men met de leerstof begint.",
-    "De procesgerichte benadering gericht op basisfunctietraining; de taakgerichte benadering via zelfinstructie.",
-    "De procesgerichte benadering gericht op neurologische deficits; de taakgerichte benadering via deelstappen.",
-    "De procesgerichte benadering die veronderstelt dat basisfunctietraining en/of neuropsychologische training de prestaties doet toenemen; de taakgerichte benadering die via directe instructie en strategie-instructie de behandeling stuurt."
-   ],
-   "a": 3,
-   "u": "Het juiste antwoord is: De procesgerichte benadering die veronderstelt dat basisfunctietraining en/of neuropsychologische training de prestaties doet toenemen; de taakgerichte benadering die via directe instructie en strategie-instructie de behandeling stuurt.."
-  },
-  {
-   "h": "h3",
-   "q": "Verstandelijke handicaps worden o.a. ingedeeld volgens intelligentieniveau. Welke indeling (DSM) is correct?",
-   "o": [
-    "Licht verstandelijke handicap IQ 50-55 tot 70; matig verstandelijke handicap IQ 35-40 tot 50-55; ernstig verstandelijke handicap IQ 20-25 tot 35-40; diep verstandelijke handicap IQ < 20-25.",
-    "Licht verstandelijke handicap IQ 55-60 tot 75; matig verstandelijke handicap IQ 40-45 tot 55-60; ernstig verstandelijke handicap IQ 25-30 tot 40-45; diep verstandelijke handicap IQ < 25-30.",
-    "Licht IQ 50-55 tot 70; matig IQ 40-45 tot 50-55; ernstig IQ 25-30 tot 40-45.",
-    "Licht IQ 55-60 tot 80; matig IQ 40-45 tot 55-60; ernstig IQ 20-25 tot 40-45."
+    "A werkt procesgericht en B werkt taakgericht",
+    "A werkt taakgericht en B werkt procesgericht",
+    "Beiden werken taakgericht, maar B gebruikt directe instructie",
+    "Beiden werken procesgericht, maar A richt zich op neurologische functies"
    ],
    "a": 0,
-   "u": "Het juiste antwoord is: Licht verstandelijke handicap IQ 50-55 tot 70; matig verstandelijke handicap IQ 35-40 tot 50-55; ernstig verstandelijke handicap IQ 20-25 tot 35-40; diep verstandelijke handicap IQ < 20-25.."
+   "u": "De procesgerichte benadering traint onderliggende basisfuncties in de hoop dat de prestaties daardoor verbeteren. De taakgerichte benadering werkt op de schoolse taak zelf, met directe instructie en strategie-instructie.",
+   "sleutel": "d2d22015"
   },
   {
    "h": "h3",
-   "q": "Maes (2001) schrijft dat het concept kwaliteit van het leven zowel een objectieve als een subjectieve component omvat. Wat houden deze in?",
+   "q": "Een testverslag vermeldt een totaal IQ van 30, samen met grote tekorten in het dagelijks functioneren. Onder welk niveau van verstandelijke handicap valt dit bij de DSM-indeling op IQ?",
    "o": [
-    "De objectieve component verwijst naar de tevredenheid van de persoon zelf, de subjectieve naar de door begeleiders ingeschatte levensomstandigheden.",
-    "De objectieve component verwijst naar de omstandigheden waarin de persoon leeft, de subjectieve refereert aan de gevoelens van welbevinden en tevredenheid.",
-    "De objectieve component verwijst naar het meetbare ontwikkelingsniveau; de subjectieve naar de gedragsvraag.",
-    "De objectieve component verwijst naar meetbare persoonsfactoren; de subjectieve naar de ondersteuningsbehoefte."
+    "Licht",
+    "Ernstig",
+    "Matig",
+    "Diep"
    ],
    "a": 1,
-   "u": "Het juiste antwoord is: De objectieve component verwijst naar de omstandigheden waarin de persoon leeft, de subjectieve refereert aan de gevoelens van welbevinden en tevredenheid.."
+   "u": "Ernstig loopt van ongeveer IQ 20-25 tot 35-40. Matig begint pas rond 35-40 en diep ligt onder 20-25.",
+   "sleutel": "6ca7e660"
   },
   {
-   "h": "h1",
-   "q": "Volgens Kobi (1983) laat de geschiedenis zien dat de opvoeding van het 'abnormale' kind geen vanzelfsprekendheid is. Hoe verklaart hij dat?",
+   "h": "h3",
+   "q": "Een vrouw woont in een comfortabele, goed uitgeruste woning maar voelt zich er eenzaam en ongelukkig. Hoe beschrijf je dit met de twee componenten van kwaliteit van het leven bij Maes (2001)?",
    "o": [
-    "De pedagogiek ging ervan uit dat elk kind opvoedbaar is, waardoor het abnormale kind vanzelf een plaats kreeg binnen het gewone opvoedingsdenken.",
-    "Het abnormale kind paste niet in het orde- en harmoniedenken en evenmin in de idealistisch-waardengebonden normen van de pedagogiek.",
-    "De pedagogiek was wijsbegeerte, de orthopedagogiek geneeskunde.",
-    "De pedagogiek werd beïnvloed door Rousseau die weigerde gehandicapten op te voeden."
-   ],
-   "a": 1,
-   "u": "Het juiste antwoord is: Het abnormale kind paste niet in het orde- en harmoniedenken en evenmin in de idealistisch-waardengebonden normen van de pedagogiek.."
-  },
-  {
-   "h": "h1",
-   "q": "Vaak wordt Vliegenthart beschouwd als grondlegger van de algemene of theoretische orthopedagogiek in het Nederlandse taalgebied. Waarom?",
-   "o": [
-    "Hij was de eerste die een orthopedagogische encyclopedie heeft gepubliceerd.",
-    "Hij was de eerste die orthopedagogiek definieerde in termen van belemmering in de opvoeding en de latere orthopedagogische theorieën zijn daarvan een uitwerking.",
-    "Hij heeft als eerste de drie stromingen in de orthopedagogiek geïntegreerd.",
-    "Hij heeft als eerste de orthopedagogiek losgemaakt van de algemene pedagogiek door haar volledig te baseren op empirisch onderzoek naar kindkenmerken, waarna latere auteurs die werkwijze overnamen."
-   ],
-   "a": 1,
-   "u": "Het juiste antwoord is: Hij was de eerste die orthopedagogiek definieerde in termen van belemmering in de opvoeding en de latere orthopedagogische theorieën zijn daarvan een uitwerking.."
-  },
-  {
-   "h": "h7",
-   "q": "De conatieve as in het orthopedagogisch classificatiesysteem van Kok is de as van de eigenheid. Hij heeft twee polen:",
-   "o": [
-    "De h-pool waar het kind zich bevindt als het goed aangepast is en de z-pool waar het kind zich bevindt als het een sterk Zelf heeft.",
-    "De z-pool waar zich een gebrek aan eigenheid bevindt en de h-pool.",
-    "De h-pool waar de vraag naar harmonisering met de omgeving moet worden gesitueerd en de z-pool waar we de vraag naar ondersteuning van het Zelf moeten lokaliseren.",
-    "De h-pool waar de vraag naar houvast en vaste regels moet worden gesitueerd en de z-pool waar we de vraag naar zelf beslissen over de dagindeling moeten lokaliseren."
+    "De subjectieve component is gunstig, de objectieve component valt tegen",
+    "Beide componenten zijn gunstig, want welbevinden volgt uit goede omstandigheden",
+    "De objectieve component is gunstig, de subjectieve component valt tegen",
+    "Beide componenten vallen tegen, want eenzaamheid is een objectieve omstandigheid"
    ],
    "a": 2,
-   "u": "Het juiste antwoord is: De h-pool waar de vraag naar harmonisering met de omgeving moet worden gesitueerd en de z-pool waar we de vraag naar ondersteuning van het Zelf moeten lokaliseren."
+   "u": "De objectieve kant gaat over de omstandigheden waarin iemand leeft, de subjectieve over het eigen gevoel van welbevinden en tevredenheid. Die twee hoeven niet samen te lopen.",
+   "sleutel": "bac21ec5"
+  },
+  {
+   "h": "h1",
+   "q": "Kobi (1983) stelt dat het 'abnormale' kind lang niet vanzelf als op te voeden werd gezien. Welk kenmerk van het toenmalige pedagogische denken lag daaraan volgens Kobi ten grondslag?",
+   "o": [
+    "De overtuiging dat elk kind zonder uitzondering opvoedbaar is",
+    "De keuze om de pedagogiek volledig op medische kennis te laten steunen",
+    "De invloed van Rousseau, die uitdrukkelijk tegen onderwijs aan gehandicapten optrad",
+    "De gerichtheid op orde, harmonie en verheven waarden als norm"
+   ],
+   "a": 3,
+   "u": "Een kind dat niet in dat beeld van harmonie en idealen paste, viel buiten het pedagogische denken. Het ging dus niet om een geloof in ieders opvoedbaarheid, integendeel.",
+   "sleutel": "ab641ee6"
+  },
+  {
+   "h": "h1",
+   "q": "Vliegenthart geldt voor velen als de man die de algemene orthopedagogiek bij ons op de kaart zette. Welke verdienste verklaart dat etiket?",
+   "o": [
+    "Aan zijn begrip van een belemmerde opvoeding, waarop latere theorieën verder bouwden",
+    "Aan zijn samenvoeging van de drie grote stromingen tot één sluitend geheel",
+    "Aan het eerste orthopedagogische naslagwerk in encyclopedievorm, dat de vaktaal vastlegde",
+    "Aan zijn breuk met de algemene pedagogiek ten gunste van louter onderzoek naar kindkenmerken"
+   ],
+   "a": 0,
+   "u": "Vliegenthart omschreef het vak als eerste vanuit de belemmering in de opvoeding, en latere theorieën werken dat uit. De kern is dus niet dat hij stromingen verenigde of zich van de pedagogiek losmaakte.",
+   "sleutel": "e84523d2"
   },
   {
    "h": "h7",
-   "q": "De cognitieve as in het orthopedagogisch classificatiesysteem van Kok heeft twee polen:",
+   "q": "Een meisje gaat zo op in wat anderen van haar verwachten dat ze nauwelijks nog weet wat ze zelf wil. Waar plaats je haar vraag op de conatieve as van Kok?",
    "o": [
-    "De s-pool waar de vraag naar variëren moet worden gesitueerd en de v-pool waar we de vraag naar structuur moeten lokaliseren.",
-    "De s-pool waar de vraag naar structuur moet worden gesitueerd en de v-pool waar we de vraag naar langzamerhand variëren moeten lokaliseren.",
-    "De s-pool voor gebrek aan structuur en de v-pool voor tekort aan variatie.",
-    "De s-pool waar de vraag naar veiligheid en geborgenheid moet worden gesitueerd en de v-pool waar we de vraag naar meer bewegingsvrijheid moeten lokaliseren."
+    "Aan de h-pool, omdat ze nog beter op haar omgeving moet worden afgestemd",
+    "Aan de z-pool, omdat ze steun nodig heeft bij het versterken van haar Zelf",
+    "Aan de s-pool, omdat ze vooral vaste regels en voorspelbaarheid nodig heeft",
+    "Aan de v-pool, omdat ze vooral meer afwisseling in haar dagindeling nodig heeft"
    ],
    "a": 1,
-   "u": "Het juiste antwoord is: De s-pool waar de vraag naar structuur moet worden gesitueerd en de v-pool waar we de vraag naar langzamerhand variëren moeten lokaliseren. De s staat dus voor de vraag naar structuur, de v voor de vraag naar langzamerhand variëren; beide polen situeren een vraag, geen tekort bij het kind."
+   "u": "De conatieve as gaat over eigenheid: de z-pool staat voor ondersteuning van het Zelf, de h-pool voor harmonisering met de omgeving. De s- en v-pool horen bij de cognitieve as.",
+   "sleutel": "1b5b5c5f"
+  },
+  {
+   "h": "h7",
+   "q": "Op de cognitieve as van Kok verschuift een jongen van de ene pool naar de andere: eerst had hij een strak voorspelbare dag nodig, nu kan hij stilaan afwisseling aan. Welke verschuiving is dit?",
+   "o": [
+    "Van de v-pool naar de s-pool",
+    "Van de h-pool naar de z-pool",
+    "Van de s-pool naar de v-pool",
+    "Van de z-pool naar de h-pool"
+   ],
+   "a": 2,
+   "u": "De s-pool staat voor de vraag naar structuur en de v-pool voor de vraag naar geleidelijk variëren. De h- en z-pool horen bij de conatieve as.",
+   "sleutel": "7d747292"
   },
   {
    "h": "h2",
-   "q": "Piet Schoorl (1997) schrijft dat de meeste orthopedagogen het object situeren in de POS. Er zijn echter notoire uitzonderingen, met name:",
+   "q": "Schoorl (1997) merkt op dat niet elke orthopedagoog de problematische opvoedingssituatie als object neemt. Welke koppeling van auteur en alternatief klopt?",
    "o": [
-    "Jan Rispens die problemen bij het kind opnieuw tot uitgangspunt wil nemen en Juliaan Van Acker die voor de opvoeding belangrijke volwassenen bij wil staan.",
-    "Jan Rispens (te hermeneutisch) en Juliaan Van Acker (POS te problematisch).",
-    "Jan Rispens (internationaal discours) en Juliaan Van Acker (pedagogiek versus orthopedagogiek).",
-    "Jan Rispens die het gezinsklimaat als enige object van de discipline erkent en Juliaan Van Acker die de POS wil vervangen door een strikt gedragstherapeutische probleemanalyse."
+    "Rispens wil de belangrijke volwassenen bijstaan, Van Acker vertrekt weer van het probleem van het kind",
+    "Rispens kiest het gezinsklimaat als object, Van Acker een zuiver gedragstherapeutische analyse",
+    "Rispens en Van Acker willen beide de situatie hermeneutisch interpreteren in plaats van ze te meten",
+    "Rispens vertrekt weer van het probleem van het kind, Van Acker wil de belangrijke volwassenen bijstaan"
    ],
-   "a": 0,
-   "u": "Het juiste antwoord is: Jan Rispens die problemen bij het kind opnieuw tot uitgangspunt wil nemen en Juliaan Van Acker die voor de opvoeding belangrijke volwassenen bij wil staan.."
+   "a": 3,
+   "u": "Rispens legt het uitgangspunt opnieuw bij problemen van het kind zelf. Van Acker richt zich op de volwassenen die voor de opvoeding van belang zijn.",
+   "sleutel": "bfa14a5e"
   },
   {
    "h": "h8",
-   "q": "Hanteren van het pedagogisch klimaat en van de situatie betekent volgens Kok:",
+   "q": "Een opvoeder wil het klimaat en de situaties hanteren zoals Kok dat bedoelt. Welke houding en werkwijze passen daarbij?",
    "o": [
-    "Dat we het kind accepteren zoals het is, dat we grenzen stellen om het kind kansen te bieden en dat we de situatie min of meer structureren, programmeren en/of variëren.",
-    "Dat we een vast systeem van belonen en sanctioneren consequent toepassen, dat we het pedagogisch klimaat onveranderd laten zodat het kind zekerheid krijgt en dat we voorvallen pas bespreken wanneer de rust in de groep volledig is teruggekeerd.",
-    "Dat we het kind accepteren zoals het worden kan, dat we kansen bieden door grenzen te stellen, dat we de aanwezige structuur afzwakken of meer verhelderen en scherper uit laten komen en dat we de situatie zo nodig programmeren en variëren.",
-    "Dat we het cliëntgeoriënteerde denken van Rogers toepassen."
+    "Het kind zien in wat het kan worden, via grenzen kansen scheppen en de structuur naargelang de nood bijsturen",
+    "Het kind nemen zoals het nu is, grenzen stellen en de situatie in beperkte mate ordenen of afwisselen",
+    "Het klimaat onveranderd houden, belonen en straffen volgens vaste regels en voorvallen later pas bespreken",
+    "Het kind zelf de richting laten bepalen en de opvoeder niet sturend laten optreden, naar het voorbeeld van Rogers"
    ],
-   "a": 2,
-   "u": "Het juiste antwoord is: Dat we het kind accepteren zoals het worden kan, dat we kansen bieden door grenzen te stellen, dat we de aanwezige structuur afzwakken of meer verhelderen en scherper uit laten komen en dat we de situatie zo nodig programmeren en variëren.."
+   "a": 0,
+   "u": "Bij Kok is de blik gericht op wat het kind kan worden, en is structuur iets wat je afzwakt of juist verheldert naargelang het kind. Enkel aanvaarden wat er nu is, mist die ontwikkelingsgerichtheid.",
+   "sleutel": "3e4b9f71"
   },
   {
    "h": "h5",
-   "q": "Het NLD-syndroom (Non-verbal Learning Disabilities) wordt gekenmerkt door:",
+   "q": "Welk profiel doet het sterkst denken aan een non-verbale leerstoornis (NLD)?",
    "o": [
-    "problemen in de visueel-ruimtelijke en de tactiele processen, psychomotorische problemen, rekenproblemen, gedrags- en emotionele problemen;",
-    "een tekort in de fonologische verwerking, moeizaam lezen en spellen, een zwak verbaal geheugen en problemen met de auditieve aandacht;",
-    "rekenproblemen, visueel-auditieve processen, sociale aanpassing, concentratieproblemen;",
-    "pan-modal deficits, rekenproblemen, visuo-spatiële problemen en gedragsproblemen."
+    "Moeizaam klanken onderscheiden, hardnekkige spelfouten en een zwak geheugen voor gesproken reeksen",
+    "Onhandige motoriek, zwak ruimtelijk en tastend waarnemen, rekenmoeilijkheden en sociaal-emotionele problemen",
+    "Vlot rekenen en tekenen, maar een kleine woordenschat en moeite met het begrijpen van verhalen",
+    "Een gelijkmatige achterstand op alle ontwikkelingsdomeinen samen met een laag algemeen intelligentieniveau"
    ],
-   "a": 0,
-   "u": "Het juiste antwoord is: problemen in de visueel-ruimtelijke en de tactiele processen, psychomotorische problemen, rekenproblemen, gedrags- en emotionele problemen;."
+   "a": 1,
+   "u": "Bij NLD zitten de zwaktes in visueel-ruimtelijke, tactiele en psychomotorische processen, met gevolgen voor rekenen en gedrag. Problemen met klanken en spelling wijzen eerder op een verbale leerstoornis zoals dyslexie.",
+   "sleutel": "d2a90af6"
   },
   {
    "h": "h1",
-   "q": "Prof. A. Van Gennep (2000) schrijft dat in de gehandicaptenzorg drie paradigma's te onderscheiden zijn (defect-, ontwikkelings-, en burgerschapsparadigma). Waarom is Paul Moor een voorloper van het burgerschapsparadigma?",
+   "q": "Paul Moor wordt gezien als voorloper van het burgerschapsparadigma dat Van Gennep (2000) beschrijft. Welke gedachte van Moor verklaart dat?",
    "o": [
-    "Omdat hij de aandacht niet toespitst op dat waarin het kind teleurstelt maar op dat wat we voor het kind kunnen doen.",
-    "Omdat hij het accent legt op het herstellen van de defecten van het kind voordat er van opvoeding sprake kan zijn.",
-    "Omdat hij aangeeft dat een opvoedingsbelemmering een relatief begrip is.",
-    "Omdat hij al beklemtoonde dat de mens pas mens wordt door opvoeding."
+    "Eerst moeten de tekorten van het kind hersteld worden, pas daarna kan opvoeding beginnen",
+    "Of iets een belemmering voor de opvoeding is, hangt af van de omstandigheden",
+    "Men moet kijken naar wat men voor het kind kan doen en niet naar waarin het tegenvalt",
+    "Een mens kan alleen door opvoeding werkelijk mens worden, ook wie een beperking heeft"
    ],
-   "a": 0,
-   "u": "Het juiste antwoord is: Omdat hij de aandacht niet toespitst op dat waarin het kind teleurstelt maar op dat wat we voor het kind kunnen doen.."
+   "a": 2,
+   "u": "Moor verlegt de aandacht van het falen van het kind naar de steun die anderen kunnen bieden, en dat loopt vooruit op het denken in ondersteuning. Eerst de defecten herstellen past juist bij het defectparadigma.",
+   "sleutel": "9f5cd0f1"
   },
   {
    "h": "h7",
-   "q": "Rispens gelooft dat het onzinnig is om een orthopedagogisch classificatiesysteem te ontwerpen. Waarom?",
+   "q": "Een collega stelt voor een eigen orthopedagogisch classificatiesysteem te bouwen. Met welk argument zou Rispens dat afraden?",
    "o": [
-    "Omdat elke vorm van classificeren volgens hem de beleving van de opvoeder negeert en de hulpverlening daardoor onvermijdelijk terugbrengt tot een medische diagnose.",
-    "Omdat veel bezwaren tegen classificeren kunnen worden geuit, zoals de onbetrouwbaarheid, het situeren van het probleem in het kind, etiketteren en stigmatiseren.",
-    "Omdat classificeren op geen enkele manier aanwijzingen biedt voor het handelen.",
-    "Omdat classificeren tot het prerogatief behoort van psychologen en psychiaters."
+    "Classificeren is een voorrecht van psychiaters en psychologen, waar pedagogen zich buiten moeten houden",
+    "Een classificatie levert nooit enige aanwijzing op voor wat men in de praktijk kan doen",
+    "Elk systeem negeert de beleving van de opvoeder en maakt van elke vraag een medisch dossier",
+    "De bekende bezwaren, zoals onbetrouwbaarheid en stigmatisering, maken de onderneming zinloos"
    ],
-   "a": 1,
-   "u": "Het juiste antwoord is: Omdat veel bezwaren tegen classificeren kunnen worden geuit, zoals de onbetrouwbaarheid, het situeren van het probleem in het kind, etiketteren en stigmatiseren.."
+   "a": 3,
+   "u": "Rispens wijst op de vele bezwaren: beperkte betrouwbaarheid, het probleem in het kind leggen en etiketteren. Dat classificeren nooit iets voor het handelen oplevert, is een veel sterkere bewering die zo niet opgaat.",
+   "sleutel": "ad02c2e0"
   },
   {
    "h": "h8",
-   "q": "Responsief onderwijs betekent volgens Stevens:",
+   "q": "In welke klaspraktijk herken je responsief onderwijs zoals Stevens dat opvat?",
    "o": [
-    "dat de leerling moet worden geresponsabiliseerd;",
-    "dat leerling en leerkracht samen onderwijs maken in en door transacties met elkaar;",
-    "dat de leerkracht nauwlettend adequate respons moet geven op wat de leerling vraagt;",
-    "dat de leerkracht responsabel is voor wat de leerling leert."
+    "Leerkracht en leerling geven het leren samen vorm in voortdurende wisselwerking",
+    "De leerling krijgt zelf de volledige verantwoordelijkheid voor wat die leert",
+    "De leerkracht beantwoordt snel en nauwkeurig elke vraag die een leerling stelt",
+    "De leerkracht legt vooraf alles vast en draagt alleen de verantwoording voor het resultaat"
    ],
-   "a": 1,
-   "u": "Het juiste antwoord is: dat leerling en leerkracht samen onderwijs maken in en door transacties met elkaar;."
+   "a": 0,
+   "u": "Bij Stevens ontstaat onderwijs in transacties tussen beide partijen. Het is meer dan snel antwoorden op vragen en iets anders dan de verantwoordelijkheid bij één partij leggen.",
+   "sleutel": "ed02601a"
   },
   {
    "h": "h8",
-   "q": "Bayliss (1995) bestudeerde situaties waar kinderen met en zonder handicap elkaar ontmoeten. Wat constateerde hij?",
+   "q": "Een school plaatst kinderen met en zonder handicap samen en verwacht dat het contact vanzelf goed komt. Wat zou Bayliss (1995) op basis van zijn observaties antwoorden?",
    "o": [
-    "Hij stelde vast dat een kortdurend vormingsprogramma over handicap volstaat om kinderen zonder handicap uit zichzelf pro-sociaal gedrag te laten stellen.",
-    "Hij constateerde dat kinderen zonder handicap de kinderen met een handicap niet zomaar verwelkomen. Pro-sociaal gedrag moet blijkbaar worden aangeleerd.",
-    "Kinderen zonder handicap nemen onbewust altijd de leidende rol op zich.",
-    "De positie is niet denderend, er moet keihard gewerkt worden."
+    "Dat kinderen zonder handicap van nature de leiding nemen en de anderen zo meetrekken",
+    "Dat dit niet vanzelf gaat, omdat positief sociaal gedrag tegenover elkaar geleerd moet worden",
+    "Dat een korte informatiereeks over handicap volstaat om daarna spontaan contact te krijgen",
+    "Dat samen plaatsen genoeg is, zolang de groepen dezelfde ruimte en speeltijd delen"
    ],
    "a": 1,
-   "u": "Het juiste antwoord is: Hij constateerde dat kinderen zonder handicap de kinderen met een handicap niet zomaar verwelkomen. Pro-sociaal gedrag moet blijkbaar worden aangeleerd.."
+   "u": "Bayliss stelde vast dat kinderen zonder handicap hun leeftijdsgenoten met een handicap niet zomaar verwelkomen. Nabijheid alleen of een kort programma garandeert dat gedrag niet.",
+   "sleutel": "dd4bb534"
   },
   {
    "h": "h5",
-   "q": "In de meeste definities van leerstoornissen treffen we een combinatie van drie criteria aan, schrijven Ghesquière en Ruijssenaars (2001):",
+   "q": "Een leerling leest ver onder het niveau van leeftijdsgenoten, terwijl rekenen en algemene intelligentie gewoon zijn. Welk drietal criteria uit de gangbare definities (Ghesquière en Ruijssenaars, 2001) wordt hier na elkaar aangeraakt?",
    "o": [
-    "Het specificiteitscriterium, het intelligentiecriterium en het discrepantiecriterium.",
-    "Het leerpotentieelcriterium, het discrepantiecriterium en het normaliteitscriterium.",
-    "Het discrepantiecriterium, het specificiteitscriterium en het normaliteitscriterium.",
-    "Het harmonische-ontwikkelingscriterium, het discrepantiecriterium en het leerpotentieelcriterium."
+    "Specificiteit, leerpotentieel en harmonische ontwikkeling",
+    "Leerpotentieel, discrepantie en harmonische ontwikkeling",
+    "Discrepantie, specificiteit en normaliteit",
+    "Normaliteit, leerpotentieel en specificiteit"
    ],
    "a": 2,
-   "u": "Het juiste antwoord is: Het discrepantiecriterium, het specificiteitscriterium en het normaliteitscriterium.."
+   "u": "De kloof met wat verwacht wordt is de discrepantie, het beperkt blijven tot lezen de specificiteit en de gewone intelligentie de normaliteit. Leerpotentieel en harmonische ontwikkeling horen niet bij dit klassieke drietal.",
+   "sleutel": "2a50fe2d"
   },
   {
    "h": "h3",
-   "q": "Vraag 1 (Etiologie & Prevalentie)\nHoe beïnvloeden factoren de prevalentie van een verstandelijke beperking (VB) over de tijd heen?",
+   "q": "Welke ontwikkeling kan ertoe leiden dat op een bepaald moment méér mensen met een verstandelijke beperking in de bevolking leven?",
    "o": [
-    "Doordat prenatale diagnostiek steeds vaker wordt ingezet en zwangerschappen daardoor worden afgebroken, stijgt het aandeel kinderen dat met een verstandelijke beperking geboren wordt.",
-    "De vooruitgang van de geneeskunde (zoals verhoogde overlevingskansen van jonge kinderen met ernstige aandoeningen) zorgt voor een hogere prevalentie.",
-    "Er is sprake van een sterke daling in de totale prevalentie omdat risicofactoren volledig zijn weggenomen.",
-    "Factoren zoals vaccinaties en het beheersen van infectieziekten verhogen de totale prevalentie."
+    "Een betere bescherming tegen infectieziekten door vaccinatie van zwangere vrouwen en kinderen",
+    "Het ruimer toepassen van prenataal onderzoek, waarna sommige zwangerschappen worden afgebroken",
+    "Het volledig wegnemen van de bekende risicofactoren rond zwangerschap en geboorte",
+    "Een betere medische zorg, waardoor meer jonge kinderen met zware aandoeningen overleven"
    ],
-   "a": 1,
-   "u": "Het juiste antwoord is: De vooruitgang van de geneeskunde (zoals verhoogde overlevingskansen van jonge kinderen met ernstige aandoeningen) zorgt voor een hogere prevalentie.."
+   "a": 3,
+   "u": "Prevalentie telt wie er op een bepaald moment mee leeft, dus hogere overlevingskansen doen ze stijgen. Vaccinatie en prenataal onderzoek werken eerder dalend.",
+   "sleutel": "3b905884"
   },
   {
    "h": "h4",
-   "q": "Vraag 2 (Autismespectrumstoornis - FOUT)\nWelke uitspraak over de prevalentie van Autismespectrumstoornis (ASS) is FOUT?",
+   "q": "Iemand verklaart de stijging van het aantal autismediagnoses. Welke verklaring is FOUT?",
    "o": [
-    "Er is vandaag de dag daadwerkelijk sprake van een epidemie waarbij veel meer ASS aanwezig is dan vroeger.",
-    "Er is sprake van een toegenomen prevalentie van geregistreerde klinische diagnoses door toegenomen bekendheid en bewustzijn.",
-    "Er is sprake van een verbreding van definities en criteria ten opzichte van de oudere definities.",
-    "De classificatie ASS is van groter belang geworden omdat het fungeert als toegang tot de hulpverlening."
+    "De stoornis zelf verspreidt zich als een epidemie, waardoor ze werkelijk veel vaker voorkomt",
+    "Ouders, scholen en hulpverleners kennen autisme beter en herkennen het daardoor sneller",
+    "De criteria zijn ruimer geworden, waardoor meer mensen eraan voldoen dan vroeger",
+    "Een diagnose geeft toegang tot hulp, waardoor ze vaker wordt gezocht en gesteld"
    ],
    "a": 0,
-   "u": "Het juiste antwoord is: Er is vandaag de dag daadwerkelijk sprake van een epidemie waarbij veel meer ASS aanwezig is dan vroeger.."
+   "u": "De toename betreft vooral geregistreerde diagnoses en wordt verklaard door bekendheid, ruimere criteria en het belang voor hulpverlening. Dat wijst niet op een echte epidemie.",
+   "sleutel": "198571d8"
   },
   {
    "h": "h6",
-   "q": "Vraag 3 (Kindermishandeling)\nWelk percentage van de minderjarige slachtoffers van kindermishandeling vertoont op korte termijn geen klinisch significante symptomen?",
+   "q": "Niet elk kind dat mishandeld werd, laat kort nadien klinisch betekenisvolle klachten zien. Hoe groot is die groep zonder zulke symptomen ongeveer?",
    "o": [
-    "10% - 20%",
-    "20% - 30%",
-    "30% - 40%",
-    "40% - 50%"
-   ],
-   "a": 2,
-   "u": "Het juiste antwoord is: 30% - 40%."
-  },
-  {
-   "h": "h6",
-   "q": "Vraag 4 (Kindermishandeling)\nWelke vijf categorieën van kindermishandeling (KMH) onderscheiden we in de literatuur?",
-   "o": [
-    "Fysieke mishandeling, ontvoering, emotionele mishandeling, verwaarlozing, getuige van geweld.",
-    "Fysieke mishandeling, verwaarlozing, emotionele mishandeling, seksueel misbruik, getuige van geweld.",
-    "Fysieke mishandeling, emotionele verwaarlozing, psychische druk, opsluiting, seksuele intimidatie.",
-    "Fysieke mishandeling, medische verwaarlozing, pedagogische verwaarlozing, economisch misbruik, intiem geweld."
+    "Rond 5 tot 10 procent",
+    "Rond 30 tot 40 procent",
+    "Rond 60 tot 70 procent",
+    "Rond 80 tot 90 procent"
    ],
    "a": 1,
-   "u": "Het juiste antwoord is: Fysieke mishandeling, verwaarlozing, emotionele mishandeling, seksueel misbruik, getuige van geweld.."
+   "u": "Ongeveer een derde of iets meer vertoont op korte termijn geen klinisch significante symptomen. Dat betekent niet dat de mishandeling onschuldig was of dat er later niets kan opduiken.",
+   "sleutel": "80c72b8c"
+  },
+  {
+   "h": "h6",
+   "q": "Een kind is thuis herhaaldelijk toeschouwer van zwaar geweld tussen de ouders, maar wordt zelf niet geslagen. Hoe past dit in de gangbare vijfdeling van kindermishandeling?",
+   "o": [
+    "Het valt erbuiten, omdat enkel rechtstreeks geweld tegen het kind zelf meetelt",
+    "Het telt als fysieke mishandeling, omdat er lichamelijk geweld in het gezin voorkomt",
+    "Het vormt een eigen categorie, namelijk getuige zijn van geweld",
+    "Het telt als seksueel misbruik, omdat de grenzen van het kind worden overschreden"
+   ],
+   "a": 2,
+   "u": "Naast fysieke en emotionele mishandeling, verwaarlozing en seksueel misbruik geldt getuige zijn van geweld als aparte vorm. Het kind hoeft dus niet zelf geraakt te worden.",
+   "sleutel": "bacf4f39"
   },
   {
    "h": "h7",
-   "q": "Vraag 5 (ICF-model)\nHet menselijke functioneren en de problemen daarbij worden binnen het ICF-kader (WHO) beschreven vanuit welke drie niveaus/perspectieven?",
+   "q": "Bij een jongen met een spierziekte noteert men dat hij niet mag meedoen met de plaatselijke jeugdvereniging. Op welk niveau van het ICF-kader van de WHO situeer je dit?",
    "o": [
-    "Body functions (functies/anatomische eigenschappen), Activity (activiteiten), en Participation (participatie).",
-    "Cognitive thinking (cognitief denken), Social relations (sociale relaties), en Physical health (fysieke gezondheid).",
-    "Environment (omgeving), Personal factors (persoonlijke factoren), en Mental capacity (mentale capaciteit).",
-    "Individual behavior (individueel gedrag), Family structure (gezinsstructuur), en Social adaptation (sociale aanpassing)."
+    "Functies en anatomische eigenschappen",
+    "Activiteiten",
+    "Persoonlijke factoren",
+    "Participatie"
    ],
-   "a": 0,
-   "u": "Het juiste antwoord is: Body functions (functies/anatomische eigenschappen), Activity (activiteiten), en Participation (participatie).."
+   "a": 3,
+   "u": "Participatie gaat over deelnemen aan het maatschappelijk leven, zoals een vereniging. Activiteiten betreft het uitvoeren van taken, en functies betreft het lichaam.",
+   "sleutel": "fba19f24"
   },
   {
    "h": "h2",
-   "q": "Vraag 6 (Orthopedagogische casuïstiek)\nBinnen de orthopedagogiek spreken we van een externe opvoedingsimpasse wanneer:",
+   "q": "In welke situatie spreek je van een externe opvoedingsimpasse?",
    "o": [
-    "De spanningen zich louter intern binnen de gezinsdynamiek tussen ouder en kind afspelen zonder inmenging van buitenaf.",
-    "Het kind zelfstandig aangeeft dat het de opvoedingssituatie niet meer ziet zitten.",
-    "Derden uit de omgeving (zoals buren, de school, de jeugdrechter...) klagen of signaleren dat men geen weg meer weet met dit kind.",
-    "Er sprake is van een biologische stoornis bij het kind die de opvoeding bemoeilijkt."
+    "De school en de buurt trekken aan de alarmbel omdat niemand nog raad weet met het kind",
+    "Vader en dochter lopen onderling vast, terwijl niemand buiten het gezin iets merkt",
+    "Een jongen vertelt uit eigen beweging dat hij het thuis niet langer ziet zitten",
+    "Een meisje heeft een aangeboren stoornis die het opvoeden van dag tot dag zwaarder maakt"
    ],
-   "a": 2,
-   "u": "Het juiste antwoord is: Derden uit de omgeving (zoals buren, de school, de jeugdrechter...) klagen of signaleren dat men geen weg meer weet met dit kind.."
+   "a": 0,
+   "u": "Extern betekent dat anderen uit de omgeving klagen of signaleren dat het vastzit. Een conflict dat binnen het gezin blijft of een stoornis op zich is dat niet.",
+   "sleutel": "6f701bd0"
   },
   {
    "h": "h8",
-   "q": "Vraag 7 (Klimaatcreatie volgens Kok)\nBij de eerstegraadstrategie van Kok (klimaatcreatie) gaat het om het doelgericht inrichten en structureren van:",
+   "q": "Een leefgroep werkt aan de eerstegraadsstrategie van Kok. Welk voorbeeld toont de volle breedte daarvan?",
    "o": [
-    "Enkel de fysieke en materiële leefomgeving van het kind.",
-    "De immateriële (pedagogische houding, sfeer) en materiële (fysieke ruimte, dagschema's) omgeving.",
-    "Uitsluitend de therapeutische behandelsetting buiten de alledaagse situatie.",
-    "De psychosociale netwerken van de ouders en hun familie, waarbinnen het kind zijn opvoeding indirect meekrijgt."
+    "De leefruimte opnieuw inrichten met stevig meubilair, zonder iets aan de omgang te veranderen",
+    "Zowel de ruimte en het dagschema als de sfeer en de houding van begeleiders doordenken",
+    "Elke week een individuele therapiesessie plannen in een apart lokaal buiten de groep",
+    "Gesprekken opzetten met de familie en kennissen van de ouders om hun netwerk te versterken"
    ],
    "a": 1,
-   "u": "Het juiste antwoord is: De immateriële (pedagogische houding, sfeer) en materiële (fysieke ruimte, dagschema's) omgeving.."
+   "u": "Klimaatcreatie omvat de materiële omgeving én de immateriële, zoals sfeer en pedagogische houding. Enkel meubels verschuiven laat de helft liggen.",
+   "sleutel": "8edf75a6"
   },
   {
    "h": "h7",
-   "q": "Vraag 8 (Orthopedagogische Diagnostiek - FOUT)\nWelke bewering over de classificatiecriteria en screening van ontwikkelingsstoornissen is FOUT?",
+   "q": "Welke uitspraak over het vaststellen van ontwikkelingsstoornissen houdt geen steek?",
    "o": [
-    "Een criteria-afwijking van 2 standaarddeviaties (-2 SD) op een intelligentietest is een kernkenmerk ter onderkenning van een verstandelijke beperking.",
-    "Binnen het genotype (genetisch niveau) van ASS wordt gekeken naar polygene mechanismen en de herhalingskans bij siblings.",
-    "Een tekort op vlak van de 'Theory of Mind' (ToM) wordt in de diagnostiek vastgesteld wanneer een kind een afwijking van exact 2 standaarddeviaties (-2 SD) scoort op een ToM-taak.",
-    "Het stellen van een diagnose bij ASS gebeurt altijd op gedragsniveau (fenotype), aangezien er geen biologische of cognitieve markers zijn die universeel en specifiek genoeg zijn."
+    "Voor het onderkennen van een verstandelijke beperking is een IQ van ongeveer twee standaarddeviaties onder het gemiddelde een kerngegeven",
+    "Op genetisch niveau spelen bij autisme vele genen mee en is de kans bij broers en zussen verhoogd",
+    "Een zwakke 'Theory of Mind' wordt vastgelegd met een grens van precies twee standaarddeviaties onder het gemiddelde",
+    "Autisme wordt vastgesteld op basis van gedrag, omdat geen biologische of cognitieve marker universeel en specifiek genoeg is"
    ],
    "a": 2,
-   "u": "Het juiste antwoord is: Een tekort op vlak van de 'Theory of Mind' (ToM) wordt in de diagnostiek vastgesteld wanneer een kind een afwijking van exact 2 standaarddeviaties (-2 SD) scoort op een ToM-taak.."
+   "u": "De grens van twee standaarddeviaties hoort bij intelligentiemeting, niet bij taken over Theory of Mind. Die cognitieve zwakte is bovendien geen diagnostisch criterium voor autisme.",
+   "sleutel": "85f344f5"
   },
   {
    "h": "h8",
-   "q": "Vraag 9 (Vraagstijlen van Kok - FOUT)\nWelke uitspraak over de opvoedingsstrategieën van Kok is FOUT?",
+   "q": "Welke voorstelling van Koks drie strategieën is onjuist?",
    "o": [
-    "De eerstegraadstrategie richt zich op klimaatcreatie: het doelbewust inrichten van een stabiel en voorspelbaar basis-, leef- en leerklimaat waarbinnen het alledaagse opvoedingshandelen vorm krijgt.",
-    "De derdegraadstrategie biedt individuele en vraaggestuurde zorg op maat wanneer algemene interventies niet volstaan.",
-    "Bij het specifiek opvoeden staat het tweedegraadstrategisch handelen centraal; dit handelen is leidend en overstijgt volledig het eerstegraads- en derdegraadstrategisch handelen.",
-    "De tweedegraadstrategie omvat aanvullende, specifieke psychosociale of pedagogische interventies (zoals vaardigheidstraining of therapie)."
+    "Klimaatcreatie vormt de eerste graad en draagt het gewone dagelijkse opvoeden",
+    "De derde graad is nodig wanneer een individueel kind met algemene maatregelen niet geholpen is",
+    "Aanvullende, gerichte hulp zoals een training of therapie hoort bij de tweede graad",
+    "In het specifiek opvoeden leidt de tweede graad en worden de andere twee daaraan ondergeschikt"
    ],
-   "a": 2,
-   "u": "Het juiste antwoord is: Bij het specifiek opvoeden staat het tweedegraadstrategisch handelen centraal; dit handelen is leidend en overstijgt volledig het eerstegraads- en derdegraadstrategisch handelen.."
+   "a": 3,
+   "u": "De tweede graad vult het basisklimaat aan en vervangt of domineert het niet. De andere uitspraken geven de plaats van de drie graden correct weer.",
+   "sleutel": "ae46b9fc"
   },
   {
    "h": "h6",
-   "q": "Vraag 10 (Kindermishandeling)\nUit wetenschappelijk overzichtsonderzoek blijkt dat het behalen van effectieve resultaten en vooruitgang via hulpverlening het allermoeilijkst blijkt te zijn bij welke vorm van kindermishandeling?",
+   "q": "Vier gezinnen krijgen hulp na een verschillende vorm van kindermishandeling. Waar is volgens overzichtsonderzoek vooruitgang het moeilijkst te bereiken?",
    "o": [
-    "Seksueel misbruik",
-    "Fysieke mishandeling",
-    "Emotionele mishandeling",
-    "Verwaarlozing"
-   ],
-   "a": 3,
-   "u": "Het juiste antwoord is: Verwaarlozing."
-  },
-  {
-   "h": "h8",
-   "q": "Vraag 11 (Onderwijs en communicatie bij doofheid)\nWelke van de onderstaande modaliteiten/methoden bestaat NIET in de geschiedenis en praktijk van de dovenpedagogiek?",
-   "o": [
-    "De manuele methode (gebarentaal)",
-    "De aurale-orale benadering (gesproken taal via gehoorversterking)",
-    "De Totale Communicatie (TC)",
-    "De lichamelijke methode"
-   ],
-   "a": 3,
-   "u": "Het juiste antwoord is: De lichamelijke methode."
-  },
-  {
-   "h": "h6",
-   "q": "Vraag 12 (Kindermishandeling & Hulpverleners)\nWat verstaan we onder het begrip secundaire traumatisering bij professionals die werken met slachtoffers van kindermishandeling?",
-   "o": [
-    "De hulpverlener ontwikkelt zelf actieve PTSS-symptomen door de blootstelling aan de traumatische verhalen en ervaringen van de cliënt.",
-    "De professional ervaart een verandering in zijn persoonlijke wereldbeeld en verliest het algemene vertrouwen in de mensheid.",
-    "De cliënt reageert zijn of haar agressie secundair af op de hulpverlener tijdens een therapiesessie.",
-    "De instelling waar de hulpverlener werkt faalt in het aanbieden van een veilige werkomgeving."
+    "In het gezin waar het kind langdurig verwaarloosd werd",
+    "In het gezin waar het kind seksueel misbruikt werd",
+    "In het gezin waar het kind lichamelijk mishandeld werd",
+    "In het gezin waar het kind emotioneel mishandeld werd"
    ],
    "a": 0,
-   "u": "Het juiste antwoord is: De hulpverlener ontwikkelt zelf actieve PTSS-symptomen door de blootstelling aan de traumatische verhalen en ervaringen van de cliënt.."
+   "u": "Bij verwaarlozing blijkt hulp het moeilijkst effect te hebben. Het gaat om een aanhoudend tekort aan zorg, vaak verweven met veel andere gezinsproblemen.",
+   "sleutel": "fbdc2d36"
+  },
+  {
+   "h": "h8",
+   "q": "Een student somt benaderingen uit het onderwijs aan dove kinderen op. Welke benaming is verzonnen?",
+   "o": [
+    "De aurale-orale aanpak, met gehoorversterking en gesproken taal",
+    "De lichamelijke methode",
+    "De manuele methode, die op gebaren steunt",
+    "Totale Communicatie, die verschillende communicatiemiddelen combineert"
+   ],
+   "a": 1,
+   "u": "Manueel, auraal-oraal en Totale Communicatie zijn gekende stromingen in de dovenpedagogiek. Een 'lichamelijke methode' bestaat daarin niet.",
+   "sleutel": "e47ab9a3"
+  },
+  {
+   "h": "h6",
+   "q": "Welke ervaring van een begeleider is een voorbeeld van secundaire traumatisering?",
+   "o": [
+    "Een jongere richt tijdens een gesprek opgekropte woede op de begeleider",
+    "De voorziening biedt na een incident geen opvang en geen veilige werkplek aan",
+    "Na het beluisteren van verhalen over misbruik krijgt de begeleider zelf herbelevingen en slaapt slecht",
+    "Na jaren dossierwerk is de begeleider moe van de papierlast en de vele vergaderingen"
+   ],
+   "a": 2,
+   "u": "Secundaire traumatisering betekent dat de hulpverlener zelf PTSS-klachten ontwikkelt door blootstelling aan het trauma van cliënten. Agressie, onveilig werk of werkdruk zijn andere belastingen.",
+   "sleutel": "f7122752"
   },
   {
    "h": "h4",
-   "q": "Vraag 13 (ASS op vier niveaus - FOUT)\nWelke stelling over de genetische en familiale aspecten (genotype-niveau) van ASS is FOUT?",
+   "q": "Een moeder van een kind met autisme vraagt wat erfelijkheid betekent voor de rest van het gezin. Welk antwoord klopt NIET?",
    "o": [
-    "ASS kent een multifactoriële etiologie: meerdere genen met elk een klein effect werken samen en interageren met omgevingsfactoren, zonder dat één enkel gen de stoornis kan verklaren.",
-    "De familiale lading bij ASS is aanzienlijk: voor siblings (broers en zussen) ligt de herhalingskans gemiddeld rond de 20%.",
-    "Familieleden van een persoon met ASS vertonen in hun genenpatroon uitsluitend een 'nauw fenotype', wat betekent dat zij nooit trekken van ASS vertonen tenzij ze de volledige klinische diagnose hebben.",
-    "Familieleden kunnen kenmerken van het 'bredere fenotype' vertonen; dit betekent dat ze milde ASS-kenmerken hebben zonder te voldoen aan de volledige diagnostische criteria."
+    "Veel genen met elk een kleine invloed spelen mee, in wisselwerking met de omgeving",
+    "Een broertje of zusje heeft een duidelijk verhoogde kans, grofweg in de buurt van 20 procent",
+    "Familieleden kunnen milde trekken hebben zonder dat ze aan de volledige diagnose voldoen",
+    "Wie in de familie geen diagnose heeft, kan ook geen enkel autistisch kenmerk vertonen"
    ],
-   "a": 2,
-   "u": "Het juiste antwoord is: Familieleden van een persoon met ASS vertonen in hun genenpatroon uitsluitend een 'nauw fenotype', wat betekent dat zij nooit trekken van ASS vertonen tenzij ze de volledige klinische diagnose hebben.."
+   "a": 3,
+   "u": "Bij familieleden komt juist het bredere fenotype voor: milde kenmerken zonder volledige diagnose. Autisme is dus niet alles of niets binnen een familie.",
+   "sleutel": "34f3a6cd"
   },
   {
    "h": "h1",
-   "q": "Vraag 14 (Definitie Orthopedagogiek)\nWat is de exacte definitie van de orthopedagogiek als wetenschappelijke discipline?",
+   "q": "Welk onderzoeksproject valt het duidelijkst binnen het terrein van de orthopedagogiek als wetenschap?",
    "o": [
-    "De wetenschappelijke studie van de biologische en neurologische oorzaken van ontwikkelingsachterstanden bij minderjarigen.",
-    "De wetenschappelijke studie van de preventie van en de hulpverlening aan zij die betrokken zijn of dreigen te worden betrokken bij ernstige opvoedingsproblemen (een interne of externe opvoedingsimpasse).",
-    "De klinische benadering van gedragsstoornissen die zich uitsluitend manifesteert binnen residentiële jeugdhulpvoorzieningen.",
-    "De wetenschappelijke studie van de alledaagse opvoeding van kinderen zonder problemen, waarbij men vertrekt van de normale ontwikkeling en pas achteraf nagaat welke afwijkingen daarvan als problematisch gelden."
+    "Nagaan hoe men gezinnen die dreigen vast te lopen in hun opvoeding kan ondersteunen",
+    "Nagaan welke hersengebieden bij minderjarigen met een ontwikkelingsachterstand anders werken",
+    "Nagaan hoe peuters zonder problemen doorgaans zindelijk worden en leren zelf eten",
+    "Nagaan welke medicatie het best werkt bij jongeren die in een instelling verblijven"
    ],
-   "a": 1,
-   "u": "Het juiste antwoord is: De wetenschappelijke studie van de preventie van en de hulpverlening aan zij die betrokken zijn of dreigen te worden betrokken bij ernstige opvoedingsproblemen (een interne of externe opvoedingsimpasse).."
+   "a": 0,
+   "u": "Orthopedagogiek bestudeert preventie en hulp bij wie in ernstige opvoedingsproblemen zit of dreigt te raken. Louter biologische oorzaken of de gewone opvoeding zijn niet haar eigenlijke object.",
+   "sleutel": "ce0b4ecc"
   },
   {
    "h": "h1",
-   "q": "Vraag 15 (Historische oorsprong Orthopedagogiek)\nDe historische ontwikkeling en de drievoudige oorsprong van de orthopedagogiek als praktijk- en wetenschapsgebied is te herleiden tot:",
+   "q": "Uit welke drie praktijkvelden is de orthopedagogiek historisch gegroeid?",
    "o": [
-    "De medische psychiatrie, de opkomst van de psychoanalyse en de evolutie van het algemeen basisonderwijs.",
-    "Het onderwijs aan kinderen met een handicap, de zorg voor verwaarloosde kinderen en de ambulante hulpverlening aan kinderen met gedragsproblemen.",
-    "De residentiële opvang van wezen, de introductie van de leerplicht en het opstarten van de jeugdrechtbanken.",
-    "De experimentele psychologie van Wundt, de opkomst van de erfelijkheidsleer en de sociologische studie van het arbeidersgezin in de negentiende eeuw."
+    "Kinderpsychiatrie, psychoanalytische praktijk en het gewone lager onderwijs",
+    "Onderwijs voor kinderen met een handicap, opvang van verwaarloosde kinderen en ambulante hulp bij gedragsproblemen",
+    "Experimenteel laboratoriumonderzoek, erfelijkheidsleer en studie van arbeidersgezinnen",
+    "Weeshuizen, de controle op de leerplicht en de werking van de eerste jeugdrechtbanken"
    ],
    "a": 1,
-   "u": "Het juiste antwoord is: Het onderwijs aan kinderen met een handicap, de zorg voor verwaarloosde kinderen en de ambulante hulpverlening aan kinderen met gedragsproblemen.."
+   "u": "De drievoudige wortel ligt bij onderwijs aan kinderen met een handicap, zorg voor verwaarloosde kinderen en ambulante begeleiding bij gedragsproblemen.",
+   "sleutel": "31eed756"
   },
   {
    "h": "h7",
-   "q": "Vraag 16 (Orthopedagogische Diagnostiek)\nWelke stelling over de orthopedagogische diagnostiek is correct?",
+   "q": "Twee orthopedagogen onderzoeken hetzelfde kind en leggen verschillende accenten. Welke uitspraak over orthopedagogische diagnostiek verklaart dat het best?",
    "o": [
-    "De orthopedagogische diagnosticus kan te allen tijde volstaan met louter beschrijven en verklaren van een probleem; een aansluitend handelingsplan is een optionele luxe.",
-    "Orthopedagogische diagnostiek gebeurt in een spanningsveld waarin de diagnosticus heel wat keuzes moet maken (hoe gegevens te ordenen, welke bronnen te wegen...).",
-    "Diagnostiek binnen de orthopedagogiek hanteert een puur positivistisch paradigma waarbij de omgeving van het kind buiten beschouwing wordt gelaten.",
-    "De classificerende diagnose is het hoogste einddoel van de orthopedagogische diagnosticus."
+    "Ze mogen bij beschrijven en verklaren stoppen, zodat elk zelf beslist of er nog iets volgt",
+    "Ze horen de omgeving buiten beschouwing te laten, dus verschilt enkel de testkeuze",
+    "Ze staan voor vele keuzes, bijvoorbeeld welke bronnen ze wegen en hoe ze gegevens ordenen",
+    "Ze streven vooral naar een etiket, en daarover zijn verschillende systemen in gebruik"
    ],
-   "a": 1,
-   "u": "Het juiste antwoord is: Orthopedagogische diagnostiek gebeurt in een spanningsveld waarin de diagnosticus heel wat keuzes moet maken (hoe gegevens te ordenen, welke bronnen te wegen...).."
+   "a": 2,
+   "u": "Diagnostiek verloopt in een spanningsveld vol beslissingen over informatie en ordening. Ze stopt niet bij een etiket en kijkt ook naar de omgeving.",
+   "sleutel": "7582012a"
   },
   {
    "h": "h3",
-   "q": "Vraag 17 (Verstandelijke Beperking - FOUT)\nWelke uitspraak over de kwaliteit van leven (QOL) bij personen met een verstandelijke beperking is FOUT?",
+   "q": "Welke opvatting over levenskwaliteit bij mensen met een verstandelijke beperking moet je verwerpen?",
    "o": [
-    "Factoren die de kwaliteit van leven van personen met een verstandelijke beperking bepalen, verschillen fundamenteel van de factoren die gelden voor personen zonder verstandelijke beperking, waardoor compleet andere conceptuele dimensies noodzakelijk zijn.",
-    "Kwaliteit van leven is een omvattend concept dat drie basiscomponenten kent: welbevinden, onafhankelijkheid en sociale participatie.",
-    "QOL kan zowel op een subjectieve wijze (tevredenheidsbevraging van de persoon zelf) als op een objectieve wijze (beoordeling van indicatoren) worden geëvalueerd.",
-    "Het model van kwaliteit van leven vertrekt van wat de persoon zelf belangrijk en betekenisvol vindt, en gebruikt die persoonlijke doelen als vertrekpunt voor ondersteuning, waardoor de ondersteuningsvraag en niet de beperking centraal staat."
+    "Men kan zowel de persoon zelf naar tevredenheid vragen als uiterlijke indicatoren beoordelen",
+    "Welbevinden, onafhankelijkheid en sociale participatie zijn er basiscomponenten van",
+    "Wat de persoon zelf zinvol vindt, is het vertrekpunt om ondersteuning uit te werken",
+    "Hun levenskwaliteit vraagt heel andere dimensies dan die van mensen zonder beperking"
    ],
-   "a": 0,
-   "u": "Het juiste antwoord is: Factoren die de kwaliteit van leven van personen met een verstandelijke beperking bepalen, verschillen fundamenteel van de factoren die gelden voor personen zonder verstandelijke beperking, waardoor compleet andere conceptuele dimensies noodzakelijk zijn.."
+   "a": 3,
+   "u": "De kerndimensies van levenskwaliteit zijn voor mensen met en zonder beperking dezelfde. Wat kan verschillen is de ondersteuning die nodig is om ze te realiseren.",
+   "sleutel": "5c89d60d"
   },
   {
    "h": "h5",
-   "q": "Vraag 18 (Leerstoornissen)\nVanuit welk perspectief moet de behandeling van specifieke leerstoornissen (zoals dyslexie of dyscalculie) in de allereerste plaats vorm krijgen?",
+   "q": "Een zorgteam start met de begeleiding van een kind met dyscalculie. Welke invalshoek hoort de behandeling in eerste instantie te sturen?",
    "o": [
-    "Een medisch-farmacologisch perspectief",
-    "Een neurobiologisch perspectief",
-    "Een pedagogisch perspectief",
-    "Een psychotherapeutisch perspectief"
+    "De pedagogische, gericht op onderwijzen en leren",
+    "De farmacologische, gericht op passende medicatie",
+    "De neurobiologische, gericht op de werking van de hersenen",
+    "De psychotherapeutische, gericht op innerlijke conflicten"
    ],
-   "a": 2,
-   "u": "Het juiste antwoord is: Een pedagogisch perspectief."
+   "a": 0,
+   "u": "Een leerstoornis uit zich in het leren en vraagt daarom in de eerste plaats aangepaste instructie en oefening. Kennis over de hersenen helpt begrijpen, maar is zelf geen behandeling.",
+   "sleutel": "c73008f2"
   },
   {
    "h": "h8",
-   "q": "Vraag 19 (Secundaire preventie bij KMH)\nWelke stelling over de secundaire preventie van kindermishandeling (KMH) is correct?",
+   "q": "Een gemeente wil gezinnen met verhoogd risico op kindermishandeling vroeg opsporen. Waarvoor moet ze zich bewust zijn?",
    "o": [
-    "Het taxeren van de risico's op en het voorspellen of zich al dan niet kindermishandeling zal voordoen is uiterst eenvoudig via gestandaardiseerde screeningslijsten.",
-    "Het taxeren van de risico's op en het voorspellen of zich al dan niet kindermishandeling zal voordoen is moeilijk, omdat er geen vaste, eenduidige set van factoren is die KMH verklaart.",
-    "Er bestaat bij secundaire preventie geen enkel risico op vals-positieve of vals-negatieve beoordelingen.",
-    "Secundaire preventie richt zich uitsluitend via universele campagnes op de volledige nationale bevolking."
+    "Een gestandaardiseerde vragenlijst wijst met grote zekerheid aan waar het zal gebeuren",
+    "Voorspellen blijft lastig, want er is geen vaste set factoren die mishandeling verklaart",
+    "Vergissingen zijn uitgesloten zolang men enkel gezinnen met gekende risico's selecteert",
+    "Deze aanpak bereikt per definitie de hele bevolking via algemene informatiecampagnes"
    ],
    "a": 1,
-   "u": "Het juiste antwoord is: Het taxeren van de risico's op en het voorspellen of zich al dan niet kindermishandeling zal voordoen is moeilijk, omdat er geen vaste, eenduidige set van factoren is die KMH verklaart.."
+   "u": "Omdat mishandeling niet tot een eenduidige combinatie van oorzaken te herleiden is, blijven vals-positieve en vals-negatieve inschattingen mogelijk. Campagnes voor iedereen horen bij primaire preventie.",
+   "sleutel": "16cf66b6"
   },
   {
    "h": "h6",
-   "q": "De langetermijngevolgen van kindermishandeling zijn ernstig. Welke stelling hierover is correct?",
+   "q": "Een man die als kind mishandeld werd, vraagt of hij zijn eigen kinderen onvermijdelijk hetzelfde zal aandoen. Welk antwoord is wetenschappelijk het best verdedigbaar?",
    "o": [
-    "De dosishypothese stelt dat de ernst van de mishandeling geen enkele invloed heeft op de latere psychische klachten.",
-    "Het hebben van een gezonde gehechtheidsband met een of meerdere volwassenen tijdens de kindertijd kan de langetermijngevolgen verzachten en de intergenerationele overdracht tegengaan.",
-    "Een trauma uit de kindertijd leidt in 100% van de gevallen onvermijdelijk tot exact hetzelfde mishandelende gedrag op de volgende generatie.",
-    "De psychosociale langetermijngevolgen zijn per vorm van mishandeling volledig specifiek: seksueel misbruik, fysiek geweld en verwaarlozing leiden elk tot een eigen, scherp af te bakenen klachtenpatroon."
+    "Ja, wie mishandeld werd herhaalt dat patroon altijd bij de volgende generatie",
+    "Dat hangt niet af van wat er gebeurde, want de ernst speelt later geen rol",
+    "Nee, zeker een veilige band met een volwassene in de kindertijd kan beschermen",
+    "Dat hangt enkel af van de vorm, want elke vorm leidt tot een eigen vast patroon"
    ],
-   "a": 1,
-   "u": "Het juiste antwoord is: Het hebben van een gezonde gehechtheidsband met een of meerdere volwassenen tijdens de kindertijd kan de langetermijngevolgen verzachten en de intergenerationele overdracht tegengaan.."
+   "a": 2,
+   "u": "Een goede gehechtheidsrelatie kan de gevolgen op lange termijn verzachten en overdracht tussen generaties tegengaan. Overdracht komt voor, maar is geen wetmatigheid.",
+   "sleutel": "f8712154"
   },
   {
    "h": "h8",
-   "q": "De cognitieve as binnen het orthopedagogische classificatiesysteem van Kok kent twee polen. Welke zijn dit?",
+   "q": "Een begeleider vraagt zich bij een kind af: heeft het nu vooral houvast en ordening nodig, of kan het al met wisseling omgaan? Welke polen van Kok weegt die begeleider af?",
    "o": [
-    "De i-pool (waar de vraag naar inzicht in de eigen situatie thuishoort) en de g-pool (waar de vraag naar het bijsturen van gedrag wordt gesitueerd).",
-    "De s-pool (waar de vraag naar structuur moet worden gesitueerd) en de v-pool (waar de vraag naar variëren moet worden gelokaliseerd).",
-    "De c-pool (communicatie) en de a-pool (adaptatie).",
-    "De m-pool (materiële rust) en de p-pool (psychische ondersteuning)."
+    "De h-pool en de z-pool van de conatieve as",
+    "De i-pool en de g-pool, voor inzicht tegenover gedrag",
+    "De c-pool en de a-pool, voor communicatie tegenover aanpassing",
+    "De s-pool en de v-pool van de cognitieve as"
    ],
-   "a": 1,
-   "u": "Het juiste antwoord is: De s-pool (waar de vraag naar structuur moet worden gesitueerd) en de v-pool (waar de vraag naar variëren moet worden gelokaliseerd).."
+   "a": 3,
+   "u": "De cognitieve as loopt van de vraag naar structuur (s) tot de vraag naar variëren (v). De h- en z-pool gaan over eigenheid en aanpassing op de conatieve as.",
+   "sleutel": "6434da73"
   },
   {
    "h": "h8",
-   "q": "Wat verstaan we onder het begrip 'Hanteren van situaties' door de opvoeder?",
+   "q": "Aan tafel barst onverwacht een ruzie los. Wanneer doet de opvoeder aan het hanteren van situaties in pedagogische zin?",
    "o": [
-    "Het fysiek ingrijpen en afzonderen van een escalerende jongere in een residentiële leefgroep.",
-    "Een gerichte actie van de opvoeder om een alledaagse of incidentele gebeurtenis bewust groeibevorderend te laten zijn voor het kind.",
-    "Het strikt administratief opvolgen van het individuele handelingsplan van de cliënt.",
-    "Het bewust plannen van bijzondere activiteiten buiten de leefgroep, waardoor het kind even losgemaakt wordt van de alledaagse gebeurtenissen."
+    "Wanneer de opvoeder het voorval bewust aangrijpt zodat de kinderen er iets door groeien",
+    "Wanneer de opvoeder de luidste jongere zo snel mogelijk uit de groep verwijdert",
+    "Wanneer de opvoeder het incident nauwkeurig noteert in het individuele dossier",
+    "Wanneer de opvoeder een uitstap plant om de groep later op andere gedachten te brengen"
    ],
-   "a": 1,
-   "u": "Het juiste antwoord is: Een gerichte actie van de opvoeder om een alledaagse of incidentele gebeurtenis bewust groeibevorderend te laten zijn voor het kind.."
+   "a": 0,
+   "u": "Het gaat om gericht handelen dat een alledaags of toevallig voorval groeibevorderend maakt. Alleen afzonderen, registreren of afleiden benut die leerkans niet.",
+   "sleutel": "4ff39bc6"
   },
   {
    "h": "h7",
-   "q": "Welke stelling over het ICF-model (International Classification of Functioning, Disability and Health) is FOUT?",
+   "q": "Wat kun je van het ICF-model van de WHO NIET verwachten?",
    "o": [
-    "Het ICF-kader is expliciet ontworpen om uitsluitend de etiologie (de exacte medische of genetische oorzaak) van een aandoening te bepalen.",
-    "Het ICF-kader beschrijft het menselijke functioneren vanuit de wisselwerking tussen biologische, individuele en maatschappelijke factoren.",
-    "Het model erkent de invloed van zowel persoonlijke factoren als externe omgevingsfactoren op het functioneren van de mens.",
-    "Het ICF-model is een herwerking en verbetering van het oudere, meer lineaire ICIDH-model."
+    "Dat het functioneren bekijkt als samenspel van lichaam, persoon en samenleving",
+    "Dat het de precieze medische of genetische oorzaak van een aandoening aanwijst",
+    "Dat het rekening houdt met zowel de omgeving als persoonlijke kenmerken",
+    "Dat het verder gaat dan de meer rechtlijnige voorganger, de ICIDH"
    ],
-   "a": 0,
-   "u": "Het juiste antwoord is: Het ICF-kader is expliciet ontworpen om uitsluitend de etiologie (de exacte medische of genetische oorzaak) van een aandoening te bepalen.."
+   "a": 1,
+   "u": "ICF beschrijft hoe iemand functioneert en welke factoren daarop inwerken. Het is niet bedoeld om de etiologie van een aandoening vast te stellen.",
+   "sleutel": "84889b6a"
   },
   {
    "h": "h8",
-   "q": "Welke van de onderstaande situaties is GEEN voorbeeld van orthopedagogisch handelen?",
+   "q": "Welk voorval uit de werkdag van een orthopedagoog kun je het minst orthopedagogisch handelen noemen?",
    "o": [
-    "Een teammeeting over de hulpverlening informeel nabespreken met de teamcoördinator tijdens de middagpauze (zonder professionele structuur of pedagogische finaliteit).",
-    "Met een kind van 8 jaar in dialoog gaan over seksueel misbruik, na seksueel overschrijdend gedrag door een leeftijdsgenoot.",
-    "Samen met de ouders van een tienerdochter met een drugsverslaving een handelingsplan opstellen en hen wekelijks begeleiden bij het stellen van duidelijke grenzen thuis.",
-    "Het geven van specifiek pedagogisch advies aan een leerkracht in het buitengewoon onderwijs (BO) omtrent emotieregulatie in de klas."
+    "Een leerkracht in het buitengewoon onderwijs raad geven over omgaan met emoties in de klas",
+    "Met een achtjarige praten over seksueel grensoverschrijdend gedrag dat een leeftijdsgenoot stelde",
+    "Bij de koffie los wat napraten met een coördinator, zonder opzet of structuur",
+    "Wekelijks ouders begeleiden die grenzen willen stellen aan hun druggebruikende dochter"
    ],
-   "a": 0,
-   "u": "Het juiste antwoord is: Een teammeeting over de hulpverlening informeel nabespreken met de teamcoördinator tijdens de middagpauze (zonder professionele structuur of pedagogische finaliteit).."
+   "a": 2,
+   "u": "Orthopedagogisch handelen is doelgericht en professioneel, met een opvoedkundige bedoeling. Een vrijblijvende babbel mist die, ook al gaat ze over het werk.",
+   "sleutel": "b248ed62"
   },
   {
    "h": "h7",
-   "q": "Binnen het diagnostische proces in de orthopedagogiek onderscheiden we drie basisvormen (onderkennende, verklarende en handelingsgerichte/indicerende diagnostiek). Welke van de onderstaande termen hoort NIET thuis in dit rijtje van basisvormen?",
+   "q": "Bij het onderzoek van een kind wil men achtereenvolgens weten: wat is er aan de hand, hoe komt dat, en wat moet er gebeuren? Welke benaming past bij GEEN van deze drie basisvormen van diagnostiek?",
+   "o": [
+    "Onderkennend",
+    "Verklarend",
+    "Handelingsgericht of indicerend",
+    "Verhelderend"
+   ],
+   "a": 3,
+   "u": "Wat is er aan de hand hoort bij onderkennen, hoe komt dat bij verklaren en wat nu bij indiceren. Verhelderende diagnostiek geldt niet als een van de drie.",
+   "sleutel": "c3fceee2"
+  },
+  {
+   "h": "h3",
+   "q": "Welke persoon voldoet NIET aan de omschrijving van een verstandelijke beperking, als die tijdens de ontwikkelingsperiode (t.e.m. 18 jaar) ontstaan moet zijn?",
+   "o": [
+    "Een vrouw die na een verkeersongeval op haar dertigste cognitief sterk achteruitging",
+    "Een peuter met een aangeboren syndroom bij wie later een IQ rond 35 en grote zorgnood blijken",
+    "Een leerling van tien met een IQ van 65 en duidelijke moeite met alledaagse zelfredzaamheid",
+    "Een volwassene die al van jongs af een matige beperking heeft en hulp nodig heeft bij grote keuzes"
+   ],
+   "a": 0,
+   "u": "Bij de vrouw begint het probleem ruim na de ontwikkelingsperiode, dus spreekt men van niet-aangeboren hersenletsel op volwassen leeftijd. De andere drie vertonen de beperking al van jongs af.",
+   "sleutel": "8f9fb93e"
+  },
+  {
+   "h": "h8",
+   "q": "Men kan levenskwaliteit op verschillende niveaus bekijken: de persoon, het gezin en de samenleving. Welke invalshoek hoort niet in deze reeks samenhangende visies?",
+   "o": [
+    "De kwaliteit van het gezinsleven",
+    "Een organisatiemodel gericht op prestaties en economisch rendement",
+    "De kwaliteit van leven van het individu",
+    "Sociale inclusie in de maatschappij"
+   ],
+   "a": 1,
+   "u": "De drie visies stellen het welzijn en de deelname van mensen centraal, elk op een eigen niveau. Een model dat op rendement stuurt, heeft een ander vertrekpunt.",
+   "sleutel": "5ac0a668"
+  },
+  {
+   "h": "h5",
+   "q": "Vier namen van modellen rond leerstoornissen worden naast elkaar gelegd. Welk geldt niet als een van de theoretische verklaringsmodellen binnen de cognitieve methoden?",
+   "o": [
+    "Het informatieverwerkingsmodel",
+    "Het model van de basisfuncties",
+    "Het geheugendeficitmodel",
+    "Het model van de taakanalyse"
+   ],
+   "a": 2,
+   "u": "Binnen de cognitieve methoden rekent men met basisfuncties, taakanalyse en informatieverwerking. Geheugenproblemen kunnen wel een rol spelen, maar vormen in deze indeling geen apart model.",
+   "sleutel": "3ee85be9"
+  },
+  {
+   "h": "h7",
+   "q": "Een team wil een classificatiesysteem invoeren en noteert vier redenen. Welke reden is geen eigenlijk doel van classificeren in de klinische praktijk?",
+   "o": [
+    "Collega's uit verschillende disciplines dezelfde taal laten spreken",
+    "Gericht informatie verzamelen en mogelijke andere verklaringen tegen elkaar afwegen",
+    "Een onderbouwde keuze maken voor de behandeling die bij het probleem past",
+    "In de eerste plaats een archief opbouwen over opvoeding door de jaren heen"
+   ],
+   "a": 3,
+   "u": "Classificeren dient de communicatie, de hypothesevorming en de keuze van hulp voor het kind. Een historisch archief kan een bijproduct zijn, maar is niet waar het om draait.",
+   "sleutel": "726f5ff4"
+  },
+  {
+   "h": "h5",
+   "q": "Welke redenering over de oorzaak van leermoeilijkheden is niet correct?",
+   "o": [
+    "Dyslexie komt gewoon neer op een brede taalstoornis, waardoor elk schoolvak op dezelfde manier vastloopt",
+    "Bij een leerstoornis kunnen specifieke verwerkingsproblemen in de hersenen spelen bij een normale intelligentie",
+    "Een doof of slechthorend kind kan leerachterstand oplopen doordat de instructietaal moeilijk binnenkomt",
+    "Blijft het probleem ondanks goede en intensieve instructie bestaan, dan past dat bij een primaire stoornis"
+   ],
+   "a": 0,
+   "u": "Een primaire leerstoornis is specifiek voor bepaalde schoolse vaardigheden en valt niet samen met een algemene taalontwikkelingsstoornis. Die zou een andere, bredere oorzaak van problemen zijn.",
+   "sleutel": "3f75b9d4"
+  },
+  {
+   "h": "h4",
+   "q": "Een ouder vraagt wat een educatieve en ontwikkelingsgerichte aanpak van autisme volgens Rutter (1985) beoogt. Welk voornemen past daar NIET bij?",
+   "o": [
+    "Spel en communicatie zoveel mogelijk langs de gewone ontwikkelingslijn bevorderen",
+    "Elk kind hetzelfde vaste voortraject laten doorlopen, ongeacht het eigen profiel",
+    "Starheid en herhalende gedragingen die uit het autisme voortkomen terugdringen",
+    "Bijkomende moeilijkheden zoals agressie en eet- of slaapproblemen wegwerken"
+   ],
+   "a": 1,
+   "u": "Rutter onderscheidt het stimuleren van de ontwikkeling, het verminderen van autismegebonden problemen en het wegwerken van niet-specifieke problemen. Een identiek verplicht traject gaat in tegen hulp op maat.",
+   "sleutel": "29ab9ccc"
+  },
+  {
+   "h": "h8",
+   "q": "Een ouder wil weten waarop men zich baseert om de graad van het gehoorverlies van een kind exact te bepalen. Welke uitleg klopt?",
+   "o": [
+    "Men meet één toonhoogte, want de sterkte die nodig is om iets te horen doet er niet toe",
+    "Men gaat louter na hoe vlot het kind zich in het dagelijks leven redt, zonder metingen",
+    "Men meet bij verschillende toonhoogtes (Hz) hoe sterk het geluid (dB) moet zijn",
+    "Men kijkt enkel naar de luidheid in dB, zonder te letten op welke toonhoogte wordt aangeboden"
+   ],
+   "a": 2,
+   "u": "Het verlies wordt uitgedrukt in decibel, maar kan sterk verschillen naargelang de frequentie. Daarom horen beide eigenschappen van het geluid bij de meting.",
+   "sleutel": "04ebdfdc"
+  },
+  {
+   "h": "h3",
+   "q": "Welke reeks voorbeelden staat in de juiste volgorde van primaire, secundaire en tertiaire preventie bij een verstandelijke beperking?",
+   "o": [
+    "Aangepaste begeleiding op volwassen leeftijd, dan inenting, dan vroege screening",
+    "Vroege screening met een dieet, dan genetisch advies, dan inenting van zwangere vrouwen",
+    "Informatie voor ouders, dan informatie voor de school, dan informatie voor de werkgever",
+    "Inenting, dan vroege opsporing met een dieet, dan aangepaste hulp die de gevolgen beperkt"
+   ],
+   "a": 3,
+   "u": "Primair voorkomt dat de oorzaak optreedt, secundair grijpt vroeg in zodat de stoornis zich niet ontwikkelt, tertiair beperkt de gevolgen. De niveaus verschillen door hun doel, niet door de doelgroep of leeftijd.",
+   "sleutel": "c9cf9e41"
+  },
+  {
+   "h": "h5",
+   "q": "Na een half jaar intensieve remediëring leest een kind nog even zwak, er is een grote achterstand en andere oorzaken zijn uitgesloten. Welke drie criteria voor een specifieke leerstoornis herken je, in de volgorde van deze beschrijving?",
+   "o": [
+    "Hardnekkigheid, achterstand en exclusiviteit",
+    "Intelligentie, gedrag en psychosociaal functioneren",
+    "Hersenschade, foutenfrequentie en voorkomen in het gezin",
+    "Leertheorie, gezinsfrequentie en schoolsituatie"
+   ],
+   "a": 0,
+   "u": "Weinig vooruitgang ondanks hulp toont hardnekkigheid of didactische resistentie, daarnaast zijn er de achterstand en de uitsluiting van andere verklaringen. Alle drie moeten samen vervuld zijn.",
+   "sleutel": "1e5ede96"
+  },
+  {
+   "h": "h7",
+   "q": "Een orthopedagoog brengt van een kind en diens thuis- en schoolomgeving de sterke en zwakke kanten in kaart om te kunnen zeggen welke aanpak nodig is. Hoe noem je deze werkwijze?",
    "o": [
     "Onderkennende diagnostiek",
+    "Handelingsgerichte diagnostiek",
     "Verklarende diagnostiek",
-    "Indicerende / Handelingsgerichte diagnostiek",
-    "Verhelderende diagnostiek"
-   ],
-   "a": 3,
-   "u": "Het juiste antwoord is: Verhelderende diagnostiek."
-  },
-  {
-   "h": "h3",
-   "q": "Op basis van de criteria (stoornis ontstaan tijdens de ontwikkelingsperiode, t.e.m. 18 jaar), welke van de onderstaande casussen is GEEN verstandelijke beperking?",
-   "o": [
-    "Een meisje met een IQ van 68 en duidelijke tekorten in adaptieve vaardigheden (lichte VB).",
-    "Een man van 23 jaar die op zijn 22e een zware hersenbloeding (NAH) opliep en wiens IQ nu gedaald is tot 65.",
-    "Een kind met een IQ van 36 dat intensieve ondersteuning nodig heeft bij dagelijkse ADL-taken (ernstige VB).",
-    "Een jongen met een matige verstandelijke beperking die blijvende training en ondersteuning behoeft bij het nemen van belangrijke levenskeuzes."
+    "Categoriale classificatie"
    ],
    "a": 1,
-   "u": "Het juiste antwoord is: Een man van 23 jaar die op zijn 22e een zware hersenbloeding (NAH) opliep en wiens IQ nu gedaald is tot 65.."
-  },
-  {
-   "h": "h8",
-   "q": "Binnen de orthopedagogiek worden 'Kwaliteit van leven' (individueel niveau), 'Kwaliteit van het gezinsleven' (gezinsniveau) en 'Sociale inclusie' (maatschappelijk niveau) gezien als nauw samenhangende visies. Welk model hoort hier in deze specifieke trits NIET bij op dit niveau?",
-   "o": [
-    "Kwaliteit van leven (QOL)",
-    "Kwaliteit van het gezinsleven (KvGL)",
-    "Sociale inclusie / Maatschappelijke participatie",
-    "Het prestatiegericht-economische organisatiemodel"
-   ],
-   "a": 3,
-   "u": "Het juiste antwoord is: Het prestatiegericht-economische organisatiemodel."
-  },
-  {
-   "h": "h5",
-   "q": "Welk van de onderstaande psychologische modellen is GEEN theoretisch verklaringsmodel dat gebruikt wordt binnen de cognitieve methoden bij leerstoornissen?",
-   "o": [
-    "Het basisfunctiemodel",
-    "Het taak-analytisch model",
-    "Het informatieverwerkingstheorie-model",
-    "Het geheugendeficit-model"
-   ],
-   "a": 3,
-   "u": "Het juiste antwoord is: Het geheugendeficit-model."
-  },
-  {
-   "h": "h7",
-   "q": "Binnen de klinische orthopedagogiek kent classificatie duidelijke doelstellingen (zoals betrouwbaar communiceren, hypotheses opstellen, een passende behandeling kiezen). Welke doelstelling is echter FOUT of behoort hier NIET toe?",
-   "o": [
-    "Classificatie met als primaire en directe doelstelling het aanleggen van een historisch-pedagogisch archief.",
-    "Classificatie als middel om betrouwbare informatie te verzamelen en alternatieve differentiaaldiagnostische hypotheses te maken.",
-    "Classificatie als noodzakelijk instrument om de juiste, wetenschappelijk onderbouwde behandelingslijn te kiezen.",
-    "Classificatie om een eenduidige communicatie tussen multidisciplinaire professionals te waarborgen."
-   ],
-   "a": 0,
-   "u": "Het juiste antwoord is: Classificatie met als primaire en directe doelstelling het aanleggen van een historisch-pedagogisch archief.."
-  },
-  {
-   "h": "h5",
-   "q": "Er kan een onderscheid gemaakt worden tussen primaire leerstoornissen (specifieke problemen met schoolse vaardigheden) en secundaire leerproblemen (ten gevolge van een andere factor, bv. VB of zintuiglijke beperking). Welke bewering over de causale mechanismen is FOUT?",
-   "o": [
-    "Primaire leerstoornissen zijn louter het gevolg van algemene, brede taalontwikkelingsstoornissen (TOS) waardoor álle schoolse vaardigheden die hierop beroep doen automatisch en op identieke wijze uitvallen.",
-    "Primaire leerstoornissen zijn het gevolg van specifieke neurologische informatieverwerkingsproblemen bij het leren van schoolse vaardigheden, zonder dat de algemene intelligentie beperkt hoeft te zijn.",
-    "Secundaire leerproblemen kunnen ontstaan wanneer de zintuiglijke input (zoals bij doofheid of slechthorendheid) de toegang tot de instructietaal bemoeilijkt.",
-    "Bij een primaire leerstoornis is er sprake van hardnekkigheid (weerstand tegen een kwaliteitsvol instructie-aanbod)."
-   ],
-   "a": 0,
-   "u": "Het juiste antwoord is: Primaire leerstoornissen zijn louter het gevolg van algemene, brede taalontwikkelingsstoornissen (TOS) waardoor álle schoolse vaardigheden die hierop beroep doen automatisch en op identieke wijze uitvallen.."
-  },
-  {
-   "h": "h4",
-   "q": "Volgens de educatieve en ontwikkelingsgerichte benadering van Rutter (1985) worden er drie specifieke behandelingsdoelen voor kinderen met ASS onderscheiden. Welke van de onderstaande acties behoort NIET tot deze doelen?",
-   "o": [
-    "Het stimuleren van de normale ontwikkeling (spel, communicatie).",
-    "Het verminderen van specifieke, direct uit autisme voortvloeiende problemen (rigiditeit, stereotypieën).",
-    "Deelname verplichten aan een gestandaardiseerd, universeel voorprogramma dat voor elk kind met ASS identiek is.",
-    "Het elimineren van niet-specifieke en geassocieerde gedragsproblemen (agressie, eet- en slaapproblemen)."
-   ],
-   "a": 2,
-   "u": "Het juiste antwoord is: Deelname verplichten aan een gestandaardiseerd, universeel voorprogramma dat voor elk kind met ASS identiek is.."
-  },
-  {
-   "h": "h8",
-   "q": "Het bepalen van de exacte graad van een gehoorverlies binnen de audiologie gebeurt op basis van welke fysieke eigenschappen van de geluidsgolf?",
-   "o": [
-    "De geluidsfrequentie (uitgedrukt in Hertz, Hz) alleen.",
-    "De geluidssterkte of intensiteit (uitgedrukt in decibel, dB) alleen.",
-    "Zowel de geluidsfrequentie (Hz) als de geluidssterkte (dB).",
-    "Een puur functioneel-maatschappelijk criterium."
-   ],
-   "a": 2,
-   "u": "Het juiste antwoord is: Zowel de geluidsfrequentie (Hz) als de geluidssterkte (dB).."
-  },
-  {
-   "h": "h3",
-   "q": "Welke omschrijving van de drie niveaus van preventie bij een verstandelijke beperking (VB) is correct?",
-   "o": [
-    "Primaire preventie beperkt de negatieve gevolgen; secundaire preventie voorkomt de stoornis; tertiaire preventie start pas na het 18e levensjaar.",
-    "Primaire preventie is gericht op het voorkòmen van de stoornis (bv. vaccinatie, genetisch advies); secundaire preventie wil de ontwikkeling van de stoornis voorkomen (bv. vroege opsporing/dieet); tertiaire preventie is gericht op het beperken van de negatieve maatschappelijke gevolgen via aangepaste behandeling.",
-    "Primaire preventie richt zich uitsluitend op de ouders; secundaire preventie op de school; tertiaire preventie op de tewerkstelling.",
-    "Primaire, secundaire en tertiaire preventie verwijzen alle drie naar biomedisch-genetische ingrepen vóór de geboorte, zoals genetisch advies en prenataal onderzoek; het onderscheid tussen de drie niveaus wordt enkel bepaald door het moment in de zwangerschap waarop de ingreep gebeurt en niet door het doel dat men ermee nastreeft."
-   ],
-   "a": 1,
-   "u": "Het juiste antwoord is: Primaire preventie is gericht op het voorkòmen van de stoornis (bv. vaccinatie, genetisch advies); secundaire preventie wil de ontwikkeling van de stoornis voorkomen (bv. vroege opsporing/dieet); tertiaire preventie is gericht op het beperken van de negatieve maatschappelijke gevolgen via aangepaste behandeling.."
-  },
-  {
-   "h": "h5",
-   "q": "Welke drie wetenschappelijke criteria moeten gelijktijdig getoetst worden om te kunnen spreken van een specifieke leerstoornis?",
-   "o": [
-    "Het intelligentiecriterium, het gedragscriterium en het psychosociale criterium.",
-    "Het achterstandscriterium, het hardnekkigheidscriterium (didactische resistentie) en het exclusiviteitscriterium (uitsluiten van andere primaire oorzaken).",
-    "Het neurologische criterium (aantoonbare hersenschade), het frequentiecriterium (hoe vaak de fout in een tekst voorkomt) en het gezinscriterium (dezelfde stoornis bij een ouder).",
-    "Het leertheoretische criterium, het gezinsfrequentie-criterium en het schoolsituatie-criterium."
-   ],
-   "a": 1,
-   "u": "Het juiste antwoord is: Het achterstandscriterium, het hardnekkigheidscriterium (didactische resistentie) en het exclusiviteitscriterium (uitsluiten van andere primaire oorzaken).."
-  },
-  {
-   "h": "h7",
-   "q": "Welke vorm van diagnostiek richt zich specifiek op het opstellen van een breed sterkte/zwakteprofiel van het kind én zijn opvoedingsomgeving, met als direct doel het formuleren van concrete indicaties voor behandeling en aanpak?",
-   "o": [
-    "Classificerende / Onderkennende diagnostiek",
-    "Verklarende diagnostiek",
-    "Handelingsgerichte diagnostiek (HGD)",
-    "Categoriale diagnostiek"
-   ],
-   "a": 2,
-   "u": "Het juiste antwoord is: Handelingsgerichte diagnostiek (HGD)."
+   "u": "Het doel is hier advies voor het handelen, vertrekkend van sterktes en zwaktes van kind en omgeving. Benoemen of verklaren alleen levert dat advies niet op.",
+   "sleutel": "8d9da681"
   },
   {
    "h": "h2",
-   "q": "Binnen het theoretische model van de orthopedagogiek, hoe verhoudt het voorkomen van 'afwijkende discrepanties' bij het kind of de opvoeder zich tot het vaststellen van een Problematische Opvoedingssituatie (POS)?",
+   "q": "Een kind ontwikkelt zich volledig binnen de normale grenzen, maar ouders en kind zitten muurvast en zien geen uitweg meer. Kan dit een problematische opvoedingssituatie zijn?",
    "o": [
-    "Het louter voorkomen van afwijkende discrepanties is een noodzakelijke én voldoende voorwaarde om te spreken van een POS.",
-    "Het voorkomen van afwijkende discrepanties is geen voldoende voorwaarde en tevens géén noodzakelijke voorwaarde om te kunnen spreken van een POS (de subjectieve lijdensdruk en de stagnatie in de interactie zijn bepalend).",
-    "Alleen wanneer de ouders afwijkende discrepanties vertonen, is er sprake van een POS.",
-    "Afwijkende discrepanties bij het kind vormen een noodzakelijke voorwaarde: zolang de ontwikkeling binnen de normale spreiding blijft, kan er per definitie geen sprake zijn van een POS, hoe zwaar de ouders de situatie ook beleven."
+    "Nee, want zonder afwijking bij het kind is er per definitie geen probleem",
+    "Nee, tenzij bij de ouders zelf een duidelijke afwijking wordt vastgesteld",
+    "Ja, want afwijkingen zijn niet vereist en de beleefde last en stilstand zijn bepalend",
+    "Ja, maar alleen omdat elke afwijking van het gemiddelde vanzelf zo'n situatie vormt"
    ],
-   "a": 1,
-   "u": "Het juiste antwoord is: Het voorkomen van afwijkende discrepanties is geen voldoende voorwaarde en tevens géén noodzakelijke voorwaarde om te kunnen spreken van een POS (de subjectieve lijdensdruk en de stagnatie in de interactie zijn bepalend).."
+   "a": 2,
+   "u": "Afwijkende discrepanties zijn noch noodzakelijk noch voldoende voor een problematische opvoedingssituatie. Doorslaggevend is dat de betrokkenen lijden en de interactie vastzit.",
+   "sleutel": "24ea37d3"
   }
  ],
  "hacks": [
@@ -1540,7 +1658,7 @@ window.BES_VAK = {
    "kop": "Kernpunten",
    "items": [
     "Een gezonde, veilige gehechtheidsrelatie fungeert als een krachtige buffer/beschermfactor.",
-    "Risicotaxatie bij KMH is uiterst complex bij gebrek aan één eenduidige causale factor.",
+    "Omdat KMH niet tot één duidelijke oorzaak terug te voeren is, is het inschatten van het risico erop bijzonder ingewikkeld.",
     "Een deel van de minderjarige slachtoffers vertoont op korte termijn geen klinisch significante symptomen."
    ]
   },

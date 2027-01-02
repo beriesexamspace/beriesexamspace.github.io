@@ -54,7 +54,7 @@ window.BES_VAK = {
     "Kwalitatief onderzoek is gebaseerd op statistiek, terwijl kwantitatief onderzoek subjectieve ervaringen bestudeert.",
     "Kwalitatief onderzoek is objectief omdat de onderzoeker enkel noteert wat hij hoort, terwijl kwantitatief onderzoek subjectief is omdat de onderzoeker zelf de vragenlijst en de schalen kiest.",
     "Kwalitatief onderzoek is natuurwetenschappelijk, terwijl kwantitatief onderzoek sociologisch is.",
-    "Kwalitatief onderzoek richt zich op het begrijpen van complexe fenomenen en individuele perspectieven, terwijl kwantitatief onderzoek harde cijfers en generalisaties verzamelt."
+    "Bij kwalitatief onderzoek wil men ingewikkelde fenomenen en de kijk van individuen begrijpen; kwantitatief onderzoek daarentegen verzamelt harde cijfers en doet veralgemeningen."
    ],
    "a": 3,
    "u": "Kwalitatief onderzoek wil complexe fenomenen en individuele perspectieven begrijpen, terwijl kwantitatief onderzoek harde cijfers verzamelt om te generaliseren."
@@ -358,7 +358,7 @@ window.BES_VAK = {
     "Overt betekent dat je enkel observeert, covert dat je ook deelneemt"
    ],
    "a": 2,
-   "u": "De aard van de rol wordt gedefinieerd als overt of covert: bij een overte rol maak je bekend dat je onderzoeker bent, bij een coverte rol niet. Deze keuze wordt beinvloed door setting, context en de competenties van de onderzoeker."
+   "u": "De aard van de rol wordt gedefinieerd als overt of covert: bij een overte rol maak je bekend dat je onderzoeker bent, bij een coverte rol niet. Deze keuze wordt beïnvloed door setting, context en de competenties van de onderzoeker."
   },
   {
    "h": "h3",
@@ -473,12 +473,12 @@ window.BES_VAK = {
    "q": "Wat wordt bedoeld met de collectieve activiteit als kenmerk van een focusgroep?",
    "o": [
     "Dat elke deelnemer individueel een vragenlijst invult die later wordt samengeteld",
-    "Dat de groepsdynamiek het genereren van ideeen stimuleert, waardoor het resultaat groter is dan bij vele losse interviews",
+    "Dat de groepsdynamiek het genereren van ideeën stimuleert, waardoor het resultaat groter is dan bij vele losse interviews",
     "Dat de moderator actief meediscussieert en zelf standpunten inbrengt, waardoor de deelnemers vlotter op elkaar reageren",
     "Dat de deelnemers samen een eindconclusie moeten formuleren waarover consensus bestaat"
    ],
    "a": 1,
-   "u": "Als collectieve activiteit stimuleert de groepsdynamiek het genereren van ideeen. Door de interactie is het resultaat altijd groter dan bij vele individuele interviews samen."
+   "u": "Als collectieve activiteit stimuleert de groepsdynamiek het genereren van ideeën. Door de interactie is het resultaat altijd groter dan bij vele individuele interviews samen."
   },
   {
    "h": "h4",
@@ -710,7 +710,7 @@ window.BES_VAK = {
     "Een grote, aselecte steekproef wordt vooraf volledig vastgelegd"
    ],
    "a": 1,
-   "u": "Bij theoretische sampling stuurt de theorieontwikkeling de dataverzameling: op basis van wat de theorie nodig heeft, wordt gericht en met een kleine n nieuwe data gezocht om ideeen te definieren of te falsifieren."
+   "u": "Bij theoretische sampling stuurt de theorieontwikkeling de dataverzameling: op basis van wat de theorie nodig heeft, wordt gericht en met een kleine n nieuwe data gezocht om ideeën te definieren of te falsifieren."
   },
   {
    "h": "h6",
@@ -728,25 +728,26 @@ window.BES_VAK = {
    "h": "h6",
    "q": "Wat betekent 'saturatie' in het analyseproces van grounded theory?",
    "o": [
-    "Uit nieuwe data komt niets nieuws meer en er ontstaan geen nieuwe categorieen",
+    "Uit nieuwe data komt niets nieuws meer en er ontstaan geen nieuwe categorieën",
     "De verzamelde data zijn talrijk genoeg om statistisch betrouwbare uitspraken te doen",
     "De literatuur bevestigt volledig de gevonden resultaten",
     "Er is een vooraf bepaald aantal interviews afgenomen"
    ],
    "a": 0,
-   "u": "Saturatie wil zeggen dat de constante vergelijking geen nieuwe informatie of categorieen meer oplevert; de metafoor is een Google-zoekopdracht waarbij je na enkele bronnen al weet wat je moet weten."
+   "u": "Saturatie wil zeggen dat de constante vergelijking geen nieuwe informatie of categorieën meer oplevert; de metafoor is een Google-zoekopdracht waarbij je na enkele bronnen al weet wat je moet weten."
   },
   {
    "h": "h6",
-   "q": "Hoe verschilt de omgang met categorieen in grounded theory van datareductie via factoranalyse in kwantitatief onderzoek?",
+   "q": "Hoe verschilt de omgang met categorieën in grounded theory van datareductie via factoranalyse in kwantitatief onderzoek?",
    "o": [
     "Grounded theory laat alles vallen wat niet correleert, net als factoranalyse",
-    "Beide technieken streven naar zo weinig mogelijk categorieen, zodat de data tot een compact en overzichtelijk geheel herleid worden",
-    "Grounded theory categoriseert maximaal met exclusieve en exhaustieve categorieen, zonder afbreuk te doen aan de data",
-    "Grounded theory gebruikt uitsluitend correlaties om categorieen te vormen"
+    "Beide technieken streven naar zo weinig mogelijk categorieën, zodat de data tot een compact en overzichtelijk geheel herleid worden",
+    "Grounded theory categoriseert maximaal met exclusieve en exhaustieve categorieën, zonder afbreuk te doen aan de data",
+    "Grounded theory gebruikt uitsluitend correlaties om categorieën te vormen"
    ],
    "a": 2,
-   "u": "Waar factoranalyse aan datareductie doet en laat vallen wat niet correleert, includeert grounded theory zo maximaal mogelijk in exclusieve en exhaustieve categorieen zonder afbreuk te doen aan de data."
+   "u": "Waar factoranalyse aan datareductie doet en laat vallen wat niet correleert, includeert grounded theory zo maximaal mogelijk in exclusieve en exhaustieve categorieën zonder afbreuk te doen aan de data.",
+   "sleutel": "515812fd"
   },
   {
    "h": "h6",
@@ -788,13 +789,13 @@ window.BES_VAK = {
    "h": "h6",
    "q": "Wat kenmerkt de verhouding tussen inductie en deductie in grounded theory?",
    "o": [
-    "Inductie primeert boven deductie: concepten en ideeen komen uit de data",
+    "Inductie primeert boven deductie: concepten en ideeën komen uit de data",
     "Inductie en deductie spelen geen rol, enkel beschrijving telt",
     "Deductie primeert, want hypotheses worden vanaf het begin getest",
     "Enkel deductie wordt gebruikt om een grand theory af te leiden"
    ],
    "a": 0,
-   "u": "In grounded theory primeert het inductieve proces boven het deductieve: concepten en ideeen komen uit de data, en het testen van hypotheses gebeurt pas in de laatste fasen."
+   "u": "In grounded theory primeert het inductieve proces boven het deductieve: concepten en ideeën komen uit de data, en het testen van hypotheses gebeurt pas in de laatste fasen."
   },
   {
    "h": "h7",
@@ -1101,7 +1102,7 @@ window.BES_VAK = {
    "q": "Wat wordt bedoeld met het identificeren van de 'narratieve toon' bij een narratieve analyse?",
    "o": [
     "De inhoud en de manier waarop iets gezegd wordt, inclusief de gebruikte beeldspraak en waar die vandaan komt",
-    "Het bepalen van de politieke orientatie van de verteller",
+    "Het bepalen van de politieke oriëntatie van de verteller",
     "Het tellen hoe vaak bepaalde woorden terugkeren en daaruit met een vaste sleutel de gemoedstoestand van de verteller afleiden",
     "Het meten van de spreeksnelheid en toonhoogte in decibel"
    ],
@@ -1118,7 +1119,7 @@ window.BES_VAK = {
     "Het opstellen van een samenvatting van diverse levensverhalen"
    ],
    "a": 0,
-   "u": "Conversatie-analyse is de studie van natuurlijke conversaties, met specifieke aandacht voor de constructie van delen van de conversatie (wendingen), problemen en probleemhantering en non-verbale communicatie."
+   "u": "Wie aan conversatie-analyse doet, bestudeert gesprekken zoals ze spontaan verlopen en let vooral op hoe de onderdelen ervan (wendingen) opgebouwd zijn, op problemen en de manier waarop die aangepakt worden, en op non-verbale communicatie."
   },
   {
    "h": "h9",
@@ -1226,7 +1227,7 @@ window.BES_VAK = {
     "Verplichte publicatie van alle onderzoeksresultaten in open access"
    ],
    "a": 0,
-   "u": "De brontekst noemt als nadruk van de Declaration of Helsinki: informed consent, welzijn van proefpersonen, rechtvaardige selectie, minimale risico's en een onafhankelijke ethische beoordeling van het onderzoek."
+   "u": "Bij de Declaration of Helsinki legt de bron de klemtoon op een ethische toetsing van de studie door een onafhankelijke instantie, op informed consent, op het welzijn van wie deelneemt, op een eerlijke keuze van proefpersonen en op zo klein mogelijke risico's."
   },
   {
    "h": "h10",
@@ -1296,7 +1297,7 @@ window.BES_VAK = {
   {
    "h": "algemeen",
    "kop": "MIS-SI: de vier kenmerken",
-   "t": "Onthoud de vier kenmerken van een focusgroep met 'MIS-SI': Moderator-gestuurde discussie, Ideeen via collectieve activiteit, Sociaal gebeuren en Interactie tussen deelnemers. Zo mis je geen kernkenmerk op het examen."
+   "t": "Onthoud de vier kenmerken van een focusgroep met 'MIS-SI': Moderator-gestuurde discussie, Ideeën via collectieve activiteit, Sociaal gebeuren en Interactie tussen deelnemers. Zo mis je geen kernkenmerk op het examen."
   },
   {
    "h": "algemeen",
@@ -1399,13 +1400,13 @@ window.BES_VAK = {
     "Data: bij een focusgroep is de data wat de participanten zeggen tijdens de discussie.",
     "Merton (1946): grondlegger van de focusgroep met de onderzoeksvraag hoe het publiek reageerde op oorlogspropaganda.",
     "Georganiseerde discussie: de moderator heeft veel controle en werkt met een lijst topics als basis, aangevuld met nieuwe topics uit de groep.",
-    "Collectieve activiteit: de groepsdynamiek stimuleert het genereren van ideeen, waardoor het resultaat groter is dan bij vele losse interviews.",
+    "Collectieve activiteit: de groepsdynamiek stimuleert het genereren van ideeën, waardoor het resultaat groter is dan bij vele losse interviews.",
     "Sociaal gebeuren: deelnemers kennen elkaar meestal niet en hebben best dezelfde status, zodat een veilige sfeer ontstaat.",
-    "Interactie: deelnemers stellen elkaar vragen, luisteren, krijgen ideeen van elkaar en verdiepen hun eigen argumentatie.",
+    "Interactie: deelnemers stellen elkaar vragen, luisteren, krijgen ideeën van elkaar en verdiepen hun eigen argumentatie.",
     "Purposive sampling: doelgerichte selectie van deelnemers op basis van expertise, geen random sampling.",
     "Saturatie: het punt waarop nieuwe focusgroepen geen nieuwe informatie meer opleveren, sneller bereikt bij homogene groepen.",
     "Single category design: alle deelnemers behoren tot dezelfde categorie, wat sneller tot saturatie leidt.",
-    "Multiple-categorie design: verschillende groepen per categorie, bijvoorbeeld kankerpatienten, familieleden en artsen apart.",
+    "Multiple-categorie design: verschillende groepen per categorie, bijvoorbeeld kankerpatiënten, familieleden en artsen apart.",
     "Incentives: op voorhand niks beloven, maar na afloop een kleine attentie geven, zonder aan te zetten tot deelname.",
     "Voordelen: goedkoop en snel te organiseren, veel informatie in korte tijd en deelnemers hebben geen specifieke vaardigheden nodig.",
     "Wanneer niet gebruiken: bij attitudes (sociale wenselijkheid), levensverhalen, zeer gevoelige topics en wanneer statistische, generaliseerbare resultaten verwacht worden."
@@ -1438,15 +1439,15 @@ window.BES_VAK = {
    "items": [
     "Grounded theory: rigoureuze kwalitatieve benadering gericht op theorieontwikkeling die voortkomt uit empirische data.",
     "Middle range theorie: het eindresultaat, geen allesomvattende grand theory maar een theorie die grondig op de data is geevalueerd en toepasbaar is.",
-    "Constante vergelijking: doorlopend heen en weer bewegen tussen data en analyse (data, analyse, data, analyse ...) en tussen data en categorieen.",
+    "Constante vergelijking: doorlopend heen en weer bewegen tussen data en analyse (data, analyse, data, analyse ...) en tussen data en categorieën.",
     "Theoretische sampling: de zich ontwikkelende theorie bepaalt met een kleine, gerichte n welke data in de volgende fase worden verzameld.",
-    "Inductief proces: in grounded theory primeert inductie boven deductie; concepten en ideeen komen uit de data.",
+    "Inductief proces: in grounded theory primeert inductie boven deductie; concepten en ideeën komen uit de data.",
     "Open coderen: dicht bij de data blijven en beschrijven wat er gebeurt, lijn per lijn betekenis geven.",
     "Axiaal coderen: codes aan elkaar relateren, inductief en deductief, en sleutelconcepten identificeren.",
     "Selectief coderen: hoofd- en subthema's bepalen in het materiaal.",
-    "Saturatie: punt waarop nieuwe data en constante vergelijking geen nieuwe informatie of categorieen meer opleveren (metafoor Google search).",
-    "Conceptuele densiteit: nadruk op reductie en grondige beschrijving van categorieen met tegelijk maximale verklaring van de data.",
-    "Exclusieve en exhaustieve categorieen: maximaal includeren en categoriseren zonder afbreuk te doen aan de data, in tegenstelling tot datareductie via factoranalyse.",
+    "Saturatie: punt waarop nieuwe data en constante vergelijking geen nieuwe informatie of categorieën meer opleveren (metafoor Google search).",
+    "Conceptuele densiteit: nadruk op reductie en grondige beschrijving van categorieën met tegelijk maximale verklaring van de data.",
+    "Exclusieve en exhaustieve categorieën: maximaal includeren en categoriseren zonder afbreuk te doen aan de data, in tegenstelling tot datareductie via factoranalyse.",
     "Glaser vs. Strauss: Glaser gaat uit van een 'empty mind' met theorie in de data en een passief gedisciplineerde onderzoeker; Strauss vertrekt vanuit een idee, interpreteert de theorie en werkt actief.",
     "Member validation: validiteit bereiken door bevindingen af te toetsen bij de betrokkenen zelf.",
     "Grounded theory is niet: rauwe data presenteren, theorietesten, content analyse, woorden tellen of een vaste routine."

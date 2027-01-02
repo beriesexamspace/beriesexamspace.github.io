@@ -247,10 +247,10 @@ window.BES_VAK = {
    "h": "h2",
    "q": "Wat is een centraal uitgangspunt van motiverende gespreksvoering?",
    "o": [
-    "De client confronteren met alle gezondheidsrisico's tot hij overtuigd is",
+    "De cliënt confronteren met alle gezondheidsrisico's tot hij overtuigd is",
     "Een op samenwerking gerichte stijl die iemands autonome motivatie versterkt, met reflectief luisteren en het vermijden van discussie",
-    "De client overtuigen door discussie en tegenargumenten",
-    "Bij elke stap in de goede richting een concrete beloning geven, zodat de client het nieuwe gedrag door bekrachtiging aanhoudt"
+    "De cliënt overtuigen door discussie en tegenargumenten",
+    "Bij elke stap in de goede richting een concrete beloning geven, zodat de cliënt het nieuwe gedrag door bekrachtiging aanhoudt"
    ],
    "a": 1,
    "u": "Motiverende gespreksvoering is een op samenwerking gerichte gespreksstijl die de autonome motivatie versterkt, waarbij men discussie vermijdt en vooral reflectief luistert en terugkoppelt."
@@ -659,7 +659,7 @@ window.BES_VAK = {
     "Het aantal jaren dat iemand doorbrengt zonder enige aandoening of lichamelijke beperking",
     "De hoeveelheid gezondheidsbudget die een patiënt gebruikt",
     "De objectieve meting van lichamelijke gezondheid via medische tests",
-    "De subjectieve ervaring van het functioneren op fysiek, psychisch en sociaal gebied"
+    "Hoe iemand het eigen fysieke, psychische en sociale functioneren subjectief beleeft"
    ],
    "a": 3,
    "u": "Kwaliteit van leven is volgens de les de subjectieve beleving van het functioneren op fysiek, psychisch en sociaal vlak, niet een louter objectieve maat."
@@ -1028,7 +1028,7 @@ window.BES_VAK = {
     "Bibace en Walsh: ontwikkelingsfases van ziekteconcepten bij kinderen, van onbegrip en fenomenalisme naar besmetting en internalisatie.",
     "Nudging: de situatie zo aanpassen dat mensen vanzelf gezonder gedrag gaan stellen, bijvoorbeeld met reminders.",
     "Gezondheidspsychologie: studie van gezondheid, ziekte en zorg om gedrag te beschrijven, verklaren, voorspellen en waar mogelijk te interveniren.",
-    "Socio-economische status (SES): macht, geld en middelen die via zeggenschap, zekerheid en stress de gezondheid beinvloeden.",
+    "Socio-economische status (SES): macht, geld en middelen die via zeggenschap, zekerheid en stress de gezondheid beïnvloeden.",
     "Sociale causaliteitsmodel versus driftmodel: lage SES veroorzaakt gezondheidsproblemen, tegenover gezondheidsproblemen die tot lage SES leiden.",
     "Whitehall-studie: lager betaalde ambtenaren sterven eerder door lagere SES en psychosociale factoren.",
     "Omgekeerde preventiewet: wie er het slechtst aan toe is, heeft de minste toegang tot de gezondheidszorg.",
@@ -1059,7 +1059,7 @@ window.BES_VAK = {
    "h": "h3",
    "kop": "Kernpunten",
    "items": [
-    "Moderatorvariabele: een persoonlijkheidskenmerk dat de relatie met gezondheidsgedrag mee bepaalt en beinvloedt.",
+    "Moderatorvariabele: een persoonlijkheidskenmerk dat de relatie met gezondheidsgedrag mee bepaalt en beïnvloedt.",
     "Locus of control (MHLC): interne variant legt verantwoordelijkheid bij jezelf, externe variant bij de omgeving of gezaghebbende anderen.",
     "Attitude: een niet direct waarneembare, stabiele psychologische bereidheid met cognitieve, emotionele en gedragsmatige componenten die de evaluatieve beoordeling stuurt.",
     "Cognitieve dissonantie: onprettige spanning door de aanwezigheid van tegenstrijdige attitudes, zoals weten dat roken ongezond is maar toch roken.",
@@ -1088,7 +1088,7 @@ window.BES_VAK = {
     "Socratische dialoog: veel vragen stellen en de persoon uitdagen om zo naar actieve gedragsverandering te leiden.",
     "Populatiebenadering: het gedrag van grote groepen veranderen, met per individu een kleiner effect maar potentieel rendabel door het grote bereik.",
     "Injectiemodel: gaat uit van een stabiele koppeling tussen cognitie, emotie en gedrag, met overtuigende informatie uit een deskundige bron.",
-    "Elaboration Likelihood Model (ELM): geinteresseerden verwerken via de centrale route, niet-geinteresseerden via de perifere route.",
+    "Elaboration Likelihood Model (ELM): geïnteresseerden verwerken via de centrale route, niet-geïnteresseerden via de perifere route.",
     "Protectie-motivatietheorie: mensen reageren adaptief of maladaptief afhankelijk van hun oordeel over hun vermogen om de bedreiging te minimaliseren.",
     "Targeting: een specifieke doelgroep benaderen omdat een brede massaboodschap verwatert.",
     "Knowledge gap: kennis is ongelijk verdeeld in de bevolking, wat samenhangt met gezondheidsongelijkheid en moeilijk bereikbare groepen.",
@@ -1119,7 +1119,7 @@ window.BES_VAK = {
    "h": "h6",
    "kop": "Kernpunten",
    "items": [
-    "Kwaliteit van leven (QoL): de subjectieve ervaring van het functioneren op fysiek, psychisch en sociaal gebied.",
+    "Kwaliteit van leven (QoL): de manier waarop iemand zelf het functioneren op lichamelijk, psychisch en sociaal vlak ervaart.",
     "WHO-definitie van QoL: de perceptie van iemand over zijn positie in het leven binnen de eigen culturele context, waarden, doelen en verwachtingen.",
     "Bepalende factoren van QoL: demografische factoren, de aandoening, de behandeling en psychosociale factoren.",
     "Cumulatieve problemen: opeenstapeling van moeilijkheden, bijvoorbeeld bij kinderen die gepest of afgewezen worden.",

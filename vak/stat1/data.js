@@ -48,12 +48,12 @@ window.BES_VAK = {
    "q": "Een onderzoeker wil intelligentie meten bij studenten. Waarom is dat geen rechtstreeks meetbare variabele?",
    "o": [
     "Omdat de scores in de praktijk altijd worden afgerond op gehele getallen",
-    "Omdat de variabele wordt ingedeeld in niet-numerieke categorieen",
+    "Omdat de variabele wordt ingedeeld in niet-numerieke categorieën",
     "Omdat het een abstract construct is dat een operationele definitie vereist",
     "Omdat er voor deze variabele geen absoluut nulpunt bestaat"
    ],
    "a": 2,
-   "u": "Intelligentie kan je niet direct observeren, je hebt eerst een operationele definitie nodig om er een construct van te maken. Afronden, het soort categorieen en het nulpunt zeggen niets over het onderscheid rechtstreeks versus niet rechtstreeks meetbaar."
+   "u": "Intelligentie kan je niet direct observeren, je hebt eerst een operationele definitie nodig om er een construct van te maken. Afronden, het soort categorieën en het nulpunt zeggen niets over het onderscheid rechtstreeks versus niet rechtstreeks meetbaar."
   },
   {
    "h": "h1",
@@ -62,7 +62,7 @@ window.BES_VAK = {
     "Dichotomiseren, en het meetniveau blijft nominaal",
     "Dichotomiseren, en de variabele wordt daardoor een intervalvariabele",
     "Operationaliseren, waardoor de variabele continu wordt",
-    "Partitioneren, waardoor er een volgorde tussen de categorieen ontstaat"
+    "Partitioneren, waardoor er een volgorde tussen de categorieën ontstaat"
    ],
    "a": 0,
    "u": "Dichotomiseren is het toekennen van numerieke scores aan een categorische variabele, de cijfers zijn hier enkel labels. De variabele blijft dus nominaal: er komt geen orde, geen vaste meeteenheid en zeker geen verhouding bij."
@@ -109,7 +109,7 @@ window.BES_VAK = {
    "o": [
     "Omdat verhoudingen enkel mogen bij variabelen in gehele getallen",
     "Omdat temperatuur eigenlijk een categorische variabele is",
-    "Omdat de categorieen van deze schaal geen vaste volgorde hebben",
+    "Omdat de categorieën van deze schaal geen vaste volgorde hebben",
     "Omdat het nulpunt arbitrair is en geen afwezigheid aanduidt"
    ],
    "a": 3,
@@ -137,7 +137,7 @@ window.BES_VAK = {
     "De variabele wordt continu, omdat de grens op een getal ligt"
    ],
    "a": 2,
-   "u": "Een variabele met een hoog meetniveau mag je behandelen als een variabele met een lager meetniveau, maar daarbij gaat informatie verloren. Je gaat hier van een schaal met afstanden naar twee categorieen, dus je weet nog wie geslaagd is maar niet meer met hoeveel punten. Het meetniveau kan door zo een ingreep nooit stijgen."
+   "u": "Data van een hoog meetniveau kun je gerust op een lager niveau behandelen, al kost dat informatie. Hier maak je van een schaal met afstanden slechts twee groepen: wie slaagde weet je nog, de marge in punten niet meer. Hoger wordt het meetniveau door zo'n bewerking in geen geval."
   },
   {
    "h": "h1",
@@ -153,15 +153,16 @@ window.BES_VAK = {
   },
   {
    "h": "h1",
-   "q": "Waarom moeten de categorieen van een nominale variabele exhaustief en mutueel exclusief zijn?",
+   "q": "Waarom moeten de categorieën van een nominale variabele exhaustief en mutueel exclusief zijn?",
    "o": [
-    "Zodat je de categorieen achteraf kunt ordenen van klein naar groot",
-    "Zodat de afstanden tussen de categorieen even groot worden",
+    "Zodat je de categorieën achteraf kunt ordenen van klein naar groot",
+    "Zodat de afstanden tussen de categorieën even groot worden",
     "Zodat er in de codering een absoluut nulpunt ontstaat",
     "Zodat elke case in precies een categorie valt"
    ],
    "a": 3,
-   "u": "Dat is precies wat een partitie doet: de verzameling wordt opgedeeld in niet-overlappende klassen waarbij elk object tot een en slechts een groep behoort. Orde, gelijke afstanden en een absoluut nulpunt horen bij hogere meetniveaus en spelen op nominaal niveau geen rol."
+   "u": "Dat is precies wat een partitie doet: de verzameling wordt opgedeeld in niet-overlappende klassen waarbij elk object tot een en slechts een groep behoort. Orde, gelijke afstanden en een absoluut nulpunt horen bij hogere meetniveaus en spelen op nominaal niveau geen rol.",
+   "sleutel": "73a85a70"
   },
   {
    "h": "h2",
@@ -845,7 +846,7 @@ window.BES_VAK = {
     "Hij duwt de correlatiecoëfficiënt automatisch naar nul"
    ],
    "a": 2,
-   "u": "Uitschieters in de x-richting hebben vaak een grote invloed op de kleinste-kwadratenrechte, zodat die sterk verandert wanneer je zo een punt verwijdert. Een groot residu hoort bij uitschieters in de y-richting, dus een gewone y-waarde betekent zeker niet dat zo een punt onschuldig is."
+   "u": "Een punt dat in de x-richting ver uitligt, weegt vaak zwaar door op de kleinste-kwadratenrechte: haal je het weg, dan verschuift de lijn flink. Grote residuen horen bij uitschieters volgens y, zodat een normale y-waarde helemaal niet bewijst dat zulk een punt geen kwaad kan."
   },
   {
    "h": "h7",
@@ -1190,8 +1191,8 @@ window.BES_VAK = {
     "Indicator: een variabel begrip, dus een geoperationaliseerd kenmerk van een individu, waaraan meerdere variabelen gekoppeld kunnen zijn.",
     "Rechtstreeks meetbare variabele: een kenmerk dat je direct kunt observeren zonder operationele definitie, zoals reactietijd of de frequentie van een gedrag.",
     "Niet rechtstreeks meetbare variabele: een abstract kenmerk dat pas meetbaar wordt via een operationele definitie, zoals intelligentie of persoonlijkheid.",
-    "Categorische variabele: een variabele die indeelt in niet-numerieke, afzonderlijke categorieen, bijvoorbeeld geslacht of opleidingsniveau.",
-    "Numerieke variabele: een variabele die indeelt in numerieke categorieen, bijvoorbeeld leeftijd of inkomen.",
+    "Categorische variabele: een variabele die indeelt in niet-numerieke, afzonderlijke categorieën, bijvoorbeeld geslacht of opleidingsniveau.",
+    "Numerieke variabele: een variabele die indeelt in numerieke categorieën, bijvoorbeeld leeftijd of inkomen.",
     "Case: het individu, de groep of het object dat beschreven wordt door de meetwaarden van de variabelen.",
     "Dichotomiseren: numerieke scores toekennen aan een categorische variabele, bijvoorbeeld man = 0 en vrouw = 1.",
     "Continue versus discrete variabele: continue variabelen kunnen elke waarde binnen een interval aannemen, discrete variabelen enkel gehele getallen.",
@@ -1289,7 +1290,7 @@ window.BES_VAK = {
    "items": [
     "Verklaarde variabele: de afhankelijke variabele die de uitkomst van een studie meet.",
     "Verklarende variabele: de onafhankelijke variabele die veranderingen in de verklaarde variabele verklaart of veroorzaakt.",
-    "Samenhang: kennis van de waarde van de ene variabele laat toe om de waarde van de andere beter te voorspellen.",
+    "Samenhang: wie weet welke waarde de ene variabele heeft, kan daardoor de andere nauwkeuriger voorspellen.",
     "Analytisch verband: de meetwaarde van de ene variabele laat een perfecte voorspelling van de andere toe.",
     "Stochastisch verband: de meetwaarde van de ene variabele laat enkel een min of meer correcte schatting van de andere toe.",
     "Monotoon verband: verband waarbij de richting nooit omkeert, dus altijd stijgend of altijd dalend.",
@@ -1359,7 +1360,7 @@ window.BES_VAK = {
     "Di: het verschil tussen de rangnummers binnen paar i, waarvan de som over alle paren gelijk moet zijn aan 0.",
     "Rangen bij gelijke meetwaarden: gelijke waarden krijgen de gemiddelde rang, bijvoorbeeld allebei 2,5, en de volgende waarneming schuift door naar 4.",
     "Lineair verband: de relatie volgt een rechte lijn, elke toename in X gaat samen met een even grote verandering in Y.",
-    "Monotoon verband: de relatie gaat altijd dezelfde richting uit, alleen stijgend of alleen dalend, maar niet per se met gelijke stappen.",
+    "Monotoon verband: een relatie die nooit van richting wisselt, dus uitsluitend stijgt of uitsluitend daalt, al hoeven de stappen niet even groot te zijn.",
     "Richting en sterkte: alle rangcorrelaties liggen tussen -1 en +1, het teken geeft de richting en de absolute waarde geeft de sterkte."
    ]
   }

@@ -157,7 +157,7 @@ window.BES_VAK = {
   },
   {
    "h": "h1",
-   "q": "'Medewerkers die met veel agressieve klanten omgaan, hebben meer kans op een burnout.' Welk type claim is dit?",
+   "q": "'Wie op het werk vaak met agressieve klanten te maken krijgt, loopt een groter risico op burnout.' Tot welk soort claim behoort deze uitspraak?",
    "o": [
     "Frequentie claim",
     "Association claim",
@@ -165,7 +165,8 @@ window.BES_VAK = {
     "Construct claim"
    ],
    "a": 1,
-   "u": "Woorden als 'meer kans op' duiden een samenhang aan zonder oorzaak-gevolg. Het is een association claim, niet causaal, want er kan een derde variabele meespelen."
+   "u": "Woorden als 'meer kans op' duiden een samenhang aan zonder oorzaak-gevolg. Het is een association claim, niet causaal, want er kan een derde variabele meespelen.",
+   "sleutel": "cbc88354"
   },
   {
    "h": "h2",
@@ -257,7 +258,7 @@ window.BES_VAK = {
    "o": [
     "Dieren waar mogelijk vervangen door bijvoorbeeld computermodellen",
     "Zo weinig mogelijk dieren gebruiken met nog betrouwbare resultaten",
-    "Het onderzoek zo diervriendelijk mogelijk maken door stress en pijn te minimaliseren",
+    "Pijn en stress tot een minimum beperken, zodat de studie zo vriendelijk mogelijk is voor de dieren",
     "De resultaten verfijnen door de proef in meerdere labs opnieuw te laten uitvoeren"
    ],
    "a": 2,
@@ -383,7 +384,7 @@ window.BES_VAK = {
    "o": [
     "Je laat experts nagaan of de items samen het volledige domein van het construct afdekken",
     "Je vergelijkt twee groepen met en zonder diagnose",
-    "Je vraagt aan participanten of ze vinden dat de test een goede meting lijkt voor het construct",
+    "Deelnemers wordt gevraagd of de test volgens hen op het eerste gezicht het construct goed lijkt te meten",
     "Je controleert of de standaarddeviatie van de antwoorden klein is"
    ],
    "a": 2,
@@ -747,12 +748,12 @@ window.BES_VAK = {
    "q": "Waarom kan het meermaals afnemen van dezelfde test een probleem opleveren (testeffect)?",
    "o": [
     "Omdat het meetinstrument zelf verandert tussen pre- en posttest",
-    "Omdat vermoeidheid of oefening door het herhaalde testen het gedrag beinvloedt",
+    "Omdat vermoeidheid of oefening door het herhaalde testen het gedrag beïnvloedt",
     "Omdat een gebeurtenis buiten de studie tussen beide metingen alle deelnemers tegelijk raakt",
     "Omdat de scores toevallig richting het gemiddelde neigen"
    ],
    "a": 1,
-   "u": "Een testeffect ontstaat doordat herhaalde tests het gedrag beinvloeden, bijvoorbeeld via vermoeidheid of oefening op de test zelf."
+   "u": "Een testeffect ontstaat doordat herhaalde tests het gedrag beïnvloeden, bijvoorbeeld via vermoeidheid of oefening op de test zelf."
   },
   {
    "h": "h6",
@@ -1004,11 +1005,11 @@ window.BES_VAK = {
    "h": "h4",
    "kop": "Kernpunten",
    "items": [
-    "Population of interest (N): het deel van de populatie dat je wilt onderzoeken, bv. psychologiestudenten.",
+    "Population of interest (N): de groep binnen de populatie waar je onderzoek over wil gaan, bijvoorbeeld studenten psychologie.",
     "Sampling frame: de subgroep die je uit je population of interest haalt, bv. psychologiestudenten aan de VUB.",
     "Sample (n): het deel van de sampling frame dat echt meedoet aan je studie, want sommigen willen niet participeren.",
     "Externe validiteit: de mate waarin je de bevindingen uit je sample kunt generaliseren naar de populatie.",
-    "Sampling error: het verschil tussen een steekproefresultaat en de werkelijke waarde in de populatie.",
+    "Sampling error: de mate waarin wat je in de steekproef vindt afwijkt van de echte waarde in de populatie.",
     "Sampling bias: wanneer bepaalde groepen meer kans hebben om in de steekproef te komen, waardoor resultaten scheef trekken.",
     "Probability sampling: steekproeven op basis van kans waarbij iedereen evenveel kans heeft om geselecteerd te worden, met sterke externe validiteit.",
     "Simple random sampling: uit een lijst van iedereen volledig willekeurig mensen kiezen, zodat iedereen evenveel kans heeft.",
@@ -1029,7 +1030,7 @@ window.BES_VAK = {
     "Controlevariabele: een variabele die je bewust constant houdt zodat groepen enkel op de IV verschillen, bijvoorbeeld de kleur van het bord.",
     "Confounder: een derde variabele die het effect vertroebelt doordat groepen op meer dan de IV verschillen.",
     "Potential outcomes framework: het idee dat elke deelnemer twee mogelijke uitkomsten heeft, Y(0) in de controlegroep en Y(1) in de experimentele groep.",
-    "Fundamenteel probleem van causale inferentie: je kan per deelnemer maar een van beide potentiele uitkomsten waarnemen, nooit allebei.",
+    "Fundamenteel probleem van causale inferentie: je kan per deelnemer maar een van beide potentiële uitkomsten waarnemen, nooit allebei.",
     "Average treatment effect (ATE): het gemiddelde effect van de behandeling, berekend als het gemiddelde verschil Y(1) - Y(0) over alle deelnemers.",
     "Voorwaarden voor causaliteit: covariantie, juiste tijdvolgorde en het uitsluiten van alternatieve verklaringen.",
     "Design confound: een derde variabele die systematisch meevariert met de gemanipuleerde IV, waardoor je effect en confounder niet uit elkaar kan halen.",
@@ -1037,7 +1038,7 @@ window.BES_VAK = {
     "Between-subjects design: elke deelnemer krijgt slechts een conditie (posttest-only of pretest-posttest).",
     "Within-subjects design: elke deelnemer ondergaat alle condities (repeated measures of concurrent measures).",
     "Demand characteristics: signalen waardoor een deelnemer het doel van de studie doorheeft en zijn gedrag aanpast.",
-    "Order-effect: de volgorde van de condities beinvloedt de deelnemer (bijvoorbeeld oefen- of carry-over-effecten), op te lossen met counterbalancing."
+    "Order-effect: de volgorde van de condities beïnvloedt de deelnemer (bijvoorbeeld oefen- of carry-over-effecten), op te lossen met counterbalancing."
    ]
   },
   {
@@ -1045,7 +1046,7 @@ window.BES_VAK = {
    "kop": "Kernpunten",
    "items": [
     "Maturatie: deelnemers veranderen vanzelf over tijd, los van de interventie",
-    "History threat: een externe gebeurtenis buiten de studie beinvloedt de resultaten",
+    "History threat: een externe gebeurtenis buiten de studie beïnvloedt de resultaten",
     "Regression to the mean: toevallig extreme pretest-scores neigen in de posttest weer naar het gemiddelde",
     "Uitval (attrition): systematische, niet-willekeurige uitval van deelnemers verstoort de resultaten",
     "Testeffect: herhaald testen verandert het gedrag door vermoeidheid of oefening",
