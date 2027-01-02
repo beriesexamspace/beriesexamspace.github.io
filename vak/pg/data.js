@@ -77,7 +77,7 @@ window.BES_VAK = {
     "De confirmatorische strategie"
    ],
    "a": 3,
-   "u": "De confirmatorische strategie is de neiging alleen informatie te zoeken die overeenkomt met de eigen veronderstelling, waardoor tegensprekende informatie minder wordt opgemerkt."
+   "u": "Wie de confirmatorische strategie volgt, gaat vooral op zoek naar gegevens die het eigen vermoeden bevestigen en merkt daardoor minder snel op wat ertegen pleit."
   },
   {
    "h": "h1",
@@ -162,7 +162,7 @@ window.BES_VAK = {
     "Bij te lang wachten voelt de cliënt zich mogelijk afgewezen en kunnen de gevoelens van de therapeut te heftig worden om nog te verwoorden"
    ],
    "a": 3,
-   "u": "De therapeut deelt emoties niet te laat maar ook niet te vroeg. Bij te lang wachten voelt de cliënt zich misschien afgewezen en zou de therapeut zijn gevoelens niet meer onder woorden kunnen brengen omdat ze te heftig worden."
+   "u": "Voor het delen van emoties kiest de therapeut een moment dat niet te vroeg en niet te laat valt. Wie te lang wacht, riskeert dat de cliënt zich verworpen voelt en dat de gevoelens zo hevig oplopen dat de therapeut ze niet meer kan verwoorden."
   },
   {
    "h": "h2",
@@ -234,7 +234,7 @@ window.BES_VAK = {
     "De cliënt zo nauwkeurig mogelijk laten vertellen wat hij precies bedoelt"
    ],
    "a": 1,
-   "u": "Parafraseren is een korte, in eigen bewoordingen gestelde herhaling van wat de ander net gezegd heeft. De cliënt kan daarop reageren door nuances aan te brengen. Het heeft onder meer een belonende, controlerende, sturende en stimulerende functie."
+   "u": "Bij parafraseren geef je kort en met je eigen woorden terug wat de gesprekspartner zonet zei, zodat de cliënt er nuances aan kan toevoegen. Zo'n herhaling werkt onder andere belonend, controlerend, sturend en stimulerend."
   },
   {
    "h": "h2",
@@ -258,7 +258,7 @@ window.BES_VAK = {
     "Enkel de docent beoordeelt het werk aan de hand van vaste criteria"
    ],
    "a": 2,
-   "u": "Bij peer feedback treden studenten met elkaar in dialoog aan de hand van gedetailleerde commentaar over elkaars werk, gedrag of prestaties, op basis van vooraf vastgelegde beoordelingscriteria. Dit verschilt van peer evaluatie, waarbij studenten elkaar punten geven."
+   "u": "Peer feedback houdt in dat studenten met elkaar in gesprek gaan via uitgebreide opmerkingen over wat de ander maakt, doet of presteert, waarbij de criteria vooraf zijn vastgelegd. Bij peer evaluatie kennen ze elkaar daarentegen punten toe."
   },
   {
    "h": "h2",
@@ -270,7 +270,7 @@ window.BES_VAK = {
     "Luisteren zonder vooroordelen, evaluatie of kritiek, waarbij onvoorwaardelijke aanvaarding niet hetzelfde is als goedkeuring"
    ],
    "a": 3,
-   "u": "Respect betekent luisteren zonder vooroordelen, evaluatie of kritiek. Je hoeft het niet eens te zijn met de ander, maar je schort je mening op om open te luisteren naar zijn wereld en perspectief. Onvoorwaardelijke aanvaarding is niet gelijk aan goedkeuring."
+   "u": "Wie respect toont, luistert zonder te oordelen, te evalueren of te bekritiseren. Instemmen hoeft niet: je stelt je eigen mening even uit om met een open houding de leefwereld en kijk van de ander te horen. Iemand onvoorwaardelijk aanvaarden betekent dus niet alles goedkeuren."
   },
   {
    "h": "h2",
@@ -856,7 +856,7 @@ window.BES_VAK = {
     "Uitzonderlijke klinische vaardigheden"
    ],
    "a": 3,
-   "u": "Uitzonderlijke klinische vaardigheden staan bovenaan: 'to be in sync', waarbij de therapeut relationele vaardigheden inzet om timing, tempo en dosering van interventies af te stemmen op de cliënt."
+   "u": "Helemaal aan de top staan uitzonderlijke klinische vaardigheden, namelijk 'to be in sync': de therapeut gebruikt relationele kunde om de dosis, het tempo en het moment van interventies op de cliënt af te stemmen."
   },
   {
    "h": "h6",

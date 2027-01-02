@@ -411,9 +411,9 @@ window.BES_VAK = {
    "h": "h3",
    "q": "Wat is de algemene somregel voor twee willekeurige gebeurtenissen A en B?",
    "o": [
-    "P(A of B) = P(A) + P(B) - P(A en B)",
+    "P(B) + P(A) - P(A en B) = P(A of B)",
     "P(A of B) = P(A) x P(B)",
-    "P(A of B) = P(A) + P(B) + P(A en B)",
+    "P(B) + P(A) + P(A en B) = P(A of B)",
     "P(A of B) = P(A) + P(B)"
    ],
    "a": 0,
@@ -3429,7 +3429,7 @@ window.BES_VAK = {
     "De dichtheid f(x), niet P(X=x). Bij een continue verdeling is P(X=x)=0."
    ],
    "a": 2,
-   "u": "Het minteken zegt alleen iets over de richting, niet over de sterkte. Een verband van min 0,8 is sterker dan een van 0,4."
+   "u": "Of een verband sterk is, lees je niet af aan het minteken: dat geeft enkel de richting aan. Zo is min 0,8 een sterker verband dan 0,4."
   },
   {
    "h": "h10",
@@ -3687,7 +3687,7 @@ window.BES_VAK = {
    "h": "h3",
    "kop": "Kernpunten",
    "items": [
-    "Somregel: P(A of B) = P(A) + P(B) − P(A en B). Bij disjuncte gebeurtenissen valt de laatste term weg.",
+    "Somregel: tel P(A) en P(B) op en trek er P(A en B) van af om P(A of B) te krijgen. Die aftrekking verdwijnt wanneer de gebeurtenissen disjunct zijn.",
     "Complementregel: P(niet A) = 1 − P(A).",
     "Voorwaardelijke kans: P(A | B) = P(A en B) / P(B), met P(B) niet gelijk aan 0. Je verkleint de uitkomstenruimte tot B.",
     "Algemene productregel: P(A en B) = P(B) × P(A | B). Die geldt ook als A en B afhankelijk zijn.",

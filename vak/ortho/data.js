@@ -1658,7 +1658,7 @@ window.BES_VAK = {
    "kop": "Kernpunten",
    "items": [
     "Een gezonde, veilige gehechtheidsrelatie fungeert als een krachtige buffer/beschermfactor.",
-    "Risicotaxatie bij KMH is uiterst complex bij gebrek aan één eenduidige causale factor.",
+    "Omdat KMH niet tot één duidelijke oorzaak terug te voeren is, is het inschatten van het risico erop bijzonder ingewikkeld.",
     "Een deel van de minderjarige slachtoffers vertoont op korte termijn geen klinisch significante symptomen."
    ]
   },

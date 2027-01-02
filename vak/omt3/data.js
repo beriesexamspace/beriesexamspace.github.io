@@ -1118,7 +1118,7 @@ window.BES_VAK = {
     "Het opstellen van een samenvatting van diverse levensverhalen"
    ],
    "a": 0,
-   "u": "Conversatie-analyse is de studie van natuurlijke conversaties, met specifieke aandacht voor de constructie van delen van de conversatie (wendingen), problemen en probleemhantering en non-verbale communicatie."
+   "u": "Wie aan conversatie-analyse doet, bestudeert gesprekken zoals ze spontaan verlopen en let vooral op hoe de onderdelen ervan (wendingen) opgebouwd zijn, op problemen en de manier waarop die aangepakt worden, en op non-verbale communicatie."
   },
   {
    "h": "h9",
@@ -1226,7 +1226,7 @@ window.BES_VAK = {
     "Verplichte publicatie van alle onderzoeksresultaten in open access"
    ],
    "a": 0,
-   "u": "De brontekst noemt als nadruk van de Declaration of Helsinki: informed consent, welzijn van proefpersonen, rechtvaardige selectie, minimale risico's en een onafhankelijke ethische beoordeling van het onderzoek."
+   "u": "Bij de Declaration of Helsinki legt de bron de klemtoon op een ethische toetsing van de studie door een onafhankelijke instantie, op informed consent, op het welzijn van wie deelneemt, op een eerlijke keuze van proefpersonen en op zo klein mogelijke risico's."
   },
   {
    "h": "h10",

@@ -77,7 +77,7 @@ window.BES_VAK = {
     "Dat de variantie gelijk blijft over de range van de onafhankelijke variabele"
    ],
    "a": 2,
-   "u": "De centrale limietstelling stelt dat wanneer men herhaaldelijk toevallige steekproeven met grootte n trekt uit een willekeurig verdeelde populatie en n voldoende groot is (vuistregel n groter dan 30), de steekproevenverdeling van het steekproefgemiddelde een normaalverdeling benadert."
+   "u": "Volgens de centrale limietstelling gaat de steekproevenverdeling van het gemiddelde op een normaalverdeling lijken als je telkens opnieuw aselecte steekproeven van omvang n neemt uit een populatie met eender welke verdeling, op voorwaarde dat n groot genoeg is (als vuistregel boven 30)."
   },
   {
    "h": "h1",
@@ -85,7 +85,7 @@ window.BES_VAK = {
    "o": [
     "De afhankelijke variabelen vertonen overal vergelijkbare niveaus van variantie",
     "De residuen zijn niet normaal verdeeld, waardoor de gemiddelden van de groepen onvergelijkbaar worden",
-    "Predicties zijn beter voor sommige waarden van de onafhankelijke variabele dan voor andere",
+    "De voorspellingen zijn bij bepaalde waarden van de onafhankelijke variabele nauwkeuriger dan bij andere",
     "Er is een sterke onderlinge correlatie tussen de predictoren"
    ],
    "a": 2,
@@ -461,7 +461,7 @@ window.BES_VAK = {
     "De correlatie tussen een variabele en de dimensie waarop ze laadt"
    ],
    "a": 0,
-   "u": "De eigenwaarde geeft de hoeveelheid variantie aan die door elke dimensie wordt verklaard; hoe hoger de eigenwaarde, hoe meer variantie de dimensie verklaart."
+   "u": "Hoeveel variantie elke dimensie voor haar rekening neemt, lees je af aan de eigenwaarde: een grotere eigenwaarde betekent een grotere verklaarde variantie."
   },
   {
    "h": "h4",
@@ -485,7 +485,7 @@ window.BES_VAK = {
     "De weging om individuele factorscores te berekenen"
    ],
    "a": 1,
-   "u": "De communaliteit geeft aan welk deel van de variantie in een oorspronkelijke variabele wordt verklaard door alle dimensies samen, berekend als de som van de gekwadrateerde ladingen voor die variabele over de factoren."
+   "u": "Hoeveel van de variantie van een oorspronkelijke variabele door alle dimensies samen gedekt wordt, is de communaliteit; je berekent ze door de ladingen van die variabele op de factoren te kwadrateren en op te tellen."
   },
   {
    "h": "h4",
@@ -497,7 +497,7 @@ window.BES_VAK = {
     "Ze toetst of de correlatiematrix significant verschilt van een identiteitsmatrix"
    ],
    "a": 2,
-   "u": "De KMO-maat (Kaiser-Meyer-Olkin) is een maat voor de kwaliteit van de intercorrelaties, moet groter zijn dan 0,5 en wordt zeker gerapporteerd."
+   "u": "Met de KMO-maat (Kaiser-Meyer-Olkin) beoordeel je hoe goed de intercorrelaties zijn; de waarde hoort boven 0,5 te liggen en wordt in elk geval vermeld."
   },
   {
    "h": "h4",
@@ -545,7 +545,7 @@ window.BES_VAK = {
     "Elk object vormt aanvankelijk een afzonderlijke cluster die daarna iteratief wordt samengevoegd"
    ],
    "a": 3,
-   "u": "Agglomeratieve clustering is een bottom-up benadering waarbij men begint met elk object als een afzonderlijke cluster en vervolgens iteratief de meest vergelijkbare clusters samenvoegt tot alle objecten in één cluster zitten."
+   "u": "Bij agglomeratieve clustering werkt men van onderuit: elk object vormt eerst een eigen cluster, waarna stap voor stap de clusters die het sterkst op elkaar lijken worden samengevoegd tot er nog maar één overblijft."
   },
   {
    "h": "h5",
@@ -593,7 +593,7 @@ window.BES_VAK = {
     "Een uitbreiding van de meervoudige regressie waarbij alle variabelen rechtstreeks geobserveerd worden en de meetfout verwaarloosbaar wordt verondersteld"
    ],
    "a": 0,
-   "u": "SEM is een confirmatorische benadering die latente factoren schat op basis van geobserveerde indicatoren, meetfouten in rekening brengt en complexe modellen met meerdere OV en AV in kaart brengt."
+   "u": "Met SEM toets je bevestigend: latente factoren worden geschat uit gemeten indicatoren, er wordt rekening gehouden met meetfouten en ingewikkelde modellen met meer dan één OV en AV kunnen in beeld gebracht worden."
   },
   {
    "h": "h6",
@@ -748,7 +748,7 @@ window.BES_VAK = {
     "Steekproevenverdeling (sampling distribution): theoretische, benaderde kansverdeling van alle mogelijke waarden die een steekproefgrootheid kan aannemen.",
     "Centrale limietstelling: bij herhaald trekken van toevallige steekproeven met voldoende grote n (vuistregel n groter dan 30) benadert de steekproevenverdeling van het gemiddelde een normaalverdeling.",
     "Homoscedasticiteit: de afhankelijke variabelen vertonen vergelijkbare niveaus van variantie over de hele range van de onafhankelijke variabelen.",
-    "Heteroscedasticiteit: predicties zijn beter voor sommige waarden van de onafhankelijke variabele dan voor andere.",
+    "Heteroscedasticiteit: de nauwkeurigheid van de voorspelling verschilt naargelang de waarde van de onafhankelijke variabele, beter bij sommige dan bij andere.",
     "MCAR (Missing Completely At Random): de oorzaak van het ontbreken van data ligt niet aan de test.",
     "MAR (Missing At Random): er is een link tussen de variabele en de missing data, maar de oorzaak is niet de variabele zelf.",
     "Non-random missingness: systematisch missende gegevens die te wijten zijn aan procedurele factoren.",
@@ -756,7 +756,7 @@ window.BES_VAK = {
     "Pairwise deletion: enkel het ontbrekende gegeven van een subject verwijderen en de overige beschikbare gegevens nog gebruiken.",
     "Dummy variabele: dichotome variabele (waarde 0 of 1) die één categorie van een niet-metrische onafhankelijke variabele representeert.",
     "Mahalanobis: techniek waarmee je extreme waarden (outliers) kunt detecteren.",
-    "Fit: de voorspelde waarden van de afhankelijke variabele, berekend door de regressievergelijking toe te passen op de onafhankelijke variabele(n) en de geschatte regressiecoëfficiënt(en)."
+    "Fit: de waarden die men voor de afhankelijke variabele voorspelt door de geschatte regressiecoëfficiënt(en) en de onafhankelijke variabele(n) in de regressievergelijking in te vullen."
    ]
   },
   {
@@ -808,7 +808,7 @@ window.BES_VAK = {
     "Confirmatorische factoranalyse: toetsen van een a-priori samenhang tussen variabelen op basis van theorie of eerder onderzoek.",
     "Factor: een groepje variabelen dat sterk correleert of samen oplaadt op een onderliggend construct.",
     "Factorlading: de correlatie van elke oorspronkelijke variabele met de factor.",
-    "KMO (Kaiser-Meyer-Olkin): maat voor de kwaliteit van de intercorrelaties, moet groter zijn dan 0,5 en wordt zeker gerapporteerd.",
+    "KMO (Kaiser-Meyer-Olkin): geeft aan hoe goed de intercorrelaties zijn; een waarde boven 0,5 is vereist en men rapporteert ze in elk geval.",
     "Bartlett's test of sphericity: toetst of de correlatiematrix een significant aantal correlaties bevat; significant betekent bolvormig.",
     "Communaliteit: het deel van de variantie van een variabele dat door alle dimensies samen wordt verklaard, als som van de gekwadrateerde ladingen.",
     "Eigenwaarde: de hoeveelheid variantie die door een dimensie wordt verklaard; hoger betekent meer verklaarde variantie.",
@@ -846,7 +846,7 @@ window.BES_VAK = {
     "SEM: confirmatorische benadering die latente factoren schat uit geobserveerde indicatoren, meetfouten in rekening brengt en meerdere OV en AV modelleert; gaat causaliteit na maar toont die niet aan.",
     "Confirmatorische factoranalyse: techniek om hypothesen over de structuur van meetbare variabelen te testen en de relaties met onderliggende latente constructen te onderzoeken.",
     "Latent construct: iets dat niet rechtstreeks observeerbaar is en met een meetinstrument (via indicatoren) gemeten moet worden.",
-    "Just-identified model: model met 0 vrijheidsgraden, waarvan de fit niet beoordeeld kan worden.",
+    "Just-identified model: een model zonder vrijheidsgraden (0), zodat men niet kan beoordelen hoe goed het past.",
     "Baseline model: model zonder relaties tussen de geobserveerde variabelen.",
     "Saturated of unconstrained model: model met alle mogelijke relaties tussen de geobserveerde variabelen.",
     "RMSEA: indicatie van absolute fit die de hoeveelheid misfit per vrijheidsgraad aangeeft; lagere waarden zijn beter.",
@@ -857,7 +857,7 @@ window.BES_VAK = {
     "Netwerkanalyse: maakt visuele relaties tussen symptomen mogelijk; een undirected netwerk kan gebruikt worden voor niet-oorzakelijke verbanden.",
     "Edge en node: een edge is de link tussen twee variabelen als je voor alle andere controleert, een node is de knoop die een specifieke componentvariabele voorstelt.",
     "Centraliteit en bridge centraliteit: centraliteit is de mate waarin een variabele met andere variabelen verbonden is, bridge centraliteit kijkt hoe nodes van een cluster met nodes van andere clusters verbonden zijn, vergelijkbaar met kruisladingen in factoranalyse.",
-    "Pairwise Markov Random Fields (PMRF): undirected netwerk met edges die de voorwaardelijke afhankelijkheid tussen twee nodes voorstellen."
+    "Pairwise Markov Random Fields (PMRF): netwerk zonder richting waarin een edge tussen twee nodes staat voor hun voorwaardelijke afhankelijkheid."
    ]
   }
  ],

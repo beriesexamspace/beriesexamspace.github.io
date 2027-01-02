@@ -157,7 +157,7 @@ window.BES_VAK = {
   },
   {
    "h": "h1",
-   "q": "'Medewerkers die met veel agressieve klanten omgaan, hebben meer kans op een burnout.' Welk type claim is dit?",
+   "q": "'Wie op het werk vaak met agressieve klanten te maken krijgt, loopt een groter risico op burnout.' Tot welk soort claim behoort deze uitspraak?",
    "o": [
     "Frequentie claim",
     "Association claim",
@@ -165,7 +165,8 @@ window.BES_VAK = {
     "Construct claim"
    ],
    "a": 1,
-   "u": "Woorden als 'meer kans op' duiden een samenhang aan zonder oorzaak-gevolg. Het is een association claim, niet causaal, want er kan een derde variabele meespelen."
+   "u": "Woorden als 'meer kans op' duiden een samenhang aan zonder oorzaak-gevolg. Het is een association claim, niet causaal, want er kan een derde variabele meespelen.",
+   "sleutel": "cbc88354"
   },
   {
    "h": "h2",
@@ -257,7 +258,7 @@ window.BES_VAK = {
    "o": [
     "Dieren waar mogelijk vervangen door bijvoorbeeld computermodellen",
     "Zo weinig mogelijk dieren gebruiken met nog betrouwbare resultaten",
-    "Het onderzoek zo diervriendelijk mogelijk maken door stress en pijn te minimaliseren",
+    "Pijn en stress tot een minimum beperken, zodat de studie zo vriendelijk mogelijk is voor de dieren",
     "De resultaten verfijnen door de proef in meerdere labs opnieuw te laten uitvoeren"
    ],
    "a": 2,
@@ -383,7 +384,7 @@ window.BES_VAK = {
    "o": [
     "Je laat experts nagaan of de items samen het volledige domein van het construct afdekken",
     "Je vergelijkt twee groepen met en zonder diagnose",
-    "Je vraagt aan participanten of ze vinden dat de test een goede meting lijkt voor het construct",
+    "Deelnemers wordt gevraagd of de test volgens hen op het eerste gezicht het construct goed lijkt te meten",
     "Je controleert of de standaarddeviatie van de antwoorden klein is"
    ],
    "a": 2,
@@ -1004,11 +1005,11 @@ window.BES_VAK = {
    "h": "h4",
    "kop": "Kernpunten",
    "items": [
-    "Population of interest (N): het deel van de populatie dat je wilt onderzoeken, bv. psychologiestudenten.",
+    "Population of interest (N): de groep binnen de populatie waar je onderzoek over wil gaan, bijvoorbeeld studenten psychologie.",
     "Sampling frame: de subgroep die je uit je population of interest haalt, bv. psychologiestudenten aan de VUB.",
     "Sample (n): het deel van de sampling frame dat echt meedoet aan je studie, want sommigen willen niet participeren.",
     "Externe validiteit: de mate waarin je de bevindingen uit je sample kunt generaliseren naar de populatie.",
-    "Sampling error: het verschil tussen een steekproefresultaat en de werkelijke waarde in de populatie.",
+    "Sampling error: de mate waarin wat je in de steekproef vindt afwijkt van de echte waarde in de populatie.",
     "Sampling bias: wanneer bepaalde groepen meer kans hebben om in de steekproef te komen, waardoor resultaten scheef trekken.",
     "Probability sampling: steekproeven op basis van kans waarbij iedereen evenveel kans heeft om geselecteerd te worden, met sterke externe validiteit.",
     "Simple random sampling: uit een lijst van iedereen volledig willekeurig mensen kiezen, zodat iedereen evenveel kans heeft.",

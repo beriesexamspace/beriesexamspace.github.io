@@ -989,7 +989,7 @@ window.BES_VAK = {
     "Reciproque altruisme: bijhouden wat iemand eerder deed en dat later compenseren met een wederdienst.",
     "Groepselectie: selectie die op groepsniveau werkt, omdat het sociale klimaat van een groep de prestatie bepaalt (kippenonderzoek van Haidt).",
     "Domesticatie: het kweken en temmen van dieren zodat ze nuttige functies vervullen, met kenmerken als platte oortjes en een wit vlekje.",
-    "Seksuele selectie: natuurlijke selectie op basis van toegang tot verschillende seksuele partners.",
+    "Seksuele selectie: vorm van natuurlijke selectie die draait om de toegang tot meerdere partners om mee te paren.",
     "Ouderlijke investering: vrouwen investeren vooral in de nakomelingen zelf, mannen vooral in hun zaad.",
     "Reproductieve strategie van vrouwen: selectief kiezen voor een partner die meehelpt zorgen, wat polygamie bij mannen tegengaat.",
     "Competitie tussen mannen: grotere variatie in reproductief succes en het nastreven van meerdere partners.",

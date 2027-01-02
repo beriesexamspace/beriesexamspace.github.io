@@ -42,7 +42,7 @@ window.BES_VAK = {
     "Ze bleef bewust een tak van de geneeskunde"
    ],
    "a": 0,
-   "u": "De psychologie komt als een van de laatste wetenschappen los van de filosofie. De etymologie psyche-logos betekent studie van de geest."
+   "u": "Pas laat, als een van de laatste wetenschappen, maakte de psychologie zich van de filosofie los. Naar de woordoorsprong, psyche-logos, is ze de leer van de geest."
   },
   {
    "h": "h1",
@@ -417,7 +417,7 @@ window.BES_VAK = {
   },
   {
    "h": "h2",
-   "q": "Iemand zegt: 'We denken allemaal dat we belangrijk zijn, maar op lange termijn zijn we allemaal dood en slechts een lichtflits.' Bij welk idee past dit het best?",
+   "q": "Iemand merkt op: 'Iedereen vindt zichzelf gewichtig, maar uiteindelijk sterven we allemaal en waren we niet meer dan een flits van licht.' Welk idee sluit hier het nauwst bij aan?",
    "sleutel": "c79ee9cd",
    "o": [
     "Het universele gelijkheidsideaal van Kant",
@@ -1261,7 +1261,7 @@ window.BES_VAK = {
     "Calvin: het participerend bewustzijn bestrijdt het bewustzijn als ziekteverschijnsel"
    ],
    "a": 0,
-   "u": "Volgens logicus Copeland is AI niet in staat om de evolutionair ontwikkelde organismen te overstijgen, wat aansluit bij de bewering dat een computer een organisme niet volledig evenaart."
+   "u": "De logicus Copeland meent dat AI niet boven organismen kan uitstijgen die door evolutie gevormd zijn; dat strookt met de stelling dat een computer niet volledig aan een organisme kan tippen."
   },
   {
    "h": "h5",
@@ -2348,7 +2348,7 @@ window.BES_VAK = {
     "Participerend bewustzijn: opgaan in muziek of een ritueel, waarbij de grens tussen jezelf en de omgeving tijdelijk vervaagt. Bij Nietzsche heet dat het Dionysische.",
     "Nietzsche tegenover Hans Jonas: bewustzijn kritisch bekeken tegenover bewustzijn als hoogtepunt van menselijke mogelijkheden.",
     "Cioran en de jaloezie tegenover de natuur: wat niet bewust is, draagt de last van reflectie niet.",
-    "Ambivalentie: bewustzijn maakt cultuur, moraal en reflectie mogelijk, maar brengt ook onrust, afstand en lijden mee. Sterker individueel besef vraagt om morele en juridische systemen die de spanning tussen individu en gemeenschap regelen."
+    "Ambivalentie: dankzij het bewustzijn zijn cultuur, moraal en nadenken mogelijk, maar het zorgt ook voor onrust, afstand en leed. Hoe sterker mensen zich als individu beseffen, hoe meer morele en juridische stelsels nodig zijn om de spanning tussen enkeling en gemeenschap in goede banen te leiden."
    ]
   },
   {

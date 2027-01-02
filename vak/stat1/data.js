@@ -137,7 +137,7 @@ window.BES_VAK = {
     "De variabele wordt continu, omdat de grens op een getal ligt"
    ],
    "a": 2,
-   "u": "Een variabele met een hoog meetniveau mag je behandelen als een variabele met een lager meetniveau, maar daarbij gaat informatie verloren. Je gaat hier van een schaal met afstanden naar twee categorieen, dus je weet nog wie geslaagd is maar niet meer met hoeveel punten. Het meetniveau kan door zo een ingreep nooit stijgen."
+   "u": "Data van een hoog meetniveau kun je gerust op een lager niveau behandelen, al kost dat informatie. Hier maak je van een schaal met afstanden slechts twee groepen: wie slaagde weet je nog, de marge in punten niet meer. Hoger wordt het meetniveau door zo'n bewerking in geen geval."
   },
   {
    "h": "h1",
@@ -845,7 +845,7 @@ window.BES_VAK = {
     "Hij duwt de correlatiecoëfficiënt automatisch naar nul"
    ],
    "a": 2,
-   "u": "Uitschieters in de x-richting hebben vaak een grote invloed op de kleinste-kwadratenrechte, zodat die sterk verandert wanneer je zo een punt verwijdert. Een groot residu hoort bij uitschieters in de y-richting, dus een gewone y-waarde betekent zeker niet dat zo een punt onschuldig is."
+   "u": "Een punt dat in de x-richting ver uitligt, weegt vaak zwaar door op de kleinste-kwadratenrechte: haal je het weg, dan verschuift de lijn flink. Grote residuen horen bij uitschieters volgens y, zodat een normale y-waarde helemaal niet bewijst dat zulk een punt geen kwaad kan."
   },
   {
    "h": "h7",
@@ -1289,7 +1289,7 @@ window.BES_VAK = {
    "items": [
     "Verklaarde variabele: de afhankelijke variabele die de uitkomst van een studie meet.",
     "Verklarende variabele: de onafhankelijke variabele die veranderingen in de verklaarde variabele verklaart of veroorzaakt.",
-    "Samenhang: kennis van de waarde van de ene variabele laat toe om de waarde van de andere beter te voorspellen.",
+    "Samenhang: wie weet welke waarde de ene variabele heeft, kan daardoor de andere nauwkeuriger voorspellen.",
     "Analytisch verband: de meetwaarde van de ene variabele laat een perfecte voorspelling van de andere toe.",
     "Stochastisch verband: de meetwaarde van de ene variabele laat enkel een min of meer correcte schatting van de andere toe.",
     "Monotoon verband: verband waarbij de richting nooit omkeert, dus altijd stijgend of altijd dalend.",
@@ -1359,7 +1359,7 @@ window.BES_VAK = {
     "Di: het verschil tussen de rangnummers binnen paar i, waarvan de som over alle paren gelijk moet zijn aan 0.",
     "Rangen bij gelijke meetwaarden: gelijke waarden krijgen de gemiddelde rang, bijvoorbeeld allebei 2,5, en de volgende waarneming schuift door naar 4.",
     "Lineair verband: de relatie volgt een rechte lijn, elke toename in X gaat samen met een even grote verandering in Y.",
-    "Monotoon verband: de relatie gaat altijd dezelfde richting uit, alleen stijgend of alleen dalend, maar niet per se met gelijke stappen.",
+    "Monotoon verband: een relatie die nooit van richting wisselt, dus uitsluitend stijgt of uitsluitend daalt, al hoeven de stappen niet even groot te zijn.",
     "Richting en sterkte: alle rangcorrelaties liggen tussen -1 en +1, het teken geeft de richting en de absolute waarde geeft de sterkte."
    ]
   }

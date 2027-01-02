@@ -99,12 +99,12 @@ window.BES_VAK = {
     },
     {
       "h": "h1",
-      "q": "Waarin verschillen de posities van Luhmann en Habermas ten aanzien van het arbitraire? Duid de twee FOUTE antwoorden.",
+      "q": "Hoe verschillen Luhmann en Habermas van elkaar in hun kijk op het arbitraire? Kruis de twee uitspraken aan die NIET kloppen.",
       "o": [
         "Habermas meent dat via open en redelijke communicatie keuzes gemaakt kunnen worden die het arbitraire opheffen.",
-        "Habermas zet zich af tegen de ideeën van de Verlichting en ziet geen heil in redelijke oplossingen; instellingen als religie en traditie zijn beter geplaatst.",
-        "Luhmann is een overtuigde Verlichtingsdenker; wetenschap is de enige echte methode om zeker te weten wat de waarheid is.",
-        "Volgens Luhmann moeten we leren leven met het arbitraire; een consensus is immers onmogelijk.",
+        "Habermas keert zich tegen het Verlichtingsdenken en verwacht niets van oplossingen via de rede; religie, traditie en dergelijke instellingen zijn daarvoor geschikter.",
+        "Als overtuigd aanhanger van de Verlichting ziet Luhmann de wetenschap als de enige ware weg om met zekerheid de waarheid te kennen.",
+        "Aangezien een consensus onhaalbaar is, moeten we het arbitraire volgens Luhmann leren aanvaarden als iets waarmee we leven.",
         "Volgens Habermas kan de wetenschap ons niet vertellen wat we moeten nastreven maar enkel hoe we vooropgestelde doelstellingen kunnen bereiken."
       ],
       "a": [
@@ -112,7 +112,8 @@ window.BES_VAK = {
         2
       ],
       "u": "Je zoekt hier de twee FOUTE uitspraken. Habermas zet zich niet af tegen de Verlichting: hij is er juist een kind van en gelooft in open, redelijke communicatie. Luhmann is geen overtuigde Verlichtingsdenker: het is Habermas die de wetenschap toejuicht. Luhmann zegt dat we moeten leren leven met het arbitraire, omdat een consensus onmogelijk is.",
-      "kies": "fout"
+      "kies": "fout",
+      "sleutel": "0697c668"
     },
     {
       "h": "h1",
@@ -274,9 +275,9 @@ window.BES_VAK = {
       "q": "Hieronder staan uitspraken over de taken van de socioloog. Welke twee zijn FOUT?",
       "o": [
         "De kritische sociologie kan de bestaande waarden en overtuigingen niet aanvaarden.",
-        "De kritische socioloog wil door inzicht in het functioneren van de samenleving de zelfgemaakte, doch verborgen beperkingen ervan aan het licht brengen.",
-        "Het doel van de empirisch-analytische kennis is de bestaande belangenconstellaties in de maatschappij te doorbreken.",
-        "De praktische sociologie wil ons door inzicht ook van de waarneming van de sociale werkelijkheid laten genieten.",
+        "De verborgen beperkingen die de samenleving zelf gemaakt heeft, wil de kritische socioloog blootleggen door te begrijpen hoe die samenleving werkt.",
+        "Empirisch-analytische kennis is erop gericht de belangenverhoudingen die in de maatschappij bestaan open te breken.",
+        "Door ons inzicht te geven wil de praktische sociologie dat we ook plezier beleven aan het waarnemen van de sociale werkelijkheid.",
         "Het ontsluieren van de werkelijkheid die doorgaans verborgen blijft, is het belangrijkste doel van de sociologie."
       ],
       "a": [
@@ -309,8 +310,8 @@ window.BES_VAK = {
       "o": [
         "Dat de socioloog zich niet mag inlaten met de ideeën, vooroordelen en passies van de mensen/groepen die hij bestudeert.",
         "Dat de socioloog er steeds van moet uitgaan dat mensen rationeel en uit eigenbelang handelen.",
-        "Dat de socioloog steeds bereid moet zijn de eigen opvattingen zonder vooroordelen te toetsen aan zijn waarnemingen en aan die van anderen.",
-        "Dat de socioloog zich steeds op de rand van de samenleving moet houden en geen eigen opvatting mag hebben.",
+        "De socioloog moet altijd klaarstaan om onbevooroordeeld na te gaan of de eigen ideeën stroken met wat deze zelf en anderen waarnemen.",
+        "De socioloog hoort steeds aan de rand van de maatschappij te blijven staan, zonder er een eigen mening op na te houden.",
         "Dat de socioloog zich niet mag laten verleiden tot abstracte opvattingen over het 'ware' wezen van de mens zonder deze te toetsen aan de empirische werkelijkheid."
       ],
       "a": [
@@ -839,9 +840,9 @@ window.BES_VAK = {
       "q": "Waarom kunnen technologische innovaties (videoconferentie, e-mail) volgens Boden en Molotch face-to-face interactie niet volledig vervangen?",
       "o": [
         "Face-to-face contact biedt meer informatieoverdracht, via onder andere non-verbale kanalen.",
-        "Face-to-face contacten laten toe om 'frontstage' de intenties van de ander te toetsen aan zijn/haar gedrag als hij/zij 'backstage' gaat.",
+        "Wanneer men elkaar in levenden lijve ziet, kan men wat de ander 'frontstage' zegt te bedoelen vergelijken met hoe die zich 'backstage' gedraagt.",
         "Face-to-face contact maakt 'interactioneel vandalisme' onmogelijk.",
-        "Face-to-face contact biedt de mogelijkheid om sneller te anticiperen bij storingen in de communicatie.",
+        "Loopt de communicatie spaak, dan kan men bij rechtstreeks contact vlugger daarop inspelen.",
         "Face-to-face contact is indringender omdat men hierbij de persoonlijke ruimte van de ander kan binnendringen."
       ],
       "a": [
@@ -1123,9 +1124,9 @@ window.BES_VAK = {
       "q": "Wanneer wordt straffen reguliere macht?",
       "o": [
         "de straffen eerder symbolisch zijn (bv. een geldboete) dan fysiek.",
-        "de straf niet langer afhankelijk is van personen die fysiek de straf kunnen uitvoeren, maar van personen die vanuit hun bevoegdheid een reeks handelingen kunnen stellen die uiteindelijk tot een straf leiden.",
+        "de bestraffing niet meer afhangt van wie ze lichamelijk kan voltrekken, maar van mensen die op grond van hun bevoegdheid een keten van handelingen in gang zetten die op een straf uitloopt.",
         "er meer gedreigd wordt dan gestraft.",
-        "de tekenen die erop wijzen dat iemand de bedreiging met straf daadwerkelijk kan uitvoeren, vervangen worden door symbolen.",
+        "symbolen in de plaats komen van de signalen waaruit blijkt dat iemand het dreigement met straf echt kan waarmaken.",
         "het dreigen met straf op zich volstaat om sociale controle uit te oefenen en het uitvoeren van straffen zeldzaam wordt."
       ],
       "a": [
@@ -1196,7 +1197,7 @@ window.BES_VAK = {
         "Een criminele persoonlijkheid kan niet op basis van uiterlijke, morfologische kenmerken geïdentificeerd worden, maar wel op basis van dieperliggende, genetische eigenschappen.",
         "Misdadigheid wordt in de hand gewerkt door sommige subculturen.",
         "Misdadigheid is geen kenmerk van het biologische organisme, maar van de persoonlijkheid.",
-        "Misdadigheid wordt in de hand gewerkt door een discrepantie tussen de doelen die mensen menen te moeten verwezenlijken en de wettelijke middelen waarover zij beschikken.",
+        "Een kloof tussen wat mensen denken te moeten bereiken en de legale wegen die daarvoor voor hen openstaan, bevordert misdadig gedrag.",
         "Criminaliteit is een kwestie van evaluatie."
       ],
       "a": [
@@ -1260,7 +1261,7 @@ window.BES_VAK = {
       "o": [
         "Dat wat we als afwijkend gedrag beschouwen een biologische motivatie kent.",
         "Dat ziekten een morele betekenis kunnen krijgen.",
-        "Dat de begrippen ziekte, zonde en misdaad niet altijd even duidelijk gescheiden worden.",
+        "Dat men ziekte, zonde en misdaad niet steeds scherp van elkaar onderscheidt.",
         "Dat de ontdekking van de juiste, wetenschappelijke betekenis van syfilis en AIDS van recente datum is.",
         "Dat de toegenomen geneeskundige kennis ziektes onthecht van ethische ideeën."
       ],
@@ -1967,8 +1968,8 @@ window.BES_VAK = {
       "q": "Waarom is het aantal echtscheidingen gestegen? Duid de twee FOUTE antwoorden.",
       "o": [
         "Het huwelijk werd in de eerste plaats een emotionele aangelegenheid.",
-        "Vrouwen kennen een grotere economische onafhankelijkheid ten aanzien van de echtgenoot en het gezin.",
-        "De nieuwe huwelijksmoraal (cfr. het romantische huwelijk) stelt zowel beide huwelijkspartners als hun kinderen in staat gemakkelijk en zonder veel conflicten nieuwe gezinnen te vormen.",
+        "Tegenover man en gezin staan vrouwen tegenwoordig financieel veel zelfstandiger.",
+        "Dankzij de nieuwe opvatting over het huwelijk (cfr. het romantische huwelijk) kunnen zowel de partners als de kinderen vlot en vrijwel conflictloos een nieuw gezin vormen.",
         "Steeds minder mensen kiezen voor ongehuwd samenwonen.",
         "Steeds minder huwelijken steunen op zakelijke overwegingen."
       ],
@@ -2054,7 +2055,7 @@ window.BES_VAK = {
     },
     {
       "h": "h18",
-      "q": "Waardoor wordt het gevoel van onmacht en vervreemding of trivialisering van het individu in formele organisaties onder meer veroorzaakt?",
+      "q": "Wat ligt er onder meer aan de basis van het feit dat het individu zich in formele organisaties machteloos, vervreemd of onbeduidend voelt?",
       "o": [
         "Door het ontstaan van informele organisaties binnen de formele organisatie",
         "Door de maximale omvang en indringendheid van de controle in formele organisaties",
@@ -2070,7 +2071,8 @@ window.BES_VAK = {
       "a": [
         6
       ],
-      "u": "In een formele organisatie tel je mee als functiehouder en niet als persoon. Dat je eigen identiteit daarbij naar de achtergrond verdwijnt, is precies wat het gevoel van onmacht en trivialisering oproept."
+      "u": "In een formele organisatie tel je mee als functiehouder en niet als persoon. Dat je eigen identiteit daarbij naar de achtergrond verdwijnt, is precies wat het gevoel van onmacht en trivialisering oproept.",
+      "sleutel": "61adb72a"
     },
     {
       "h": "h18",
@@ -2352,11 +2354,11 @@ window.BES_VAK = {
       "h": "h18",
       "q": "Culturalisten en aanhangers van de dependentietheorie verklaren de achterstelling van landen anders. Welke twee uitspraken kloppen?",
       "o": [
-        "Culturalisten stellen dat het verschil te verwijten is aan endogene factoren, zoals de ligging van het land of bepaalde culturele eigenschappen van bevolking",
-        "Dependistas stellen dat het verschil te wijten is aan ongelijke relaties tussen landen",
-        "Dependistas stellen dat verschil te wijten is aan een verouderd mensbeeld met te weinig aandacht voor wetenschap in de achtergestelde landen",
-        "Culturalisten stellen dat het verschil te wijten is aan het (neo)kolonialisme, waarbij arme landen als bron goedkope grondstoffen worden gebruikt",
-        "Culturalisten stellen dat het verschil kan verklaard worden door militaire onevenwichten tussen landen"
+        "Voor culturalisten ligt de oorzaak van het verschil bij endogene factoren, bijvoorbeeld waar het land gelegen is of bepaalde trekken van de cultuur van de bevolking",
+        "Volgens de dependistas komt het verschil voort uit de scheve verhoudingen tussen landen",
+        "Volgens de dependistas komt het verschil voort uit een achterhaalde kijk op de mens, waarbij achtergestelde landen te weinig oog hebben voor wetenschap",
+        "Voor culturalisten ligt de oorzaak van het verschil bij het (neo)kolonialisme, dat arme landen gebruikt als leverancier van goedkope grondstoffen",
+        "Voor culturalisten valt het verschil te verklaren doordat landen militair niet in evenwicht zijn"
       ],
       "a": [
         0,
@@ -2385,11 +2387,11 @@ window.BES_VAK = {
       "h": "h18",
       "q": "Er bestaan verschillende manieren om armoede te meten. Welke twee beschrijvingen kloppen NIET?",
       "o": [
-        "De budget- of korfmethode die bij de bevolking nagaat wat in een gegeven samenleving wordt beschouwd als een minimum aan macht voor een bepaald gezinstype. Mensen die minder hebben worden in dat geval als arm beschouwd",
-        "De deprivatiemethode. Daarbij wordt men als arm beschouwd als men zich niet de goederen kan veroorloven die voor een modaal huishouden noodzakelijk worden geacht",
-        "De relatieve methode gebruikt. Daarbij wordt iemand beschouwd als arm als hij minder dan een bepaald percentage van het in het land gemiddelde of mediane beschikbare gezinsinkomen heeft, ook wanneer die grens per land en per gezinssamenstelling verschilt",
-        "De subjectieve methode, waarbij een denkbeeldige korf van goederen samengesteld wordt die mensen minimaal moeten kunnen consumeren. De geldwaarde van die korf is dan de armoedegrens",
-        "Het wettelijke erkende minimum. Het beleid en de wetgever hanteren bijvoorbeeld bij het uitkeren van een bestaansminimum, de facto een defintie van wat een economisch minimum is"
+        "Bij de budget- of korfmethode vraagt men de bevolking wat in die samenleving voor een bepaald type gezin als minimale macht geldt. Wie daaronder zit, noemt men dan arm",
+        "Bij de deprivatiemethode heet iemand arm wanneer die de goederen niet kan betalen die men voor een modaal huishouden noodzakelijk vindt",
+        "De relatieve methode noemt iemand arm wanneer het beschikbare gezinsinkomen onder een vast percentage van het landelijke gemiddelde of de mediaan ligt, ook al is die grens niet in elk land en voor elke gezinssamenstelling dezelfde",
+        "Bij de subjectieve methode stelt men een fictief pakket goederen samen dat mensen op zijn minst moeten kunnen verbruiken. Wat dat pakket kost, vormt de grens van armoede",
+        "Het minimum dat de wet erkent. Door bijvoorbeeld een bestaansminimum uit te keren, leggen beleid en wetgever in feite vast wat economisch als ondergrens geldt"
       ],
       "a": [
         0,
@@ -2540,8 +2542,8 @@ window.BES_VAK = {
         "Volgens de reductionistische visie hangt de ziekterol enkel af van de toestand van het lichaam, volgens de sociologische van lichaam en cultuur samen",
         "Volgens de reductionistische visie bepaalt de geneeskunde wat ziekte is, volgens de sociologische bepalen normen en waarden welke symptomen als ziekte gelden",
         "De reductionistische visie brengt ziekte terug tot een rol, terwijl de sociologische visie daar rechten en plichten aan koppelt",
-        "Volgens de reductionistische visie is het sociale een vertaling van het biologische, volgens de sociologische heeft het sociale een zekere autonomie",
-        "Volgens de sociologische visie wordt ziekte uitsluitend bepaald door sociaal-culturele factoren"
+        "De reductionisten zien het sociale als een omzetting van het biologische, terwijl de sociologische kijk aan het sociale een zekere eigen autonomie toekent",
+        "De sociologische kijk stelt dat enkel sociale en culturele factoren bepalen wat ziekte is"
       ],
       "a": [
         2,

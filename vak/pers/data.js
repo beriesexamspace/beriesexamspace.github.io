@@ -278,7 +278,7 @@ window.BES_VAK = {
     "Een oedipuscomplex"
    ],
    "a": 2,
-   "u": "Fundamentele vijandigheid ontstaat wanneer ouders niet tegemoetkomen aan de behoeften van het kind aan veiligheid en bevrediging. Die onderdrukte vijandigheid leidt daarna tot fundamentele angst."
+   "u": "Als een kind van zijn ouders niet de veiligheid en bevrediging krijgt die het nodig heeft, groeit er fundamentele vijandigheid. Het kind onderdrukt die, en daaruit komt vervolgens fundamentele angst voort."
   },
   {
    "h": "h3",

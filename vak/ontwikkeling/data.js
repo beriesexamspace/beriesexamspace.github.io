@@ -1392,7 +1392,7 @@ window.BES_VAK = {
     "Ontwikkelingspsychologie = de wetenschappelijke studie van veranderingsprocessen én stabiliteit bij individuen, van conceptie tot dood, op verschillende domeinen, in wisselwerking met de omgeving.",
     "Correlationeel onderzoek: samenhang tussen 2 variabelen, geen ingrijpen → GEEN oorzaak-gevolg (een derde variabele kan meespelen).",
     "Experimenteel onderzoek: de onderzoeker grijpt in (controlegroep vs experimentele groep, idealiter 1 verschillende factor) → kan wél causaliteit aantonen.",
-    "Levensfases: prenataal · babytijd (0-18 mnd) · peutertijd (18 mnd-3 j) · kleutertijd (3-6 j) · kindertijd (6-12 j) · adolescentie (12-18 j) · emerging adulthood (18-25 j) · vroege (18-30) · midden (30-60) · late volwassenheid (60+).",
+    "Levensfases: eerst de prenatale periode, dan babytijd van 0 tot 18 mnd, peutertijd van 18 mnd tot 3 j, kleutertijd van 3 tot 6 j, kindertijd van 6 tot 12 j, adolescentie van 12 tot 18 j, emerging adulthood van 18 tot 25 j, en volwassenheid: vroeg (18-30), midden (30-60) en laat (vanaf 60).",
     "Basisthema's: continu (gradueel) vs discontinu (stadia/sprongen) · universeel vs individueel · nature (aangeboren) vs nurture (omgeving). Nature én nurture bepalen samen de levensloop."
    ]
   },

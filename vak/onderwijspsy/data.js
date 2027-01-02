@@ -867,7 +867,7 @@ window.BES_VAK = {
    "h": "h6",
    "q": "Wat is een centrale conclusie uit de meta-analyses over de kwaliteit van de matching en het effect van zittenblijven?",
    "o": [
-    "Hoe beter de kwaliteit van de matching, hoe minder negatief of zelfs positief het effect van zittenblijven uitvalt",
+    "Naarmate er beter gematcht wordt, valt zittenblijven minder ongunstig uit en kan het effect zelfs positief worden",
     "Methodologisch sterke studies vinden consequent sterk negatieve effecten",
     "De kwaliteit van de matching heeft geen invloed op het gevonden effect, want zwakke en sterke studies komen tot hetzelfde besluit",
     "Hoe zwakker de studie, hoe positiever het gevonden effect van zittenblijven"
@@ -1380,7 +1380,7 @@ window.BES_VAK = {
     "Enkel de controleconditie zonder instructie leidde tot betere spelling"
    ],
    "a": 0,
-   "u": "In het onderzoek van Boyer en Ehri scoorden LPA en LO beter in spelling, foneemsegmentatie, woorden lezen en nazeggen van nonsenswoorden, maar LPA was specifiek het best in leren lezen."
+   "u": "Boyer en Ehri stelden vast dat zowel LPA als LO vooruitgang boekten die groter was voor spellen, fonemen segmenteren, het lezen van woorden en het herhalen van nonsenswoorden; bij het leren lezen zelf stak vooral LPA erbovenuit."
   },
   {
    "h": "h11",
@@ -1655,7 +1655,7 @@ window.BES_VAK = {
    "items": [
     "Functionele reorganisatie of neuronal recycling: plasticiteit waarbij de hersenen cognitieve functies en strategieen herzien en aanpassen om effectiever te leren; lukt dit niet, dan ontstaan leerproblemen.",
     "Metacognitieve vaardigheden: denken over je eigen denken, dus beseffen of je fout zit en waar hiaten in je kennis zitten.",
-    "Error monitoring: weten of je al dan niet fout bent en hoe zeker je van die inschatting bent.",
+    "Error monitoring: nagaan of je een fout maakt of niet, en beseffen hoe zeker je daarover bent.",
     "Thinking aloud protocols: hardop kunnen expliciteren wat je denkt tijdens een taak.",
     "Declaratieve metacognitieve kennis: kennis over cognitie en leren, zoals hoe je taken vervult en plannen en strategieen maakt.",
     "Procedurele metacognitieve kennis: hogere orde processen en zelfreflectie, zoals jezelf monitoren en onder controle houden via executieve functies.",

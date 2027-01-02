@@ -89,7 +89,7 @@ window.BES_VAK = {
     "Kinderen tonen dezelfde neerslachtige stemming als volwassenen en verwoorden die even helder, waardoor lichamelijke klachten bij hen zelden op de voorgrond staan"
    ],
    "a": 1,
-   "u": "Bij kinderen kunnen de klachten sterk verschillen van die van volwassenen. Ze klagen eerder over buikpijn of hoofdpijn bij emotionele problemen, de stemming is vaker prikkelbaar dan depressief, en angst kan zich uiten in woede-uitbarstingen en huilbuien."
+   "u": "De klachten van kinderen zien er soms heel anders uit dan die van volwassenen. Emotionele problemen uiten ze vaker als pijn in buik of hoofd, hun stemming is eerder prikkelbaar dan somber en angst kan naar buiten komen als huilbuien of woede-aanvallen."
   },
   {
    "h": "h1",
@@ -161,7 +161,7 @@ window.BES_VAK = {
     "Een risicofactor is altijd biologisch bepaald en daardoor onveranderlijk, terwijl een protectieve factor altijd uit de sociale omgeving komt en volledig door opvoeding te sturen is"
    ],
    "a": 1,
-   "u": "Een risicofactor is een kenmerk dat samengaat met een verhoogde kans op het ontstaan van een stoornis. Een protectieve factor gaat samen met een verminderde kans op het vertonen van een stoornis, in aanwezigheid van een risicofactor."
+   "u": "Kenmerken die de kans vergroten dat een stoornis ontstaat, heten risicofactoren. Van een protectieve factor spreekt men wanneer, terwijl er een risicofactor aanwezig is, de kans op het vertonen van een stoornis toch kleiner uitvalt."
   },
   {
    "h": "h2",
@@ -288,7 +288,7 @@ window.BES_VAK = {
    "q": "Wat is de kern van de definitie van zelfverwondend gedrag (ZVG / NSSI)?",
    "o": [
     "Sociaal aanvaarde lichaamsmodificatie zoals piercings en tatoeages, waarbij de pijn bewust wordt opgezocht om spanning te verlagen",
-    "Zichzelf opzettelijk en direct fysiek letsel toebrengen zonder de intentie om zichzelf van het leven te benemen",
+    "Het eigen lichaam bewust en rechtstreeks fysiek beschadigen zonder daarbij een einde aan het leven te willen maken",
     "Een geplande handeling met de uitdrukkelijke intentie om te sterven",
     "Onopzettelijk letsel dat ontstaat tijdens een psychotische episode"
    ],
@@ -425,7 +425,7 @@ window.BES_VAK = {
     "Paniekstoornis"
    ],
    "a": 1,
-   "u": "De kern van de separatieangststoornis is niet bij de ontwikkeling passende, excessieve angst om gescheiden te worden van hechtingspersonen. Weigeren om alleen te slapen, lichamelijke klachten bij scheiding en nachtmerries over separatie zijn typische criteria."
+   "u": "Centraal bij de separatieangststoornis staat een overmatige angst om van hechtingsfiguren gescheiden te raken, die niet past bij het ontwikkelingsniveau. Typische criteria zijn onder meer nachtmerries over scheiding, niet alleen willen slapen en lichamelijke klachten wanneer men uit elkaar moet."
   },
   {
    "h": "h4",
@@ -671,7 +671,7 @@ window.BES_VAK = {
    "h": "h6",
    "q": "Welke neurobiologische bevinding wordt in de leerstof gekoppeld aan ADHD?",
    "o": [
-    "Dopamine blijft langer in de synaptische spleet en er is te weinig dopamine in motorische hersengebieden",
+    "In de synaptische spleet blijft dopamine langer aanwezig, terwijl motorische gebieden van de hersenen er een tekort aan hebben",
     "Een verhoogde beta-activiteit tijdens cognitieve taken door overarousal",
     "Een groter totaal hersenvolume en een sterk vergrote amygdala",
     "Een sterk vergrote nucleus caudatus die door verhoogde activiteit een overschot aan dopamine veroorzaakt"
@@ -773,7 +773,7 @@ window.BES_VAK = {
     "Het vasthouden aan routines en geritualiseerde patronen"
    ],
    "a": 2,
-   "u": "Theory of Mind verwijst naar het vermogen om je te verplaatsen in het perspectief, de gedachten en gevoelens van anderen, met een visuele, affectieve en conceptuele component."
+   "u": "Met Theory of Mind bedoelt men dat iemand zich kan inleven in hoe anderen kijken, denken en voelen; het heeft een visuele, een affectieve en een conceptuele kant."
   },
   {
    "h": "h7",
@@ -797,7 +797,7 @@ window.BES_VAK = {
     "Een verhoogde gevoeligheid voor zintuiglijke prikkels"
    ],
    "a": 1,
-   "u": "Het savant syndroom is een conditie waarin een persoon met een ontwikkelingsstoornis een buitengewone vaardigheid of capaciteit heeft, iets heel goed kan of enorm veel weet."
+   "u": "Men spreekt van het savant syndroom wanneer iemand met een ontwikkelingsstoornis toch over een uitzonderlijk talent of vermogen beschikt: iets bijzonder goed kunnen of ontzettend veel kennis hebben."
   },
   {
    "h": "h7",
@@ -821,7 +821,7 @@ window.BES_VAK = {
     "Op de aanwezigheid van splintervaardigheden of savantvaardigheden"
    ],
    "a": 0,
-   "u": "Bij een verstandelijke beperking is ASS uit te sluiten door te focussen op deficiënties in het communicatieve aspect, aangezien deze tekorten specifiek zijn voor ASS."
+   "u": "Om ASS uit te sluiten bij iemand met een verstandelijke beperking richt men zich op tekorten in de communicatie, omdat zulke deficiënties eigen zijn aan ASS."
   },
   {
    "h": "h8",
@@ -1479,7 +1479,7 @@ window.BES_VAK = {
    "items": [
     "Ontwikkelingspsychopathologie: bestudering van psychische stoornissen in het licht van ontwikkelingstaken, stadia en processen, met klinische implicaties voor diagnostiek en behandeling.",
     "Klinische ontwikkelingspsychologie: de bestudering van de normale ontwikkeling van het kind.",
-    "Prodromale fase: fase waarin je signalen voor een latere aandoening kan opmerken.",
+    "Prodromale fase: periode waarin er al tekenen zichtbaar kunnen zijn die op een latere aandoening wijzen.",
     "Classificerende diagnostiek: het clusteren van symptomen tot syndromen zonder inzicht in de pathologie te geven, in tegenstelling tot verklarende diagnostiek.",
     "Comorbiditeit: het samen voorkomen van andere problemen of stoornissen naast de vastgestelde stoornis.",
     "Differentiaaldiagnose: nagaan welke andere stoornissen erop lijken en of deze op grond van argumenten uitgesloten kunnen worden.",
@@ -1541,7 +1541,7 @@ window.BES_VAK = {
     "Angst: voorbereiding op toekomstig of onbestemd gevaar, met voorzichtig of vermijdend gedrag.",
     "Vrees: angst voor concreet en onmiddellijk gevaar, met activatie van het autonome zenuwstelsel (fight or flight).",
     "Piekeren: de cognitieve component van angst, gedachten over mogelijke negatieve uitkomsten.",
-    "Separatieangststoornis: niet bij de ontwikkeling passende, excessieve angst om gescheiden te worden van hechtingspersonen, minstens 3 van 8 criteria, minimaal 4 weken bij kinderen en adolescenten.",
+    "Separatieangststoornis: overmatige angst, niet passend bij het ontwikkelingsniveau, om van hechtingspersonen gescheiden te raken, waarbij aan 3 of meer van de 8 criteria voldaan is en dit bij kinderen en adolescenten ten minste 4 weken duurt.",
     "Sociale angststoornis: duidelijke angst voor sociale situaties met mogelijke kritische beoordeling, die persisteert en meestal 6 maanden of langer duurt.",
     "Selectief mutisme: consistent niet spreken waar spreken verwacht wordt, terwijl het kind wel spreekt tegen gezinsleden of enkele selecte personen, minimaal 1 maand.",
     "Gegeneraliseerde angststoornis (GAS): buitensporige angst en bezorgdheid over meerdere gebieden, eerder een temperamentskenmerk, met piekeren dat intenser is en langer duurt.",
@@ -1603,7 +1603,7 @@ window.BES_VAK = {
     "Ernstniveaus: niveau 1 vereist ondersteuning, niveau 2 substantiële ondersteuning en niveau 3 zeer substantiële ondersteuning.",
     "Echolalie: het herhalen van wat een ander zegt, als voorbeeld van deficiënties in sociale interactie.",
     "Savant syndroom: conditie waarbij iemand met een ontwikkelingsstoornis een buitengewone vaardigheid of capaciteit heeft.",
-    "Theory of Mind: het vermogen om je te verplaatsen in het perspectief, de gedachten en gevoelens van anderen, met een visuele, affectieve en conceptuele component.",
+    "Theory of Mind: je kunnen inleven in wat anderen zien, denken en voelen, met zowel een conceptuele als een affectieve en een visuele component.",
     "Zwakke centrale coherentie: bemoeilijkt afleiden van de algemene betekenis uit veel details, met bij ASS eerder een lokale bias zodat men het geheel niet ziet.",
     "Contextblindheid: moeite om een sociale situatie in één oogopslag te begrijpen aan de hand van de context, mogelijk door een lokale bias.",
     "Executieve disfuncties: tekorten in hogere orde functies zoals planning, organisatie, werkgeheugen, inhibitie en zelfregulatie, die kunnen samenhangen met repetitief gedrag.",
@@ -1640,7 +1640,7 @@ window.BES_VAK = {
    "items": [
     "DMDD: disruptieve stemmingsdisregulatiestoornis met disproportionele driftbuien (meer dan 3 per week) en een aanhoudend prikkelbare stemming ertussen, minstens 1 jaar en in minstens 2 van de 3 settings.",
     "Majeure depressieve stoornis: minstens 5 symptomen gedurende 2 weken, met als verplicht kernsymptoom een sombere of prikkelbare stemming of anhedonie.",
-    "Anhedonie: het verlies van interesse of plezier in bijna alle activiteiten gedurende het grootste deel van de dag.",
+    "Anhedonie: bijna nergens meer plezier aan beleven of interesse voor hebben, en dat het grootste deel van de dag.",
     "Persisterende depressieve stoornis (dysthymie): milder maar chronischer dan majeure depressie, bij kinderen en adolescenten minstens 1 jaar, en een mogelijke voorloper van een majeure depressie.",
     "Cognitieve triade van Beck: negatieve gedachten over zichzelf, de wereld en de toekomst als kern van depressief denken.",
     "Ruminatie: het blijven piekeren, dat een belangrijke instandhoudende factor is bij depressie.",
