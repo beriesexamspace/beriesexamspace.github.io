@@ -205,7 +205,7 @@ window.BES_VAK = {
     "een mondeling advies van een CLB-medewerker, zonder dat er iets op papier staat"
    ],
    "a": 0,
-   "u": "Toelating vraagt een formeel inschrijvingsverslag met een attest en een verantwoordingsprotocol. Een arts of directeur kan dat niet op eigen gezag vervangen.",
+   "u": "In die regeling vraagt toelating een inschrijvingsverslag met een attest en een verantwoordingsprotocol; een arts of directeur kan dat niet vervangen. Sinds het M-decreet spreekt men van een verslag van het CLB.",
    "sleutel": "92bfc8cc"
   },
   {
@@ -730,15 +730,15 @@ window.BES_VAK = {
   },
   {
    "h": "h1",
-   "q": "Jan Waterink, hoogleraar aan de VU Amsterdam, verdeelde twee benamingen volgens de ernst van de beperking. Hoe?",
+   "q": "Jan Waterink, hoogleraar aan de VU Amsterdam, wilde twee benamingen voor ons vakgebied naast elkaar gebruiken. Waarop berustte die verdeling?",
    "o": [
-    "orthopedagogiek voor lichte en klinische pedagogiek voor zware handicaps",
-    "klinische pedagogiek voor lichte en orthopedagogiek voor zware handicaps",
-    "therapeutische pedagogiek voor lichte en orthopedagogiek voor zware handicaps",
-    "genezende pedagogiek voor lichte en speciale pedagogiek voor zware handicaps"
+    "Op de leeftijd van het kind",
+    "Op de ernst van de handicap",
+    "Op de plaats waar het kind hulp krijgt",
+    "Op de oorzaak van de handicap"
    ],
    "a": 1,
-   "u": "Waterink gebruikte klinische pedagogiek voor de lichtere handicaps en hield orthopedagogiek voor de ernstige. De andere benamingen komen niet van hem.",
+   "u": "Waterink maakte onderscheid tussen lichtere en ernstige handicaps en gaf elk een eigen benaming. Leeftijd, plaats en oorzaak speelden in die verdeling geen rol.",
    "sleutel": "0055895b"
   },
   {

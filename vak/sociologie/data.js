@@ -381,7 +381,7 @@ window.BES_VAK = {
         "Rationeel eigenbelang nastreven is zelf pas door de samenleving aan mensen aangeleerd.",
         "De file ontstaat doordat talloze bestuurders elk voor zich de snelste weg kiezen.",
         "Het gedrag van de bestuurders vloeit voort uit rollen en verwachtingen die al vóór hun rit bestonden.",
-        "Dat niemand de file wilde en ze er toch is, toont dat het geheel iets eigens heeft tegenover de bedoelingen."
+        "Niemand wilde de file: ze is het onbedoelde gevolg van al die afzonderlijke keuzes samen."
       ],
       "a": [
         2,
@@ -2082,7 +2082,7 @@ window.BES_VAK = {
         "Rol",
         "Cultuur",
         "Maatschappij",
-        "Vormen"
+        "Instellingen"
       ],
       "a": [
         0,

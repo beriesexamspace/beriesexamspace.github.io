@@ -1502,10 +1502,10 @@ window.BES_VAK = {
     "De experiëntiële therapie",
     "De cognitieve gedragstherapie",
     "De systeemtherapie",
-    "De psychodynamische therapie"
+    "De behandeling met medicatie"
    ],
    "a": 0,
-   "u": "Experiëntiële therapie richt zich op de beleving en gevoelens in het hier en nu en op de therapeutische relatie. Cognitieve gedragstherapie werkt meer protocolmatig, systeemtherapie met de omgeving en psychodynamische therapie vooral met onbewuste processen.",
+   "u": "Experiëntiële therapie richt zich op de beleving en gevoelens in het hier en nu en op de therapeutische relatie. Cognitieve gedragstherapie werkt meer protocolmatig en systeemtherapie betrekt de omgeving.",
    "sleutel": "9a842c8e"
   },
   {
