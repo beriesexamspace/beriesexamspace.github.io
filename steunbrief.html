@@ -1,0 +1,530 @@
+<!doctype html>
+<html lang="nl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <link rel="apple-touch-icon" href="/assets/icoon-180.png">
+  <link rel="manifest" href="/manifest.webmanifest">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Berie's Exam Space">
+  <meta property="og:title" content="Een vraag aan je opleiding | Berie's Exam Space">
+  <meta property="og:description" content="Studenten vragen hun opleiding welke hoofdstukken dit jaar bij de leerstof horen.">
+  <meta property="og:image" content="https://beriesexamspace.com/assets/deel.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:url" content="https://beriesexamspace.com/steunbrief.html">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="theme-color" content="#FFFFFF">
+  <script>
+    (() => {
+      let keuze;
+      try { keuze = window.localStorage.getItem('bes_thema'); } catch {}
+      const donker = keuze === 'donker' || (keuze !== 'licht' && window.matchMedia('(prefers-color-scheme: dark)').matches);
+      document.documentElement.dataset.theme = donker ? 'dark' : 'light';
+      document.querySelector('meta[name="theme-color"]').content = donker ? '#0B0B0C' : '#FFFFFF';
+    })();
+  </script>
+  <meta name="robots" content="noindex">
+  <title>Een vraag aan je opleiding | Berie's Exam Space</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/style.css?v=98">
+  <script src="assets/app.js?v=97"></script>
+  <script src="assets/config.js?v=89" defer></script>
+  <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.45.4/dist/umd/supabase.js" defer></script>
+  <script src="assets/auth.js?v=104" defer></script>
+  <script src="assets/plan.js?v=90" defer></script>
+  <script src="assets/activiteit.js?v=90" defer></script>
+  <script src="assets/handtekening.js?v=1" defer></script>
+  <style>
+    .sb-wrap { max-width: 880px; }
+    .sb-wrap > .terug { margin-bottom: 12px; }
+    .sb-wrap .pagina-kop { margin-bottom: 24px; }
+    .sb-wrap .pagina-kop p { max-width: 56ch; margin-top: 10px; color: var(--ink-soft); font-size: 1.0625rem; line-height: 1.6; }
+    .sb-proef { display: inline-flex; align-items: center; gap: 8px; margin: 0 0 20px; padding: 6px 14px; border-radius: var(--radius-pill); background: var(--surface); color: var(--ink-soft); font-size: .8125rem; line-height: 1.5; }
+    .sb-proef::before { content: ""; width: 6px; height: 6px; border-radius: 50%; background: var(--teal); }
+
+    .sb-cijfers { display: grid; grid-auto-flow: column; grid-auto-columns: minmax(0, 1fr); gap: 16px; margin: 0; }
+    .sb-cijfer { display: flex; flex-direction: column; align-items: center; gap: 8px; padding: 24px 12px; text-align: center; }
+    .sb-cijfer dt { order: 1; color: var(--ink-soft); font-size: .8125rem; line-height: 1.5; }
+    .sb-cijfer dd { margin: 0; color: var(--ink); font-size: clamp(1.5rem, 3vw, 2rem); font-weight: 600; line-height: 1.2; font-variant-numeric: tabular-nums; }
+    .sb-cijfer.is-teller dd { color: var(--teal-tekst); }
+
+    .sb-brief { padding: clamp(24px, 5vw, 56px); font-size: 1rem; line-height: 1.75; }
+    .sb-brief p { max-width: 64ch; margin: 0; }
+    .sb-brief p + p { margin-top: 18px; }
+    .sb-brief-aan { color: var(--ink-soft); font-size: .875rem; }
+    .sb-brief h3 { margin: 6px 0 20px; font-size: clamp(1.375rem, 3vw, 1.75rem); font-weight: 600; line-height: 1.25; letter-spacing: -.015em; }
+    .sb-vraag { padding: 20px 24px; border-radius: 16px; background: var(--teal-zacht); color: var(--ink); font-size: 1.125rem; font-weight: 600; line-height: 1.5; }
+    .sb-onder-naam a { color: inherit; text-decoration: underline; text-underline-offset: 3px; }
+    .sb-groet { margin-top: 28px !important; }
+    .sb-onder { display: flex; flex-wrap: wrap; align-items: flex-end; justify-content: space-between; gap: 20px 32px; margin-top: 28px; padding-top: 24px; border-top: 1px solid var(--line); }
+    .sb-onder-naam { font-weight: 600; line-height: 1.4; }
+    .sb-onder-naam span { display: block; color: var(--ink-soft); font-size: .875rem; font-weight: 400; }
+    .sb-jouw { display: grid; justify-items: end; gap: 4px; min-width: 200px; opacity: 0; transform: translateY(6px); transition: opacity 500ms var(--ease), transform 500ms var(--ease); }
+    .sb-jouw.is-zichtbaar { opacity: 1; transform: none; }
+    .sb-jouw svg { display: block; width: 200px; height: 80px; overflow: visible; color: var(--ink); }
+    .sb-jouw path { fill: none; stroke: currentColor; stroke-width: 2.2; vector-effect: non-scaling-stroke; stroke-linecap: round; stroke-linejoin: round; stroke-dasharray: 1; stroke-dashoffset: 1; }
+    .sb-jouw.is-zichtbaar path { animation: sb-inkt 1400ms var(--ease) 250ms forwards; }
+    .sb-jouw-naam { color: var(--ink-soft); font-size: .875rem; line-height: 1.4; text-align: right; }
+    @keyframes sb-inkt { to { stroke-dashoffset: 0; } }
+
+    .sb-form-kaart { min-height: 180px; padding: 0; overflow: hidden; transition: height 450ms var(--ease); }
+    .sb-form, .sb-bedankt { display: grid; gap: 28px; padding: clamp(22px, 5vw, 40px); transition: opacity 250ms var(--ease), transform 250ms var(--ease); }
+    .sb-form.is-weg, .sb-bedankt.is-weg { opacity: 0; transform: translateY(6px); }
+    .sb-veld { display: grid; gap: 10px; min-width: 0; border: 0; margin: 0; padding: 0; }
+    .sb-veld > label, .sb-label { padding: 0; font-size: .9375rem; font-weight: 600; line-height: 1.4; }
+    .sb-optie { color: var(--ink-soft); font-weight: 400; }
+    .sb-uitleg a { color: inherit; text-decoration: underline; text-underline-offset: 3px; }
+    .sb-uitleg { margin: 0; color: var(--ink-soft); font-size: .8125rem; line-height: 1.5; }
+    .sb-twee { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 28px 20px; }
+
+    .sb-vinken { display: grid; gap: 12px; }
+    .sb-vink { display: grid; grid-template-columns: 24px minmax(0, 1fr); align-items: center; gap: 14px; width: 100%; min-height: 56px; padding: 14px 18px; border: 1px solid var(--line); border-radius: 16px; background: var(--card); color: var(--ink); font: inherit; font-size: .9375rem; line-height: 1.45; text-align: left; cursor: pointer; transition: background-color 180ms var(--ease), border-color 180ms var(--ease), transform 150ms var(--ease); }
+    .sb-vink-vak { display: grid; place-items: center; width: 24px; height: 24px; border: 1.5px solid var(--nav-rand, var(--line)); border-radius: 8px; background: var(--card); transition: background-color 180ms var(--ease), border-color 180ms var(--ease), transform 220ms var(--ease); }
+    .sb-vink-vak svg { width: 14px; height: 14px; }
+    .sb-vink-vak path { fill: none; stroke: var(--white); stroke-width: 2.6; stroke-linecap: round; stroke-linejoin: round; stroke-dasharray: 1; stroke-dashoffset: 1; transition: stroke-dashoffset 260ms var(--ease) 60ms; }
+    .sb-vink[aria-checked="true"] { border-color: var(--teal); background: var(--teal-zacht); }
+    .sb-vink[aria-checked="true"] .sb-vink-vak { border-color: var(--teal-tekst); background: var(--teal-tekst); transform: scale(1.06); }
+    .sb-vink[aria-checked="true"] .sb-vink-vak path { stroke-dashoffset: 0; }
+    :where(html.has-hover) .sb-vink:not([aria-checked="true"]):hover { background: var(--surface); }
+    .sb-vink:active { transform: scale(.985); }
+    .sb-vink:focus-visible, .sb-keuze:focus-visible, .sb-wis:focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; }
+
+    .sb-keuzes { display: flex; flex-wrap: wrap; gap: 10px; }
+    .sb-keuze { display: inline-flex; align-items: center; min-height: 44px; padding: 0 20px; border: 1px solid var(--line); border-radius: var(--radius-pill); background: var(--card); color: var(--ink); font: inherit; font-size: .9375rem; font-weight: 500; cursor: pointer; transition: background-color 150ms var(--ease), border-color 150ms var(--ease), color 150ms var(--ease), transform 150ms var(--ease); }
+    .sb-keuze[aria-checked="true"] { background: var(--accent-vlak); border-color: var(--accent-vlak); color: var(--white); }
+    :where(html.has-hover) .sb-keuze:not([aria-checked="true"]):hover { background: var(--surface); }
+    .sb-keuze:active { transform: scale(.97); }
+
+    textarea.auth-input { min-height: 120px; resize: vertical; line-height: 1.5; }
+    .sb-teller { margin: 0; color: var(--ink-soft); font-size: .8125rem; text-align: right; font-variant-numeric: tabular-nums; }
+
+    .sb-pad { position: relative; border: 1px solid var(--line); border-radius: 16px; background: var(--input-bg); overflow: hidden; transition: border-color 180ms var(--ease); }
+    .sb-pad.is-bezig { border-color: var(--accent); }
+    .sb-pad[data-fout="true"] { border-color: var(--fout); }
+    .sb-pad canvas { display: block; width: 100%; height: 180px; touch-action: none; cursor: crosshair; }
+    .sb-pad-lijn { position: absolute; left: 24px; right: 24px; bottom: 48px; border-bottom: 1px dashed var(--nav-rand, var(--line)); pointer-events: none; }
+    .sb-pad-tip { position: absolute; left: 0; right: 0; top: 50%; margin: -24px 0 0; color: var(--ink-soft); font-size: .9375rem; text-align: center; pointer-events: none; transition: opacity 250ms var(--ease); }
+    .sb-pad.heeft-inkt .sb-pad-tip { opacity: 0; }
+    .sb-wis { position: absolute; right: 10px; top: 8px; min-height: 36px; padding: 0 14px; border: 0; border-radius: var(--radius-pill); background: transparent; color: var(--ink-soft); font: inherit; font-size: .875rem; cursor: pointer; opacity: 0; pointer-events: none; transition: opacity 200ms var(--ease), background-color 150ms var(--ease), transform 150ms var(--ease); }
+    .sb-pad.heeft-inkt .sb-wis { opacity: 1; pointer-events: auto; }
+    :where(html.has-hover) .sb-wis:hover { background: var(--surface); }
+    .sb-wis:active { transform: scale(.96); }
+
+    .sb-verstuur { display: flex; flex-wrap: wrap; align-items: center; gap: 14px 20px; }
+    .sb-fout { margin: 0; color: var(--fout); font-size: .875rem; line-height: 1.5; opacity: 0; transition: opacity 200ms var(--ease); }
+    .sb-fout.is-zichtbaar { opacity: 1; }
+    .sb-bedankt h3 { margin: 0; font-size: 1.375rem; font-weight: 600; line-height: 1.3; }
+    .sb-bedankt p { max-width: 56ch; margin: 0; color: var(--ink-soft); line-height: 1.6; }
+    .sb-bedankt-kop { display: flex; align-items: center; gap: 14px; }
+    .sb-bedankt-kop .vinkje { flex: none; margin: 0; }
+    .sb-bedankt-acties { display: flex; flex-wrap: wrap; gap: 14px; }
+    .sb-weg-rij { display: flex; flex-wrap: wrap; align-items: center; gap: 8px 16px; margin: -8px 0 -8px -14px; }
+    .sb-weg { min-height: 44px; padding: 0 14px; border: 0; border-radius: var(--radius-pill); background: transparent; color: var(--ink-soft); font: inherit; font-size: .9375rem; cursor: pointer; transition: background-color 150ms var(--ease), color 150ms var(--ease), transform 150ms var(--ease); }
+    .sb-weg.is-zeker { background: var(--surface); color: var(--fout); }
+    :where(html.has-hover) .sb-weg:hover { background: var(--surface); }
+    .sb-weg:active { transform: scale(.97); }
+    .sb-weg:focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; }
+    .sb-verstuur .knop[disabled] { opacity: .6; cursor: default; }
+    [hidden] { display: none !important; }
+
+    @media (max-width: 767px) {
+      .pagina[aria-labelledby="sb-titel"] { padding-top: 68px; }
+      .sb-cijfers { gap: 10px; }
+      .sb-cijfer { padding: 18px 6px; }
+      .sb-twee { grid-template-columns: minmax(0, 1fr); }
+      .sb-vraag { padding: 16px 18px; font-size: 1.0625rem; }
+      .sb-jouw { justify-items: start; }
+      .sb-jouw-naam { text-align: left; }
+      .sb-pad canvas { height: 160px; }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      .sb-form-kaart, .sb-form, .sb-bedankt, .sb-jouw, .sb-vink, .sb-vink-vak, .sb-vink-vak path, .sb-keuze, .sb-wis { transition: none; }
+      .sb-jouw.is-zichtbaar path { animation: none; stroke-dashoffset: 0; }
+      .sb-vink:active, .sb-keuze:active, .sb-wis:active { transform: none; }
+    }
+  </style>
+</head>
+<body>
+  <a class="skip-link" href="#inhoud">Ga naar inhoud</a>
+  <header class="site-header">
+    <nav class="navigation" aria-label="Hoofdnavigatie">
+      <a class="brand" href="index.html" aria-label="Berie's Exam Space, startpagina">
+        <span class="brand-symbol" aria-hidden="true">B</span>
+        <span class="brand-name"><span>Berie's</span> <span>Exam Space</span></span>
+      </a>
+      <a class="home-knop" href="hub.html" aria-label="Home" title="Home">
+        <svg width="18" height="18" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 10.5 12 3l9 7.5M5 9v12h5v-7h4v7h5V9"/></svg>
+      </a>
+      <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="site-menu">Menu</button>
+      <ul class="navigation-links" id="site-menu">
+        <li><a href="hub.html#hoe-werkt-het">Hoe werkt het</a></li>
+        <li><a href="whatsapp.html">WhatsApp-groep</a></li>
+        <li><a href="insturen/formulier.html">Insturen</a></li>
+      </ul>
+      <a class="pill login-button" href="inloggen.html">Inloggen&nbsp; →</a>
+    </nav>
+  </header>
+  <main id="inhoud" class="pagina" aria-labelledby="sb-titel">
+    <div class="wrap sb-wrap">
+      <a class="terug" href="hub.html" data-terug="hub.html" data-terug-tekst="Terug">← Terug</a>
+
+      <section aria-labelledby="sb-titel">
+        <p class="sb-proef" id="sb-proef" hidden>Voorbeeld op je eigen computer. Er wordt niets bewaard.</p>
+        <header class="pagina-kop">
+          <h1 id="sb-titel">Een vraag aan je opleiding</h1>
+          <p>Welke hoofdstukken horen dit jaar bij de leerstof? Dat willen we graag zeker weten. Lees de brief en zet je naam eronder als je het ermee eens bent. Dat duurt een halve minuut.</p>
+        </header>
+        <dl class="sb-cijfers" aria-label="De site in cijfers">
+          <div class="kaart sb-cijfer"><dt>studenten met een account</dt><dd data-tel="300" data-na="+">300+</dd></div>
+          <div class="kaart sb-cijfer"><dt>vragen al gemaakt</dt><dd data-tel="24000" data-na="+">24.000+</dd></div>
+          <div class="kaart sb-cijfer"><dt>keer geoefend</dt><dd data-tel="2500" data-na="+">2.500+</dd></div>
+          <div class="kaart sb-cijfer is-teller" id="sb-aantal-kaart" hidden><dt>handtekeningen</dt><dd id="sb-aantal" aria-live="polite">0</dd></div>
+        </dl>
+      </section>
+
+      <section class="sectie" aria-labelledby="sb-brief-titel">
+        <h2 class="sectie-kop" id="sb-brief-titel">De brief</h2>
+        <article class="kaart sb-brief">
+          <p class="sb-brief-aan">Aan de opleiding Psychologie van de VUB</p>
+          <h3>Welke hoofdstukken horen dit jaar bij de leerstof?</h3>
+          <p>Beste opleiding,</p>
+          <p>Wij zijn studenten Psychologie. Naast de lessen en de cursus oefenen we met Berie's Exam Space, een website met oefenvragen per hoofdstuk en uitleg bij elk antwoord. Zo testen we of we de stof echt begrijpen.</p>
+          <p>De leerstof verandert soms, en dat is op de site niet altijd meteen te zien. Dit jaar meldde een student dat een hoofdstuk van Algemene psychologie niet meer bij de leerstof hoorde. Het is weggehaald, maar zoiets weten we liever vóór we ermee oefenen.</p>
+          <p>Daarom hebben we één vraag:</p>
+          <p class="sb-vraag">Wilt u één keer per jaar, per vak, kijken of onze lijst met hoofdstukken nog klopt?</p>
+          <p>Wij sturen de lijst. Een kort antwoord met wat eraf of erbij moet is genoeg.</p>
+          <p>Nog iets wat u moet weten: Berie, de maker van de site, is geen student aan de VUB en heeft er geen band mee. Uw antwoord is dus geen goedkeuring van de site. Studeren blijft altijd open. Later komen er misschien betaalde extra's bij, maar die zijn nooit nodig om te oefenen.</p>
+          <p>Alvast bedankt voor uw tijd.</p>
+          <p class="sb-groet">Met vriendelijke groet,</p>
+          <div class="sb-onder">
+            <p class="sb-onder-naam">De studenten die hieronder tekenen<span>Vragen over de site? <a href="mailto:berie007yldrm@gmail.com">berie007yldrm@gmail.com</a></span></p>
+            <div class="sb-jouw" id="sb-jouw" hidden>
+              <svg id="sb-jouw-svg" role="img" aria-label="Jouw handtekening"></svg>
+              <span class="sb-jouw-naam" id="sb-jouw-naam"></span>
+            </div>
+          </div>
+        </article>
+      </section>
+
+      <section class="sectie" aria-labelledby="sb-teken-titel">
+        <h2 class="sectie-kop" id="sb-teken-titel">Zet je naam eronder</h2>
+        <div class="kaart sb-form-kaart" id="sb-kaart">
+          <div class="sb-bedankt" id="sb-login" hidden>
+            <h3>Log in om te tekenen</h3>
+            <p>Zo telt iedereen precies één keer. Na het inloggen kom je meteen terug bij de brief.</p>
+            <div class="sb-bedankt-acties">
+              <a class="knop" href="inloggen.html?terug=steunbrief.html%23sb-teken-titel">Inloggen →</a>
+            </div>
+          </div>
+
+          <form class="sb-form" id="sb-form" novalidate hidden>
+            <div class="sb-veld">
+              <span class="sb-label" id="sb-vinken-label">Klopt dit voor jou?</span>
+              <div class="sb-vinken" role="group" aria-labelledby="sb-vinken-label">
+                <button class="sb-vink" type="button" role="checkbox" aria-checked="false" data-vink="akkoord"><span class="sb-vink-vak" aria-hidden="true"><svg viewBox="0 0 16 16"><path pathLength="1" d="m3 8.5 3.2 3.2L13 4.8"/></svg></span><span>Ik studeer Psychologie aan de VUB en sta achter deze brief</span></button>
+              </div>
+            </div>
+
+            <div class="sb-twee">
+              <div class="sb-veld">
+                <label for="sb-naam">Je naam</label>
+                <input class="auth-input" id="sb-naam" type="text" maxlength="80" autocomplete="name" placeholder="Voornaam en achternaam">
+              </div>
+              <div class="sb-veld">
+                <span class="sb-label" id="sb-jaar-label">Je jaar</span>
+                <div class="sb-keuzes" role="radiogroup" aria-labelledby="sb-jaar-label" id="sb-jaar">
+                  <button class="sb-keuze" type="button" role="radio" aria-checked="false" data-jaar="1ste bachelor">1ste</button>
+                  <button class="sb-keuze" type="button" role="radio" aria-checked="false" tabindex="-1" data-jaar="2de bachelor">2de</button>
+                  <button class="sb-keuze" type="button" role="radio" aria-checked="false" tabindex="-1" data-jaar="3de bachelor">3de</button>
+                  <button class="sb-keuze" type="button" role="radio" aria-checked="false" tabindex="-1" data-jaar="Master">Master</button>
+                </div>
+              </div>
+            </div>
+
+            <div class="sb-veld">
+              <label for="sb-waarom">Waarom teken je? <span class="sb-optie">(mag je overslaan)</span></label>
+              <textarea class="auth-input" id="sb-waarom" maxlength="400" placeholder="Bijvoorbeeld: ik oefen elke week, maar soms zit er stof tussen die we niet gezien hebben."></textarea>
+              <p class="sb-teller" id="sb-teller">0 / 400</p>
+            </div>
+
+            <div class="sb-veld">
+              <span class="sb-label" id="sb-pad-label">Je handtekening <span class="sb-optie">(mag je overslaan)</span></span>
+              <div class="sb-pad" id="sb-pad">
+                <canvas id="sb-canvas" role="img" aria-labelledby="sb-pad-label"></canvas>
+                <span class="sb-pad-lijn" aria-hidden="true"></span>
+                <p class="sb-pad-tip" aria-hidden="true">Teken hier met je vinger of je muis</p>
+                <button class="sb-wis" id="sb-wis" type="button">Opnieuw</button>
+              </div>
+              <p class="sb-uitleg">Wat je hier invult gaat mee met de brief, dus je docenten kunnen het lezen. We gebruiken het nergens anders voor en wissen het uiterlijk op 1 juli 2027. Je kunt je naam hier altijd zelf weer weghalen.</p>
+            </div>
+
+            <div class="sb-verstuur">
+              <button class="knop" id="sb-knop" type="submit">Onderteken de brief →</button>
+              <p class="sb-fout" id="sb-fout" role="alert"></p>
+            </div>
+          </form>
+
+          <div class="sb-bedankt is-weg" id="sb-bedankt" hidden tabindex="-1">
+            <div class="sb-bedankt-kop">
+              <svg class="vinkje" width="32" height="32" viewBox="0 0 32 32" aria-hidden="true"><circle cx="16" cy="16" r="15"/><path d="m9.5 16.5 4.5 4.5 8.5-9"/></svg>
+              <h3>Bedankt, je staat eronder</h3>
+            </div>
+            <p>Je naam staat nu onder de brief. Ken je iemand uit je jaar die ook wil tekenen? Stuur de link gerust door.</p>
+            <div class="sb-bedankt-acties">
+              <button class="knop" id="sb-deel" type="button">Kopieer de link →</button>
+              <a class="knop-secundair" href="#sb-brief-titel" id="sb-naar-brief">Bekijk de brief</a>
+            </div>
+            <div class="sb-weg-rij">
+              <button class="sb-weg" id="sb-weg" type="button">Haal mijn naam weg</button>
+              <p class="sb-fout" id="sb-weg-fout" role="alert"></p>
+            </div>
+          </div>
+        </div>
+      </section>
+    </div>
+  </main>
+  <script>
+    (() => {
+      const byId = id => document.getElementById(id);
+      const rustig = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+      const lees = sleutel => { try { return window.localStorage.getItem(sleutel); } catch { return null; } };
+      const schrijf = (sleutel, waarde) => { try { window.localStorage.setItem(sleutel, waarde); } catch {} };
+      const nl = getal => Math.round(getal).toLocaleString('nl-BE');
+
+      // Cijfers rustig laten optellen, één keer bij het openen.
+      const telOp = (el, tot, na = '', duur = 1100) => {
+        if (rustig || !tot) { el.textContent = nl(tot) + na; return; }
+        const start = performance.now();
+        const stap = nu => {
+          const deel = Math.min(1, (nu - start) / duur);
+          el.textContent = nl(tot * (1 - Math.pow(1 - deel, 3))) + (deel === 1 ? na : '');
+          if (deel < 1) requestAnimationFrame(stap);
+        };
+        requestAnimationFrame(stap);
+      };
+      document.querySelectorAll('[data-tel]').forEach(el => telOp(el, Number(el.dataset.tel), el.dataset.na || ''));
+
+      // De teller komt pas in beeld vanaf 25, want een lage teller houdt mensen tegen.
+      const TELLER_VANAF = 25;
+      let aantal = -1;
+      const zetAantal = nieuw => {
+        if (nieuw === aantal) return;
+        const eerst = aantal < 0;
+        aantal = nieuw;
+        byId('sb-aantal-kaart').hidden = aantal < TELLER_VANAF;
+        if (eerst) telOp(byId('sb-aantal'), aantal); else byId('sb-aantal').textContent = nl(aantal);
+      };
+
+      // Vinkjes.
+      const vinken = [...document.querySelectorAll('.sb-vink')];
+      vinken.forEach(knop => knop.addEventListener('click', () => {
+        knop.setAttribute('aria-checked', String(knop.getAttribute('aria-checked') !== 'true'));
+        wisFout();
+      }));
+
+      // Jaar kiezen (één keuze, pijltjes werken ook).
+      const jaren = [...document.querySelectorAll('.sb-keuze')];
+      const kiesJaar = knop => {
+        jaren.forEach(ander => { const aan = ander === knop; ander.setAttribute('aria-checked', String(aan)); ander.tabIndex = aan ? 0 : -1; });
+        wisFout();
+      };
+      jaren.forEach((knop, i) => {
+        knop.addEventListener('click', () => kiesJaar(knop));
+        knop.addEventListener('keydown', event => {
+          const stap = { ArrowRight: 1, ArrowDown: 1, ArrowLeft: -1, ArrowUp: -1 }[event.key];
+          if (!stap) return;
+          event.preventDefault();
+          const volgende = jaren[(i + stap + jaren.length) % jaren.length];
+          kiesJaar(volgende); volgende.focus();
+        });
+      });
+
+      // Teller onder de reden.
+      const waarom = byId('sb-waarom');
+      waarom.addEventListener('input', () => { byId('sb-teller').textContent = waarom.value.length + ' / 400'; });
+      byId('sb-naam').addEventListener('input', () => { byId('sb-naam').removeAttribute('aria-invalid'); wisFout(); });
+
+      // Handtekening tekenen. Lijnen bewaren we als punten (0 tot 1), zodat ze scherp blijven bij elke breedte.
+      const pad = byId('sb-pad');
+      const canvas = byId('sb-canvas');
+      const pen = canvas.getContext('2d');
+      let lijnen = [];
+      let lijn = null;
+      const teken = () => {
+        const { width, height } = canvas.getBoundingClientRect();
+        const schaal = window.devicePixelRatio || 1;
+        if (canvas.width !== Math.round(width * schaal) || canvas.height !== Math.round(height * schaal)) {
+          canvas.width = Math.round(width * schaal); canvas.height = Math.round(height * schaal);
+        }
+        pen.setTransform(schaal, 0, 0, schaal, 0, 0);
+        pen.clearRect(0, 0, width, height);
+        pen.strokeStyle = getComputedStyle(pad).color;
+        pen.fillStyle = pen.strokeStyle;
+        pen.lineWidth = 2.4; pen.lineCap = 'round'; pen.lineJoin = 'round';
+        lijnen.forEach(punten => {
+          const p = punten.map(([x, y]) => [x * width, y * height]);
+          pen.beginPath();
+          if (p.length === 1) { pen.arc(p[0][0], p[0][1], 1.3, 0, Math.PI * 2); pen.fill(); return; }
+          pen.moveTo(p[0][0], p[0][1]);
+          for (let i = 1; i < p.length - 1; i++) pen.quadraticCurveTo(p[i][0], p[i][1], (p[i][0] + p[i + 1][0]) / 2, (p[i][1] + p[i + 1][1]) / 2);
+          pen.lineTo(p[p.length - 1][0], p[p.length - 1][1]);
+          pen.stroke();
+        });
+      };
+      const punt = event => {
+        const vak = canvas.getBoundingClientRect();
+        return [Math.min(1, Math.max(0, (event.clientX - vak.left) / vak.width)), Math.min(1, Math.max(0, (event.clientY - vak.top) / vak.height))];
+      };
+      canvas.addEventListener('pointerdown', event => {
+        if (event.button) return;
+        event.preventDefault();
+        try { canvas.setPointerCapture(event.pointerId); } catch {}
+        lijn = [punt(event)]; lijnen.push(lijn);
+        pad.classList.add('heeft-inkt', 'is-bezig'); pad.removeAttribute('data-fout'); wisFout();
+        teken();
+      });
+      canvas.addEventListener('pointermove', event => {
+        if (!lijn) return;
+        const alle = event.getCoalescedEvents ? event.getCoalescedEvents() : [event];
+        (alle.length ? alle : [event]).forEach(deel => lijn.push(punt(deel)));
+        teken();
+      });
+      const stop = () => { lijn = null; pad.classList.remove('is-bezig'); };
+      ['pointerup', 'pointercancel', 'lostpointercapture'].forEach(naam => canvas.addEventListener(naam, stop));
+      byId('sb-wis').addEventListener('click', () => { lijnen = []; pad.classList.remove('heeft-inkt'); teken(); });
+      new ResizeObserver(teken).observe(canvas);
+      new MutationObserver(teken).observe(document.documentElement, { attributes: true, attributeFilter: ['data-theme'] });
+      const genoegInkt = () => lijnen.reduce((som, punten) => som + punten.length, 0) >= 8;
+
+      // Foutmelding.
+      const fout = byId('sb-fout');
+      const toonFout = tekst => { fout.textContent = tekst; fout.classList.add('is-zichtbaar'); };
+      function wisFout() { fout.classList.remove('is-zichtbaar'); }
+
+      // Ondertekenen: het formulier maakt rustig plaats voor het bedankje, de kaart schuift mee in hoogte.
+      const kaart = byId('sb-kaart');
+      const form = byId('sb-form');
+      const bedankt = byId('sb-bedankt');
+      const wissel = (weg, komt) => {
+        if (rustig) { weg.hidden = true; komt.hidden = false; komt.classList.remove('is-weg'); return; }
+        kaart.style.height = kaart.offsetHeight + 'px';
+        weg.classList.add('is-weg');
+        setTimeout(() => {
+          weg.hidden = true; komt.hidden = false;
+          kaart.style.height = komt.offsetHeight + 'px';
+          requestAnimationFrame(() => komt.classList.remove('is-weg'));
+          setTimeout(() => { kaart.style.height = ''; }, 500);
+        }, 250);
+      };
+      const zetOnderBrief = mijn => {
+        const blok = byId('sb-jouw');
+        if (!mijn) { blok.classList.remove('is-zichtbaar'); blok.hidden = true; return; }
+        byId('sb-jouw-svg').toggleAttribute('hidden', !window.BES.inkt.vul(byId('sb-jouw-svg'), mijn.inkt));
+        byId('sb-jouw-naam').textContent = mijn.naam + ', ' + mijn.jaar;
+        blok.hidden = false;
+        requestAnimationFrame(() => requestAnimationFrame(() => blok.classList.add('is-zichtbaar')));
+      };
+
+      // De lijst staat in de database, één handtekening per account. Op je eigen computer zonder account: alles alsof, niets bewaard.
+      const LOKAAL = /^(localhost|127\.0\.0\.1|192\.168\.\d+\.\d+)$/.test(location.hostname);
+      let client = null;
+      let proef = false;
+      let bezig = false;
+      const vraag = async (functie, gegevens) => {
+        if (proef) return { aantal: functie === 'teken_brief' ? 1 : 0, mijn: functie === 'teken_brief' ? { naam: gegevens.p_naam, jaar: gegevens.p_jaar, inkt: gegevens.p_inkt } : null };
+        const { data, error } = await client.rpc(functie, gegevens);
+        if (error || !data) throw error || new Error('leeg');
+        return data;
+      };
+      const toonStand = stand => {
+        zetAantal(Number(stand.aantal) || 0);
+        zetOnderBrief(stand.mijn);
+        if (proef) return;
+        if (stand.mijn) schrijf('bes_steunbrief', '1'); else { try { window.localStorage.removeItem('bes_steunbrief'); } catch {} }
+      };
+
+      form.addEventListener('submit', async event => {
+        event.preventDefault();
+        if (bezig) return;
+        const naam = byId('sb-naam').value.trim().replace(/\s+/g, ' ');
+        const jaar = jaren.find(knop => knop.getAttribute('aria-checked') === 'true');
+        if (!vinken.some(knop => knop.getAttribute('aria-checked') === 'true')) { toonFout('Vink eerst aan dat je achter de brief staat.'); vinken[0].focus(); return; }
+        if (naam.length < 2) { byId('sb-naam').setAttribute('aria-invalid', 'true'); toonFout('Vul je naam in.'); byId('sb-naam').focus(); return; }
+        if (!jaar) { toonFout('Kies je jaar.'); jaren[0].focus(); return; }
+        wisFout();
+        const knop = byId('sb-knop');
+        const { width, height } = canvas.getBoundingClientRect();
+        bezig = true; knop.disabled = true;
+        try {
+          toonStand(await vraag('teken_brief', {
+            p_naam: naam, p_jaar: jaar.dataset.jaar, p_reden: waarom.value.trim() || null,
+            p_inkt: genoegInkt() ? window.BES.inkt.inpakken(lijnen, width / height) : null
+          }));
+          wissel(form, bedankt);
+        } catch { toonFout('Tekenen is niet gelukt. Controleer je internet en probeer het nog eens.'); }
+        bezig = false; knop.disabled = false;
+      });
+
+      // Je naam weghalen: eerst vragen we of je het zeker weet, op dezelfde knop.
+      const weg = byId('sb-weg');
+      let zekerTijd = 0;
+      const nietZeker = () => { window.clearTimeout(zekerTijd); weg.classList.remove('is-zeker'); weg.textContent = 'Haal mijn naam weg'; };
+      weg.addEventListener('click', async () => {
+        if (bezig) return;
+        byId('sb-weg-fout').classList.remove('is-zichtbaar');
+        if (!weg.classList.contains('is-zeker')) {
+          weg.classList.add('is-zeker'); weg.textContent = 'Ja, haal mijn naam weg';
+          zekerTijd = window.setTimeout(nietZeker, 6000);
+          return;
+        }
+        window.clearTimeout(zekerTijd);
+        bezig = true;
+        try { toonStand(await vraag('trek_handtekening_in')); nietZeker(); wissel(bedankt, form); }
+        catch { nietZeker(); byId('sb-weg-fout').textContent = 'Weghalen is niet gelukt. Probeer het nog eens.'; byId('sb-weg-fout').classList.add('is-zichtbaar'); }
+        bezig = false;
+      });
+
+      // Welke kaart je ziet: inloggen, tekenen of bedankt.
+      document.addEventListener('DOMContentLoaded', async () => {
+        const toon = blok => { [byId('sb-login'), form, bedankt].forEach(deel => { deel.hidden = deel !== blok; }); blok.classList.remove('is-weg'); };
+        const auth = window.BES?.auth;
+        const gebruiker = await auth?.gebruiker?.().catch(() => null);
+        client = gebruiker ? auth.client : null;
+        if (!client) {
+          proef = LOKAAL;
+          byId('sb-proef').hidden = !proef;
+          toon(proef && !new URLSearchParams(location.search).has('uitgelogd') ? form : byId('sb-login'));
+          return;
+        }
+        const naam = auth.naamGegevens?.(gebruiker)?.volledig;
+        if (naam && !byId('sb-naam').value) byId('sb-naam').value = naam;
+        const mijnJaar = { '1ba': 0, '2ba': 1, '3ba': 2 }[lees('bes_jaar')];
+        if (mijnJaar !== undefined) kiesJaar(jaren[mijnJaar]);
+        try { const stand = await vraag('brief_stand'); toonStand(stand); toon(stand.mijn ? bedankt : form); }
+        catch { toon(form); }
+      });
+
+      byId('sb-deel').addEventListener('click', async () => {
+        const knop = byId('sb-deel');
+        try { await navigator.clipboard.writeText(location.origin + location.pathname); knop.textContent = 'Link gekopieerd'; }
+        catch { knop.textContent = 'Kopiëren lukte niet'; }
+        setTimeout(() => { knop.textContent = 'Kopieer de link →'; }, 2200);
+      });
+      byId('sb-naar-brief').addEventListener('click', event => {
+        event.preventDefault();
+        byId('sb-brief-titel').scrollIntoView({ behavior: rustig ? 'auto' : 'smooth', block: 'start' });
+      });
+    })();
+  </script>
+  <footer class="site-footer">
+    <p class="footer-brand">Berie's Exam Space</p>
+    <div class="footer-details">
+      <p>Duidelijk leren. Rustig groeien.</p>
+      <p class="project-label">Een project van Berat Yıldırım</p>
+    </div>
+  </footer>
+</body>
+</html>

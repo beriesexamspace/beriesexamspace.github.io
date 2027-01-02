@@ -33,6 +33,7 @@
   <style>
     .a-kop { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 16px; }
     .a-kop h1 { margin: 0; }
+    .a-knoppen { display: flex; flex-wrap: wrap; gap: 12px; }
     .a-live { display: inline-flex; align-items: center; gap: 6px; color: var(--teal-tekst) !important; font-weight: 600; }
     .a-live::before { content: ''; width: 8px; height: 8px; border-radius: 50%; background: var(--teal); animation: a-klop 2s ease-in-out infinite; }
     @keyframes a-klop { 50% { opacity: .35; } }
@@ -42,6 +43,7 @@
     .a-lijst span { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
     .a-lijst small { display: block; overflow: hidden; color: var(--ink-soft); font-size: .8125rem; text-overflow: ellipsis; }
     .a-lijst b { font-weight: 600; font-variant-numeric: tabular-nums; }
+    .w-groot + .a-lijst { margin-top: 14px; }
     .a-balken li { height: 42px; align-content: center; border: 0; }
     .a-balken .w-balk { grid-column: 1 / -1; }
     .w-dagen.a-dagen { grid-template-columns: repeat(14, minmax(0, 1fr)); gap: 6px; }
@@ -73,7 +75,10 @@
     <div class="wrap">
       <header class="pagina-kop a-kop">
         <h1 id="admin-titel">Admin</h1>
-        <a class="knop-secundair" href="beheer.html">Open Beheer</a>
+        <div class="a-knoppen">
+          <a class="knop-secundair" href="handtekeningen.html">Handtekeningen</a>
+          <a class="knop-secundair" href="beheer.html">Open Beheer</a>
+        </div>
       </header>
       <p class="sub" id="admin-status" role="status">Even laden.</p>
       <section class="sectie" id="admin-inhoud" aria-labelledby="widgets-kop" hidden>
@@ -85,7 +90,7 @@
       </section>
     </div>
   </main>
-  <script src="assets/admin.js?v=3"></script>
+  <script src="assets/admin.js?v=4"></script>
   <script src="assets/admin-widgets.js?v=1"></script>
 </body>
 </html>
