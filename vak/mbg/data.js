@@ -17018,7 +17018,7 @@ window.BES_VAK = {
     "Bij de ziekte van Addison maakt de bijnierschors te weinig cortisol aan.",
     "Het belangrijkste doelorgaan van calcitonine is het skelet.",
     "Parathyroïdhormoon verhoogt de hoeveelheid calcium in het bloed.",
-    "Glucagon werkt als tegenhanger samen met insuline om de hoeveelheid glucose in het bloed te regelen.",
+    "Glucagon is de tegenhanger van insuline: samen regelen ze hoeveel glucose er in het bloed zit.",
     "De afgifte van glucagon daalt na een maaltijd en stijgt wanneer de bloedsuikerspiegel zakt.",
     "De hypothalamus stuurt de werking van de hypofyse aan.",
     "Parathormoon en calcitonine werken elkaar tegen bij het regelen van het calciumgehalte in het bloed.",
@@ -17148,7 +17148,7 @@ window.BES_VAK = {
     "De eerste week na de bevruchting valt in de pre-embryonale ontwikkeling.",
     "Uit de middelste kiemlaag, het mesoderm, ontstaan onder meer de lymfevaten.",
     "De longslagaderstam is niet uniek voor het embryo, want ook na de geboorte blijft hij bestaan.",
-    "Een zygote, het beginpunt na de bevruchting, kan ook een conceptus worden genoemd."
+    "Conceptus is de verzamelnaam voor alles wat uit de bevruchte eicel ontstaat, van de zygote tot het embryo met zijn vliezen."
    ]
   }
  ],
