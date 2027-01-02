@@ -35,8 +35,8 @@ window.BES_VAK = {
    "h": "h1",
    "q": "Wat wordt in de brontekst verstaan onder 'hulpverlening'?",
    "o": [
-    "Enkel de financiele tegemoetkomingen die de overheid uitkeert aan burgers die onder de armoedegrens leven, waarbij zorg en welzijnswerk buiten deze omschrijving vallen omdat ze niet publiek gefinancierd worden",
-    "Het geheel van maatschappelijke inspanningen, al dan niet georganiseerd, privaat of publiek, die de gezondheid of het welzijn van burgers tracht te bevorderen of te garanderen",
+    "Enkel de financiële tegemoetkomingen die de overheid uitkeert aan burgers die onder de armoedegrens leven, waarbij zorg en welzijnswerk buiten deze omschrijving vallen omdat ze niet publiek gefinancierd worden",
+    "Alle inspanningen in de samenleving, publiek of privaat en georganiseerd of niet, waarmee men het welzijn of de gezondheid van burgers probeert te garanderen of te bevorderen",
     "Uitsluitend de curatieve zorg die binnen ziekenhuizen wordt aangeboden aan zieke burgers",
     "De wettelijke verplichting van elke burger om solidair bij te dragen aan het sociale zekerheidssysteem"
    ],
@@ -57,19 +57,20 @@ window.BES_VAK = {
   },
   {
    "h": "h1",
-   "q": "Welk type verzorgingsstaat wordt gekenmerkt door universele, wettelijk verankerde voorzieningen die individuele burgers beschermen en gebaseerd zijn op de menselijke waardigheid?",
+   "q": "In een land heeft elke burger bij wet recht op een breed pakket voorzieningen, omdat men vindt dat ieder mens een waardig bestaan verdient. Welk model van verzorgingsstaat herken je?",
    "o": [
-    "Residuele of liberale verzorgingsstaat",
-    "Sociaal democratische verzorgingsstaat",
-    "Rudimentaire verzorgingsstaat",
-    "Institutionele verzorgingsstaat"
+    "Het liberale, residuele model",
+    "Het conservatief-corporatistische model",
+    "Het rudimentaire model",
+    "Het sociaaldemocratische model"
    ],
-   "a": 1,
-   "u": "De sociaal democratische verzorgingsstaat kent een scala van universele, wettelijk verankerde voorzieningen die individuele burgers beschermen en steunen op de aanname van de menselijke waardigheid."
+   "a": 3,
+   "u": "Universele, wettelijk vastgelegde rechten vanuit menselijke waardigheid typeren het sociaaldemocratische model. In het residuele model komt de overheid pas tussen als markt en gezin tekortschieten.",
+   "sleutel": "93d152a2"
   },
   {
    "h": "h1",
-   "q": "In welk type verzorgingsstaat staat individuele verantwoordelijkheid centraal en blijft sociale solidariteit beperkt tot bepaalde situaties en selectief ten aanzien van bepaalde bevolkingscategorieen?",
+   "q": "In welk type verzorgingsstaat staat individuele verantwoordelijkheid centraal en blijft sociale solidariteit beperkt tot bepaalde situaties en selectief ten aanzien van bepaalde bevolkingscategorieën?",
    "o": [
     "Sociaal democratische verzorgingsstaat",
     "Residuele verzorgingsstaat",
@@ -77,7 +78,8 @@ window.BES_VAK = {
     "Institutionele verzorgingsstaat"
    ],
    "a": 1,
-   "u": "In de residuele verzorgingsstaat staat individuele verantwoordelijkheid centraal en is de sociale solidariteit beperkt tot bepaalde situaties en selectief voor bepaalde bevolkingscategorieen, waarbij de visie op burgerschap een rol speelt."
+   "u": "In de residuele verzorgingsstaat staat individuele verantwoordelijkheid centraal en is de sociale solidariteit beperkt tot bepaalde situaties en selectief voor bepaalde bevolkingscategorieën, waarbij de visie op burgerschap een rol speelt.",
+   "sleutel": "ff95264b"
   },
   {
    "h": "h1",
@@ -170,7 +172,7 @@ window.BES_VAK = {
     "Het beleidsdomein dat akkoorden sluit en advies geeft binnen de adviesraad",
     "Een openbaar systeem dat inkomen en verzorging garandeert voor iedereen die tijdelijk of blijvend niet in staat is dit zelf te voorzien",
     "De instelling die de sociale bijdragen int bij de werkgevers en beheert",
-    "Een residueel vangnet voor diegenen die door de mazen van het sociale-zekerheidssysteem vallen"
+    "Het laatste vangnet voor wie door de mazen van de sociale zekerheid glipt"
    ],
    "a": 3,
    "u": "Sociale bijstand is het residuele vangnet voor mensen die door de mazen van het sociale-zekerheidssysteem vallen. Het onderscheidt zich zo van de bredere sociale zekerheid."
@@ -185,19 +187,19 @@ window.BES_VAK = {
     "Rijksdienst voor Sociale Zekerheid (RSZ)"
    ],
    "a": 3,
-   "u": "De RSZ is de Belgische federale openbare instelling die de sociale bijdragen int bij de werkgevers en deze beheert."
+   "u": "Bij de werkgevers worden de sociale bijdragen geïnd en vervolgens beheerd door de RSZ, een openbare instelling van de Belgische federale overheid."
   },
   {
    "h": "h2",
    "q": "Waar streeft het Vlaams Agentschap voor Personen met een Handicap (VAPH) naar?",
    "o": [
-    "Een zo groot mogelijke autonomie en levenskwaliteit van personen met een handicap, als klantgerichte en efficiente partner",
+    "Als klantgerichte en efficiënte partner mensen met een handicap zoveel mogelijk autonomie en kwaliteit van leven bieden",
     "De afstemming van het hulpverleningsaanbod op het niveau van de lokale overheid",
     "Het subsidieren van infrastructuurwerken die het beleidsdomein WVG verbeteren",
     "Het innen en beheren van de sociale bijdragen van werkgevers, om daarmee de uitkeringen bij arbeidsongeschiktheid te financieren"
    ],
    "a": 0,
-   "u": "Het VAPH streeft naar een zo groot mogelijke autonomie en levenskwaliteit van personen met een handicap en treedt op als klantgerichte en efficiente partner van deze personen en de ondersteunende organisaties."
+   "u": "Voor personen met een handicap wil het VAPH een maximale levenskwaliteit en zelfstandigheid (autonomie), en voor hen en de organisaties die ondersteuning bieden is het een efficiënte en klantgerichte partner."
   },
   {
    "h": "h2",
@@ -215,7 +217,7 @@ window.BES_VAK = {
    "h": "h2",
    "q": "Welke taak vervult het Vlaams Infrastructuurfonds voor Persoonsgebonden Aangelegenheden (VIPA)?",
    "o": [
-    "Het geven van advies en het laten horen van de stem van de clienten in de adviesraad",
+    "Het geven van advies en het laten horen van de stem van de cliënten in de adviesraad",
     "Het innen van de sociale bijdragen bij de werkgevers",
     "Het subsidieren van infrastructuurwerken die het beleidsdomein WVG verbeteren",
     "Het ondersteunen van de werking van zorgverleners, voorzieningen en ziektefondsen"
@@ -225,7 +227,7 @@ window.BES_VAK = {
   },
   {
    "h": "h2",
-   "q": "Welk beleidsdomein sluit akkoorden, geeft advies en laat de stem van de clienten horen in de adviesraad?",
+   "q": "Welk beleidsdomein sluit akkoorden, geeft advies en laat de stem van de cliënten horen in de adviesraad?",
    "o": [
     "Vereniging voor Geneeskunde, Verzorging en Uitkering (VGVU)",
     "Welzijn, Volksgezondheid en Gezin (WVG)",
@@ -233,7 +235,8 @@ window.BES_VAK = {
     "Rijksdienst voor Ziekte- en Invaliditeitsverzekering (RIZIV)"
    ],
    "a": 1,
-   "u": "Welzijn, Volksgezondheid en Gezin (WVG) is het beleidsdomein dat akkoorden sluit, advies geeft en de stem van de clienten laat horen in de adviesraad."
+   "u": "Welzijn, Volksgezondheid en Gezin (WVG) is het beleidsdomein dat akkoorden sluit, advies geeft en de stem van de cliënten laat horen in de adviesraad.",
+   "sleutel": "e6da114c"
   },
   {
    "h": "h2",
@@ -261,21 +264,22 @@ window.BES_VAK = {
   },
   {
    "h": "h3",
-   "q": "Welk begrip beschrijft een situatie waarin de ontwikkeling van een minderjarige bedreigd is doordat zijn fysieke, psychische of seksuele integriteit is aangetast of zijn ontplooiingskansen in het gedrang komen?",
+   "q": "Een leerkracht merkt dat de veiligheid en de ontplooiing van een leerling ernstig in het gedrang komen door de situatie thuis. Met welke term duidt de jeugdhulp dit aan?",
    "o": [
-    "Maatschappelijke Noodzaak (MaNo)",
-    "Rechtstreeks Toegankelijke Jeugdhulp (RTJ)",
-    "Verontrustende situatie (VOS)",
-    "Verdeelde intersectorale ondeelbaarheid"
+    "Verontrustende situatie, afgekort VOS",
+    "Een maatschappelijke noodzaak (MaNo)",
+    "Het rechtstreeks toegankelijke aanbod (RTJ)",
+    "Een als misdrijf omschreven feit (MOF)"
    ],
-   "a": 2,
-   "u": "Een verontrustende situatie (VOS) is een samensmelting van een misdrijf omschreven feit (MOF) en een problematische opvoedingssituatie (POS). De ontwikkeling van de minderjarige is er bedreigd."
+   "a": 0,
+   "u": "Men spreekt van een verontrustende situatie wanneer de integriteit of de ontplooiingskansen van een minderjarige bedreigd zijn. Een MOF gaat over feiten die de jongere zelf pleegde, en RTJ is een vorm van hulpaanbod.",
+   "sleutel": "51a222ef"
   },
   {
    "h": "h3",
    "q": "Waarvoor staat de afkorting MaNo en wat betekent dit begrip?",
    "o": [
-    "Maatschappelijke Nood, de kwalificatie die vastlegt dat een gezin recht heeft op financiele steun van het OCMW",
+    "Maatschappelijke Nood, de kwalificatie die vastlegt dat een gezin recht heeft op financiële steun van het OCMW",
     "Maatschappelijke Noodzaak, de kwalificatie die de noodzaak vastlegt om jeugdhulpverlening in te schakelen",
     "Maatschappelijk Onderzoek, dat een consulent uitvoert bij de jeugdrechtbank",
     "Maatschappelijk Netwerk, de samenwerking tussen sectoren in de jeugdhulp"
@@ -317,7 +321,7 @@ window.BES_VAK = {
     "Zorg in een residentiële voorziening voor jongeren met gedrags- en emotionele stoornissen"
    ],
    "a": 2,
-   "u": "Pleegzorg is zorg waarbij een pleegzorger vrijwillig, onder begeleiding van een dienst voor pleegzorg en tegen een kostenvergoeding, een of meerdere pleegkinderen of pleeggasten opvangt. Die kunnen zowel minderjarig als meerderjarig zijn."
+   "u": "Bij pleegzorg vangt een pleegzorger uit vrije wil één of meer pleegkinderen of pleeggasten op, met een kostenvergoeding en met begeleiding door een dienst voor pleegzorg. Wie opgevangen wordt, kan minderjarig zijn maar ook meerderjarig."
   },
   {
    "h": "h3",
@@ -398,7 +402,7 @@ window.BES_VAK = {
     "Mensen met een handicap definiëren zelf hun positie en participeren in diverse rollen",
     "Mensen met een handicap krijgen een vast zorgbudget van 300 euro per maand waarmee ze hun ondersteuning volledig zelf inkopen op de private markt",
     "Mensen met een handicap moeten worden gecorrigeerd of weggestopt in instituten",
-    "Mensen met een handicap hebben dezelfde rechten als iedereen en moeten een bestaan kunnen leiden dat zo dicht mogelijk bij het normale ligt"
+    "Wie een handicap heeft, geniet gelijke rechten als ieder ander en hoort zo gewoon mogelijk te kunnen leven, dicht bij wat normaal is"
    ],
    "a": 3,
    "u": "Het normalisatieparadigma stelt dat mensen met een handicap dezelfde rechten hebben als iedereen en een bestaan moeten kunnen leiden dat zo dicht mogelijk bij het normale ligt."
@@ -425,7 +429,7 @@ window.BES_VAK = {
     "Persoonsvolgende financiering, waarbij de middelen direct aan de persoon met een handicap gekoppeld worden in plaats van aan de zorgaanbieder"
    ],
    "a": 3,
-   "u": "Bij de persoonsvolgende financiering (PVF) wordt zorg meer vraaggestuurd en op maat gemaakt. De middelen worden direct gekoppeld aan de persoon met een handicap en niet meer aan de zorgaanbieder."
+   "u": "Persoonsvolgende financiering (PVF) betekent dat het geld rechtstreeks aan de persoon met een handicap hangt in plaats van aan de zorgaanbieder. Zo wordt de zorg sterker vraaggestuurd en afgestemd op maat."
   },
   {
    "h": "h4",
@@ -437,7 +441,7 @@ window.BES_VAK = {
     "Een tegemoetkoming van het VAPH voor hulpmiddelen en woningaanpassingen, die per aankoop wordt aangevraagd en losstaat van een maandelijks budget"
    ],
    "a": 2,
-   "u": "Het basisondersteuningsbudget (BOB) is bedoeld voor personen met een erkende handicap en een beperkte ondersteuningsnood. Het is een vast bedrag van 300 euro per maand, uitbetaald door de zorgkassen."
+   "u": "Wie een erkende handicap heeft en slechts beperkt ondersteuning nodig heeft, kan het basisondersteuningsbudget (BOB) krijgen: de zorgkassen betalen maandelijks een vaste som van 300 euro."
   },
   {
    "h": "h4",
@@ -456,7 +460,7 @@ window.BES_VAK = {
    "q": "Wat is een persoonsvolgend budget (PVB)?",
    "o": [
     "Een dienst die de ondersteuningsnood in kaart brengt en maximaal twaalf maanden meezoekt naar de meest geschikte ondersteuning voor de aanvrager",
-    "Een budget op maat waarmee een meerderjarige persoon met een handicap zorg en ondersteuning kan kopen, onder meer bij door het VAPH vergunde zorgaanbieders",
+    "Een op maat toegekend budget voor meerderjarigen met een handicap, waarmee ze ondersteuning en zorg kunnen inkopen, onder andere bij zorgaanbieders met een vergunning van het VAPH",
     "Een vast bedrag van 300 euro per maand voor een beperkte ondersteuningsnood",
     "Een verslag dat door het multidisciplinair team wordt ingediend"
    ],
@@ -481,7 +485,7 @@ window.BES_VAK = {
    "o": [
     "Een verslag dat een multidisciplinair team indient om de erkenning als persoon met een handicap en de ondersteuningsnood aan te tonen",
     "Een tegemoetkoming voor hulpmiddelen en woningaanpassingen",
-    "Een budget om de assistentie voor een kind thuis of op school te organiseren en te financieren, waarmee iemand assistenten aanwerft",
+    "Geld waarmee iemand assistenten in dienst neemt, om zo voor een kind de assistentie op school of thuis te regelen en te bekostigen",
     "Een vast zorgbudget van 300 euro per maand"
    ],
    "a": 2,
@@ -515,37 +519,37 @@ window.BES_VAK = {
    "h": "h4",
    "q": "Hoe wordt een handicap volgens de WHO omschreven?",
    "o": [
-    "Een nadelige sociale positie die voortvloeit uit beperkingen en stoornissen, die op hun beurt het gevolg zijn van ziekten en aandoeningen",
+    "Door ziekten en aandoeningen ontstaan stoornissen en beperkingen, en de achtergestelde positie in de samenleving die daaruit volgt, is de handicap",
     "Een budget op maat waarmee iemand zorg en ondersteuning inkoopt bij vergunde zorgaanbieders, toegekend na erkenning door de commissie",
     "Een defect dat moet worden gecorrigeerd of weggestopt",
     "Een tijdelijke ondersteuningsnood van maximaal 12 maanden"
    ],
    "a": 0,
-   "u": "Volgens de WHO is een handicap een nadelige sociale positie die voortvloeit uit beperkingen en stoornissen, die op hun beurt het gevolg zijn van ziekten en aandoeningen."
+   "u": "De WHO ziet een handicap als een sociaal nadelige positie: ziekten en aandoeningen leiden tot stoornissen en beperkingen, en daaruit vloeit dat nadeel voort."
   },
   {
    "h": "h5",
    "q": "Op welke doelgroep richt een Multifunctioneel Centrum (MFC) zich?",
    "o": [
-    "Personen met een handicap tot en met 21 jaar (uitzonderlijk verlengbaar tot en met 25 jaar) die specifieke ondersteuning nodig hebben",
+    "Mensen met een handicap die ten hoogste 21 jaar zijn (bij uitzondering te verlengen tot 25) en nood hebben aan specifieke ondersteuning",
     "Werkgevers die iemand met een arbeidshandicap tewerkstellen",
     "Ouderen met een permanente zorgbehoefte die niet langer thuis kunnen blijven wonen en residentiele opvang met verpleging nodig hebben",
     "Meerderjarige personen met een handicap die zelfstandig wonen"
    ],
    "a": 0,
-   "u": "Een MFC richt zich tot personen met een handicap tot en met 21 jaar, uitzonderlijk verlengbaar tot en met 25 jaar, en biedt begeleiding, dagopvang en verblijf."
+   "u": "Begeleiding, dagopvang en verblijf: dat biedt een MFC aan wie een handicap heeft en hoogstens 21 jaar oud is, een leeftijdsgrens die bij uitzondering tot en met 25 jaar kan worden opgetrokken."
   },
   {
    "h": "h5",
    "q": "Wat is een Vergunde Zorgaanbieder (VZA)?",
    "o": [
-    "Een zorgaanbieder bij wie een meerderjarige persoon met een handicap terecht kan voor zorg of ondersteuning",
+    "Een aanbieder van zorg waar meerderjarigen met een handicap aankloppen voor ondersteuning of zorg",
     "Een centrum dat informatie en kennis verspreidt over het ondersteuningsaanbod voor personen met een handicap",
     "Een dienst die geschikt werk zoekt voor mensen met een beperking",
     "Een tegemoetkoming voor wie niet kan werken omwille van zijn handicap"
    ],
    "a": 0,
-   "u": "Een Vergunde Zorgaanbieder (VZA) is een zorgaanbieder bij wie een meerderjarige persoon met een handicap terecht kan voor zorg of ondersteuning."
+   "u": "Meerderjarigen met een handicap die zorg of ondersteuning zoeken, kunnen terecht bij een Vergunde Zorgaanbieder (VZA)."
   },
   {
    "h": "h5",
@@ -593,19 +597,20 @@ window.BES_VAK = {
     "Een een-op-een ondersteuning op meerdere levensdomeinen"
    ],
    "a": 0,
-   "u": "De Vlaamse Ondersteuningspremie (VOP) is een compensatie voor werkgevers of zelfstandigen wanneer ze een werknemer met een erkende arbeidshandicap tewerkstellen."
+   "u": "Werkgevers en zelfstandigen die iemand met een erkende arbeidshandicap aan het werk zetten, worden daarvoor gecompenseerd via de Vlaamse Ondersteuningspremie (VOP)."
   },
   {
    "h": "h5",
-   "q": "Welke dienst helpt mensen met een beperking of gezondheidsprobleem om geschikt werk te vinden en te houden?",
+   "q": "Hanne heeft een chronische aandoening en vraagt hulp om een passende job te zoeken en die ook te kunnen behouden. Naar welke dienst verwijs je haar?",
    "o": [
-    "Kennis en Ondersteuningscentrum (KOC)",
-    "Gespecialiseerd Team Bemiddeling (GTB)",
-    "Observatie, Diagnose en Behandelunits (ODB-units)",
-    "Gespecialiseerde Opleidings-, Begeleidings- en Bemiddelingsdienst (GOB)"
+    "Een Kennis- en Ondersteuningscentrum (KOC)",
+    "Het GTB, dat gespecialiseerd is in arbeidsbemiddeling",
+    "Een unit voor observatie, diagnose en behandeling (ODB)",
+    "Een multifunctioneel centrum (MFC)"
    ],
    "a": 1,
-   "u": "Het Gespecialiseerd Team Bemiddeling (GTB) helpt mensen met een beperking of gezondheidsprobleem om geschikt werk te vinden en te houden."
+   "u": "GTB begeleidt mensen met een beperking of gezondheidsprobleem bij het vinden en houden van geschikt werk. Een MFC biedt ondersteuning aan minderjarigen en is geen arbeidsbemiddelaar.",
+   "sleutel": "9944470d"
   },
   {
    "h": "h5",
@@ -633,15 +638,16 @@ window.BES_VAK = {
   },
   {
    "h": "h5",
-   "q": "Welke dienst heeft jarenlange expertise op het vlak van opleiding en werk voor personen met een handicap?",
+   "q": "Een jongvolwassene met een handicap wil eerst een vak aanleren, met begeleiding en bemiddeling in hetzelfde traject. Welk soort organisatie is hierin al jarenlang gespecialiseerd en verzorgt ook zelf opleidingen?",
    "o": [
-    "Gespecialiseerd Team Bemiddeling en Begeleiding (GTB) van de VDAB",
-    "Gespecialiseerde Opleidings-, Begeleidings- en Bemiddelingsdienst (GOB)",
-    "Vergunde Zorgaanbieder (VZA)",
-    "Multifunctioneel Centrum (MFC)"
+    "Een multifunctioneel centrum (MFC)",
+    "Een vergunde zorgaanbieder (VZA)",
+    "Een Gespecialiseerde Opleidings-, Begeleidings- en Bemiddelingsdienst (GOB)",
+    "Een dienst ondersteuningsplan (DOP)"
    ],
-   "a": 1,
-   "u": "De Gespecialiseerde Opleidings-, Begeleidings- en Bemiddelingsdienst (GOB) heeft jarenlange expertise op het vlak van opleiding en werk voor personen met een handicap."
+   "a": 2,
+   "u": "Een GOB combineert opleiding, begeleiding en bemiddeling voor personen met een arbeidshandicap. Zorgaanbieders en multifunctionele centra bieden zorg en ondersteuning, geen beroepsopleiding.",
+   "sleutel": "87fdbeab"
   },
   {
    "h": "h6",
@@ -650,10 +656,10 @@ window.BES_VAK = {
     "Centrum voor Gerontologie en Geriatrie",
     "Centrum voor Geestelijke Gezondheidszorg",
     "Centrum voor Gedwongen Geestelijke opname",
-    "Coordinatiecel Gezinszorg en Gemeenschap"
+    "Coördinatiecel Gezinszorg en Gemeenschap"
    ],
    "a": 1,
-   "u": "Een Centrum voor Geestelijke Gezondheidszorg (CGG) biedt hulpverlening aan mensen met psychische problemen, met aparte teams voor volwassenen, ouderen en kinderen en jongeren."
+   "u": "Wie psychische problemen heeft, kan voor hulp naar een Centrum voor Geestelijke Gezondheidszorg (CGG), waar afzonderlijke teams werken voor kinderen en jongeren, volwassenen en ouderen."
   },
   {
    "h": "h6",
@@ -673,11 +679,11 @@ window.BES_VAK = {
    "o": [
     "Het biedt een vervangende woonvorm aan personen van wie de psychische toestand gestabiliseerd is maar die niet zelfstandig kunnen leven",
     "Het geeft kortdurende interventie bij acute problemen via de spoed",
-    "Het begeleidt clienten met een acute zorgnood in hun eigen woning via een mobiel team dat dagelijks langskomt zolang de crisis duurt",
+    "Het begeleidt cliënten met een acute zorgnood in hun eigen woning via een mobiel team dat dagelijks langskomt zolang de crisis duurt",
     "Het vangt uithandengegeven jongeren op die een delict pleegden"
    ],
    "a": 0,
-   "u": "Een PVT biedt begeleiding en verzorging aan personen met psychische problemen van wie de toestand gestabiliseerd is; zij hebben geen opname meer nodig maar kunnen niet zelfstandig leven, en het PVT biedt een vervangende woonvorm."
+   "u": "Het PVT is een vervangende woonvorm met verzorging en begeleiding, bedoeld voor mensen wier psychische toestand stabiel is: opgenomen hoeven ze niet meer te worden, maar zelfstandig wonen lukt niet."
   },
   {
    "h": "h6",
@@ -693,7 +699,7 @@ window.BES_VAK = {
   },
   {
    "h": "h6",
-   "q": "Welk mobiel team richt zich op clienten met een acute zorgnood?",
+   "q": "Welk mobiel team richt zich op cliënten met een acute zorgnood?",
    "o": [
     "Mobiel Behandelteam (MBT)",
     "Psychiatrisch Expertise Team (PET)",
@@ -701,23 +707,25 @@ window.BES_VAK = {
     "Psychiatrisch Zorgteam in Thuissituatie (PZT)"
    ],
    "a": 2,
-   "u": "Het Mobiel Crisisteam (MCT) pakt clienten met een acute zorgnood aan; het Mobiel Behandelteam (MBT) richt zich daarentegen op clienten met een chronische zorgnood."
+   "u": "Het Mobiel Crisisteam (MCT) pakt cliënten met een acute zorgnood aan; het Mobiel Behandelteam (MBT) richt zich daarentegen op cliënten met een chronische zorgnood.",
+   "sleutel": "19c7d44d"
   },
   {
    "h": "h6",
-   "q": "Welk mobiel team pakt clienten met een chronische zorgnood aan?",
+   "q": "Iemand leeft al jaren met een ernstige psychiatrische aandoening en heeft thuis langdurige, intensieve opvolging nodig. Welke mobiele werkvorm is hiervoor in de eerste plaats bedoeld?",
    "o": [
-    "Mobiel Crisisteam (MCT)",
-    "Psychiatrisch Zorgteam in Thuissituatie (PZT)",
-    "Psychiatrisch Expertise Team (PET)",
-    "Mobiel Behandelteam (MBT)"
+    "Het Mobiel Crisisteam (MCT)",
+    "Een Psychiatrisch Expertise Team (PET)",
+    "De spoedopname van een ziekenhuis",
+    "Het Mobiel Behandelteam (MBT)"
    ],
    "a": 3,
-   "u": "Het Mobiel Behandelteam (MBT) pakt clienten met een chronische zorgnood aan; het Mobiel Crisisteam (MCT) richt zich op clienten met een acute zorgnood."
+   "u": "Het Mobiel Behandelteam richt zich op cliënten met een langdurige zorgnood. Het Mobiel Crisisteam is er voor acute situaties en grijpt korter in.",
+   "sleutel": "9b441668"
   },
   {
    "h": "h6",
-   "q": "Welk team pakt clienten aan bij wie er een vermoeden van een GGZ-problematiek is?",
+   "q": "Welk team pakt cliënten aan bij wie er een vermoeden van een GGZ-problematiek is?",
    "o": [
     "Psychiatrisch Expertise Team (PET)",
     "Mobiel Behandelteam (MBT)",
@@ -725,7 +733,8 @@ window.BES_VAK = {
     "Mobiel Crisisteam (MCT)"
    ],
    "a": 0,
-   "u": "Psychiatrische Expertise Teams (PET) pakken clienten aan bij wie er een vermoeden van een GGZ-problematiek is."
+   "u": "Psychiatrische Expertise Teams (PET) pakken cliënten aan bij wie er een vermoeden van een GGZ-problematiek is.",
+   "sleutel": "4cc6697b"
   },
   {
    "h": "h6",
@@ -749,11 +758,11 @@ window.BES_VAK = {
     "Een ROB is een semi-residentiele voorziening, een RVT een volledig ambulante dienst"
    ],
    "a": 1,
-   "u": "Een rustoord voor bejaarden (ROB) is voor ouderen met minder zorgbehoefte die zelf kiezen om er te verblijven; een Rust en Verzorgingstehuis (RVT) is voor ouderen met permanente en zware zorgbehoefte of langdurige aandoeningen."
+   "u": "Ouderen met een zware en blijvende zorgnood of langdurige aandoeningen horen thuis in een Rust en Verzorgingstehuis (RVT); het rustoord voor bejaarden (ROB) richt zich op ouderen die minder zorg nodig hebben en er uit eigen keuze wonen."
   },
   {
    "h": "h6",
-   "q": "Welke drie organisaties werken samen in het Geintegreerd Breed Onthaal (GBO)?",
+   "q": "Welke drie organisaties werken samen in het Geïntegreerd Breed Onthaal (GBO)?",
    "o": [
     "CAW, OCMW en de diensten maatschappelijk werk van de ziekenfondsen",
     "CGG, CLB en de diensten maatschappelijk werk van het gemeentebestuur",
@@ -761,7 +770,8 @@ window.BES_VAK = {
     "MCT, MBT en PET"
    ],
    "a": 0,
-   "u": "Het Geintegreerd Breed Onthaal (GBO) is een samenwerking van drie organisaties, namelijk het CAW, het OCMW en de diensten maatschappelijk werk van de ziekenfondsen, die openstaan voor elke vraag van burgers."
+   "u": "Burgers kunnen met om het even welke vraag aankloppen bij het Geïntegreerd Breed Onthaal (GBO), waarin drie organisaties samenwerken: het OCMW, het CAW en de diensten maatschappelijk werk van de ziekenfondsen.",
+   "sleutel": "d3a86376"
   },
   {
    "h": "h6",
@@ -813,15 +823,16 @@ window.BES_VAK = {
   },
   {
    "h": "h6",
-   "q": "Welk begrip past bij deze omschrijving: een dynamische vorm van zorg waarbij zorg wordt aangeboden door meerdere hulpverleners?",
+   "q": "Een patiënt gaat van ziekenhuis naar huis, en psychiater, thuisverpleging en huisarts stemmen hun zorg over die grens heen op elkaar af. Welke term past hierbij?",
    "o": [
     "Transmurale zorg",
-    "Herstelbenadering",
+    "Herstelgerichte zorg",
     "Ambulante revalidatie",
     "Mantelzorg"
    ],
    "a": 0,
-   "u": "Transmurale zorg is een dynamische vorm van zorg waarbij zorg wordt aangeboden door meerdere hulpverleners."
+   "u": "Transmurale zorg loopt letterlijk 'over de muren' van voorzieningen heen en wordt door meerdere hulpverleners samen geboden. Mantelzorg is zorg door mensen uit de eigen omgeving.",
+   "sleutel": "f221717c"
   }
  ],
  "hacks": [
@@ -881,11 +892,11 @@ window.BES_VAK = {
    "h": "h2",
    "kop": "Kernpunten",
    "items": [
-    "Sociale zekerheid: openbaar systeem om inkomen en/of verzorging te garanderen voor individuen of gezinnen die tijdelijk of blijvend niet zelf voldoende inkomen of verzorging kunnen voorzien.",
-    "Sociale bijstand: residueel vangnet voor diegenen die door de mazen van het sociale-zekerheidssysteem vallen.",
-    "Rijksdienst voor Sociale Zekerheid (RSZ): Belgische federale openbare instelling die de sociale bijdragen int bij de werkgevers en deze beheert.",
-    "Welzijn, Volksgezondheid en Gezin (WVG): beleidsdomein dat akkoorden sluit, advies geeft en de stem van de clienten laat horen in de adviesraad.",
-    "Vlaams Agentschap voor Personen met een Handicap (VAPH): streeft naar maximale autonomie en levenskwaliteit van personen met een handicap en is hun klantgerichte, efficiente partner.",
+    "Sociale zekerheid: een publiek stelsel dat verzorging en/of inkomen waarborgt voor gezinnen of individuen wanneer zij daar, tijdelijk of voorgoed, zelf niet genoeg in kunnen voorzien.",
+    "Sociale bijstand: het laatste, aanvullende (residuele) vangnet voor mensen die tussen de mazen van de sociale zekerheid terechtkomen.",
+    "Rijksdienst voor Sociale Zekerheid (RSZ): federale instelling van openbare aard in België die bij werkgevers de sociale bijdragen ophaalt en ze beheert.",
+    "Welzijn, Volksgezondheid en Gezin (WVG): beleidsdomein dat akkoorden sluit, advies geeft en de stem van de cliënten laat horen in de adviesraad.",
+    "Vlaams Agentschap voor Personen met een Handicap (VAPH): streeft naar maximale autonomie en levenskwaliteit van personen met een handicap en is hun klantgerichte, efficiënte partner.",
     "Vereniging voor Geneeskunde, Verzorging en Uitkering (VGVU): ondersteunt de werking van zorgverleners, voorzieningen en ziektefondsen.",
     "Lokaal Overleg Platform (LOP): zorgt voor afstemming van het hulpverleningsaanbod vanuit de verschillende beleidsvelden op het niveau van de lokale overheid.",
     "Vlaams Infrastructuurfonds voor Persoonsgebonden Aangelegenheden (VIPA): subsidieert infrastructuurwerken die het beleidsdomein WVG verbeteren."
@@ -915,11 +926,11 @@ window.BES_VAK = {
    "kop": "Kernpunten",
    "items": [
     "Defectparadigma: mensen met een handicap hebben een 'defect' dat gecorrigeerd of onzichtbaar gemaakt moet worden door hen weg te stoppen in instituten.",
-    "Normalisatieparadigma: mensen met een handicap hebben dezelfde rechten als iedereen en moeten een bestaan kunnen leiden dat zo dicht mogelijk bij het normale ligt.",
+    "Normalisatieparadigma: wie een handicap heeft, heeft gelijke rechten als ieder ander en hoort een leven te kunnen leiden dat het gewone zo goed mogelijk benadert.",
     "Burgerschapsparadigma: streven naar volwaardig burgerschap, waarbij mensen met een handicap als volwaardige en unieke burgers in de samenleving leven.",
-    "Disabilities Studies Paradigma: doet recht aan hoe mensen met beperkingen hun positie definiëren en zoveel mogelijk participeren in diverse rollen.",
-    "Kwaliteit van bestaan: mensen kunnen zelf vorm en inhoud geven aan hun bestaan onder gewone leefomstandigheden, zodat ze tevreden kunnen zijn met dat bestaan.",
-    "Handicap volgens WHO: een nadelige sociale positie die voortvloeit uit beperkingen en stoornissen, die op hun beurt het gevolg zijn van ziekten en aandoeningen.",
+    "Disabilities Studies Paradigma: houdt rekening met de wijze waarop personen met beperkingen zelf hun plaats bepalen en in allerlei rollen zoveel mogelijk deelnemen.",
+    "Kwaliteit van bestaan: in gewone leefomstandigheden zelf kunnen bepalen hoe het eigen leven eruitziet en wat het inhoudt, zodat men er tevreden mee kan zijn.",
+    "Handicap volgens WHO: ziekten en aandoeningen veroorzaken stoornissen en beperkingen, en daaruit volgt een positie die iemand sociaal benadeelt.",
     "Residuaire bevoegdheid: enkel de kosten die niet door andere instanties worden gedragen.",
     "Basisondersteuningsbudget (BOB): een vast zorgbudget van 300 euro per maand, uitbetaald door de zorgkassen, voor personen met een erkende handicap en beperkte ondersteuningsnood.",
     "Persoonsvolgende financiering (PVF): zorg wordt vraaggestuurd en op maat gemaakt, waarbij de middelen direct aan de persoon gekoppeld worden en niet meer aan de zorgaanbieder.",
@@ -928,7 +939,7 @@ window.BES_VAK = {
     "Vlaamse Toewijzingscommissie (VTC): beoordeelt de erkenning als persoon met een handicap en kent de prioriteitengroep toe bij de aanvraag van een persoonsvolgend budget.",
     "Persoonsvolgend budget (PVB): een budget op maat waarmee een meerderjarige (vanaf 17 jaar) zorg en ondersteuning kan kopen, onder meer bij door het VAPH vergunde zorgaanbieders.",
     "Individuele materiële bijstand (IMB): tegemoetkomingen van het VAPH voor hulpmiddelen en aanpassingen die helpen bij het uitvoeren van moeilijke activiteiten.",
-    "Persoonlijke-assistentiebudget (PAB): een budget om de assistentie voor een kind thuis of op school te organiseren en te financieren, waarmee iemand assistenten aanwerft."
+    "Persoonlijke-assistentiebudget (PAB): geld waarmee men assistenten in dienst neemt en zo de hulp voor een kind op school of thuis regelt en betaalt."
    ]
   },
   {
@@ -936,16 +947,16 @@ window.BES_VAK = {
    "kop": "Kernpunten",
    "items": [
     "Multifunctioneel Centrum (MFC): richt zich tot PmH tot en met 21 jaar (uitzonderlijk tot en met 25 jaar) en biedt begeleiding, dagopvang en verblijf.",
-    "Vergunde Zorgaanbieder (VZA): zorgaanbieder bij wie een meerderjarige persoon met een handicap terecht kan voor zorg of ondersteuning.",
+    "Vergunde Zorgaanbieder (VZA): biedt zorg of ondersteuning waarvoor meerderjarigen met een handicap er kunnen aankloppen.",
     "Globale Individuele Ondersteuning (GIO): een-op-een ondersteuning voor minderjarigen die ruim is en meerdere levensdomeinen omvat, zoals stimulatie, coaching, training en assistentie.",
     "Vrijetijdszorg (VTZ): het ontwikkelen, begeleiden en bevorderen van vrijetijdsbesteding voor personen met een handicap.",
     "Observatie, Diagnose en Behandelunits (ODB-units): units voor observatie, diagnose en behandeling binnen het (N)RTH-aanbod van andere aanbieders.",
     "Kennis en Ondersteuningscentrum (KOC): centrum dat kennis geeft over het ondersteuningsaanbod voor PmH.",
-    "Inkomensvervangende tegemoetkoming: financiele steun voor personen die niet kunnen werken omwille van hun handicap.",
+    "Inkomensvervangende tegemoetkoming: financiële steun voor personen die niet kunnen werken omwille van hun handicap.",
     "Vlaamse Ondersteuningspremie (VOP): compensatie voor werkgevers of zelfstandigen die een werknemer met een erkende arbeidshandicap tewerkstellen.",
-    "Gespecialiseerd Team Bemiddeling (GTB): helpt mensen met een beperking of gezondheidsprobleem om geschikt werk te vinden en te houden.",
-    "Gespecialiseerde Opleidings-, Begeleidings- en Bemiddelingsdienst (GOB): heeft jarenlange expertise op het vlak van opleiding en werk voor personen met een handicap.",
-    "Integratietegemoetkoming: financiele steun die PmH helpt om extra kosten door hun handicap te dragen.",
+    "Gespecialiseerd Team Bemiddeling (GTB): ondersteunt wie een gezondheidsprobleem of beperking heeft bij het zoeken en behouden van passend werk.",
+    "Gespecialiseerde Opleidings-, Begeleidings- en Bemiddelingsdienst (GOB): is al jaren deskundig in opleiding en arbeid voor mensen met een handicap.",
+    "Integratietegemoetkoming: financiële steun die PmH helpt om extra kosten door hun handicap te dragen.",
     "RTH en (N)RTH: rechtstreeks (en niet-rechtstreeks) toegankelijke hulp, aanbod dat onder meer GIO en VTZ omvat en ook door andere aanbieders wordt aangeboden."
    ]
   },
@@ -957,16 +968,16 @@ window.BES_VAK = {
     "IBW (Initiatief voor Beschut Wonen): begeleidt mensen met psychische problemen zonder nood aan permanent verblijf in een psychiatrisch ziekenhuis en biedt hen een begeleide woonvorm.",
     "PVT (Psychiatrisch Verzorgingstehuis): biedt een vervangende woonvorm voor personen van wie de psychische toestand gestabiliseerd is maar die niet zelfstandig kunnen leven.",
     "PAAZ (Psychiatrische Afdeling Algemeen Ziekenhuis): kortdurende interventie voor mensen met acute problemen, die meestal via de spoed toekomen en erna kunnen worden doorverwezen.",
-    "MCT (Mobiel Crisisteam): pakt clienten met een acute zorgnood aan, terwijl het MBT (Mobiel Behandelteam) clienten met chronische zorgnood aanpakt.",
-    "PET (Psychiatrisch Expertise Team): pakt clienten aan bij wie er een vermoeden van een GGZ-problematiek is.",
+    "MCT (Mobiel Crisisteam): pakt cliënten met een acute zorgnood aan, terwijl het MBT (Mobiel Behandelteam) cliënten met chronische zorgnood aanpakt.",
+    "PET (Psychiatrisch Expertise Team): pakt cliënten aan bij wie er een vermoeden van een GGZ-problematiek is.",
     "Ageism: uitgesloten worden in de maatschappij louter op basis van ouderdom.",
-    "ROB (rustoord voor bejaarden): voor ouderen met minder zorgbehoefte die zelf kiezen om er te verblijven; RVT (Rust en Verzorgingstehuis) voor ouderen met permanente en zware zorgbehoefte.",
-    "GBO (Geintegreerd Breed Onthaal): samenwerking van CAW, OCMW en de diensten maatschappelijk werk van de ziekenfondsen die openstaan voor elke vraag van burgers.",
+    "ROB (rustoord voor bejaarden): bestemd voor ouderen die minder zorg nodig hebben en uit eigen keuze daar wonen; RVT (Rust en Verzorgingstehuis) is bestemd voor ouderen met een zware, blijvende zorgnood.",
+    "GBO (Geïntegreerd Breed Onthaal): het OCMW, het CAW en de ziekenfondsdiensten voor maatschappelijk werk bundelen hier hun krachten en staan klaar voor om het even welke vraag van een burger.",
     "FPC (Forensisch Psychiatrisch Centrum): vangt mensen op die een link met justitie hebben en psychiatrische begeleiding nodig hebben.",
     "Drop outs versus push outs: drop outs verlaten de jeugdhulp tegen advies in, push outs verlaten ze gedwongen op initiatief van de hulpverleners.",
     "Cherry picking: de hulpverlening richt zich enkel op rendabele zorgvragen, waardoor de prijs stijgt en zware gevallen minder behandeld worden.",
     "Tendering: de overheid laat via openbare aanbestedingen private initiatieven concurreren om het beste aanbod.",
-    "Transmurale zorg: een dynamische vorm van zorg waarbij zorg wordt aangeboden door meerdere hulpverleners.",
+    "Transmurale zorg: een dynamische zorgvorm waarin meerdere hulpverleners de zorg aanbieden.",
     "Herstelbenadering: gericht op mensen weer tot de norm laten behoren en niet blijvend als ex-patient bekijken."
    ]
   }

@@ -177,7 +177,7 @@ window.BES_VAK = {
   },
   {
    "h": "h2",
-   "q": "Welke rol vervulden de gilden in de pre-industriele steden?",
+   "q": "Welke rol vervulden de gilden in de pre-industriële steden?",
    "o": [
     "Zij beheerden de machines in de eerste fabrieken en bepaalden hoeveel arbeiders per uur uitbetaald kregen",
     "Zij verkochten grond aan boeren op het platteland",
@@ -185,11 +185,12 @@ window.BES_VAK = {
     "Zij bepaalden wie een vak mocht uitoefenen, welke vaardigheden geleerd moesten worden en wanneer er gewerkt werd"
    ],
    "a": 3,
-   "u": "Gilden waren verenigingen van ambachtslieden die bepaalden wie een vak of trade kon uitoefenen, welke skills geleerd moesten worden en wanneer er gewerkt werd. Zij voerden taken uit die nu tot het personeelsbeheer horen."
+   "u": "Gilden waren verenigingen van ambachtslieden die bepaalden wie een vak of trade kon uitoefenen, welke skills geleerd moesten worden en wanneer er gewerkt werd. Zij voerden taken uit die nu tot het personeelsbeheer horen.",
+   "sleutel": "f2f4425d"
   },
   {
    "h": "h2",
-   "q": "Wat veranderde er op het gebied van arbeid tijdens de industriele revolutie?",
+   "q": "Wat veranderde er op het gebied van arbeid tijdens de industriële revolutie?",
    "o": [
     "Het gildensysteem werd hersteld en bepaalde opnieuw wie welk vak mocht uitoefenen",
     "De arbeidsverdeling werd volledig op vaardigheden gebaseerd",
@@ -197,7 +198,8 @@ window.BES_VAK = {
     "Mensen gingen van werknemer terug naar zelfstandige ambachtsman"
    ],
    "a": 2,
-   "u": "Tijdens de industriele revolutie vervingen machines het menselijk werk en ontstond het fabriekssysteem. Mensen gingen van zelfstandig werk over naar werknemer in dienst van een bedrijf, een verschuiving van externe naar interne arbeidsmarkt."
+   "u": "Tijdens de industriële revolutie vervingen machines het menselijk werk en ontstond het fabriekssysteem. Mensen gingen van zelfstandig werk over naar werknemer in dienst van een bedrijf, een verschuiving van externe naar interne arbeidsmarkt.",
+   "sleutel": "65c8cfe6"
   },
   {
    "h": "h2",
@@ -233,7 +235,7 @@ window.BES_VAK = {
     "Alle werknemers kregen gelijke bescherming ongeacht hun lidmaatschap"
    ],
    "a": 1,
-   "u": "Industrial welfare wekte de indruk dat men in de werknemers geinteresseerd was, maar de voorzieningen waren vaak enkel beschikbaar voor werknemers die niet in een vakbond zaten. Het doel was werknemers loyaal te houden, met een welzijnssecretaris die toezicht hield op lunchrooms en recreatie."
+   "u": "Industrial welfare wekte de indruk dat men in de werknemers geïnteresseerd was, maar de voorzieningen waren vaak enkel beschikbaar voor werknemers die niet in een vakbond zaten. Het doel was werknemers loyaal te houden, met een welzijnssecretaris die toezicht hield op lunchrooms en recreatie."
   },
   {
    "h": "h2",
@@ -251,13 +253,13 @@ window.BES_VAK = {
    "h": "h2",
    "q": "Wat toonden de Hawthorne-experimenten van de human relations movement aan?",
    "o": [
-    "Dat enkel financiele prikkels de productiviteit bepalen",
+    "Dat enkel financiële prikkels de productiviteit bepalen",
     "Dat het labor problem vooral een organisatorisch probleem is, geen managementprobleem",
     "Dat sociale en psychologische behoeften een rol spelen en Taylors aannames dus onjuist waren",
     "Dat autonomie geen invloed heeft op de motivatie van werknemers"
    ],
    "a": 2,
-   "u": "De Hawthorne-experimenten bewezen dat het taylorisme onjuist was: sociale en psychologische behoeften spelen een rol. Mensen willen gezien worden en kunnen participeren, en vriendschappen beinvloeden gedrag meer dan bijvoorbeeld een baas."
+   "u": "De Hawthorne-experimenten bewezen dat het taylorisme onjuist was: sociale en psychologische behoeften spelen een rol. Mensen willen gezien worden en kunnen participeren, en vriendschappen beïnvloeden gedrag meer dan bijvoorbeeld een baas."
   },
   {
    "h": "h2",
@@ -269,7 +271,7 @@ window.BES_VAK = {
     "Theorie X gaat over interne arbeidsmarkt, theorie Y over externe arbeidsmarkt"
    ],
    "a": 0,
-   "u": "Theorie X stelt dat mensen niet van werk houden, financiele prikkels nodig hebben en gecontroleerd moeten worden, wat aansluit bij autoritair leiderschap. Theorie Y stelt dat mensen vanuit zichzelf gemotiveerd, intrinsiek gedreven en creatief zijn."
+   "u": "Theorie X stelt dat mensen niet van werk houden, financiële prikkels nodig hebben en gecontroleerd moeten worden, wat aansluit bij autoritair leiderschap. Theorie Y stelt dat mensen vanuit zichzelf gemotiveerd, intrinsiek gedreven en creatief zijn."
   },
   {
    "h": "h3",
@@ -392,7 +394,7 @@ window.BES_VAK = {
     "Werknemers uitsluitend beoordelen op harde output en metrics"
    ],
    "a": 1,
-   "u": "Sustainable HRM heeft twee delen: de menselijke kant, waar je mensen ziet als personen met emoties en noden, en de human resource als bron die belangrijk is voor de strategie. Er is meer aandacht voor welzijn, autonomie en positieve psychologie."
+   "u": "Duurzame HRM kent een dubbele kijk: mensen als personen met noden en emoties (de menselijke kant) en mensen als human resource, een bron die ertoe doet voor de strategie. Welzijn, positieve psychologie en autonomie krijgen meer aandacht."
   },
   {
    "h": "h4",
@@ -472,7 +474,7 @@ window.BES_VAK = {
    "sleutel": "fcd22fa1",
    "o": [
     "Gedrag hangt uitsluitend af van compensatie",
-    "Context is voor een groot deel verantwoordelijk voor hoe een persoon zich gedraagt",
+    "Hoe iemand zich gedraagt, komt in grote mate voort uit de context",
     "Context speelt enkel een rol bij nieuwe werknemers en verdwijnt zodra iemand is ingewerkt",
     "Alleen persoonlijkheid bepaalt gedrag volledig"
    ],
@@ -498,14 +500,14 @@ window.BES_VAK = {
     "Een structuur waarbij beslissingen sterk gecentraliseerd zijn",
     "Een cultuur waarin samenwerking centraal staat",
     "Een voorsprong die volledig berust op technologie en patenten en die concurrenten met voldoende middelen op korte termijn kunnen overnemen",
-    "Een capaciteit die waarde creeert voor klanten die rivalen niet snel of makkelijk kunnen kopieren en die differentiatie mogelijk maakt"
+    "Een capaciteit die waarde creëert voor klanten die rivalen niet snel of makkelijk kunnen kopieren en die differentiatie mogelijk maakt"
    ],
    "a": 3,
-   "u": "Een sustainable competitive advantage is een capaciteit die waarde creeert voor klanten die concurrenten niet snel of makkelijk kunnen kopieren, en die de organisatie toelaat haar producten of diensten te onderscheiden."
+   "u": "Een sustainable competitive advantage is een capaciteit die waarde creëert voor klanten die concurrenten niet snel of makkelijk kunnen kopieren, en die de organisatie toelaat haar producten of diensten te onderscheiden."
   },
   {
    "h": "h4",
-   "q": "Welke generieke strategie van Porter draait om lagere kosten via schaalvoordelen, efficienter gebruik van faciliteiten en goedkope distributie, met voorbeelden als IKEA, Southwest en Aldi?",
+   "q": "Welke generieke strategie van Porter draait om lagere kosten via schaalvoordelen, efficiënter gebruik van faciliteiten en goedkope distributie, met voorbeelden als IKEA, Southwest en Aldi?",
    "o": [
     "Matrixstrategie",
     "Kostenleiderschap",
@@ -513,11 +515,12 @@ window.BES_VAK = {
     "Differentiatie"
    ],
    "a": 1,
-   "u": "Kostenleiderschap verlaagt de kosten om producten of diensten te produceren, via onder meer schaalvoordelen, lage overheadkosten en goedkope distributiekanalen. Voorbeelden zijn IKEA, Southwest en Aldi."
+   "u": "Kostenleiderschap verlaagt de kosten om producten of diensten te produceren, via onder meer schaalvoordelen, lage overheadkosten en goedkope distributiekanalen. Voorbeelden zijn IKEA, Southwest en Aldi.",
+   "sleutel": "5cdf16d3"
   },
   {
    "h": "h4",
-   "q": "Welke generieke strategie van Porter probeert voordeel te behalen door iets aan te bieden dat niemand anders biedt, zodat een premium prijs gevraagd kan worden (bijvoorbeeld Apple, Tesla)?",
+   "q": "Porter onderscheidt generieke strategieën. Bij welke zoekt een bedrijf voordeel door iets te bieden dat geen ander heeft, waardoor het een premium prijs kan vragen (denk aan Tesla of Apple)?",
    "o": [
     "Differentiatie",
     "Kostenleiderschap",
@@ -525,14 +528,15 @@ window.BES_VAK = {
     "Klant-/marktstructuur"
    ],
    "a": 0,
-   "u": "Differentiatie draait niet zozeer om prijs maar om het product: je biedt iets uniek aan (extra functies, kwaliteit, imago) waardoor je een premium prijs kunt vragen. Voorbeelden zijn Apple en Tesla."
+   "u": "Differentiatie draait niet zozeer om prijs maar om het product: je biedt iets uniek aan (extra functies, kwaliteit, imago) waardoor je een premium prijs kunt vragen. Voorbeelden zijn Apple en Tesla.",
+   "sleutel": "22a60f78"
   },
   {
    "h": "h4",
    "q": "Wat verstaat men bij de basiskenmerken van organisatiestructuur onder formalization?",
    "o": [
     "De mate waarin beslissingen in de organisatie geconcentreerd zijn",
-    "Het aantal hierarchische lagen tussen de top en de werkvloer en de omvang van elke afdeling",
+    "Het aantal hiërarchische lagen tussen de top en de werkvloer en de omvang van elke afdeling",
     "De mate waarin de organisatie fysiek gespreid is over locaties",
     "De mate waarin jobs binnen een organisatie gestandaardiseerd zijn via beleid, procedures en regels"
    ],
@@ -701,7 +705,7 @@ window.BES_VAK = {
    "o": [
     "Externe kandidaten zijn altijd beter gekwalificeerd dan interne",
     "Werknemers verlaten de organisatie zodra ze gepromoveerd zijn, omdat een hogere functie hen op de externe arbeidsmarkt aantrekkelijker maakt",
-    "Mensen worden gepromoveerd tot ze niet meer effectief zijn, bijvoorbeeld een goede ingenieur wordt geen goede manager",
+    "Men blijft iemand promoveren tot die persoon niet langer goed functioneert: wie uitblinkt als ingenieur, is daarom nog geen goede manager",
     "Interne recruitment kost meer dan een extern bedrijf inhuren"
    ],
    "a": 2,
@@ -1129,7 +1133,7 @@ window.BES_VAK = {
   },
   {
    "h": "h9",
-   "q": "Belonen zorgt volgens de theorie voor motivationele effecten die het hele bedrijf beinvloeden. Hoe wordt dit effect genoemd?",
+   "q": "Belonen zorgt volgens de theorie voor motivationele effecten die het hele bedrijf beïnvloeden. Hoe wordt dit effect genoemd?",
    "o": [
     "Relational return",
     "Incentive-effect",
@@ -1137,7 +1141,8 @@ window.BES_VAK = {
     "Social loafing"
    ],
    "a": 1,
-   "u": "Het incentive-effect verwijst naar de motivationele werking van beloning: het beinvloedt het gedrag in het hele bedrijf. Het staat naast het sorting effect en de relational return."
+   "u": "Het incentive-effect verwijst naar de motivationele werking van beloning: het beïnvloedt het gedrag in het hele bedrijf. Het staat naast het sorting effect en de relational return.",
+   "sleutel": "70590a27"
   },
   {
    "h": "h9",
@@ -1161,7 +1166,7 @@ window.BES_VAK = {
     "Het variabele deel van het loon dat afhangt van de bedrijfswinst"
    ],
    "a": 2,
-   "u": "Relational return verwijst naar niet-financiele factoren die samenhangen met de job en de werkomgeving, zoals het voorbeeld van de omgeving bij Google."
+   "u": "Relational return verwijst naar niet-financiële factoren die samenhangen met de job en de werkomgeving, zoals het voorbeeld van de omgeving bij Google."
   },
   {
    "h": "h9",
@@ -1234,7 +1239,7 @@ window.BES_VAK = {
   {
    "h": "algemeen",
    "kop": "Van gild tot strateeg",
-   "t": "Onthoud de tijdlijn met GRIPS: Gilden, Rationalisatie (industriele revolutie), Industrial welfare (personnel management), Psychologie van werk (scientific management en human relations) en Strategische HR. Zo loop je de hoofdstukken in de juiste volgorde af."
+   "t": "Onthoud de tijdlijn met GRIPS: Gilden, Rationalisatie (industriële revolutie), Industrial welfare (personnel management), Psychologie van werk (scientific management en human relations) en Strategische HR. Zo loop je de hoofdstukken in de juiste volgorde af."
   },
   {
    "h": "algemeen",
@@ -1254,7 +1259,7 @@ window.BES_VAK = {
   {
    "h": "algemeen",
    "kop": "COST blijft intern",
-   "t": "Onthoud de match tussen strategie en bron: Cost-leadership matcht met interne recruitment (goedkoper, kennis blijft binnen), en differentiation matcht met externe recruitment (nieuwe ideeen, meer innovatie). Cost hoort bij Cost-besparen en dus intern."
+   "t": "Onthoud de match tussen strategie en bron: Cost-leadership matcht met interne recruitment (goedkoper, kennis blijft binnen), en differentiation matcht met externe recruitment (nieuwe ideeën, meer innovatie). Cost hoort bij Cost-besparen en dus intern."
   },
   {
    "h": "algemeen",
@@ -1299,15 +1304,15 @@ window.BES_VAK = {
    "items": [
     "Cost center: onderdeel van de organisatie dat geen omzet of winst binnenbrengt, zoals HR vroeger werd gezien.",
     "Gilden: verenigingen van ambachtslieden die bepaalden wie een vak mocht uitoefenen, welke skills geleerd moesten worden en wanneer er gewerkt werd, de HRM van toen.",
-    "Interne versus externe arbeidsmarkt: de verschuiving van zelfstandig werk naar werken als werknemer onder een baas tijdens de industriele revolutie.",
+    "Interne versus externe arbeidsmarkt: de verschuiving van zelfstandig werk naar werken als werknemer onder een baas tijdens de industriële revolutie.",
     "Rationalization of work: het vergroten van de effectiviteit door het productieproces te vereenvoudigen, met arbeidsverdeling op basis van taken in plaats van vaardigheden.",
     "Labor division: het opdelen van werk in gespecialiseerde subtaken, waardoor het werk repetitief en saai wordt en weinig skills vereist.",
-    "Autocratisch leiderschap: directief en hierarchisch leiderschap dat motiveert via beloning en straf en absolute gehoorzaamheid eist.",
+    "Autocratisch leiderschap: directief en hiërarchisch leiderschap dat motiveert via beloning en straf en absolute gehoorzaamheid eist.",
     "Paternalistisch leiderschap: de baas als vaderfiguur die bescherming biedt en in ruil extreme loyaliteit en eerbied verwacht.",
     "Industrial welfare: welzijnsvoorzieningen die de indruk wekten van betrokkenheid, vaak enkel voor niet-vakbondsleden, om loyaliteit te bevorderen.",
     "Trade unions: vakbonden die ontstonden als reactie op demotivatie, lage lonen en het mishandelen van werknemers.",
     "Scientific management: rationele benadering van Frederick Taylor die werk opbreekt in componenten om wetenschappelijk de beste werkwijze te bepalen.",
-    "Human relations movement: reactie op het taylorisme die aantoont dat sociale en psychologische behoeften de productiviteit beinvloeden, bevestigd door de Hawthorne-experimenten.",
+    "Human relations movement: reactie op het taylorisme die aantoont dat sociale en psychologische behoeften de productiviteit beïnvloeden, bevestigd door de Hawthorne-experimenten.",
     "Theorie X en Y: theorie X ziet werknemers als lui en controleerbaar, theorie Y als intrinsiek gemotiveerd en creatief.",
     "Resource based view: benadering waarbij mensen als een resource of bron worden gezien die concurrentievoordeel kan opleveren.",
     "Strategic HRM: HR als strategische partner en change agent, waarbij men met minder mensen meer doet en beter probeert te zijn dan concurrenten."
@@ -1349,7 +1354,7 @@ window.BES_VAK = {
     "Non-substitutable: menselijke resources zijn moeilijk vervangbaar omdat kopieren moeilijk is door historische, causale en sociale factoren.",
     "Alignment: HR-systeem en onderdelen moeten hetzelfde doel nastreven en op elkaar afgestemd zijn, wat samen SHRM vormt.",
     "Strategie: lange termijn is de visie, korte termijn bepaalt welke acties en resources ingezet worden om winst te maken.",
-    "Sustainable competitive advantage: capaciteit die waarde creeert voor klanten en die rivalen niet snel of makkelijk kunnen kopieren.",
+    "Sustainable competitive advantage: capaciteit die waarde creëert voor klanten en die rivalen niet snel of makkelijk kunnen kopieren.",
     "Generieke strategieen van Porter: kostenleiderschap (lagere kosten), differentiatie (uniek aanbod tegen premium prijs) en focus (nichemarkt).",
     "Organisatiestructuur: complexity (verticale, horizontale en ruimtelijke differentiatie), formalization (standaardisatie) en centralization (concentratie van beslissingen).",
     "Michigan Matching model: benadrukt horizontale overeenstemming tussen firmastrategie en HR-praktijken zoals performance appraisal, compensatie en training."
@@ -1442,13 +1447,13 @@ window.BES_VAK = {
    "h": "h9",
    "kop": "Kernpunten",
    "items": [
-    "Incentive-effect: de motivationele werking van beloning die het gedrag in het hele bedrijf beinvloedt.",
+    "Incentive-effect: de motivationele werking van beloning die het gedrag in het hele bedrijf beïnvloedt.",
     "Sorting effect: een beloningssysteem trekt de mensen aan die er het best op afgestemd zijn, zoals risicozoekers bij pay for performance.",
-    "Relational return: niet-financiele factoren rond de job en de werkomgeving die als beloning ervaren worden.",
+    "Relational return: niet-financiële factoren rond de job en de werkomgeving die als beloning ervaren worden.",
     "Pay for performance: beloning gekoppeld aan prestatie, waarbij beloond gedrag toeneemt maar niet-beloond gedrag verwaarloosd kan worden.",
     "Merit pay: een loonsverhoging die duur is omdat ze jaarlijks herhaald moet worden en pas motiveert vanaf ongeveer 10 procent.",
     "Bonuses: vaak op de firmabonus gebaseerde extra beloning, die werknemers soms niet goed kunnen linken aan hun eigen gedrag.",
-    "Sales commissions: beloning per verkoop, in Belgie gecombineerd met een basisloon, met minder focus op langetermijnrelaties.",
+    "Sales commissions: beloning per verkoop, in België gecombineerd met een basisloon, met minder focus op langetermijnrelaties.",
     "Piecework en standard hour plans: stukloonvormen zoals straight piece-rate, differential piece-rate en het standard hour plan.",
     "Group pay-for-performance: groepsbeloning waarbij social loafing optreedt, want meer groepsleden betekent minder bijdrage per persoon.",
     "Profit sharing: winstdeling waarbij de causale richting tussen productiviteit en winst onduidelijk is, maar wat werknemers waarderen.",

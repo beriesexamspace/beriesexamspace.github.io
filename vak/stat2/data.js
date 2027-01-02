@@ -261,7 +261,7 @@ window.BES_VAK = {
     "Als de pogingen onderling onafhankelijk zijn"
    ],
    "a": 3,
-   "u": "De uitkomst van een nieuwe poging mag niet beinvloed worden door het resultaat van de vorige. Zonder die onafhankelijkheid gaat de redenering niet op."
+   "u": "De uitkomst van een nieuwe poging mag niet beïnvloed worden door het resultaat van de vorige. Zonder die onafhankelijkheid gaat de redenering niet op."
   },
   {
    "h": "h2",
@@ -601,15 +601,16 @@ window.BES_VAK = {
   },
   {
    "h": "h3",
-   "q": "Je gooit twee dobbelstenen. Wat is de kans dat je exact één 6 gooit?",
+   "q": "Je gokt blind op twee meerkeuzevragen met elk vier antwoordmogelijkheden, waarvan telkens één juist. Wat is de kans dat je precies één van de twee goed hebt?",
    "o": [
-    "10/36",
-    "12/36",
-    "1/6",
-    "5/36"
+    "3/16",
+    "7/16",
+    "1/16",
+    "6/16"
    ],
-   "a": 0,
-   "u": "Eén 6 kan op twee manieren: (6, geen 6) of (geen 6, 6). P = 2 × (1/6)(5/6) = 10/36 ≈ 27,8%."
+   "a": 3,
+   "u": "Goed-fout en fout-goed hebben elk kans 1/4 × 3/4 = 3/16, samen 6/16. Wie 3/16 kiest vergeet de tweede volgorde, en 7/16 is de kans op minstens één juist antwoord.",
+   "sleutel": "37368d2a"
   },
   {
    "h": "h3",
@@ -661,15 +662,16 @@ window.BES_VAK = {
   },
   {
    "h": "h3",
-   "q": "Studenten doen mee aan experiment A (60%), experiment B (70%), of geen experiment (10%). Wat is de kans dat iemand aan énkel experiment B meedoet?",
+   "q": "In een jeugdclub volgt 55% muziekles, 65% doet aan sport en 15% doet geen van beide. Welk percentage volgt uitsluitend muziekles?",
    "o": [
-    "50%",
+    "20%",
+    "35%",
     "30%",
-    "40%",
-    "20%"
+    "55%"
    ],
-   "a": 1,
-   "u": "P(A of B) = 1 − P(geen) = 0,90. P(A én B) = P(A) + P(B) − P(A∪B) = 0,6 + 0,7 − 0,9 = 0,4. P(alleen B) = P(B) − P(A én B) = 0,7 − 0,4 = 0,30."
+   "a": 0,
+   "u": "Minstens één activiteit heeft 85%, dus de overlap is 55 + 65 - 85 = 35%. Alleen muziek is dan 55 - 35 = 20%; 30% is de groep die enkel sport.",
+   "sleutel": "31c132a7"
   },
   {
    "h": "h4",
@@ -678,7 +680,7 @@ window.BES_VAK = {
     "Een variabele met getalwaarden die de uitkomsten van een toevalsproces beschrijven",
     "Elke variabele die in een steekproef gemeten wordt",
     "Een variabele waarvan de waarde vooraf vastligt",
-    "Een variabele die enkel nominale categorieen aanneemt en dus niet berekend kan worden"
+    "Een variabele die enkel nominale categorieën aanneemt en dus niet berekend kan worden"
    ],
    "a": 0,
    "u": "Een stochastische variabele koppelt getallen aan de uitkomsten van een toevalsproces. De kansverdeling geeft daarbij welke waarden mogelijk zijn en met welke kans."
@@ -1201,15 +1203,16 @@ window.BES_VAK = {
   },
   {
    "h": "h6",
-   "q": "De kans op een glimlach is 0,5% (p = 0,005). Wat is de kans dat exact 2 van de 15 mensen glimlachen?",
+   "q": "Bij een machine is 2% van de geproduceerde schroeven defect, onafhankelijk van elkaar. Je neemt er 10. Wat is de kans op precies 2 defecte schroeven?",
    "o": [
-    "Kan niet berekend worden",
-    "0,25%",
-    "2,5%",
-    "95%"
+    "Ongeveer 0,03%",
+    "Ongeveer 1,53%",
+    "Ongeveer 1,80%",
+    "Ongeveer 18,29%"
    ],
    "a": 1,
-   "u": "Binomiaal B(n=15; p=0,005). P(X=2) = C(15,2)·0,005²·0,995¹³ ≈ 0,25%."
+   "u": "Het is binomiaal: 45 × 0,02² × 0,98⁸ ≈ 0,0153. Zonder de 45 combinaties kom je veel te laag uit, zonder de factor 0,98⁸ te hoog, en 18,29% is de kans op minstens één defect.",
+   "sleutel": "09b13a27"
   },
   {
    "h": "h6",
@@ -1225,15 +1228,16 @@ window.BES_VAK = {
   },
   {
    "h": "h6",
-   "q": "Ongeveer 30% van de patiënten komt binnen met een depressie. Wat is de kans dat minstens 15 van de 40 patiënten een depressie hebben?",
+   "q": "Van alle studenten in een grote populatie komt 40% met de fiets. In een aselecte steekproef van 50 studenten: hoe groot is ongeveer de kans dat minstens 25 van hen fietsen?",
    "o": [
-    "6,2%",
-    "19,49%",
-    "88,69%",
-    "50%"
+    "5,6%",
+    "7,4%",
+    "9,7%",
+    "90,3%"
    ],
-   "a": 1,
-   "u": "X ~ B(40; 0,30): µ = 12, σ = √(40·0,3·0,7) = 2,90. Met continuïteitscorrectie: z = (14,5−12)/2,90 = 0,86 → P(Z>0,86) ≈ 19,5% (exact ≈ 19,3%)."
+   "a": 2,
+   "u": "Het gemiddelde is 20 en de standaardafwijking √12 ≈ 3,46; met continuïteitscorrectie is z = (24,5 - 20)/3,46 ≈ 1,30, goed voor een staartkans van ongeveer 9,7%. Wie 25 of 25,5 als grens neemt, komt te laag uit.",
+   "sleutel": "32913324"
   },
   {
    "h": "h6",
@@ -1369,15 +1373,16 @@ window.BES_VAK = {
   },
   {
    "h": "h7",
-   "q": "Het aantal seconden dat wolven huilen is scheef verdeeld met gemiddelde 25 s en standaarddeviatie 7 s. Wat is de kans dat 49 wolven gemiddeld minstens 26 s huilen (door toeval)?",
+   "q": "Pendeltijden in een stad zijn scheef verdeeld met gemiddelde 40 minuten en standaardafwijking 12 minuten. Hoe groot is ongeveer de kans dat een aselecte steekproef van 64 pendelaars een gemiddelde boven 43 minuten heeft?",
    "o": [
-    "84,13%",
-    "ongeveer 20%",
-    "Niet genoeg gegevens",
-    "15,87%"
+    "40,13%",
+    "97,72%",
+    "Niet te benaderen, omdat de populatie scheef is",
+    "2,28%"
    ],
    "a": 3,
-   "u": "Standaardfout = σ/√n = 7/√49 = 1. z = (26−25)/1 = 1, dus P(Z>1) = 1−0,8413 = 15,87%. De centrale limietstelling geldt (n=49 ≥ 30), dus de steekproevenverdeling is ongeveer normaal, ook al is de populatie scheef."
+   "u": "Door de centrale limietstelling is het steekproefgemiddelde bij n = 64 ongeveer normaal, met standaardfout 12/8 = 1,5. Dan is z = 2 en de kans erboven 2,28%; 40,13% krijg je als je de standaardfout vergeet.",
+   "sleutel": "0cbc2ae6"
   },
   {
    "h": "h7",
@@ -1437,11 +1442,11 @@ window.BES_VAK = {
     "Normaal, symmetrisch en robuust"
    ],
    "a": 2,
-   "u": "Zuiver: gemiddeld gelijk aan de parameter. Efficient: zo klein mogelijke standaardfout. Consistent: bij grotere n komt de schatter dichter bij de echte waarde. Consequent is geen statistische eigenschap."
+   "u": "Zuiver: gemiddeld gelijk aan de parameter. Efficiënt: zo klein mogelijke standaardfout. Consistent: bij grotere n komt de schatter dichter bij de echte waarde. Consequent is geen statistische eigenschap."
   },
   {
    "h": "h8",
-   "q": "Welke schatter is efficienter wanneer twee schatters allebei zuiver zijn?",
+   "q": "Welke schatter is efficiënter wanneer twee schatters allebei zuiver zijn?",
    "o": [
     "Die met de grootste verwachting",
     "Die op de mediaan is gebaseerd",
@@ -1449,7 +1454,8 @@ window.BES_VAK = {
     "Die met de kleinste standaardfout"
    ],
    "a": 3,
-   "u": "Bij gelijke zuiverheid kijk je naar de spreiding: hoe kleiner de standaardfout, hoe minder de schatting van steekproef tot steekproef zwalkt."
+   "u": "Bij gelijke zuiverheid kijk je naar de spreiding: hoe kleiner de standaardfout, hoe minder de schatting van steekproef tot steekproef zwalkt.",
+   "sleutel": "1ac92980"
   },
   {
    "h": "h8",
@@ -2461,15 +2467,16 @@ window.BES_VAK = {
   },
   {
    "h": "h10",
-   "q": "Wat is een nominale variabele?",
+   "q": "In een databestand staat bij vervoermiddel: 1 = fiets, 2 = trein, 3 = auto. Wat voor variabele is dit?",
    "o": [
-    "Categorieën met een volgorde, zoals laag/midden/hoog of een Likertschaal; de afstanden hoeven niet gelijk te zijn.",
-    "Een numerieke variabele met gelijke afstanden en een echt nulpunt, zoals inkomen, gewicht of leeftijd.",
-    "Categorieën zonder volgorde, zoals geslacht, continent of kustlijn ja/nee. Cijfers kunnen alleen codes zijn.",
-    "Nominal, Ordinal en Scale."
+    "Nominaal, want de cijfers zijn louter labels zonder rangorde",
+    "Ordinaal, want de cijfers 1, 2 en 3 leggen een rangorde vast",
+    "Interval, want de stappen tussen de codes zijn telkens even groot",
+    "Ratio, want een telling van nul personen is mogelijk"
    ],
-   "a": 2,
-   "u": "Geen volgorde, dus je mag enkel tellen. Een gemiddelde van geslacht of continent betekent niets, ook al rekent SPSS het uit."
+   "a": 0,
+   "u": "De getallen zijn willekeurig gekozen codes voor categorieën, je had ze evengoed anders kunnen nummeren. Een gemiddeld vervoermiddel berekenen heeft daarom geen betekenis.",
+   "sleutel": "c3eb89fa"
   },
   {
    "h": "h10",
@@ -3121,43 +3128,46 @@ window.BES_VAK = {
   },
   {
    "h": "h10",
-   "q": "Wat geeft PDF.BINOM(k,n,p)?",
+   "q": "Een student tikt in SPSS: COMPUTE kans = PDF.BINOM(3,10,0.2). Wat staat er daarna in de variabele kans?",
    "o": [
-    "P(X = k)",
-    "P(X ≤ k)",
-    "P(X ≥ k)",
-    "De grensscore bij cumulatieve kans q"
-   ],
-   "a": 0,
-   "u": "PDF geeft de kans op exact dat aantal successen. CDF telt op tot en met dat aantal."
-  },
-  {
-   "h": "h10",
-   "q": "Wat geeft CDF.BINOM(k,n,p)?",
-   "o": [
-    "De dichtheid bij k",
-    "P(X ≤ k)",
-    "P(X = k)",
-    "P(X > k)"
+    "De kans op hoogstens 3 successen in 10 pogingen",
+    "De kans op precies 3 successen in 10 pogingen",
+    "De kans op minstens 3 successen in 10 pogingen",
+    "De kans op precies 10 successen in 3 pogingen"
    ],
    "a": 1,
-   "u": "CDF is cumulatief: het telt alle kansen op tot en met k."
+   "u": "Bij een discrete verdeling geeft PDF de kans op exact de opgegeven waarde, hier 3 uit 10 met succeskans 0,2. Voor hoogstens 3 gebruik je CDF.BINOM.",
+   "sleutel": "03506fb8"
   },
   {
    "h": "h10",
-   "q": "Wat geeft PDF.NORMAL(x,mu,sigma)?",
+   "q": "Je wil in SPSS de kans op hoogstens 4 successen bij 12 pogingen met succeskans 0,3. Welke uitdrukking gebruik je?",
    "o": [
-    "De dichtheid f(x), niet de kans P(X=x).",
-    "P(X ≤ x)",
-    "P(X ≥ x)",
-    "De grens x waarvoor P(X≤x)=q"
+    "PDF.BINOM(4,12,0.3)",
+    "1 - CDF.BINOM(4,12,0.3)",
+    "CDF.BINOM(4,12,0.3)",
+    "CDF.BINOM(5,12,0.3)"
    ],
-   "a": 0,
-   "u": "Bij een continue verdeling is de kans op precies één waarde nul. PDF geeft dus enkel de hoogte van de kromme."
+   "a": 2,
+   "u": "CDF telt alle kansen van 0 tot en met het opgegeven aantal op. PDF geeft enkel precies 4, en 1 min de CDF geeft de kans op meer dan 4.",
+   "sleutel": "5d245a91"
   },
   {
    "h": "h10",
-   "q": "Wat geeft CDF.NORMAL(x,mu,sigma)?",
+   "q": "Voor IQ-scores met gemiddelde 100 en standaardafwijking 15 geeft PDF.NORMAL(100,100,15) ongeveer 0,027. Hoe lees je dat getal?",
+   "o": [
+    "De kans op een score van exact 100 is 2,7%",
+    "De kans op een score van hoogstens 100 is 2,7%",
+    "De kans op een score van minstens 100 is 2,7%",
+    "Het is de hoogte van de dichtheidskromme bij 100, geen kans"
+   ],
+   "a": 3,
+   "u": "Bij een continue variabele geeft PDF de dichtheid, hier 1/(15 × √(2π)) ≈ 0,0266. De kans op exact één waarde is nul, en de kans op hoogstens 100 is 50%.",
+   "sleutel": "d2e08956"
+  },
+  {
+   "h": "h10",
+   "q": "Je laat SPSS CDF.NORMAL berekenen voor een grens x, met het gemiddelde en de standaardafwijking erbij. Welke kans krijg je terug?",
    "o": [
     "De hoogte van de normale curve zonder oppervlakte",
     "P(X ≤ x)",
@@ -3165,7 +3175,8 @@ window.BES_VAK = {
     "P(X > x)"
    ],
    "a": 1,
-   "u": "CDF geeft altijd de oppervlakte links van de grens, dus de kans op hoogstens x."
+   "u": "CDF geeft altijd de oppervlakte links van de grens, dus de kans op hoogstens x.",
+   "sleutel": "a3279423"
   },
   {
    "h": "h10",
@@ -3429,7 +3440,7 @@ window.BES_VAK = {
     "De dichtheid f(x), niet P(X=x). Bij een continue verdeling is P(X=x)=0."
    ],
    "a": 2,
-   "u": "Het minteken zegt alleen iets over de richting, niet over de sterkte. Een verband van min 0,8 is sterker dan een van 0,4."
+   "u": "Of een verband sterk is, lees je niet af aan het minteken: dat geeft enkel de richting aan. Zo is min 0,8 een sterker verband dan 0,4."
   },
   {
    "h": "h10",
@@ -3687,7 +3698,7 @@ window.BES_VAK = {
    "h": "h3",
    "kop": "Kernpunten",
    "items": [
-    "Somregel: P(A of B) = P(A) + P(B) − P(A en B). Bij disjuncte gebeurtenissen valt de laatste term weg.",
+    "Somregel: tel P(A) en P(B) op en trek er P(A en B) van af om P(A of B) te krijgen. Die aftrekking verdwijnt wanneer de gebeurtenissen disjunct zijn.",
     "Complementregel: P(niet A) = 1 − P(A).",
     "Voorwaardelijke kans: P(A | B) = P(A en B) / P(B), met P(B) niet gelijk aan 0. Je verkleint de uitkomstenruimte tot B.",
     "Algemene productregel: P(A en B) = P(B) × P(A | B). Die geldt ook als A en B afhankelijk zijn.",

@@ -65,7 +65,7 @@ window.BES_VAK = {
   },
   {
    "h": "h1",
-   "q": "Iemand woont in Belgie maar heeft intensief, bijna dagelijks contact met familie in het herkomstland en combineert beide leefwerelden. Welk begrip past hierbij?",
+   "q": "Iemand woont in België maar heeft intensief, bijna dagelijks contact met familie in het herkomstland en combineert beide leefwerelden. Welk begrip past hierbij?",
    "o": [
     "Convivialiteit",
     "Sociale cohesie",
@@ -73,7 +73,8 @@ window.BES_VAK = {
     "Transnationaliteit"
    ],
    "a": 3,
-   "u": "Transnationaliteit is leven in een land en tegelijk elders, met intensieve contacten over de grenzen heen, mogelijk gemaakt door communicatietechnologie en goedkope mobiliteit."
+   "u": "Transnationaliteit is leven in een land en tegelijk elders, met intensieve contacten over de grenzen heen, mogelijk gemaakt door communicatietechnologie en goedkope mobiliteit.",
+   "sleutel": "8bf3b0f4"
   },
   {
    "h": "h1",
@@ -225,7 +226,7 @@ window.BES_VAK = {
     "Pas wanneer de drie factoren tegelijk aanwezig zijn"
    ],
    "a": 2,
-   "u": "AROPE (at risk of poverty or social exclusion) telt iemand mee zodra minstens 1 van de 3 factoren (monetaire armoede, ernstige materiele deprivatie, zeer lage werkintensiteit) de drempel overschrijdt."
+   "u": "AROPE (at risk of poverty or social exclusion) telt iemand mee zodra minstens 1 van de 3 factoren (monetaire armoede, ernstige materiële deprivatie, zeer lage werkintensiteit) de drempel overschrijdt."
   },
   {
    "h": "h3",
@@ -258,7 +259,7 @@ window.BES_VAK = {
     "Mensen delen hun schaarse middelen bewust met hun netwerk, waardoor tekorten gespreid raken",
     "Het label armoede wordt een vast onderdeel van de eigen identiteit",
     "De aandacht wordt naar de schaarste getrokken, wat via het brein de keuzes stuurt",
-    "Hulpverleners richten zich uitsluitend op de tekorten van de client"
+    "Hulpverleners richten zich uitsluitend op de tekorten van de cliënt"
    ],
    "a": 2,
    "u": "Scarcity-induced focus is een werkingsmechanisme van het brein waarbij de aandacht naar de schaarste gaat en zo de keuzes bepaalt."
@@ -290,7 +291,7 @@ window.BES_VAK = {
   },
   {
    "h": "h3",
-   "q": "Een hulpverlener verklaart al het gedrag van een client vanuit diens religie en benadert de persoon als vertegenwoordiger van die religie. Welk begrip beschrijft dit?",
+   "q": "Een hulpverlener verklaart al het gedrag van een cliënt vanuit diens religie en benadert de persoon als vertegenwoordiger van die religie. Welk begrip beschrijft dit?",
    "o": [
     "Proportioneel universalisme",
     "Decentreren",
@@ -298,7 +299,8 @@ window.BES_VAK = {
     "Culturalisme"
    ],
    "a": 3,
-   "u": "Culturalisme is mensen aanspreken als vertegenwoordiger van hun cultuur of religie en hun denken en doen daaruit verklaren."
+   "u": "Culturalisme is mensen aanspreken als vertegenwoordiger van hun cultuur of religie en hun denken en doen daaruit verklaren.",
+   "sleutel": "e73c992d"
   },
   {
    "h": "h3",
@@ -327,7 +329,7 @@ window.BES_VAK = {
   },
   {
    "h": "h4",
-   "q": "Een testscore wordt structureel beinvloed door iets dat zelf niet gemeten hoort te worden. Welke term hoort hierbij?",
+   "q": "Een testscore wordt structureel beïnvloed door iets dat zelf niet gemeten hoort te worden. Welke term hoort hierbij?",
    "o": [
     "Culturele equivalentie",
     "Vertekening (bias)",
@@ -335,7 +337,8 @@ window.BES_VAK = {
     "Acculturatie"
    ],
    "a": 1,
-   "u": "Vertekening is de systematische invloed op testscores die zelf niet het onderwerp van de test is."
+   "u": "Vertekening is de systematische invloed op testscores die zelf niet het onderwerp van de test is.",
+   "sleutel": "21919c25"
   },
   {
    "h": "h4",
@@ -679,7 +682,7 @@ window.BES_VAK = {
    "kop": "Kernpunten",
    "items": [
     "Superdiversiteit: de toenemende diversiteit binnen diversiteit in een grootstedelijke context en wat dat betekent.",
-    "Sociale desorganisatietheorie (Chicago school): verlies van sociale controle als gevolg van migratie en verstedelijking.",
+    "Sociale desorganisatietheorie (Chicago school): door migratie en verstedelijking gaat de sociale controle verloren.",
     "Multiculturalisme: promotie van tolerantie en respect voor collectieve identiteiten, waarbij de meerderheid wordt aangezet om de minderheid te laten integreren.",
     "Assimilatietheorie: proces waarbij etnische minderheden zich aanpassen aan de normen en waarden van de meerderheid, met verwerping van een dubbele etnische identiteit.",
     "Transnationaliteit: tegelijk in een land en elders leven via intensieve grensoverschrijdende contacten en het combineren van leefwerelden en culturen.",
@@ -704,7 +707,7 @@ window.BES_VAK = {
     "Kimberlé Crenshaw: grondlegger van de critical race theory, die leidt tot intersectioneel feminisme.",
     "Gender als performatief: volgens Judith Butler (gender trouble) is gender iets wat je doet ('doing gender'), niet een vaste eigenschap.",
     "Collectieven: groepen waarin mensen worden geboren, opgroeien en leven.",
-    "Cultuur: de gemeenschappelijke wereld van betekenissen en gewoonten die een sociale groep kenmerken.",
+    "Cultuur: wat een sociale groep typeert, namelijk een gedeelde wereld van gewoonten en betekenissen.",
     "Vier elementen van cultuur (zichtbaar): taal, kennis/wereldbeeld, waarden en normen, en symbolen, rituelen en helden.",
     "Enculturatie: het verwerven van cultuur door op te groeien via socialisatieprocessen (impliciet en expliciet leren).",
     "Acculturatie: een beïnvloedings- of veranderingsproces dat ontstaat door contact met verschillende groepen."
@@ -715,9 +718,9 @@ window.BES_VAK = {
    "kop": "Kernpunten",
    "items": [
     "Wicked problem: een probleem dat je niet definitief kunt oplossen, door onvolledige of tegenstrijdige kennis, veel betrokkenen, grote economische last en verwevenheid met andere problemen.",
-    "Armoede: een netwerk van sociale uitsluitingen over meerdere levensgebieden, dat een kloof creeert met de gangbare leefpatronen die mensen niet op eigen kracht kunnen overbruggen.",
+    "Armoede: een netwerk van sociale uitsluitingen over meerdere levensgebieden, dat een kloof creëert met de gangbare leefpatronen die mensen niet op eigen kracht kunnen overbruggen.",
     "Maatschappelijke kwetsbaarheid: armoede zien als samenspel van factoren en gelaagd kijken, tegenover het individuele schuldmodel.",
-    "AROPE-graad: objectieve maat 'at risk of poverty or social exclusion' waarbij minstens 1 van 3 factoren (monetaire armoede, ernstige materiele deprivatie, zeer lage werkintensiteit) boven de drempel ligt.",
+    "AROPE-graad: objectieve maat 'at risk of poverty or social exclusion' waarbij minstens 1 van 3 factoren (monetaire armoede, ernstige materiële deprivatie, zeer lage werkintensiteit) boven de drempel ligt.",
     "Subjectief armoede-risico: of mensen zich arm voelen; dit ligt hoger dan het feitelijke risico en is hoger bij vrouwen.",
     "Gezondheidsongelijkheid: systematische, sociaal geproduceerde verschillen in gezondheid tussen socio-economische groepen die vermijdbaar en onrechtvaardig zijn.",
     "Scarcity-induced focus: mechanisme van het brein waarbij de aandacht naar de schaarste gaat en zo de keuzes bepaalt.",
@@ -759,7 +762,7 @@ window.BES_VAK = {
     "Veilige hechting: de wereld wordt als voorspelbaar en betrouwbaar ervaren; onveilige hechting betekent onvoorspelbaar en onbetrouwbaar.",
     "Herstel van hechting: verloopt via aanklampen, mobiliseren en responsabiliseren.",
     "Classificatie NBMV op parcours: exilés, mandatés, exploités, fugueurs en errants, ingedeeld naar de aard van hun traject.",
-    "Traumatische gebeurtenis: blootstelling aan feitelijke of dreigende dood, ernstige verwonding of seksueel geweld.",
+    "Traumatische gebeurtenis: iemand wordt blootgesteld aan seksueel geweld, ernstig letsel of de dood, feitelijk of als dreiging.",
     "PTSS: stoornis die na 6 tot 12 maanden optreedt met intrusieve symptomen, vermijding, negatieve gedachten en stemming, en verhoogde arousal en reactiviteit.",
     "Veerkracht: minimal impact resilience is enkelvoudig en individueel, emergent resilience is meervoudig en omgevingsgerelateerd."
    ]

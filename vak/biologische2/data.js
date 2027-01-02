@@ -71,7 +71,7 @@ window.BES_VAK = {
    "h": "h1",
    "q": "Welk netwerkprincipe verklaart dat een piramidaal neuron tot 10.000 spiervezelcellen kan laten samentrekken?",
    "o": [
-    "Divergentie (versterking): een cel beinvloedt veel cellen, zodat enkele neuronen volstaan",
+    "Divergentie (versterking): een cel beïnvloedt veel cellen, zodat enkele neuronen volstaan",
     "Convergentie: veel neuronen sturen samen naar een enkel neuron, waardoor alle spiervezels tegelijk samentrekken",
     "Laterale inhibitie: naburige neuronen dempen elkaar",
     "Coincidentiedetectie: het neuron vuurt enkel bij gelijktijdige input"
@@ -648,13 +648,13 @@ window.BES_VAK = {
    "h": "h4",
    "q": "Welke uitspraak over de laterale en ventromediale groep dalende banen is juist?",
    "o": [
-    "De laterale groep stuurt grove, gecoordineerde bewegingen van romp en proximale ledematen aan",
+    "De laterale groep stuurt grove, gecoördineerde bewegingen van romp en proximale ledematen aan",
     "De ventromediale groep stuurt onafhankelijke bewegingen van distale ledematen aan",
-    "De laterale groep stuurt onafhankelijke bewegingen van distale ledematen aan, de ventromediale groep grove gecoordineerde motoriek en postuur",
+    "De laterale groep stuurt onafhankelijke bewegingen van distale ledematen aan, de ventromediale groep grove gecoördineerde motoriek en postuur",
     "Beide groepen sturen dezelfde spieren aan, waarbij de laterale groep via het ruggenmerg loopt en de ventromediale groep de spieren rechtstreeks bereikt"
    ],
    "a": 2,
-   "u": "De laterale groep verzorgt onafhankelijke bewegingen van distale ledematen (rijken, grijpen), terwijl de ventromediale groep grove gecoordineerde motoriek, postuur en proximale ledematen aanstuurt."
+   "u": "De laterale groep verzorgt onafhankelijke bewegingen van distale ledematen (rijken, grijpen), terwijl de ventromediale groep grove gecoördineerde motoriek, postuur en proximale ledematen aanstuurt."
   },
   {
    "h": "h4",
@@ -793,12 +793,12 @@ window.BES_VAK = {
    "q": "In het rattenexperiment met de roterende schijf boven water bleef de gedepriveerde rat motorisch even actief als de controlerat. Wat was de uitkomst voor het lichaam van de gedepriveerde rat?",
    "o": [
     "Duidelijke structurele orgaanschade en weefseldegeneratie",
-    "Geen manifeste structurele schade, maar wel coordinatieverlies, zelfverwaarlozing en uiteindelijk de dood",
+    "Geen manifeste structurele schade, maar wel coördinatieverlies, zelfverwaarlozing en uiteindelijk de dood",
     "Volledig herstel zonder enige gedragsverandering",
     "Enkel een tijdelijke daling van de cognitieve prestaties, die na een herstelnacht volledig verdween"
    ],
    "a": 1,
-   "u": "Er was geen aantoonbare structurele schade aan brein of lichaam, maar wel coordinatieverlies, zelfverwaarlozing, veel eten, dalende lichaamstemperatuur en uiteindelijk altijd de dood."
+   "u": "Er was geen aantoonbare structurele schade aan brein of lichaam, maar wel coördinatieverlies, zelfverwaarlozing, veel eten, dalende lichaamstemperatuur en uiteindelijk altijd de dood."
   },
   {
    "h": "h5",
@@ -862,7 +862,7 @@ window.BES_VAK = {
   },
   {
    "h": "h5",
-   "q": "Hoe werkt de 'klok' in een geisoleerde cel van de nucleus suprachiasmaticus volgens het besproken basisconcept?",
+   "q": "Hoe werkt de 'klok' in een geïsoleerde cel van de nucleus suprachiasmaticus volgens het besproken basisconcept?",
    "o": [
     "Via een constant elektrisch signaal dat exact om de 24 uur vuurt",
     "Via een negatieve feedbacklus waarbij een eiwit zijn eigen aanmaak blokkeert; synthese en afbraak kosten tijd",
@@ -870,7 +870,8 @@ window.BES_VAK = {
     "Via melanopsine in de cel zelf, dat licht opvangt en het ritme telkens opnieuw start zonder tussenkomst van eiwitten"
    ],
    "a": 1,
-   "u": "Het 'tikken' berust op een negatieve feedbacklus: bij hoge eiwitconcentratie blokkeert het eiwit zijn eigen synthese, waarna het wordt afgebroken en de productie herstart. De benodigde synthese- en afbraaktijd vormt de klok; geisoleerde SCN-cellen vertonen dit autonoom."
+   "u": "Het 'tikken' berust op een negatieve feedbacklus: bij hoge eiwitconcentratie blokkeert het eiwit zijn eigen synthese, waarna het wordt afgebroken en de productie herstart. De benodigde synthese- en afbraaktijd vormt de klok; geïsoleerde SCN-cellen vertonen dit autonoom.",
+   "sleutel": "a524dfb8"
   },
   {
    "h": "h6",
@@ -1358,13 +1359,13 @@ window.BES_VAK = {
     "Golgi-peeslichaam: receptor in de overgang tussen spier en pees die de spanning meet in plaats van de lengte, en bij extreme spanning via een reflex de contractie afremt om de pees te beschermen.",
     "Monosynaptische stretchreflex: het simpelste reflexcircuit waarbij een afferent neuron uit de spierspoel rechtstreeks het motorneuron van dezelfde spier prikkelt, waardoor een snelle correctie van de spierlengte ontstaat zonder tussenkomst van het brein.",
     "Polysynaptische reflex: reflex met minstens één tussengeschakeld interneuron, zoals de Golgi-peesreflex die via inhibitie de spierspanning verlaagt bij dreigende overbelasting.",
-    "Laterale versus ventromediale banen: dalende banen die respectievelijk onafhankelijke, fijne bewegingen van distale ledematen verzorgen versus grove, gecoordineerde bewegingen, houding en romp/proximale spieren.",
+    "Laterale versus ventromediale banen: dalende banen die respectievelijk onafhankelijke, fijne bewegingen van distale ledematen verzorgen versus grove, gecoördineerde bewegingen, houding en romp/proximale spieren.",
     "Primaire motorische cortex (M1): somatotopisch georganiseerd hersengebied (homunculus) van waaruit impulsen naar specifieke spieren vertrekken; neuronen vuren zodra de beweging start, ongeacht welke aanleiding er was.",
     "Premotorische cortex en SMA: associatiegebieden die bewegingssequenties plannen, waarbij de premotorische cortex vooral op externe/arbitraire cues reageert en de SMA op intern aangestuurde, uit het geheugen opgeroepen bewegingen.",
     "Readiness potential: opbouw van hersenactiviteit in de (pre-)SMA die al honderden milliseconden vóór de bewuste beslissing om te bewegen meetbaar is, en die de discussie over vrije wil voedt.",
     "Basale ganglia met de directe, indirecte en hyperdirecte route: kernen die bewegingen automatiseren en op elkaar afstemmen via lussen die per saldo bewegingen versterken (direct), afremmen (indirect) of abrupt stoppen (hyperdirect).",
     "Ziekte van Parkinson versus Huntington: bij Parkinson sterven dopaminerge neuronen in de substantia nigra af waardoor te weinig excitatie en te veel inhibitie ontstaat (moeite met starten), terwijl bij Huntington verlies van remmende GABA-neuronen leidt tot juist te weinig inhibitie en ongecontroleerde bewegingen.",
-    "Cerebellum: hersendeel dat als hulpcomputer snelle, complexe en voorspellende (ballistische) bewegingen coordineert en bijstuurt; bij schade ontstaat schokkerig, ongecoordineerd bewegen.",
+    "Cerebellum: hersendeel dat als hulpcomputer snelle, complexe en voorspellende (ballistische) bewegingen coördineert en bijstuurt; bij schade ontstaat schokkerig, ongecoördineerd bewegen.",
     "Spiegelneuronen: neuronen die zowel vuren bij het zelf uitvoeren als bij het observeren van een handeling met hetzelfde doel, en die helpen om intenties en handelingen van anderen te begrijpen.",
     "Corollary discharge (forward model): een kopie van het motorische commando die naar zintuiglijke hersengebieden gaat om de gevolgen van eigen bewegingen te voorspellen, zodat eigen versus externe sensaties onderscheiden worden en problemen ermee samenhangen met hallucinaties bij schizofrenie."
    ]

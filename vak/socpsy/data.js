@@ -51,7 +51,7 @@ window.BES_VAK = {
    "h": "h1",
    "q": "Wat onderzoekt de sociale psychologie volgens de definitie in dit hoofdstuk?",
    "o": [
-    "Hoe de aanwezigheid, acties, houdingen en veronderstelde aanwezigheid van anderen onze gedachten, gevoelens, houdingen en gedragingen beïnvloedt",
+    "De invloed die anderen, door er te zijn of verondersteld te worden, en door wat ze doen en welke houding ze aannemen, uitoefenen op ons denken, voelen, onze attitudes en ons gedrag",
     "Hoe hersengebieden zich bij elke taak op identieke wijze gedragen",
     "Hoe individuele persoonlijkheidstrekken volledig losstaan van de sociale omgeving",
     "Hoe erfelijke aanleg en aangeboren temperament het gedrag volledig vastleggen, waardoor de sociale omgeving alleen nog bepaalt wanneer dat gedrag zichtbaar wordt"
@@ -361,15 +361,16 @@ window.BES_VAK = {
   },
   {
    "h": "h3",
-   "q": "De beschikbaarheidsheuristiek houdt in dat mensen een oordeel vormen op basis van...",
+   "q": "Na veel nieuwsberichten over haaienaanvallen schat Yara de kans daarop veel te hoog in, omdat de voorbeelden haar zo te binnen schieten. Welke vuistregel speelt hier?",
    "o": [
-    "Hoe sterk iets lijkt op een typisch voorbeeld van een categorie",
-    "Hoe gemakkelijk ze zich iets kunnen herinneren",
-    "Een willekeurig beginpunt waarop ze onvoldoende corrigeren",
-    "De onderlinge relaties tussen objecten in een scène"
+    "De representativiteitsheuristiek",
+    "De ankerheuristiek",
+    "De beschikbaarheidsheuristiek",
+    "De simulatieheuristiek"
    ],
-   "a": 1,
-   "u": "Bij de beschikbaarheidsheuristiek baseert men het oordeel op hoe makkelijk iets uit het geheugen op te roepen is, wat niet altijd representatief is voor de werkelijkheid."
+   "a": 2,
+   "u": "Bij de beschikbaarheidsheuristiek leidt men frequentie af uit het gemak waarmee voorbeelden opkomen. Representativiteit draait om gelijkenis met een categorie en verankering om een beginwaarde.",
+   "sleutel": "cdce0958"
   },
   {
    "h": "h3",
@@ -411,7 +412,7 @@ window.BES_VAK = {
    "h": "h4",
    "q": "Wat is volgens het hoofdstuk de kern van wat sociale perceptie inhoudt?",
    "o": [
-    "Het proces waarbij we informatie over anderen waarnemen, interpreteren en gebruiken om hun gedrag, emoties en intenties te begrijpen",
+    "Het opnemen, duiden en benutten van informatie over andere mensen om te snappen wat ze doen, voelen en van plan zijn",
     "Het proces waarbij we onze eigen emoties leren reguleren via lichaamstaal",
     "Het aangeboren vermogen om de zes basisemoties op een gezicht te herkennen, los van elke informatie over de situatie of de persoon",
     "Het bewust onderdrukken van vooroordelen tijdens een eerste ontmoeting"
@@ -441,7 +442,7 @@ window.BES_VAK = {
     "Ze kunnen wel gecodeerd maar niet gedecodeerd worden"
    ],
    "a": 0,
-   "u": "Ekman en Friesen toonden dat blijheid, woede, verdriet, angst, verbazing en walging universeel zijn, ook bij geisoleerde stammen en blinde kinderen; het vermogen is dus aangeboren."
+   "u": "Ekman en Friesen toonden dat blijheid, woede, verdriet, angst, verbazing en walging universeel zijn, ook bij geïsoleerde stammen en blinde kinderen; het vermogen is dus aangeboren."
   },
   {
    "h": "h4",
@@ -694,7 +695,7 @@ window.BES_VAK = {
     "Mensen schatten de winstkans lager in nadat ze hebben ingezet"
    ],
    "a": 1,
-   "u": "Door de impact bias overschatten mensen hoe slecht en hoe lang ze zich zullen voelen, omdat ze niet beseffen dat ze dissonantie kunnen reduceren."
+   "u": "De impact bias doet mensen te hoog inschatten hoe erg en hoe langdurig hun nare gevoel zal zijn, doordat ze er niet bij stilstaan dat ze hun dissonantie kunnen verminderen."
   },
   {
    "h": "h6",
@@ -881,7 +882,7 @@ window.BES_VAK = {
    "q": "Onder welke voorwaarde is angstopwekkende communicatie het meest effectief?",
    "o": [
     "Wanneer de angst zo hoog mogelijk wordt opgewekt, want hoe sterker de dreiging, hoe groter de gedragsverandering",
-    "Wanneer de angst matig is en mensen geloven dat de boodschap hen kan helpen de angst te reduceren",
+    "Als de opgewekte angst gematigd blijft en de ontvangers denken dat de boodschap een middel biedt om die angst te verlagen",
     "Wanneer geen concrete instructies worden gegeven, zodat mensen zelf nadenken",
     "Wanneer de boodschap zich richt op mensen met een positief humeur"
    ],

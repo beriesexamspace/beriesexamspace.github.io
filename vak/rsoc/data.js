@@ -147,7 +147,7 @@ window.BES_VAK = {
     "Ehrlich, met zijn werk over de grondslagen van de rechtssociologie uit 1913"
    ],
    "a": 3,
-   "u": "Ehrlich wordt gezien als de vader van de rechtssociologie; zijn werk uit 1913 geldt als het officiele begin. Volgens hem ligt het zwaartepunt van de rechtsontwikkeling in de maatschappij, en moet het levende recht het uitgangspunt zijn."
+   "u": "Ehrlich wordt gezien als de vader van de rechtssociologie; zijn werk uit 1913 geldt als het officiële begin. Volgens hem ligt het zwaartepunt van de rechtsontwikkeling in de maatschappij, en moet het levende recht het uitgangspunt zijn."
   },
   {
    "h": "h1",
@@ -167,7 +167,7 @@ window.BES_VAK = {
    "o": [
     "Recht kan moraal altijd afdwingen, zolang de straffen maar streng genoeg zijn",
     "Wetten werken alleen als ze aansluiten bij dieperliggende morele normen",
-    "Recht en moraal staan volledig los van elkaar en beinvloeden elkaar nooit",
+    "Recht en moraal staan volledig los van elkaar en beïnvloeden elkaar nooit",
     "Een nieuwe wet verandert de moraal vanzelf zodra ze in werking treedt"
    ],
    "a": 1,
@@ -191,7 +191,7 @@ window.BES_VAK = {
    "o": [
     "De media zijn ongeschikt, omdat ze bijna nooit over nieuwe wetten berichten",
     "De media geven altijd de volledige wettekst weer zoals in het Staatsblad",
-    "De media zijn de enige officiele manier om een nieuwe wet bekend te maken",
+    "De media zijn de enige officiële manier om een nieuwe wet bekend te maken",
     "De media zijn een goede bron, maar ze filteren en interpreteren de boodschap"
    ],
    "a": 3,
@@ -567,7 +567,7 @@ window.BES_VAK = {
     "Een sociaal feit"
    ],
    "a": 2,
-   "u": "Al die factoren samen die onze waarneming bepalen, noemt de sociologie een referentiekader. Het is een opgebouwd raamwerk van eerdere ervaringen dat latere waarneming beinvloedt, zoals een sociale bril."
+   "u": "Al die factoren samen die onze waarneming bepalen, noemt de sociologie een referentiekader. Het is een opgebouwd raamwerk van eerdere ervaringen dat latere waarneming beïnvloedt, zoals een sociale bril."
   },
   {
    "h": "h3",
@@ -891,7 +891,7 @@ window.BES_VAK = {
     "Te weinig politieaandacht voor zwakke groepen in de samenleving"
    ],
    "a": 1,
-   "u": "Overpolicing is het idee dat er heel veel politieaandacht uitgaat naar een relatief kleine groep individuen. Die groep bestaat niet alleen uit potentiele daders, maar ook uit slachtoffers. Te weinig aandacht voor bepaalde groepen heet underpolicing."
+   "u": "Overpolicing is het idee dat er heel veel politieaandacht uitgaat naar een relatief kleine groep individuen. Die groep bestaat niet alleen uit potentiële daders, maar ook uit slachtoffers. Te weinig aandacht voor bepaalde groepen heet underpolicing."
   },
   {
    "h": "h6",
@@ -1047,7 +1047,7 @@ window.BES_VAK = {
     "Een wetswijziging die verzachtende omstandigheden afschafte"
    ],
    "a": 2,
-   "u": "Eind jaren 80 en begin jaren 90 kreeg Belgie te maken met een stijgende gevangenispopulatie en overbevolking van de gevangenissen. Beyens vroeg zich af welke rol de rechter daarin speelt."
+   "u": "Eind jaren 80 en begin jaren 90 kreeg België te maken met een stijgende gevangenispopulatie en overbevolking van de gevangenissen. Beyens vroeg zich af welke rol de rechter daarin speelt."
   },
   {
    "h": "h7",
@@ -1270,12 +1270,12 @@ window.BES_VAK = {
    "q": "Aan welk principe moet een arbiter zich houden?",
    "o": [
     "Een beslissing geven zonder enige motivering",
-    "Onafhankelijk zijn en niet beinvloedbaar door bedrijven",
+    "Onafhankelijk zijn en niet beïnvloedbaar door bedrijven",
     "Gekozen worden door het bedrijf waartegen geklaagd wordt",
     "Partij kiezen voor de sterkste partij in het conflict"
    ],
    "a": 1,
-   "u": "Om ADR te verbeteren zijn er principes, zoals de onafhankelijkheid van de arbiter, transparantie van de procedure, hoor en wederhoor en vrijheid tot deelname. De arbiter mag niet beinvloedbaar zijn door bedrijven."
+   "u": "Om ADR te verbeteren zijn er principes, zoals de onafhankelijkheid van de arbiter, transparantie van de procedure, hoor en wederhoor en vrijheid tot deelname. De arbiter mag niet beïnvloedbaar zijn door bedrijven."
   },
   {
    "h": "h8",
@@ -1363,7 +1363,7 @@ window.BES_VAK = {
   },
   {
    "h": "h9",
-   "q": "Sinds welk jaar hebben vrouwen in Belgie toegang tot de balie?",
+   "q": "Sinds welk jaar hebben vrouwen in België toegang tot de balie?",
    "o": [
     "1912",
     "1922",
@@ -1371,7 +1371,8 @@ window.BES_VAK = {
     "2014"
    ],
    "a": 1,
-   "u": "Sinds 1922 hebben vrouwen toegang tot de balie. In 1969 was 10% van de advocaten vrouw, in 2014 meer dan de helft. Er blijft wel een glazen plafond bij de doorgroei naar vennoot."
+   "u": "Sinds 1922 hebben vrouwen toegang tot de balie. In 1969 was 10% van de advocaten vrouw, in 2014 meer dan de helft. Er blijft wel een glazen plafond bij de doorgroei naar vennoot.",
+   "sleutel": "f2b901d9"
   },
   {
    "h": "h9",
@@ -1395,7 +1396,7 @@ window.BES_VAK = {
     "Een rationeel plan van een transactie, met een mogelijke juridische sanctie"
    ],
    "a": 3,
-   "u": "Volgens Macaulay is een contract het rationeel plannen van een transactie, met een zorgvuldige voorziening voor zoveel mogelijk toekomstige gebeurtenissen. Daarbij hoort een actuele of potentiele juridische sanctie."
+   "u": "Volgens Macaulay is een contract het rationeel plannen van een transactie, met een zorgvuldige voorziening voor zoveel mogelijk toekomstige gebeurtenissen. Daarbij hoort een actuele of potentiële juridische sanctie."
   },
   {
    "h": "h9",
@@ -1475,7 +1476,7 @@ window.BES_VAK = {
    "o": [
     "Het gevoel dat veel beslissingen willekeurig genomen worden",
     "Het gevoel dat schending van recht de regel is en geen uitzondering",
-    "Het idee dat je zelf niets kunt doen om een proces te beinvloeden",
+    "Het idee dat je zelf niets kunt doen om een proces te beïnvloeden",
     "Het conflict tussen je eigen waarden en de waarden van het recht"
    ],
    "a": 2,
@@ -1485,7 +1486,7 @@ window.BES_VAK = {
    "h": "h10",
    "q": "Wat is juridische anomie volgens Hertog?",
    "o": [
-    "Het idee dat je zelf niets kunt doen om een proces te beinvloeden",
+    "Het idee dat je zelf niets kunt doen om een proces te beïnvloeden",
     "Het gevoel dat veel beslissingen willekeurig genomen worden",
     "Het conflict tussen je eigen waarden en de waarden van het recht",
     "Het gevoel dat schending van recht de regel is en geen uitzondering"
@@ -1527,7 +1528,7 @@ window.BES_VAK = {
     "Tyler"
    ],
    "a": 2,
-   "u": "In Europa is niet Pound maar Ehrlich de inspiratiebron. Zijn concept van levend recht gaat over de manier waarop mensen zelf invulling geven aan recht, los van het officiele recht. In de VS inspireerde Pound met law in the books en law in action."
+   "u": "In Europa is niet Pound maar Ehrlich de inspiratiebron. Zijn concept van levend recht gaat over de manier waarop mensen zelf invulling geven aan recht, los van het officiële recht. In de VS inspireerde Pound met law in the books en law in action."
   },
   {
    "h": "h10",
@@ -1555,7 +1556,7 @@ window.BES_VAK = {
   },
   {
    "h": "h10",
-   "q": "Welke twee affaires deden in Belgie het vertrouwen in politie en justitie sterk dalen?",
+   "q": "Welke twee affaires deden in België het vertrouwen in politie en justitie sterk dalen?",
    "o": [
     "Het Heizeldrama en de Fortis-zaak",
     "De Bende van Nijvel en de zaak Dutroux",
@@ -1563,7 +1564,8 @@ window.BES_VAK = {
     "De Bende van Nijvel en het Heizeldrama"
    ],
    "a": 1,
-   "u": "De affaires rond de Bende van Nijvel en de zaak Dutroux (1996) zijn de klassieke voorbeelden. Daardoor daalde het vertrouwen in juridische instituties, in de politie en in justitie zeer sterk."
+   "u": "De affaires rond de Bende van Nijvel en de zaak Dutroux (1996) zijn de klassieke voorbeelden. Daardoor daalde het vertrouwen in juridische instituties, in de politie en in justitie zeer sterk.",
+   "sleutel": "0b23518b"
   },
   {
    "h": "h10",
@@ -1629,20 +1631,20 @@ window.BES_VAK = {
    "h": "h11",
    "q": "Welke overgang ziet Beck aan het einde van de twintigste eeuw?",
    "o": [
-    "Van een feodale naar een industriele samenleving",
+    "Van een feodale naar een industriële samenleving",
     "Van een agrarische naar een kapitalistische samenleving",
     "Van een verzorgingsstaat naar een nachtwakerstaat",
-    "Van een industriele samenleving naar een risicomaatschappij"
+    "Van een industriële samenleving naar een risicomaatschappij"
    ],
    "a": 3,
-   "u": "Zoals de modernisering in de negentiende eeuw de feodale samenleving oploste, lost ze nu de industriele samenleving op. De breuk gaat volgens Beck van de industriele samenleving naar een risicomaatschappij."
+   "u": "Zoals de modernisering in de negentiende eeuw de feodale samenleving oploste, lost ze nu de industriële samenleving op. De breuk gaat volgens Beck van de industriële samenleving naar een risicomaatschappij."
   },
   {
    "h": "h11",
    "q": "Welke kritiek heeft Wildavsky op de theorie van Beck?",
    "o": [
     "Ze heeft geen oog voor de positieve kant van risico's voor ondernemers",
-    "Ze beschouwt de industriele samenleving al als een risicomaatschappij",
+    "Ze beschouwt de industriële samenleving al als een risicomaatschappij",
     "Ze negeert de rol van de media bij de berichtgeving over rampen",
     "Ze besteedt te weinig aandacht aan de overheid als regulator"
    ],
@@ -1951,7 +1953,7 @@ window.BES_VAK = {
    "kop": "Kernpunten",
    "items": [
     "Beyens ziet rechtspreken als een sociale praktijk in een veranderende sociale en penale context.",
-    "Haar vertrekpunt was de stijgende gevangenispopulatie in Belgie eind jaren 80 en begin jaren 90.",
+    "Haar vertrekpunt was de stijgende gevangenispopulatie in België eind jaren 80 en begin jaren 90.",
     "Het Strafwetboek laat de rechter veel ruimte; verzachtende omstandigheden beoordeelt hij soeverein.",
     "Wettelijke factoren, zoals de ernst van het misdrijf en het gerechtelijk verleden, voorspellen de straf het sterkst.",
     "Buitenwettelijke factoren zijn kenmerken van de dader, van de magistraat en van de context.",
@@ -2004,9 +2006,9 @@ window.BES_VAK = {
     "Legitimiteit is volgens Hertog de bereidheid om voorschriften te aanvaarden, ook als ze botsen met eigen waarden.",
     "Gezagsgetrouwen herkennen zich in het recht maar kennen het niet goed; cynici kennen het goed maar herkennen zich er niet in.",
     "Pound (VS): law in the books is het ideaal, law in action de werkelijkheid.",
-    "Ehrlich (Europa): levend recht, zoals mensen het zelf invullen, los van het officiele recht.",
+    "Ehrlich (Europa): levend recht, zoals mensen het zelf invullen, los van het officiële recht.",
     "Volgens Huls begon het hoge vertrouwen in de rechterlijke macht rond 1968 te kantelen.",
-    "In Belgie deden de Bende van Nijvel en de zaak Dutroux het vertrouwen in politie en justitie sterk dalen.",
+    "In België deden de Bende van Nijvel en de zaak Dutroux het vertrouwen in politie en justitie sterk dalen.",
     "Justitiebarometer: 42% heeft wel of eerder wel vertrouwen in justitie, minder dan in de politie."
    ]
   },
@@ -2015,7 +2017,7 @@ window.BES_VAK = {
    "kop": "Kernpunten",
    "items": [
     "Risico is de moderne benadering van het voorzien en voorspellen van de gevolgen van menselijk handelen.",
-    "Beck: pre-moderniteit, moderniteit en reflexieve moderniteit; de industriele samenleving wordt een risicomaatschappij.",
+    "Beck: pre-moderniteit, moderniteit en reflexieve moderniteit; de industriële samenleving wordt een risicomaatschappij.",
     "Moderne risico's zijn niet direct waarneembaar, onomkeerbaar, veroorzaken grote schade en overstijgen nationale staten.",
     "Wildavsky bekritiseert Beck: risico heeft ook een positieve kant, want het houdt de samenleving dynamisch.",
     "Veiligheidsparadox: hoe veiliger de maatschappij, hoe minder men de resterende onveiligheid verdraagt.",
